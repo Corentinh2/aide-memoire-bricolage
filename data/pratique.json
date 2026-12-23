@@ -1,0 +1,177 @@
+{
+  "fiches": [
+    {
+      "id": "gestes-urgence",
+      "titre": "Gestes d'urgence : eau, gaz, électricité, CO, feu",
+      "sousCategorie": "urgences",
+      "motsCles": ["urgence", "15", "18", "112", "114", "gaz", "monoxyde", "électrocution", "câble", "feu de cheminée", "dégât des eaux", "Enedis"],
+      "synonymes": [
+        "ça sent le gaz",
+        "fuite d'eau",
+        "j'ai pris le jus",
+        "quelqu'un est électrisé",
+        "feu dans le conduit",
+        "plafond qui coule",
+        "qui appeler",
+        "couper l'eau"
+      ],
+      "reponse": "Personne en danger : se mettre à l'abri, puis appeler le 18, le 15 ou le 112. Odeur de gaz : sortir sans toucher à l'électricité, puis appeler le 0 800 47 33 33 depuis dehors.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quelqu'un est-il blessé ou se sent-il mal ?",
+        "Tout le monde est-il sorti ?",
+        "Ça sent le gaz, le brûlé, ou rien du tout ?",
+        "L'eau, le gaz ou le courant sont-ils déjà coupés ?",
+        "Maison, ou immeuble avec des voisins ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Dans l'ordre : protéger les personnes, couper si c'est sans danger, sortir, appeler, attendre les secours."},
+        "alternatives": [
+          {"cas": "Fuite d'eau, dégât des eaux", "texte": "Couper l'eau au robinet d'arrêt, prévenir le voisin ou le syndic, protéger les meubles, prendre des photos.", "sources": ["s3"]},
+          {"cas": "Odeur de gaz", "texte": "Ouvrir les fenêtres, fermer le robinet de gaz si possible, sortir sans ascenseur, puis appeler le 0 800 47 33 33 (gratuit, 24 h/24).", "sources": ["s2", "s4"]},
+          {"cas": "Personne électrisée, câble touché", "texte": "Couper le courant au disjoncteur sans toucher la victime, puis appeler le 15, le 18 ou le 112.", "sources": ["s5"]},
+          {"cas": "Alarme CO, maux de tête, nausées", "texte": "Ouvrir portes et fenêtres, arrêter les appareils, sortir, puis appeler le 18, le 112 ou le 114.", "sources": ["s6"]},
+          {"cas": "Feu de cheminée", "texte": "Faire sortir tout le monde, puis appeler le 18 ou le 112. Couper le tirage seulement si c'est sans danger.", "sources": ["s7", "s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Dégât des eaux : déclarer à l'assureur dans le délai du contrat, qui est d'au moins 5 jours ouvrés.", "sources": ["s9"]}],
+        "norme": [],
+        "conseil": [
+          {"texte": "15 : urgence médicale. 17 : police. 18 : pompiers. 112 : numéro européen.", "sources": ["s1"]},
+          {"texte": "114 : personnes sourdes, malentendantes ou qui ne peuvent pas parler, par SMS, application ou site.", "sources": ["s1"]},
+          {"texte": "Panne ou danger sur le réseau électrique : Enedis, 09 72 67 50 suivi du numéro du département, 24 h/24.", "sources": ["s10"]},
+          {"texte": "Câble tombé dehors : rester à 3 m au moins et éloigner les autres.", "sources": ["s11"]},
+          {"texte": "Feu dans le conduit : ronflement, suie qui tombe, fumée épaisse, étincelles en haut du conduit.", "sources": ["s8"]},
+          {"texte": "Montrer à toute la famille où se coupent l'eau, le gaz et le courant."}
+        ]
+      },
+      "complements": [
+        "Détecteur de fumée",
+        "Détecteur de monoxyde de carbone",
+        "Collier et bande de réparation provisoire",
+        "Lampe de poche et piles",
+        "Bâche, seau et serpillière",
+        "Étiquettes pour repérer les vannes"
+      ],
+      "erreurs": [
+        {"texte": "Allumer ou éteindre une lumière, sonner ou téléphoner dans un logement qui sent le gaz.", "danger": true, "sources": ["s2"]},
+        {"texte": "Toucher une personne encore en contact avec le courant.", "danger": true, "sources": ["s5", "s11"]},
+        {"texte": "Jeter un seau d'eau dans un foyer en feu : 1 litre d'eau fait 1 500 litres de vapeur brûlante, et le feu est dans le conduit, hors d'atteinte.", "danger": true, "sources": ["s8", "s13"]},
+        {"texte": "Revenir dans le logement après une alarme CO sans l'accord des secours.", "danger": true, "sources": ["s12"]},
+        {"texte": "Toucher un disjoncteur ou une prise les pieds dans l'eau.", "danger": true}
+      ],
+      "professionnel": [
+        "Odeur de gaz : GRDF, puis un professionnel avant de rouvrir",
+        "Après un feu de cheminée : contrôle du conduit avant de rallumer",
+        "Installation électrique mouillée : électricien avant de remettre le courant",
+        "Fuite non trouvée ou plafond qui se déforme"
+      ],
+      "faq": [
+        {"q": "Je coupe le gaz ou j'ouvre les fenêtres d'abord ?", "r": "ENGIE et GRDF citent d'abord les fenêtres, puis le robinet. Si un geste prend du temps ou fait peur, sortir.", "sources": ["s2", "s4"]},
+        {"q": "L'eau coule du plafond, le voisin est absent ?", "r": "Prévenir le syndic ou le gardien. S'ils sont injoignables, les pompiers peuvent ouvrir pour couper l'eau.", "sources": ["s3"]},
+        {"q": "Il a pris une décharge mais il va bien ?", "r": "Le faire quand même examiner par un médecin, et appeler le 15 au moindre doute. Même une décharge légère peut avoir des suites graves.", "sources": ["s5", "s14"]},
+        {"q": "Que puis-je faire en attendant les pompiers pour un feu de conduit ?", "r": "Rester dehors. Du sable ou de la terre dans le foyer, seulement si le retour est sans danger.", "sources": ["s8", "s7"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Numéros d'urgence et numéros d'écoute", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Odeur de gaz : les bons gestes", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/gaz-naturel/conseils-gaz-naturel/conseils-normes-securite-gaz-naturel/odeur-de-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Dégât des eaux : que faire ? (novembre 2023)", "editeur": "Matmut", "url": "https://www.matmut.fr/assurance/habitation/conseils/que-faire-en-cas-de-degat-des-eaux", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Dépannage, fuite et coupure de gaz (lu en extrait)", "editeur": "GRDF", "url": "https://www.grdf.fr/particuliers/interventions/depannage-coupure-gaz-logement", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Accidents d'origine électrique", "editeur": "INRS", "url": "https://www.inrs.fr/risques/electriques/accidents-origine-electrique.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Se protéger des intoxications au monoxyde de carbone (2023)", "editeur": "ARS Bourgogne-Franche-Comté / ministère de la Santé", "url": "https://bourgogne-franche-comte.ars.sante.fr/media/117335/download", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Feu de cheminée : conduite à tenir", "editeur": "Préfecture de l'Yonne", "url": "https://www.yonne.gouv.fr/Actions-de-l-Etat/Securite-et-prevention-des-risques/Risques-de-la-vie-courante/Feu-de-cheminee-le-plaisir-de-la-flambee-part-en-fumee", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Cheminée, gare au feu", "editeur": "Préfecture de la Haute-Vienne", "url": "https://www.haute-vienne.gouv.fr/Actions-de-l-Etat/Securite-et-protection-de-la-population/Protection-civile-et-gestion-des-risques/Prevention-des-risques-de-la-vie-courante/Cheminee-gare-au-feu", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Assurance et dégât des eaux (juillet 2025)", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/assurance-degats-eaux", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Dépannage et urgences", "editeur": "Enedis", "url": "https://www.enedis.fr/aide-contact/depannage-et-urgences", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Travaux en toute sécurité près des lignes", "editeur": "Enedis", "url": "https://www.enedis.fr/travaux-securite", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Détecteur de monoxyde de carbone (juillet 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-equipements/detecteur-monoxyde-carbone.html", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Feu de cheminée : pourquoi pas de seau d'eau (cite le SDIS de la Haute-Vienne)", "editeur": "Ouest-France", "url": "https://trucmania.ouest-france.fr/les-pompiers-n-en-peuvent-plus-de-le-repeter-face-a-un-feu-de-cheminee-le-seau-d-eau-n-est-pas-le-bon-reflexe", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Décharge électrique : que faire ?", "editeur": "Suva (Suisse)", "url": "https://www.suva.ch/fr-ch/autoportrait/articles-et-medias/articles/d%C3%A9charge-%C3%A9lectrique-que-faire", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "qui-paie-locataire",
+      "titre": "Locataire ou propriétaire : qui paie ?",
+      "sousCategorie": "location",
+      "motsCles": ["locataire", "propriétaire", "bailleur", "réparation locative", "vétusté", "décret 87-712", "décence", "état des lieux"],
+      "synonymes": ["c'est à moi de payer ?", "je suis en location", "mon proprio", "qui remplace le chauffe-eau", "trous dans les murs", "caution", "clé perdue"],
+      "reponse": "Locataire : entretien courant et petites pièces, comme les joints, prises ou clés perdues. Propriétaire : ce qui est usé par le temps, les grosses réparations et la remise en conformité.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Location vide ou meublée ?",
+        "La pièce est-elle cassée, ou usée par le temps ?",
+        "Que disent le bail et l'état des lieux d'entrée ?",
+        "Le propriétaire est-il déjà prévenu, et par écrit ?",
+        "Faut-il une petite pièce, ou changer tout l'appareil ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Petite pièce ou entretien : le locataire l'achète. Appareil entier usé : prévenir le propriétaire avant d'acheter.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Robinet et chasse d'eau", "texte": "Joints, clapets, flotteur et joint de cloche : locataire. Robinetterie à remplacer : propriétaire.", "sources": ["s1", "s2"]},
+          {"cas": "Prises et interrupteurs", "texte": "Leur remplacement : locataire. Installation défectueuse ou dangereuse : propriétaire.", "sources": ["s1", "s2"]},
+          {"cas": "Chauffe-eau en panne", "texte": "Appareil usé, résistance ou thermostat en panne : propriétaire. Joints et entretien courant : locataire. Le groupe de sécurité fait débat : voir le bail.", "sources": ["s2", "s3", "s8", "s9"]},
+          {"cas": "Serrure et clés", "texte": "Graissage, petites pièces, clés perdues ou abîmées : locataire. Serrure usée : propriétaire.", "sources": ["s1", "s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Liste officielle des réparations du locataire : annexe du décret n° 87-712.", "sources": ["s1"]},
+          {"texte": "Vétusté : usure due au temps ou à l'usage normal. Elle est à la charge du propriétaire.", "sources": ["s4", "s2"]},
+          {"texte": "Logement décent : électricité, gaz, chauffage et eau chaude aux normes de sécurité et en bon état de marche.", "sources": ["s5"]},
+          {"texte": "Chaudière : entretien annuel par le locataire, sauf si le bail dit autre chose.", "sources": ["s6"]},
+          {"texte": "Ramonage des conduits de fumée et de ventilation : locataire.", "sources": ["s1", "s6"]},
+          {"texte": "Détecteur de fumée : le propriétaire l'installe, l'occupant l'entretient et le remplace. En meublé, tout revient au propriétaire.", "sources": ["s7"]},
+          {"texte": "Trous dans les murs : rebouchage par le locataire quand leur nombre, leur taille et leur place en font une petite réparation.", "sources": ["s1"]}
+        ],
+        "norme": [],
+        "conseil": [
+          {"texte": "Prévenir le propriétaire par écrit, avec des photos, avant de payer une réparation qui n'est pas pour le locataire."},
+          {"texte": "Garder les factures et les attestations d'entretien."},
+          {"texte": "Regarder si le bail contient une grille de vétusté : elle réduit la part du locataire selon l'âge de l'équipement.", "sources": ["s4"]},
+          {"texte": "Doute ou désaccord : l'ADIL du département conseille gratuitement.", "sources": ["s2"]}
+        ]
+      },
+      "complements": [
+        "Joints, flotteur et joint de cloche",
+        "Prises et interrupteurs",
+        "Enduit de rebouchage et peinture",
+        "Flexible de douche",
+        "Pile ou détecteur de fumée",
+        "Ampoules et fusibles"
+      ],
+      "erreurs": [
+        {"texte": "Acheter un chauffe-eau à la place du propriétaire sans son accord écrit."},
+        {"texte": "Arrêter de payer le loyer parce que les travaux ne sont pas faits.", "sources": ["s3"]},
+        {"texte": "Laisser une prise abîmée ou une fuite de gaz en attendant de savoir qui paie.", "danger": true},
+        {"texte": "Partir sans reboucher les trous."},
+        {"texte": "Changer la serrure ou percer du carrelage sans relire le bail."}
+      ],
+      "professionnel": [
+        "Installation électrique dangereuse ou sans terre",
+        "Chaudière et appareils à gaz",
+        "Ramonage et entretien annuel avec attestation",
+        "Fuite sur un tuyau encastré"
+      ],
+      "faq": [
+        {"q": "Mon chauffe-eau est mort, qui paie ?", "r": "Le propriétaire, si l'appareil est usé et que le locataire n'a pas commis de faute. Le prévenir vite par écrit.", "sources": ["s3", "s2"]},
+        {"q": "Le propriétaire ne répond pas, je fais quoi ?", "r": "Lettre recommandée, puis conciliation après 2 mois sans accord, puis le juge en dernier recours.", "sources": ["s3"]},
+        {"q": "J'ai fait des trous pour mes étagères, je risque quoi ?", "r": "Les reboucher proprement avant de partir. Des trous trop nombreux ou mal placés peuvent être comptés comme des dégradations.", "sources": ["s1", "s2"]},
+        {"q": "Qui change le détecteur de fumée ?", "r": "Location vide : le locataire l'entretient et le remplace si besoin. Meublé ou saisonnier : le propriétaire.", "sources": ["s7"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Décret n° 87-712 du 26 août 1987, liste des réparations locatives (texte reproduit)", "editeur": "WebLex", "url": "https://www.weblex.fr/sites/default/files/images/docs/liste%20reparations%20locatives%20charge%20locataire.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Locataire ou propriétaire : qui paie les réparations ? (septembre 2025)", "editeur": "ANIL", "url": "https://anil.org/parole-expert-logement-locataire-qui-paie-les-reparations", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Travaux à la charge du propriétaire (vérifié le 28 mai 2025)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31299", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "État des lieux et vétusté, décret du 30 mars 2016", "editeur": "ANIL", "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2016/modalite-detablissement-de-letat-des-lieux-et-prise-en-compte-de-la-vetuste", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Décret n° 2002-120, logement décent (texte reproduit)", "editeur": "CAF", "url": "https://www.caf.fr/sites/default/files/medias/101/OFFRE-DE-SERVICE/Logement/logement_decent_criteres.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Réparations à la charge du locataire (vérifié le 21 mai 2025)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Détecteur de fumée dans le logement", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Entretien du chauffe-eau : locataire ou propriétaire ?", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/entretien-chauffe-eau-locataire", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Chauffe-eau en panne : le décret de 1987 ligne par ligne", "editeur": "JeChange", "url": "https://www.jechange.fr/assurance/habitation/news/chauffe-eau-panne-proprietaire-remplacer-forcer-refus", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "rayons": [
+    {
+      "id": "chauffage",
+      "nom": "Chauffage",
+      "detail": "Poêles, radiateurs, air",
+      "sousCategories": [
+        {
+          "id": "poeles",
+          "nom": "Poêles et conduits"
+        },
+        {
+          "id": "radiateurs-electriques",
+          "nom": "Radiateurs électriques"
+        },
+        {
+          "id": "radiateurs-eau",
+          "nom": "Radiateurs à eau"
+        },
+        {
+          "id": "air",
+          "nom": "Ventilation et climatisation"
+        }
+      ]
+    },
+    {
+      "id": "electricite",
+      "nom": "Électricité",
+      "detail": "Circuits, tableau, terre",
+      "sousCategories": [
+        {
+          "id": "circuits",
+          "nom": "Circuits et câbles"
+        },
+        {
+          "id": "protection",
+          "nom": "Tableau et protection"
+        },
+        {
+          "id": "commandes",
+          "nom": "Interrupteurs et commandes"
+        },
+        {
+          "id": "zones",
+          "nom": "Pièces d'eau, extérieur et démarches"
+        }
+      ]
+    },
+    {
+      "id": "plomberie",
+      "nom": "Plomberie",
+      "detail": "Tubes, fuites, WC",
+      "sousCategories": [
+        {
+          "id": "tubes",
+          "nom": "Tubes et raccords"
+        },
+        {
+          "id": "evacuation",
+          "nom": "Évacuation"
+        },
+        {
+          "id": "robinetterie",
+          "nom": "Pannes, WC et robinetterie"
+        },
+        {
+          "id": "eau-chaude",
+          "nom": "Eau chaude, pression et gaz"
+        }
+      ]
+    },
+    {
+      "id": "quincaillerie",
+      "nom": "Quincaillerie",
+      "detail": "Chevilles, vis, serrures",
+      "sousCategories": [
+        {
+          "id": "chevilles",
+          "nom": "Chevilles et charges"
+        },
+        {
+          "id": "visserie",
+          "nom": "Vis et boulons"
+        },
+        {
+          "id": "portes",
+          "nom": "Serrures et charnières"
+        },
+        {
+          "id": "collage",
+          "nom": "Colles, mastics et extérieur"
+        }
+      ]
+    },
+    {
+      "id": "outillage",
+      "nom": "Outillage",
+      "detail": "Percer, couper, poncer",
+      "sousCategories": [
+        {
+          "id": "percage",
+          "nom": "Perçage et vissage"
+        },
+        {
+          "id": "coupe",
+          "nom": "Coupe"
+        },
+        {
+          "id": "poncage",
+          "nom": "Ponçage"
+        },
+        {
+          "id": "commun",
+          "nom": "Batteries et protection"
+        }
+      ]
+    },
+    {
+      "id": "pratique",
+      "nom": "Pratique",
+      "detail": "Urgences, location",
+      "sousCategories": [
+        {
+          "id": "urgences",
+          "nom": "Urgences"
+        },
+        {
+          "id": "location",
+          "nom": "Location"
+        }
+      ]
+    }
+  ],
+  "avertissements": {
+    "conduit-fumee": "Conduit de fumée : risque d'incendie et d'intoxication au monoxyde de carbone. Pose, contrôle et ramonage sont à confier à un professionnel qualifié.",
+    "tableau-electrique": "Électricité : risque d'électrocution et d'incendie. Couper le disjoncteur général avant toute intervention ; pour le tableau, renvoyer vers un électricien.",
+    "gaz": "Gaz : risque d'explosion et d'intoxication. Renvoyer vers un professionnel qualifié. En cas d'odeur : aérer, ne toucher à aucun interrupteur, sortir et appeler les secours."
+  }
+}

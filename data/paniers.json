@@ -1,0 +1,55 @@
+{
+  "paniers": [
+    { "id": "poele", "titre": "Poser un poêle", "note": "Prendre le conduit après la notice du poêle : le diamètre de sortie décide de tout. La pose revient à un professionnel.", "groupes": [
+      { "nom": "Conduit", "articles": ["Longueurs émaillées et élément réglable", "Coudes et té avec tampon ou trappe", "Adaptateur ou réduction au diamètre du poêle", "Raccord vers le conduit isolé ou le tubage flexible", "Conduit isolé, colliers, solin et sortie de toit"] },
+      { "nom": "Plafond et sécurité", "articles": ["Plaque de distance de sécurité et finition de plafond", "Coquille isolante de la même gamme que le conduit", "Plaque de protection de sol", "Détecteur de monoxyde de carbone", "Détecteur de fumée"] },
+      { "nom": "Air et entretien", "articles": ["Kit d'arrivée d'air avec grille extérieure", "Granulés certifiés, ou bûches sèches et allume-feux", "Aspirateur à cendres ou balayette", "Seau métallique avec couvercle"] } ],
+      "fiches": ["installer-poele-granules", "poele-buches", "distances-securite-poele", "liaison-emaille-flexible"] },
+    { "id": "radiateur-electrique", "titre": "Changer un radiateur électrique", "note": "Vérifier d'abord la puissance totale déjà branchée sur le circuit.", "groupes": [
+      { "nom": "Fixation", "articles": ["Radiateur à la bonne puissance", "Chevilles adaptées au mur", "Niveau et foret adapté"] },
+      { "nom": "Branchement", "articles": ["Sortie de câble et sa boîte", "Bornes de connexion", "Vérificateur d'absence de tension", "Programmateur ou module fil pilote"] } ],
+      "fiches": ["choisir-radiateur-electrique", "puissance-radiateur-electrique", "fil-pilote-raccordement"] },
+    { "id": "prise", "titre": "Créer un circuit de prises", "note": "Le raccordement au tableau est à confier à un électricien.", "groupes": [
+      { "nom": "Au mur", "articles": ["Prises avec terre et plaques", "Boîtes d'encastrement, mur creux ou mur plein", "Scie cloche au diamètre de la boîte"] },
+      { "nom": "Fils", "articles": ["Fils 2,5 mm² : phase, bleu et vert-jaune", "Gaine ICTA de 20", "Tire-fil", "Bornes de connexion et boîte de dérivation"] },
+      { "nom": "Tableau et sécurité", "articles": ["Disjoncteur 20 A de la marque du tableau", "Peigne compatible", "Étiquettes de repérage", "Vérificateur d'absence de tension"] } ],
+      "fiches": ["circuit-prises", "cables-gaines-couleurs", "ajouter-prise"] },
+    { "id": "chauffe-eau", "titre": "Remplacer un chauffe-eau", "note": "Appareil à gaz ou mur douteux : professionnel.", "groupes": [
+      { "nom": "Eau", "articles": ["Groupe de sécurité neuf, 7 bars, marqué NF", "Siphon et tuyau d'évacuation", "Raccord diélectrique pour l'eau chaude", "Réducteur de pression si la pression est forte", "Flexibles ou tubes et joints", "Filasse et pâte, ou ruban PTFE"] },
+      { "nom": "Fixation", "articles": ["Fixations de 10 mm adaptées au mur porteur", "Trépied si le mur n'est pas porteur", "Bac de rétention si l'appareil est au-dessus d'une pièce"] },
+      { "nom": "Électricité", "articles": ["Câble 2,5 mm² et disjoncteur 20 A dédié", "Contacteur heures creuses", "Vérificateur d'absence de tension"] } ],
+      "fiches": ["choisir-chauffe-eau", "groupe-securite", "fixer-charge-lourde"] },
+    { "id": "mitigeur", "titre": "Changer un mitigeur", "note": "Mesurer le perçage ou l'écart entre les deux arrivées avant de choisir.", "groupes": [
+      { "nom": "Pièces", "articles": ["Mitigeur au bon perçage ou au bon entraxe", "Flexibles et joints neufs", "Deux robinets d'arrêt", "Raccords excentrés et rosaces, en version murale"] },
+      { "nom": "Outils", "articles": ["Clé pour écrou sous évier", "Clé à molette et chiffon", "Seau", "Ruban PTFE pour les filetages sans joint"] } ],
+      "fiches": ["remplacer-mitigeur", "etancheite-filetages", "filetages"] },
+    { "id": "lave-linge", "titre": "Installer un lave-linge ou un lave-vaisselle", "note": "Circuit électrique dédié et prise avec terre.", "groupes": [
+      { "nom": "Eau", "articles": ["Robinet de machine", "Tuyau d'arrivée neuf", "Joints"] },
+      { "nom": "Évacuation", "articles": ["Siphon de machine, ou siphon d'évier avec prise", "Tube PVC de 40 mm, coudes et colliers", "Colle PVC et décapant", "Crosse et collier de serrage"] },
+      { "nom": "Électricité", "articles": ["Prise 16 A avec terre", "Câble 2,5 mm² et disjoncteur 20 A dédié"] } ],
+      "fiches": ["raccorder-lave-linge-vaisselle", "circuits-specialises"] },
+    { "id": "joint-douche", "titre": "Refaire un joint de douche", "note": "Compter 48 h sans douche avec un silicone classique.", "groupes": [
+      { "nom": "Enlever", "articles": ["Cutter et enlève-joint", "Alcool ménager et chiffons"] },
+      { "nom": "Refaire", "articles": ["Silicone sanitaire, neutre si le receveur est en acrylique", "Pistolet à cartouche", "Ruban de masquage", "Lisseur"] } ],
+      "fiches": ["refaire-joint-douche", "choisir-mastic"] },
+    { "id": "meuble-haut", "titre": "Fixer un meuble haut ou une télé", "note": "Identifier le mur avant de choisir les chevilles.", "groupes": [
+      { "nom": "Fixer", "articles": ["Rail mural ou support adapté au poids", "Chevilles ou scellement selon le mur", "Vis à la bonne longueur", "Bois de renfort si la cloison est ouverte"] },
+      { "nom": "Percer", "articles": ["Détecteur de câbles, tuyaux et montants", "Foret adapté au mur", "Niveau à bulle", "Lunettes et masque"] },
+      { "nom": "Si scellement chimique", "articles": ["Cartouche et embouts mélangeurs", "Tamis pour mur creux", "Tiges filetées, écrous et rondelles", "Pompe soufflante et écouvillon", "Gants adaptés aux produits chimiques"] } ],
+      "fiches": ["identifier-mur", "fixer-charge-lourde", "scellement-chimique"] },
+    { "id": "serrure", "titre": "Changer un cylindre", "note": "Venir avec l'ancien cylindre, ou ses deux cotes depuis le trou de vis.", "groupes": [
+      { "nom": "À prendre", "articles": ["Cylindre aux mêmes cotes", "Vis de fixation neuve", "Protecteur ou rosace de sécurité", "Spray spécial cylindre", "Clés supplémentaires"] } ],
+      "fiches": ["cylindre-serrure", "choisir-serrure"] },
+    { "id": "exterieur", "titre": "Prise ou lumière au jardin", "note": "Le raccordement au tableau est à confier à un électricien.", "groupes": [
+      { "nom": "Tranchée", "articles": ["Câble U-1000 R2V à la bonne section", "Gaine rouge TPC et manchons", "Grillage avertisseur rouge"] },
+      { "nom": "Raccordement", "articles": ["Prise ou luminaire étanche", "Boîte de dérivation étanche et presse-étoupes", "Protection différentielle 30 mA", "Chevilles et vis inox"] } ],
+      "fiches": ["installation-exterieure", "fixation-exterieure"] },
+    { "id": "carrelage", "titre": "Percer du carrelage", "note": "Demander si c'est de la faïence ou du grès cérame.", "groupes": [
+      { "nom": "À prendre", "articles": ["Foret pour carrelage, ou diamanté pour le grès cérame", "Foret adapté au mur derrière", "Ruban de masquage", "Pulvérisateur d'eau, si le foret se refroidit à l'eau", "Chevilles adaptées au mur", "Lunettes de protection"] } ],
+      "fiches": ["percer-carrelage", "identifier-mur"] },
+    { "id": "poncer-bois", "titre": "Poncer et finir du bois", "note": "Peinture d'avant 1949 : risque de plomb, ne pas poncer sans vérifier.", "groupes": [
+      { "nom": "Poncer", "articles": ["Ponceuse excentrique, et cale ou delta pour les angles", "Abrasifs 80, 120 et 180 au bon format", "Aspirateur et adaptateur", "Masque FFP2, ou FFP3 pour le chêne et le hêtre", "Lunettes et protection auditive"] },
+      { "nom": "Finir", "articles": ["Vernis, huile ou peinture", "Pinceaux ou rouleaux adaptés", "Chiffon et bâche"] } ],
+      "fiches": ["choisir-ponceuse", "grains-abrasifs", "equipements-protection"] }
+  ]
+}

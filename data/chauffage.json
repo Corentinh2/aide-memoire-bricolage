@@ -1,0 +1,1897 @@
+{
+  "fiches": [
+    {
+      "id": "installer-poele-granules",
+      "titre": "Installer un poêle à granulés",
+      "sousCategorie": "poeles",
+      "motsCles": ["poêle", "granulés", "conduit", "tubage", "distance", "arrivée d'air", "ramonage", "RGE", "aides", "plafond", "isolant"],
+      "synonymes": ["poêle à pellets", "poêle pellet", "installer un poêle", "ventouse", "sortie façade"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Il faut un conduit de fumée adapté, une arrivée d'air, une prise électrique et des distances de sécurité avec tout ce qui peut brûler. La pose par un installateur RGE est nécessaire pour avoir droit aux aides.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Maison ou appartement, neuf ou existant ?",
+        "Y a-t-il déjà un conduit de cheminée ? Maçonné ou métallique, quel diamètre ?",
+        "Quelle surface à chauffer, et quelle isolation ?",
+        "Y a-t-il une hotte aspirante dans la même pièce ?",
+        "Quel diamètre de sortie sur le poêle, et est-il étanche ?",
+        "Que traverse le conduit : plafond, combles isolés, toiture ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Poêle étanche avec conduit concentrique vertical jusqu'en toiture : il évacue les fumées et amène l'air par le même conduit.", "sources": ["s2", "s1"]},
+        "alternatives": [
+          {"cas": "Conduit maçonné existant", "texte": "Le faire contrôler, puis le tuber avec un flexible inox double peau.", "sources": ["s3"]},
+          {"cas": "Pas de conduit vertical possible", "texte": "Sortie en façade, seulement en maison individuelle existante de plus de 3 ans et avec un poêle qui prend son air dehors.", "sources": ["s3"]},
+          {"cas": "Relier l'émaillé rigide au tubage flexible", "texte": "Utiliser un raccord sur tubage flexible, placé en haut du conduit émaillé, aux diamètres exacts du conduit et du flexible.", "sources": ["s4"]},
+          {"cas": "Poêle qui n'accepte pas le concentrique", "texte": "Conduit de fumée et arrivée d'air séparés, selon la notice du poêle.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Ramonage du conduit et entretien du poêle au moins une fois tous les 12 mois, par un professionnel qualifié. Un arrêté local peut exiger deux ramonages par an.", "sources": ["s5", "s6"]},
+          {"texte": "Le professionnel remet une attestation sous 15 jours ouvrés. Le client la garde au moins 2 ans.", "sources": ["s5"]},
+          {"texte": "Poêle non étanche : avant raccordement à un conduit existant, vérifier la conformité du conduit et des arrivées d'air, et le faire ramoner.", "sources": ["s7"]},
+          {"texte": "Au moins un détecteur de fumée dans chaque logement.", "sources": ["s8"]}
+        ],
+        "norme": [
+          {"texte": "Conduit de raccordement simple paroi : 3 fois le diamètre, avec 37,5 cm au minimum, jusqu'aux matériaux combustibles.", "sources": ["s9", "s10"]},
+          {"texte": "Conduit concentrique non isolé pour granulés : 10 cm. Double paroi isolé : 8 cm. Valeurs Poujoulat, voir la notice pour une autre marque.", "sources": ["s9", "s3"]},
+          {"texte": "En cas de valeurs différentes entre la norme et la notice, retenir la plus grande.", "sources": ["s9"]},
+          {"texte": "Traversée de plafond : plaque de distance de sécurité, et coquille en laine de roche prévue par le fabricant du conduit.", "sources": ["s11"]},
+          {"texte": "Aucun isolant, laine de verre comprise, dans la distance de sécurité du conduit. Seule exception : le kit isolé du fabricant, posé selon son avis technique.", "sources": ["s14", "s15"]},
+          {"texte": "Maison neuve : sortie verticale en toiture, pas de sortie en façade.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Poser un détecteur de CO : un feu qui couve dans le creuset produit ce gaz toxique, sans odeur.", "sources": ["s1"]},
+          {"texte": "Détecteur de CO : pas obligatoire dans les logements. Deux propositions de loi sont déposées (Assemblée nationale fin 2024, Sénat le 12 octobre 2026). Aucune adoption trouvée en décembre 2026.", "sources": ["s16", "s17", "s18", "s19"]},
+          {"texte": "Faire calculer la puissance par l'installateur : un poêle trop puissant ou trop faible fonctionne mal.", "sources": ["s1"]},
+          {"texte": "Hotte dans la même pièce : préférer une prise d'air extérieure.", "sources": ["s1"]},
+          {"texte": "Choisir des granulés certifiés ENplus, DINplus ou NF, stockés au sec et surélevés.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Détecteur de monoxyde de carbone et détecteur de fumée",
+        "Raccord ou adaptateur au bon diamètre",
+        "Té avec trappe pour le ramonage",
+        "Plaque de distance de sécurité et finition de plafond",
+        "Kit d'arrivée d'air avec grille extérieure",
+        "Granulés certifiés et aspirateur à cendres"
+      ],
+      "erreurs": [
+        {"texte": "Faire traverser un plafond ou un mur à un conduit émaillé simple paroi.", "danger": true, "sources": ["s12"]},
+        {"texte": "Laisser du bois ou un isolant combustible trop près du conduit.", "danger": true, "sources": ["s9"]},
+        {"texte": "Boucher ou oublier l'arrivée d'air : mauvaise combustion et refoulement de fumées.", "danger": true, "sources": ["s1"]},
+        {"texte": "Oublier la prise électrique : la vis et le ventilateur en ont besoin.", "sources": ["s1"]},
+        {"texte": "Acheter le conduit avant d'avoir la notice et le diamètre de sortie du poêle."}
+      ],
+      "professionnel": [
+        "Pose et raccordement du conduit, dans tous les cas",
+        "Contrôle et tubage d'un conduit existant",
+        "Calcul de la puissance et des diamètres",
+        "Demande d'aides : devis d'un installateur RGE avant les travaux",
+        "Fumée dans la pièce, vitre qui noircit vite, difficultés d'allumage"
+      ],
+      "faq": [
+        {"q": "Puis-je le poser moi-même ?", "r": "Les aides demandent un installateur RGE, et les fabricants de conduits demandent une pose professionnelle. Le client doit aussi demander l'avis de son assureur.", "sources": ["s1", "s3"]},
+        {"q": "À quelle distance du mur ?", "r": "Pour le poêle, suivre sa notice. Pour un conduit simple paroi : 3 fois le diamètre et 37,5 cm au minimum si le mur est combustible.", "sources": ["s9", "s10"]},
+        {"q": "Comment relier le rigide au souple ?", "r": "Avec un raccord sur tubage flexible, en haut du conduit émaillé. La partie mâle de l'émaillé va vers le poêle.", "sources": ["s4", "s12"]},
+        {"q": "La laine de verre peut toucher le conduit ?", "r": "Non. La zone de sécurité autour du conduit reste sans isolant. Pour isoler à cet endroit, utiliser la plaque et la coquille prévues par le fabricant du conduit.", "sources": ["s14", "s11", "s15"]},
+        {"q": "Ai-je droit à MaPrimeRénov' ?", "r": "Pas pour un poêle seul, si la demande est déposée depuis le 1er septembre 2026. Il peut rester, sous conditions, la prime énergie, la TVA à 5,5 % et l'éco-prêt : voir la fiche « Aides et installateur RGE ».", "sources": ["s20", "s13", "s21", "s22", "s23"]},
+        {"q": "Il marche pendant une coupure de courant ?", "r": "Non, l'alimentation électrique est indispensable à la vis et à l'extraction des fumées.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Installer et utiliser un poêle à granulés (mars 2023)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7764/fiche-installation-utilisation-poele-granules.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Conduit pour poêle à granulés", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/energie-positive/nos-solutions/conduit-pour-poele-a-granules-de-bois", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Avis technique 14.2/13-1943 V2, système PGI", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/Avis-Technique-CSTB-PGI-14.2-13-1943_V2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Notice de pose du conduit émaillé (2012)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/wp-content/uploads/2021/05/Notice-de-pose_CE_POUJOULAT_emaille.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Décret n° 2023-641, entretien et ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2023-641-200723-relatif-a-lentretien-foyers-appareils-chauffage-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Faire un feu dans une cheminée ou un poêle", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32437?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Arrêté du 23 février 2009, monoxyde de carbone", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230209-pris-lapplication-articles-r-131-31-a-r-131-37-code-construction", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Détecteur de fumée dans le logement", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Distances de sécurité autour du conduit", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/article/distance-securite", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Alerte isolation en combles (rappel du NF DTU 24.1)", "editeur": "CAPEB / AQC", "url": "https://www.capeb.fr/actualites/alerte-c2p-isolation-par-soufflage-en-combles", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Avis technique 14/15-2131, système Coqisol", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/ATEC_Coquisol_AO152131.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Guide solutions bois 2018 (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Guide_solutions_bois_2018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "MaPrimeRénov' (vérifié le 1er septembre 2026)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Isolation par soufflage des combles perdus : protection des points chauds (juillet 2025)", "editeur": "AQC / C2P", "url": "https://qualiteconstruction.com/wp-content/uploads/2025/07/Plaquette-Isolation-Combles-Soufflage-Points-Chauds-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Isolation extérieure et conduit de fumée : les règles à connaître", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/enveloppe-du-batiment/isolation-exterieure/dossier-bam/les-regles-a-connaitre", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Proposition de loi n° 27 sur le monoxyde de carbone (12 octobre 2026)", "editeur": "Sénat", "url": "https://www.senat.fr/leg/ppl26-027.html", "consulteLe": "2026-12-23"},
+        {"id": "s17", "titre": "Proposition de loi n° 606, détecteurs de monoxyde de carbone (19 novembre 2024)", "editeur": "Assemblée nationale", "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0606_proposition-loi", "consulteLe": "2026-12-23"},
+        {"id": "s18", "titre": "Sécurité des détecteurs de monoxyde de carbone (mars 2025, lu en extrait)", "editeur": "DGCCRF", "url": "https://www.economie.gouv.fr/dgccrf/securite-des-detecteurs-monoxyde-carbone-0", "consulteLe": "2026-12-23"},
+        {"id": "s19", "titre": "Détecteur de monoxyde : texte déposé au Sénat (octobre 2026, source secondaire)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/detecteur-monoxyde-obligatoire-senat-12-octobre", "consulteLe": "2026-12-23"},
+        {"id": "s20", "titre": "Décret n° 2026-822 du 25 août 2026, prime de transition énergétique", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/node/46374", "consulteLe": "2026-12-23"},
+        {"id": "s21", "titre": "Fiche CEE BAR-TH-112, appareil indépendant de chauffage au bois", "editeur": "ADEME / ministère de l'Énergie", "url": "https://calculateur-cee.ademe.fr/pdf/display/311/BAR-TH-112", "consulteLe": "2026-12-23"},
+        {"id": "s22", "titre": "TVA à 5,5 % et rénovation énergétique (arrêté du 4 décembre 2024)", "editeur": "CAPEB", "url": "https://www.capeb.fr/www/capeb/media//herault/document/TVA5.5.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s23", "titre": "Éco-prêt à taux zéro", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19905", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "poele-buches",
+      "titre": "Installer un poêle à bûches",
+      "sousCategorie": "poeles",
+      "motsCles": ["poêle", "bûches", "bois", "conduit", "tirage", "humidité", "Flamme Verte", "allumage"],
+      "synonymes": ["poêle à bois", "insert", "feu de bois", "bois sec", "vitre qui noircit"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Il faut un conduit de fumée adapté et contrôlé, une arrivée d'air et des distances de sécurité avec tout ce qui peut brûler. Le bois doit être sec : 23 % d'humidité au maximum.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Y a-t-il un conduit de cheminée ? Maçonné ou métallique, contrôlé quand ?",
+        "Quelle surface à chauffer, et quelle isolation ?",
+        "Chauffage principal ou d'appoint ?",
+        "Quel diamètre de sortie sur le poêle ?",
+        "Y a-t-il une hotte ou une VMC dans la pièce ?",
+        "Le client a-t-il un endroit abrité pour stocker le bois ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Poêle fermé et performant, raccordé en émaillé à un conduit isolé ou à un conduit maçonné tubé.", "sources": ["s4", "s5"]},
+        "alternatives": [
+          {"cas": "Conduit maçonné ancien", "texte": "Le faire ramoner et contrôler, puis le tuber sur toute la longueur.", "sources": ["s5"]},
+          {"cas": "Pas de conduit", "texte": "Créer un conduit métallique isolé jusqu'en toiture. La sortie en façade des poêles à granulés étanches ne s'applique pas ici.", "sources": ["s6", "s7"]},
+          {"cas": "Le client veut de l'autonomie et un réglage précis", "texte": "Orienter vers un poêle à granulés, qui demande une prise électrique.", "sources": ["s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Ramonage et entretien par un professionnel au moins une fois tous les 12 mois. Un arrêté local peut exiger deux ramonages.", "sources": ["s9", "s10"]},
+          {"texte": "Avant raccordement à un conduit existant : vérifier sa conformité et celle des arrivées d'air, et le faire ramoner.", "sources": ["s1"]},
+          {"texte": "Pas de hotte à extraction ni de ventilateur qui pourrait inverser le tirage dans la pièce, sauf cas prévus par l'arrêté.", "sources": ["s1"]}
+        ],
+        "norme": [
+          {"texte": "Conduit émaillé simple paroi : 3 fois le diamètre et au moins 37,5 cm jusqu'aux matériaux combustibles.", "sources": ["s2", "s11"]},
+          {"texte": "Sortie de toit : au moins 40 cm au-dessus de toute partie de construction à moins de 8 m.", "sources": ["s6"]},
+          {"texte": "Tubage flexible pour le bois : double peau, intérieur lisse, d'un seul tenant.", "sources": ["s12"]}
+        ],
+        "conseil": [
+          {"texte": "Allumer par le haut : grosses bûches en bas, petit bois et allume-feu dessus.", "sources": ["s3"]},
+          {"texte": "Laisser sécher les bûches 18 mois au moins, et les rentrer 24 à 48 h avant de les brûler.", "sources": ["s3"]},
+          {"texte": "Ne pas faire fonctionner le poêle au ralenti : il pollue et encrasse plus.", "sources": ["s3"]},
+          {"texte": "Poser un détecteur de monoxyde de carbone.", "sources": ["s13"]}
+        ]
+      },
+      "complements": [
+        "Conduit émaillé, coudes, té avec trappe",
+        "Raccord vers le conduit isolé ou le tubage",
+        "Plaque de protection de sol",
+        "Détecteurs de CO et de fumée",
+        "Gants, balayette ou aspirateur à cendres",
+        "Allume-feux sans produit pétrolier"
+      ],
+      "erreurs": [
+        {"texte": "Brûler du bois peint, verni, de l'aggloméré ou des déchets : fumées toxiques et encrassement.", "danger": true, "sources": ["s3"]},
+        {"texte": "Fermer complètement les arrivées d'air, même la nuit.", "danger": true, "sources": ["s3"]},
+        {"texte": "Aspirer les cendres avec l'aspirateur de la maison.", "danger": true, "sources": ["s3"]},
+        {"texte": "Remplacer le ramonage par une bûche de ramonage : son efficacité n'est pas prouvée.", "sources": ["s3"]},
+        {"texte": "Choisir un poêle trop puissant, qui tournera toujours au ralenti."}
+      ],
+      "professionnel": [
+        "Pose, raccordement et contrôle du conduit",
+        "Conduit ancien, fissuré ou dont l'état est inconnu",
+        "Fumée dans la pièce ou mauvais tirage",
+        "Ramonage et entretien annuels"
+      ],
+      "faq": [
+        {"q": "Pourquoi la vitre noircit ?", "r": "Bois humide, manque d'air ou conduit encrassé. Ouvrir les arrivées d'air et vérifier le bois.", "sources": ["s3"]},
+        {"q": "Comment savoir si le bois est sec ?", "r": "Il est léger, fendillé, et résonne quand on tape deux bûches.", "sources": ["s3"]},
+        {"q": "Quel bois choisir ?", "r": "Des feuillus durs : chêne, hêtre ou charme.", "sources": ["s3"]},
+        {"q": "Je peux le raccorder à ma vieille cheminée ?", "r": "Seulement après contrôle et ramonage. Un tubage est souvent nécessaire.", "sources": ["s1", "s5"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Arrêté du 23 février 2009, monoxyde de carbone", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230209-pris-lapplication-articles-r-131-31-a-r-131-37-code-construction", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Distances de sécurité autour du conduit", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/article/distance-securite", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Bien se chauffer au bois (juin 2026)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/8931/guide-comment-bien-chauffer-bois.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide solutions bois 2018 (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Guide_solutions_bois_2018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Le tubage du conduit de fumée (2019)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/fr/le-tubage-du-conduit-de-fumee/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fumisterie : bonnes pratiques du NF DTU 24.1 (2016)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/fumisterie-atrerie/dossier-bam/adopter-les-bonnes-pratiques-1", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Avis technique 14.2/13-1943 V2, système PGI", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/Avis-Technique-CSTB-PGI-14.2-13-1943_V2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Installer et utiliser un poêle à granulés (mars 2023)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7764/fiche-installation-utilisation-poele-granules.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Décret n° 2023-641, entretien et ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2023-641-200723-relatif-a-lentretien-foyers-appareils-chauffage-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Faire un feu dans une cheminée ou un poêle", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32437?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Alerte isolation en combles (rappel du NF DTU 24.1)", "editeur": "CAPEB / AQC", "url": "https://www.capeb.fr/actualites/alerte-c2p-isolation-par-soufflage-en-combles", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Guide conseil maison individuelle (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Cheminees-Poujoulat_GuideConseil_RT2012-DTU241.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Détecteur de monoxyde de carbone (juillet 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-equipements/detecteur-monoxyde-carbone.html", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "conduit-tubage",
+      "titre": "Conduit de fumée et tubage",
+      "sousCategorie": "poeles",
+      "motsCles": ["conduit", "tubage", "double paroi", "isolé", "simple paroi", "coude", "sortie de toit", "diamètre"],
+      "synonymes": ["tuber une cheminée", "tuyau de cheminée", "gaine inox", "conduit isolé", "boisseau", "chapeau"],
+      "avertissement": "conduit-fumee",
+      "reponse": "L'émaillé simple paroi relie le poêle au conduit dans la pièce ; le conduit isolé traverse plafond et toiture. Un conduit maçonné ancien se tube sur toute sa longueur.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Bûches ou granulés ?",
+        "Conduit existant ou à créer ?",
+        "Conduit droit ou avec des coudes ?",
+        "Quel diamètre de sortie sur le poêle ?",
+        "Combien de plafonds à traverser ?",
+        "Quelle hauteur jusqu'au faîtage ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Émaillé dans la pièce, puis conduit double paroi isolé du plafond à la sortie de toit.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Conduit maçonné avec dévoiement", "texte": "Tubage flexible inox double peau, intérieur lisse.", "sources": ["s2", "s4"]},
+          {"cas": "Conduit maçonné bien droit", "texte": "Tubage rigide inox.", "sources": ["s2"]},
+          {"cas": "Poêle à granulés étanche", "texte": "Conduit concentrique, qui amène aussi l'air.", "sources": ["s5"]},
+          {"cas": "Conduit maçonné froid", "texte": "Flexible isolé.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Conduit ramoné au moins une fois tous les 12 mois par un professionnel.", "sources": ["s6"]},
+          {"texte": "Un conduit existant qui ne peut pas être mis en conformité doit être neutralisé.", "sources": ["s7"]}
+        ],
+        "norme": [
+          {"texte": "Sortie de toit : au moins 40 cm au-dessus de toute partie de construction à moins de 8 m.", "sources": ["s8"]},
+          {"texte": "Toit-terrasse ou faible pente : au moins 1,20 m au-dessus de la toiture.", "sources": ["s8"]},
+          {"texte": "Flexible pour bois : double peau, intérieur lisse, d'un seul tenant.", "sources": ["s9"]},
+          {"texte": "Espace entre tube et maçonnerie aéré : 20 cm² en bas et 5 cm² en haut.", "sources": ["s9"]},
+          {"texte": "Raccordement : 3 m au maximum à l'horizontale, et 180° au total pour tous les coudes. Conduit : 2 dévoiements au maximum, à 45° pour un conduit métallique et 20° pour un conduit maçonné.", "sources": ["s12", "s13"]},
+          {"texte": "Raccordement au moins égal à la sortie de l'appareil, sans étranglement. Un changement de diamètre se fait au départ du conduit de fumée, de façon progressive.", "sources": ["s14", "s12"]},
+          {"texte": "L'installateur pose une plaque signalétique avec la distance de sécurité.", "sources": ["s8", "s11"]}
+        ],
+        "conseil": [
+          {"texte": "Faire le tracé le plus court et le plus droit possible.", "sources": ["s10"]},
+          {"texte": "Prendre tous les éléments dans la même gamme du même fabricant."}
+        ]
+      },
+      "complements": [
+        "Té avec trappe ou tampon",
+        "Raccords et réductions au bon diamètre",
+        "Colliers et brides de fixation",
+        "Plaque d'étanchéité haute, chapeau et plaque basse",
+        "Plaque de distance de sécurité pour chaque plafond",
+        "Solin et sortie de toit"
+      ],
+      "erreurs": [
+        {"texte": "Traverser un plafond ou un mur avec de l'émaillé simple paroi.", "danger": true, "sources": ["s1"]},
+        {"texte": "Utiliser un flexible simple peau prévu pour le gaz avec un poêle à bois.", "danger": true, "sources": ["s9"]},
+        {"texte": "Réduire le diamètre par rapport à la sortie du poêle."},
+        {"texte": "Tuber seulement une partie du conduit.", "sources": ["s2"]}
+      ],
+      "professionnel": [
+        "Contrôle, tubage et création de conduit",
+        "Travaux en toiture",
+        "Conduit qui sert à plusieurs logements",
+        "Traces de suie, fissure ou odeur de fumée"
+      ],
+      "faq": [
+        {"q": "Rigide ou flexible pour tuber ?", "r": "Rigide si le conduit est droit, flexible s'il a des coudes.", "sources": ["s2"]},
+        {"q": "Le tubage est-il obligatoire ?", "r": "Il est nécessaire quand le conduit n'est plus étanche ou sûr. C'est le contrôle du professionnel qui tranche.", "sources": ["s2"]},
+        {"q": "Quel diamètre prendre ?", "r": "Raccordement : au moins celui de la sortie du poêle. Conduit : l'installateur le calcule avec la norme NF EN 13384-1 et la notice de l'appareil.", "sources": ["s13", "s14", "s12"]},
+        {"q": "Même conduit pour bûches et granulés ?", "r": "Certains flexibles double peau conviennent aux deux. Vérifier la désignation du produit.", "sources": ["s4"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide solutions bois 2018 (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Guide_solutions_bois_2018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Le tubage du conduit de fumée (2019)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/fr/le-tubage-du-conduit-de-fumee/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Avis technique 14/15-2131, système Coqisol", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/ATEC_Coquisol_AO152131.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide pellets 2019, page 28 : flexibles double peau", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/00_documentation/Guide-pellets_2019/files/basic-html/page28.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Avis technique 14.2/13-1943 V2, système PGI", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/Avis-Technique-CSTB-PGI-14.2-13-1943_V2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Décret n° 2023-641, entretien et ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2023-641-200723-relatif-a-lentretien-foyers-appareils-chauffage-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Arrêté du 23 février 2009, monoxyde de carbone", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230209-pris-lapplication-articles-r-131-31-a-r-131-37-code-construction", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fumisterie : bonnes pratiques du NF DTU 24.1 (2016)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/fumisterie-atrerie/dossier-bam/adopter-les-bonnes-pratiques-1", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Guide conseil maison individuelle (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Cheminees-Poujoulat_GuideConseil_RT2012-DTU241.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Conduit de cheminée et NF DTU 24.1 (source secondaire)", "editeur": "Chemineeo", "url": "https://chemineeo.fr/blog/reglementation-conduit-de-cheminee-norme-nf-dtu-24.1", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice de pose du conduit émaillé (2012)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/wp-content/uploads/2021/05/Notice-de-pose_CE_POUJOULAT_emaille.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Fiche d'autocontrôle : poêle à granulés sur conduit de fumée", "editeur": "AQC / Profeel", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Autocontrole-Poele-Granules-Conduit-Fumee-AQC-Profeel.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Fiche E.07 : désordres touchant les conduits de fumée (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E07-Desordres-Conduits-Fumee-Bistrage-Souche-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Fiche E.06 : cheminées à foyer fermé et inserts (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E06-Cheminees-Foyer-Ferme-Inserts-AQC.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "liaison-emaille-flexible",
+      "titre": "Relier l'émaillé au tubage flexible",
+      "sousCategorie": "poeles",
+      "motsCles": ["raccord", "émaillé", "flexible", "tubage", "mâle", "femelle", "collier", "réduction"],
+      "synonymes": ["conduit rigide conduit souple", "raccorder rigide et souple", "raccord flexible émaillé", "sens du conduit", "sens de montage"],
+      "avertissement": "conduit-fumee",
+      "reponse": "On utilise un raccord « émaillé / flexible » aux deux diamètres exacts, posé en haut de l'émaillé. La partie mâle de l'émaillé descend vers le poêle.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel diamètre de sortie sur le poêle ?",
+        "Quel diamètre de flexible, et de quelle marque ?",
+        "Bûches ou granulés ?",
+        "Le flexible arrive-t-il au plafond ou dans une cheminée ?",
+        "Le client a-t-il la notice du poêle et celle du tubage ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Raccord sur tubage flexible en haut, longueurs droites, élément réglable, puis té avec tampon ou adaptateur sur le poêle.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Tubage rigide au lieu de flexible", "texte": "Prendre le raccord prévu pour tubage rigide : ce n'est pas la même pièce.", "sources": ["s1"]},
+          {"cas": "Diamètres différents", "texte": "Prendre un raccord qui fait aussi la réduction, sans passer sous le diamètre du poêle.", "sources": ["s1"]},
+          {"cas": "Poêle à granulés en concentrique", "texte": "Kit d'adaptation du système concentrique vers le flexible.", "sources": ["s3"]},
+          {"cas": "Départ sur conduit isolé", "texte": "Raccord haut ou élément droit de finition plafond.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Conduit existant : conformité vérifiée et ramonage avant raccordement.", "sources": ["s4"]}],
+        "norme": [
+          {"texte": "Emboîtement de l'émaillé : partie mâle vers l'appareil.", "sources": ["s2"]},
+          {"texte": "Flexible : respecter le sens des fumées indiqué sur le tube et la notice.", "sources": ["s5"]},
+          {"texte": "Utiliser le raccord prévu pour relier le flexible à l'émaillé, selon la notice de sa marque. Exemple : Joncoux en propose un en inox, à ergots, pour le pied du conduit. Jamais de simple adhésif.", "sources": ["s9", "s10"]},
+          {"texte": "Le raccordement reste visible, démontable et le plus court possible.", "sources": ["s4"]},
+          {"texte": "Émaillé : 3 fois le diamètre et au moins 37,5 cm jusqu'aux matériaux combustibles.", "sources": ["s6", "s7"]}
+        ],
+        "conseil": [
+          {"texte": "Noter les diamètres sur papier, intérieur et extérieur, avant de choisir."},
+          {"texte": "Prendre un élément réglable : il évite de couper l'émaillé."}
+        ]
+      },
+      "complements": [
+        "Raccord émaillé / flexible aux bons diamètres",
+        "Collier à griffes adapté",
+        "Élément réglable",
+        "Té avec tampon pour le ramonage",
+        "Joints prévus pour les conduits à granulés",
+        "Plaque de finition ou rosace"
+      ],
+      "erreurs": [
+        {"texte": "Emboîter les deux tubes sans raccord, ou les fixer avec du ruban adhésif : fuite de fumées.", "danger": true},
+        {"texte": "Laisser le flexible apparent dans la pièce à la place de l'émaillé.", "danger": true, "sources": ["s11", "s12"]},
+        {"texte": "Monter l'émaillé à l'envers : suie et condensats coulent à l'extérieur."},
+        {"texte": "Mélanger des marques dont les emboîtements ne correspondent pas."}
+      ],
+      "professionnel": [
+        "Raccordement sur le tubage : c'est le point sensible de l'étanchéité",
+        "Contrôle du tirage et de l'étanchéité à la mise en service",
+        "Conduit ou flexible abîmé, percé ou écrasé"
+      ],
+      "faq": [
+        {"q": "Dans quel sens va l'émaillé ?", "r": "Mâle vers le bas, côté poêle : la suie et les gouttes restent à l'intérieur.", "sources": ["s2"]},
+        {"q": "Et le flexible ?", "r": "Suivre la flèche ou le repère du tube : elle indique le sens des fumées.", "sources": ["s5"]},
+        {"q": "Faut-il du mastic ?", "r": "Cela dépend du raccord : suivre sa notice. La notice Poujoulat de l'émaillé que nous avons lue n'en parle pas.", "sources": ["s1", "s8"], "aVerifier": true},
+        {"q": "Le raccord n'a pas le bon diamètre ?", "r": "Ne pas forcer : il existe des raccords avec réduction. Reprendre les mesures."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Notice de pose du conduit émaillé (2012)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/wp-content/uploads/2021/05/Notice-de-pose_CE_POUJOULAT_emaille.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Guide solutions bois 2018 (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Guide_solutions_bois_2018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Avis technique 14.2/13-1943 V2, système PGI", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/Avis-Technique-CSTB-PGI-14.2-13-1943_V2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Arrêté du 23 février 2009, monoxyde de carbone", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230209-pris-lapplication-articles-r-131-31-a-r-131-37-code-construction", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Livret de montage d'un flexible inox (lu en extrait)", "editeur": "Tubest", "url": "https://www.tubest-france.fr/wp-content/uploads/2025/12/TUBEST-FR-FLEX-TUBEX-2015-20-06-2024.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Distances de sécurité autour du conduit", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/article/distance-securite", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Alerte isolation en combles (rappel du NF DTU 24.1)", "editeur": "CAPEB / AQC", "url": "https://www.capeb.fr/actualites/alerte-c2p-isolation-par-soufflage-en-combles", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Conduit émaillé pour poêle à granulés", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/nos-solutions/maison-individuelle/raccorder/conduits-de-raccordement/fumisterie-emaillee-poele-granules", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Raccord émail / flexible", "editeur": "Joncoux", "url": "https://www.joncoux.fr/fr/fumisterie/conduit-flexible-de-tubage/accessoires-de-tubage/raccord-email-flexible", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Fiche E.06 : cheminées à foyer fermé et inserts (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E06-Cheminees-Foyer-Ferme-Inserts-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Fiche d'autocontrôle : poêle à granulés sur conduit de fumée", "editeur": "AQC / Profeel", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Autocontrole-Poele-Granules-Conduit-Fumee-AQC-Profeel.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Arrêté du 23 février 2009, Journal officiel du 27 février 2009 (copie du PDF, avec les tableaux)", "editeur": "Journal officiel (copie hébergée par Futura)", "url": "https://forums.futura-sciences.com/attachments/habitat-bioclimatique-isolation-chauffage/202643d1354751939-retour-dexperience-poeles-de-masse-de-martin-hiemstra-risque-intoxication-co-arr-t-23-02-2009.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "traversee-plafond-isolant",
+      "titre": "Traverser un plafond et isoler autour",
+      "sousCategorie": "poeles",
+      "motsCles": ["plafond", "combles", "isolant", "laine de verre", "laine de roche", "coquille", "plaque", "coffrage"],
+      "synonymes": ["laine de verre contre le conduit", "passer un plafond", "isolation autour du tuyau", "écart au feu", "traverser les combles"],
+      "avertissement": "conduit-fumee",
+      "reponse": "On traverse un plafond avec un conduit isolé et une plaque de distance de sécurité, jamais avec de l'émaillé. L'isolant des combles ne doit pas toucher le conduit, sauf la coquille prévue par le fabricant.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel conduit traverse : émaillé, isolé, concentrique ?",
+        "Quel isolant dans les combles : laine, ouate soufflée, polystyrène ?",
+        "Plafond bois, placo ou béton ?",
+        "Combles perdus ou étage habité ?",
+        "Le client a-t-il la notice du conduit ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Conduit isolé, plaque de distance de sécurité étanche au plafond, puis coquille en laine de roche du fabricant au-dessus.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Étage habité", "texte": "Coffrage autour du conduit, à distance de sécurité, avec une grille en bas et une en haut.", "sources": ["s2"]},
+          {"cas": "Ouate ou laine soufflée", "texte": "Coffrage rigide qui dépasse l'isolant de 10 cm.", "sources": ["s3"]},
+          {"cas": "Conduit concentrique à granulés", "texte": "Même principe, avec la distance de sa notice : 10 cm pour le PGI Poujoulat.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Conduit ramoné et entretenu chaque année par un professionnel.", "sources": ["s5"]}],
+        "norme": [
+          {"texte": "Conduit double paroi isolé Poujoulat : 8 cm jusqu'à tout matériau combustible.", "sources": ["s2", "s6"]},
+          {"texte": "Rappel AQC du DTU 24.1 : 10 cm autour des conduits de fumée. La plaque signalétique et la notice peuvent donner une autre valeur.", "sources": ["s3", "s7"]},
+          {"texte": "Coffrage en matériau classé M1 ou A2-s2,d0. Grilles à 10 cm du plancher et du plafond.", "sources": ["s2"]},
+          {"texte": "Pas de raccord de conduit dans l'épaisseur du plafond.", "sources": ["s8"]},
+          {"texte": "Aucun isolant, laine de verre comprise, dans la distance de sécurité du conduit. Seule exception : le kit isolé du fabricant, posé selon son avis technique.", "sources": ["s9", "s10"]}
+        ],
+        "conseil": [
+          {"texte": "Retenir la plus grande distance entre la norme et la notice.", "sources": ["s6"]},
+          {"texte": "Demander au client une photo des combles avant de choisir les pièces."}
+        ]
+      },
+      "complements": [
+        "Plaque de distance de sécurité étanche",
+        "Coquille isolante de la même gamme",
+        "Collier de soutien",
+        "Grilles de ventilation du coffrage",
+        "Plaque de finition de plafond"
+      ],
+      "erreurs": [
+        {"texte": "Remplir l'espace autour du conduit avec de la laine de verre, de la ouate ou de la mousse.", "danger": true},
+        {"texte": "Faire passer l'émaillé simple paroi dans le plafond.", "danger": true, "sources": ["s1"]},
+        {"texte": "Coller une solive ou un liteau contre le conduit.", "danger": true, "sources": ["s6"]},
+        {"texte": "Boucher les grilles du coffrage."}
+      ],
+      "professionnel": [
+        "Toute traversée de plafond, plancher ou toiture",
+        "Plafond en bois ou maison à ossature bois",
+        "Isolant déjà posé contre un conduit existant",
+        "Traces de brûlé autour du conduit"
+      ],
+      "faq": [
+        {"q": "La laine de roche peut toucher ?", "r": "Seulement la coquille du fabricant, posée avec le conduit prévu et selon son avis technique. Pas de laine en vrac ni de morceau de laine ajouté : cela ne remplace pas la distance de sécurité.", "sources": ["s2", "s9", "s8"]},
+        {"q": "Comment tenir la laine de verre à distance ?", "r": "Avec la plaque de distance et la coquille, ou un coffrage rigide.", "sources": ["s2", "s3"]},
+        {"q": "L'écart de 16 cm existe toujours ?", "r": "Le DTU 24.1 l'a remplacé par une distance calculée selon le conduit.", "sources": ["s7"]},
+        {"q": "Et pour du placo ?", "r": "Le tenir lui aussi à distance. Exemple : pour les conduits isolés Inox-Galva et Therminox, l'avis technique Coqisol demande un coffrage à 8 cm au moins. Pour un autre conduit, voir sa notice.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide solutions bois 2018 (lu en extrait)", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/uploads/media/pdf/Guide_solutions_bois_2018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Avis technique 14/15-2131, système Coqisol", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/ATEC_Coquisol_AO152131.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Alerte isolation en combles (rappel du NF DTU 24.1)", "editeur": "CAPEB / AQC", "url": "https://www.capeb.fr/actualites/alerte-c2p-isolation-par-soufflage-en-combles", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Avis technique 14.2/13-1943 V2, système PGI", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/Avis-Technique-CSTB-PGI-14.2-13-1943_V2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Décret n° 2023-641, entretien et ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2023-641-200723-relatif-a-lentretien-foyers-appareils-chauffage-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Distances de sécurité autour du conduit", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/article/distance-securite", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fumisterie : bonnes pratiques du NF DTU 24.1 (2016)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/fumisterie-atrerie/dossier-bam/adopter-les-bonnes-pratiques-1", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche E.06 : cheminées à foyer fermé et inserts (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E06-Cheminees-Foyer-Ferme-Inserts-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Isolation par soufflage des combles perdus : protection des points chauds (juillet 2025)", "editeur": "AQC / C2P", "url": "https://qualiteconstruction.com/wp-content/uploads/2025/07/Plaquette-Isolation-Combles-Soufflage-Points-Chauds-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Isolation extérieure et conduit de fumée : les règles à connaître", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/enveloppe-du-batiment/isolation-exterieure/dossier-bam/les-regles-a-connaitre", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "distances-securite-poele",
+      "titre": "Distances de sécurité du poêle et du conduit",
+      "sousCategorie": "poeles",
+      "motsCles": ["distance", "mur", "combustible", "37,5 cm", "diamètre", "écart", "bois", "placo"],
+      "synonymes": ["distance poêle mur", "à quelle distance du mur", "écart au feu", "norme pose poêle", "3 fois le diamètre"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Conduit simple paroi : 3 fois son diamètre et au moins 37,5 cm jusqu'à tout ce qui peut brûler. Pour le poêle lui-même, c'est la notice qui donne les distances.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel type de conduit : émaillé, isolé, concentrique ?",
+        "Quel diamètre ?",
+        "De quoi est fait le mur : béton, placo, bois ?",
+        "Que dit la notice du poêle pour l'arrière, les côtés et l'avant ?",
+        "Des meubles ou rideaux à proximité ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Conduit émaillé Ø 150 : 45 cm jusqu'aux matériaux combustibles.", "sources": ["s3", "s1"]},
+        "alternatives": [
+          {"cas": "Pas assez de place", "texte": "Habillage ventilé du fabricant : la distance descend à 1 fois le diamètre, soit 15 cm en Ø 150.", "sources": ["s3"]},
+          {"cas": "Conduit double paroi isolé", "texte": "8 cm (Therminox, Inox-Galva).", "sources": ["s1"]},
+          {"cas": "Concentrique à granulés", "texte": "10 cm (PGI) ou 5 cm (Efficience).", "sources": ["s1"]},
+          {"cas": "Émaillé Ø 80 ou 100 à granulés", "texte": "37,5 cm au minimum.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Le raccordement reste visible sur tout son parcours et ne traverse pas une autre pièce.", "sources": ["s5"]}],
+        "norme": [
+          {"texte": "Émaillé simple paroi : 3 fois le diamètre, 37,5 cm au minimum.", "sources": ["s1", "s2"]},
+          {"texte": "La distance figure sur la plaque signalétique posée par l'installateur.", "sources": ["s6", "s3"]},
+          {"texte": "Si deux documents diffèrent, retenir la plus grande distance.", "sources": ["s1"]}
+        ],
+        "conseil": [{"texte": "Écarter aussi canapé, rideaux et panier à bûches."}, {"texte": "Mesurer depuis la paroi extérieure du conduit.", "sources": ["s1"]}]
+      },
+      "complements": ["Habillage ventilé du conduit", "Plaque de protection de sol", "Écran ou plaque murale prévus par le fabricant", "Mètre et gabarit au sol"],
+      "erreurs": [
+        {"texte": "Croire qu'un placo « coupe-feu » supprime la distance.", "danger": true, "sources": ["s7", "s8"]},
+        {"texte": "Poser le poêle directement sur un parquet sans protection.", "danger": true},
+        {"texte": "Mesurer depuis l'axe du conduit au lieu de sa paroi."},
+        {"texte": "Appliquer la distance d'une autre marque."}
+      ],
+      "professionnel": ["Mur en bois, ossature bois ou isolant caché derrière le placo", "Distance impossible à respecter", "Conduit déjà posé trop près"],
+      "faq": [
+        {"q": "Et si mon mur est en béton ?", "r": "La distance de sécurité vise les matériaux combustibles. Vérifier qu'il n'y a ni doublage isolant ni bois sur ce mur. Garder aussi la distance demandée par la notice du poêle.", "sources": ["s9", "s10"]},
+        {"q": "37,5 cm ou 45 cm ?", "r": "Le plus grand des deux calculs : 45 cm en Ø 150, 37,5 cm jusqu'au Ø 125.", "sources": ["s1", "s2"]},
+        {"q": "Le placo compte comme combustible ?", "r": "Par prudence, faire comme si oui et garder la distance. L'isolant ou le bois placé derrière compte aussi. La notice du poêle et celle du conduit décident.", "sources": ["s7", "s11"]},
+        {"q": "Quelle distance devant le poêle ?", "r": "Celle de la notice : elle change d'un modèle à l'autre."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Distances de sécurité autour du conduit", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/article/distance-securite", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Alerte isolation en combles (rappel du NF DTU 24.1)", "editeur": "CAPEB / AQC", "url": "https://www.capeb.fr/actualites/alerte-c2p-isolation-par-soufflage-en-combles", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice de pose du conduit émaillé (2012)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/wp-content/uploads/2021/05/Notice-de-pose_CE_POUJOULAT_emaille.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Conduit émaillé pour poêle à granulés", "editeur": "Poujoulat", "url": "https://www.poujoulat.fr/fr/nos-solutions/maison-individuelle/raccorder/conduits-de-raccordement/fumisterie-emaillee-poele-granules", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Arrêté du 23 février 2009, monoxyde de carbone", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230209-pris-lapplication-articles-r-131-31-a-r-131-37-code-construction", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fumisterie : bonnes pratiques du NF DTU 24.1 (2016)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/fumisterie-atrerie/dossier-bam/adopter-les-bonnes-pratiques-1", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Avis technique 14/15-2131, système Coqisol", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/ATEC_Coquisol_AO152131.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche E.06 : cheminées à foyer fermé et inserts (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E06-Cheminees-Foyer-Ferme-Inserts-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Isolation extérieure et conduit de fumée : les règles à connaître", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/enveloppe-du-batiment/isolation-exterieure/dossier-bam/les-regles-a-connaitre", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Fiche G.13 : entretien des poêles à bois, à bûches ou pellets (2025)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2025/09/Fiche-Pathologie-Batiment-G13-Entretien-Maintenance-Poeles-Bois-Buches-Pellets-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Quelle distance de sécurité autour de mon conduit ? (lu en extrait)", "editeur": "Poujoulat", "url": "https://faq.poujoulat.fr/hc/fr/articles/360022673313-Quelle-distance-de-s%C3%A9curit%C3%A9-dois-je-respecter-autour-de-mon-conduit", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "arrivee-air-poele",
+      "titre": "Arrivée d'air du poêle",
+      "sousCategorie": "poeles",
+      "motsCles": ["arrivée d'air", "amenée d'air", "grille", "hotte", "VMC", "étanche", "tirage"],
+      "synonymes": ["prise d'air", "ventouse", "ventilation poêle", "trou dans le mur", "air comburant"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Un poêle a besoin d'air neuf : par un conduit raccordé dehors, ou par une grille dans la pièce. En maison bien isolée, l'ADEME conseille l'air pris directement à l'extérieur.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Le poêle est-il étanche, avec une entrée d'air raccordable ?",
+        "Quelle puissance ?",
+        "Maison récente ou bien isolée ?",
+        "Y a-t-il une hotte ou une VMC ?",
+        "Mur extérieur, vide sanitaire ou dalle à côté du poêle ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Raccorder l'entrée d'air du poêle à l'extérieur avec un kit et une grille, au plus court.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Conduit concentrique à granulés", "texte": "L'air arrive par le conduit lui-même : pas de prise d'air à créer.", "sources": ["s3"]},
+          {"cas": "Poêle non raccordable", "texte": "Grille d'air neuf en partie basse de la pièce, près du poêle.", "sources": ["s2"]},
+          {"cas": "Hotte dans la même pièce", "texte": "Air pris dehors, ou hotte à recyclage.", "sources": ["s1", "s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Appareil à bois non étanche : amenée d'air neuf permanente, en partie basse, qui ne gêne pas les occupants.", "sources": ["s2"]},
+          {"texte": "Exigence levée si l'air arrive dehors par un conduit direct, ou si la ventilation générale du logement est conforme.", "sources": ["s2"]},
+          {"texte": "Insert utilisé porte fermée : 50 cm² jusqu'à 8 kW, 70 cm² au-delà et jusqu'à 16 kW, 100 cm² au-delà et jusqu'à 70 kW. Dans tous les cas, au moins le quart de la section du conduit de fumée.", "sources": ["s4", "s2"]},
+          {"texte": "Insert utilisable porte ouverte : 200 cm² au moins.", "sources": ["s2"]},
+          {"texte": "Extracteur ou hotte interdits s'ils peuvent inverser le tirage.", "sources": ["s2"]}
+        ],
+        "norme": [],
+        "conseil": [
+          {"texte": "Suivre la section et la longueur maximale données par la notice du poêle."},
+          {"texte": "Vérifier et nettoyer la grille deux fois par an.", "sources": ["s1"]},
+          {"texte": "Mettre une grille anti-insectes côté extérieur."}
+        ]
+      },
+      "complements": [
+        "Kit d'arrivée d'air avec clapet",
+        "Gaine et colliers au bon diamètre",
+        "Grille extérieure",
+        "Scie cloche ou carotteuse adaptée au mur",
+        "Mastic d'étanchéité"
+      ],
+      "erreurs": [
+        {"texte": "Boucher la grille parce qu'elle fait un courant d'air : risque d'intoxication.", "danger": true, "sources": ["s1"]},
+        {"texte": "Faire tourner une hotte à extraction avec un poêle qui prend l'air dans la pièce.", "danger": true, "sources": ["s2"]},
+        {"texte": "Prendre l'air dans un garage ou une pièce fermée."},
+        {"texte": "Faire une gaine longue avec beaucoup de coudes.", "sources": ["s1"]}
+      ],
+      "professionnel": ["Calcul de la section d'air", "Fumée qui revient dans la pièce quand la hotte tourne", "Maison très étanche avec VMC double flux"],
+      "faq": [
+        {"q": "C'est obligatoire si ma maison est ancienne ?", "r": "Oui pour un appareil non étanche : l'arrêté ne fait pas d'exception pour l'ancien. Deux exceptions : l'air arrive de dehors au foyer par un conduit, ou la ventilation générale est conforme et compte l'air du poêle.", "sources": ["s4", "s2"]},
+        {"q": "Je peux la fermer l'été ?", "r": "Oui avec un clapet prévu pour ça, à rouvrir avant d'allumer."},
+        {"q": "Ça refroidit la pièce ?", "r": "Beaucoup moins si l'air va directement au poêle par une gaine.", "sources": ["s1"]},
+        {"q": "Quelle grille acheter ?", "r": "Celle qui donne la section libre demandée par la notice : les ailettes réduisent le passage."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Installer et utiliser un poêle à granulés (mars 2023)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7764/fiche-installation-utilisation-poele-granules.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Arrêté du 23 février 2009, monoxyde de carbone", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230209-pris-lapplication-articles-r-131-31-a-r-131-37-code-construction", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Avis technique 14.2/13-1943 V2, système PGI", "editeur": "CSTB / Poujoulat", "url": "https://www.poujoulat.fr/fr/bundles/poujoulatfront/images/atec/Avis-Technique-CSTB-PGI-14.2-13-1943_V2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Arrêté du 23 février 2009, Journal officiel du 27 février 2009 (copie du PDF, avec les tableaux)", "editeur": "Journal officiel (copie hébergée par Futura)", "url": "https://forums.futura-sciences.com/attachments/habitat-bioclimatique-isolation-chauffage/202643d1354751939-retour-dexperience-poeles-de-masse-de-martin-hiemstra-risque-intoxication-co-arr-t-23-02-2009.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "detecteurs-co-fumee",
+      "titre": "Détecteurs de CO et de fumée",
+      "sousCategorie": "poeles",
+      "motsCles": ["détecteur", "monoxyde", "CO", "fumée", "DAAF", "alarme", "EN 14604", "EN 50291"],
+      "synonymes": ["alarme incendie", "détecteur monoxyde de carbone", "intoxication", "maux de tête chauffage", "détecteur obligatoire"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Le détecteur de fumée est obligatoire : au moins un par logement. Le détecteur de monoxyde de carbone est recommandé dès qu'il y a une combustion, mais pas obligatoire d'après les sources lues.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel appareil à combustion : poêle, chaudière, chauffe-eau gaz ?",
+        "Combien d'étages, et où sont les chambres ?",
+        "Propriétaire ou locataire ?",
+        "Le client a-t-il déjà un détecteur, et de quelle année ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Un détecteur de fumée au plafond du couloir des chambres, et un détecteur de CO dans la pièce du poêle.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Maison à étages", "texte": "Un détecteur de fumée par étage.", "sources": ["s1"]},
+          {"cas": "Studio", "texte": "Détecteur de fumée le plus loin possible de la cuisine et de la salle de bains.", "sources": ["s1"]},
+          {"cas": "Garage attenant ou chaufferie", "texte": "Ajouter un détecteur de CO.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Au moins un détecteur de fumée par logement, marqué CE et NF EN 14604.", "sources": ["s1"]},
+          {"texte": "Le propriétaire l'installe, l'occupant l'entretient (sauf location meublée et quelques cas).", "sources": ["s1"]},
+          {"texte": "L'occupant prévient son assureur.", "sources": ["s1"]},
+          {"texte": "Les détecteurs de fumée à ionisation sont interdits.", "sources": ["s1"]}
+        ],
+        "norme": [
+          {"texte": "Détecteur de CO : norme NF EN 50291 et marquage CE.", "sources": ["s2"]},
+          {"texte": "Détecteur de CO : entre 1,50 et 1,70 m du sol, à 1 à 3 m de l'appareil. La notice prime.", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Détecteur de CO : pas obligatoire dans les logements. Deux propositions de loi sont déposées (Assemblée nationale fin 2024, Sénat le 12 octobre 2026). Aucune adoption trouvée en décembre 2026.", "sources": ["s5", "s6", "s7", "s8"]},
+          {"texte": "Tester chaque mois et dépoussiérer.", "sources": ["s2"]},
+          {"texte": "Noter la date de remplacement : environ 10 ans selon le modèle.", "sources": ["s2"]}
+        ]
+      },
+      "complements": [
+        "Piles de rechange, ou modèle à pile scellée",
+        "Vis et chevilles adaptées au plafond",
+        "Extincteur ou couverture anti-feu",
+        "Aimants de fixation si la notice les accepte"
+      ],
+      "erreurs": [
+        {"texte": "Penser qu'un détecteur de fumée détecte le monoxyde de carbone : ce sont deux appareils.", "danger": true},
+        {"texte": "Se rendormir avec des maux de tête quand le poêle tourne : aérer et sortir.", "danger": true, "sources": ["s3", "s2"]},
+        {"texte": "Poser le détecteur de CO au-dessus d'une cuisinière ou derrière un rideau.", "sources": ["s2"]},
+        {"texte": "Peindre un détecteur ou retirer sa pile."}
+      ],
+      "professionnel": [
+        "Alarme de CO : sortir, appeler le 18, le 15 ou le 112 depuis l'extérieur, puis faire contrôler l'appareil",
+        "Appareil à combustion qui noircit ou refoule",
+        "Doute sur la ventilation"
+      ],
+      "faq": [
+        {"q": "Quels sont les signes d'intoxication ?", "r": "Maux de tête, fatigue, nausées, souvent chez plusieurs personnes en même temps.", "sources": ["s3"]},
+        {"q": "Où mettre le détecteur de fumée ?", "r": "Au plafond, dans le couloir qui mène aux chambres.", "sources": ["s1"]},
+        {"q": "Il me faut un détecteur de CO avec un poêle étanche ?", "r": "C'est conseillé : un feu qui couve produit du CO.", "sources": ["s4"]},
+        {"q": "Que faire si l'alarme CO sonne ?", "r": "Aérer, faire sortir tout le monde, appeler les secours depuis l'extérieur et ne pas rentrer avant leur accord.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Détecteur de fumée dans le logement", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19950", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Détecteur de monoxyde de carbone (juillet 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-equipements/detecteur-monoxyde-carbone.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Signes d'une intoxication au monoxyde de carbone", "editeur": "Santé publique France", "url": "https://www.santepubliquefrance.fr/monoxyde-de-carbone/quels-sont-les-signes-dune-intoxication-au-monoxyde-de-carbone", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Installer et utiliser un poêle à granulés (mars 2023)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7764/fiche-installation-utilisation-poele-granules.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Proposition de loi n° 27 sur le monoxyde de carbone (12 octobre 2026)", "editeur": "Sénat", "url": "https://www.senat.fr/leg/ppl26-027.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Proposition de loi n° 606, détecteurs de monoxyde de carbone (19 novembre 2024)", "editeur": "Assemblée nationale", "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0606_proposition-loi", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Sécurité des détecteurs de monoxyde de carbone (mars 2025, lu en extrait)", "editeur": "DGCCRF", "url": "https://www.economie.gouv.fr/dgccrf/securite-des-detecteurs-monoxyde-carbone-0", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Détecteur de monoxyde : texte déposé au Sénat (octobre 2026, source secondaire)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/detecteur-monoxyde-obligatoire-senat-12-octobre", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "ramonage-entretien",
+      "titre": "Ramonage et entretien",
+      "sousCategorie": "poeles",
+      "motsCles": ["ramonage", "entretien", "attestation", "hérisson", "suie", "assurance", "creuset"],
+      "synonymes": ["ramoneur", "nettoyer le conduit", "bûche de ramonage", "certificat de ramonage", "ramoner soi-même"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Ramonage du conduit et entretien du poêle : au moins une fois tous les 12 mois, par un professionnel qualifié. Beaucoup de départements exigent deux ramonages par an, dont un en période de chauffe.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Bûches ou granulés ?", "Quelle quantité brûlée par an ?", "Date du dernier ramonage, et attestation disponible ?", "Locataire ou propriétaire ?"],
+      "solution": {
+        "courante": {"texte": "Un professionnel passe chaque année pour le conduit et l'appareil ; le client nettoie entre deux visites.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Grosse consommation", "texte": "Deux ramonages conseillés au-delà de 6 m³ de bûches ou 2,5 t de granulés par an.", "sources": ["s4"]},
+          {"cas": "Poêle à granulés", "texte": "Vider le creuset tous les jours ou tous les deux jours, et le réservoir en fin de saison.", "sources": ["s5"]},
+          {"cas": "Poêle non utilisé depuis 12 mois", "texte": "Entretien et ramonage avant de le rallumer.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Ramonage et entretien au moins tous les 12 mois par une personne qualifiée.", "sources": ["s1"]},
+          {"texte": "Attestation remise sous 15 jours ouvrés, à garder 2 ans au moins.", "sources": ["s1"]},
+          {"texte": "La mairie ou la préfecture peut imposer plus d'un ramonage par an.", "sources": ["s1", "s2"]},
+          {"texte": "C'est l'occupant qui fait ramoner, sauf si le bail dit autre chose.", "sources": ["s1"]}
+        ],
+        "norme": [{"texte": "Conduit émaillé : hérisson en PVC, pas en acier.", "sources": ["s6"]}],
+        "conseil": [{"texte": "Prendre rendez-vous avant l'automne."}, {"texte": "Demander à la mairie la règle locale.", "sources": ["s2"]}]
+      },
+      "complements": [
+        "Aspirateur à cendres ou balayette",
+        "Nettoyant vitre ou chiffon humide et cendre fine",
+        "Joint de porte et de vitre au bon diamètre",
+        "Seau métallique avec couvercle pour les cendres"
+      ],
+      "erreurs": [
+        {"texte": "Jeter des cendres récentes à la poubelle : elles peuvent rester chaudes plusieurs jours. Les laisser refroidir dehors, dans un seau en métal avec couvercle, loin de tout ce qui brûle.", "danger": true, "sources": ["s7", "s8"]},
+        {"texte": "Utiliser l'aspirateur de la maison pour les cendres.", "danger": true, "sources": ["s3"]},
+        {"texte": "Compter sur une bûche de ramonage : elle ne remplace pas le professionnel.", "sources": ["s3"]},
+        {"texte": "Perdre l'attestation : l'assurance peut la demander.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Ramonage et entretien annuels",
+        "Feu de cheminée, même éteint : contrôle obligatoire avant de rallumer",
+        "Message d'entretien sur un poêle à granulés"
+      ],
+      "faq": [
+        {"q": "Je peux ramoner moi-même ?", "r": "Oui en complément, mais seule l'intervention d'un professionnel qualifié donne l'attestation.", "sources": ["s1"]},
+        {"q": "Une ou deux fois par an ?", "r": "Une fois au minimum. Deux dans la majorité des départements : demander à la mairie.", "sources": ["s1", "s2"]},
+        {"q": "Et pour un poêle à granulés ?", "r": "Même obligation : au moins une fois tous les 12 mois.", "sources": ["s1"]},
+        {"q": "La bûche de ramonage est utile ?", "r": "L'ADEME conseille de l'éviter : son efficacité n'est pas prouvée.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Décret n° 2023-641, entretien et ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2023-641-200723-relatif-a-lentretien-foyers-appareils-chauffage-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Faire un feu dans une cheminée ou un poêle", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32437?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Bien se chauffer au bois (juin 2026)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/8931/guide-comment-bien-chauffer-bois.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Arrêté du 20 juillet 2023, modalités du ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-200723-precisant-specifications-techniques-modalites-lentretien-ramonage", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Installer et utiliser un poêle à granulés (mars 2023)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7764/fiche-installation-utilisation-poele-granules.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice de pose du conduit émaillé (2012)", "editeur": "Poujoulat", "url": "https://www.poujoulat.be/wp-content/uploads/2021/05/Notice-de-pose_CE_POUJOULAT_emaille.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Prévenir l'incendie avec un chauffage au bois", "editeur": "Gouvernement du Québec", "url": "https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/appareil-de-chauffage/chauffage-au-bois", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Cendres : les délais demandés par les collectivités (source secondaire)", "editeur": "JeChange", "url": "https://www.jechange.fr/assurance/habitation/news/cendres-froides-au-toucher-chaudes-a-coeur-3-jours", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "aides-rge-poele",
+      "titre": "Aides et installateur RGE",
+      "sousCategorie": "poeles",
+      "motsCles": ["aide", "prime", "MaPrimeRénov", "CEE", "éco-PTZ", "TVA", "RGE", "Qualibois"],
+      "synonymes": ["subvention poêle", "prime énergie", "crédit d'impôt", "artisan certifié", "aide de l'État"],
+      "reponse": "Pour un poêle seul, MaPrimeRénov' par geste n'est plus accessible depuis le 1er septembre 2026. Restent surtout la prime énergie (CEE), l'éco-prêt à taux zéro et la TVA réduite, avec un installateur RGE.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Le poêle est-il seul, ou dans une rénovation complète ?",
+        "Le logement a-t-il plus de 2 ans ?",
+        "Un devis est-il déjà signé ?",
+        "L'installateur est-il RGE ?",
+        "Que remplace le poêle : cheminée, vieux poêle, charbon ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Faire la demande de prime énergie avant de signer le devis, puis choisir un installateur RGE.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Rénovation d'ampleur", "texte": "Le poêle peut entrer dans MaPrimeRénov' Rénovation d'ampleur, avec isolation et accompagnement.", "sources": ["s4", "s1"]},
+          {"cas": "Besoin de financer", "texte": "Éco-prêt à taux zéro : logement de plus de 2 ans, sans condition de revenus, travaux par un RGE.", "sources": ["s3"]},
+          {"cas": "Remplacement d'une cheminée ouverte ou d'un vieux poêle", "texte": "Demander à la collectivité s'il existe une aide « Fonds air ».", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Prime énergie : travaux par un professionnel RGE, logement de plus de 2 ans.", "sources": ["s2"]},
+          {"texte": "Prime énergie : accepter l'offre du fournisseur avant de signer le devis.", "sources": ["s2"]},
+          {"texte": "MaPrimeRénov' par geste : plus d'aide pour un poêle ou un insert, pour les demandes déposées depuis le 1er septembre 2026 (décret n° 2026-822 du 25 août 2026).", "sources": ["s5", "s4", "s6"]}
+        ],
+        "norme": [
+          {"texte": "Prime énergie : maison individuelle de plus de 2 ans, pose par un professionnel RGE. Efficacité saisonnière d'au moins 66 % (bûches) ou 80 % (granulés), avec des limites de polluants. Le label Flamme verte vaut preuve pour les polluants.", "sources": ["s7", "s8"]},
+          {"texte": "TVA à 5,5 % : logement d'au moins 2 ans. Efficacité saisonnière d'au moins 65 % (bûches) ou 79 % (granulés), avec des limites de polluants. Le client remet une attestation à l'entreprise.", "sources": ["s9", "s10"]}
+        ],
+        "conseil": [
+          {"texte": "Envoyer le client vers France Rénov' : service public gratuit, 0 808 800 700.", "sources": ["s2"]},
+          {"texte": "Ne jamais promettre un montant : les règles changent souvent, surtout au 1er janvier."},
+          {"texte": "Vérifier le RGE sur l'annuaire officiel, à la date du devis."}
+        ]
+      },
+      "complements": ["Fiche technique du poêle avec rendement et émissions", "Étiquette énergie", "Adresse france-renov.gouv.fr"],
+      "erreurs": [
+        {"texte": "Signer le devis avant de demander la prime énergie : elle peut être refusée.", "sources": ["s2"]},
+        {"texte": "Annoncer que MaPrimeRénov' paie encore un poêle seul.", "sources": ["s1"]},
+        {"texte": "Poser le poêle soi-même puis demander les aides.", "sources": ["s2", "s3"]},
+        {"texte": "Répondre au démarchage téléphonique : il est interdit pour ces travaux.", "sources": ["s2"]}
+      ],
+      "professionnel": ["Tout dossier d'aide : conseiller France Rénov'", "Choix de l'installateur : annuaire RGE", "Rénovation d'ampleur : accompagnateur agréé"],
+      "faq": [
+        {"q": "J'ai droit à MaPrimeRénov' pour un poêle ?", "r": "Pas pour un poêle seul depuis le 1er septembre 2026. Oui dans une rénovation d'ampleur, sous conditions.", "sources": ["s5", "s4"]},
+        {"q": "Il y a encore un crédit d'impôt ?", "r": "Non. Le crédit d'impôt pour la transition énergétique est supprimé depuis le 1er janvier 2021.", "sources": ["s11"]},
+        {"q": "Si j'achète le poêle ici et qu'un artisan le pose ?", "r": "Le poêle acheté par le client reste à 20 % de TVA : seule la pose peut avoir le taux réduit. La prime énergie exige une pose par un RGE. Avant d'acheter, demander à l'artisan et à l'organisme de la prime si l'achat séparé est accepté.", "sources": ["s12", "s7"]},
+        {"q": "C'est quoi Qualibois ?", "r": "Une qualification RGE pour le chauffage au bois, gérée par Qualit'EnR. Le module Air concerne les poêles et les inserts. Vérifier l'entreprise sur l'annuaire officiel de France Rénov'.", "sources": ["s13", "s14"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Aides pour un poêle fin 2026 (source secondaire)", "editeur": "Doux Foyer", "url": "https://douxfoyer.fr/installer/aides-poele-a-bois/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Prime énergie CEE (vérifié le 26 juin 2026)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35584", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Éco-prêt à taux zéro (vérifié le 1er septembre 2026)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19905", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "MaPrimeRénov' (vérifié le 1er septembre 2026)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Décret n° 2026-822 du 25 août 2026, prime de transition énergétique", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/node/46374", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "MaPrimeRénov' au 1er septembre 2026", "editeur": "CAPEB", "url": "https://www.capeb.fr/actualites/maprimerenov-au-1er-septembre-2026-la-plupart-des-mono-gestes-supprimes-le-demantelement-du-dispositif-continue", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche CEE BAR-TH-112, appareil indépendant de chauffage au bois", "editeur": "ADEME / ministère de l'Énergie", "url": "https://calculateur-cee.ademe.fr/pdf/display/311/BAR-TH-112", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche CEE BAR-TH-112, attestation applicable au 1er juillet 2026", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/BAR-TH-112%20vA46-3%20%C3%A0%20compter%20du%2001-10-2022%20-%20Partie%20A%20%C3%A0%20compter%20du%2001-07-2026.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "TVA à 5,5 % et rénovation énergétique (arrêté du 4 décembre 2024)", "editeur": "CAPEB", "url": "https://www.capeb.fr/www/capeb/media//herault/document/TVA5.5.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "TVA à 5,5 %, rénovation énergétique (BOI-TVA-LIQ-30-20-95)", "editeur": "BOFiP", "url": "https://bofip.impots.gouv.fr/bofip/9417-PGP.html/identifiant=BOI-TVA-LIQ-30-20-95-20251022", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Travaux de rénovation énergétique : ai-je droit à un avantage fiscal ?", "editeur": "impots.gouv.fr", "url": "https://www.impots.gouv.fr/particulier/questions/je-realise-des-travaux-dans-ma-residence-principale-le-credit-dimpot-est-il", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Taux de TVA pour les travaux dans les logements", "editeur": "impots.gouv.fr", "url": "https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Fiche G.13 : entretien des poêles à bois, à bûches ou pellets (2025)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2025/09/Fiche-Pathologie-Batiment-G13-Entretien-Maintenance-Poeles-Bois-Buches-Pellets-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "La qualification RGE Qualibois (lu en extrait)", "editeur": "Qualit'EnR", "url": "https://www.qualit-enr.org/qualifications/qualibois/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-radiateur-electrique",
+      "titre": "Choisir un radiateur électrique",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["radiateur électrique", "inertie", "convecteur", "rayonnant", "accumulation", "connecté", "consommation"],
+      "synonymes": ["quel radiateur", "radiateur à inertie", "grille-pain", "radiateur qui consomme le moins", "chaleur douce"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Pièce occupée longtemps : inertie sèche ou fluide. Pièce de passage ou chauffée peu de temps : panneau rayonnant ou convecteur.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Quelle pièce, et occupée combien d'heures par jour ?",
+        "Quelle surface et quelle hauteur sous plafond ?",
+        "Logement bien isolé ou non ?",
+        "Y a-t-il un fil pilote au mur ?",
+        "Remplacement ou nouvelle arrivée électrique ?",
+        "Quelle place au mur : horizontal ou vertical ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Radiateur à inertie avec programmation, à la bonne puissance pour la pièce.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Couloir, cuisine, bureau", "texte": "Panneau rayonnant : sensation de chaleur rapide.", "sources": ["s1"]},
+          {"cas": "Chambre d'amis, petit budget", "texte": "Convecteur : chauffe vite, mais chaleur moins homogène.", "sources": ["s1"]},
+          {"cas": "Salle de bains", "texte": "Sèche-serviettes adapté aux volumes de la pièce.", "sources": ["s2"]},
+          {"cas": "Heures creuses et logement peu isolé", "texte": "Radiateur à accumulation : lourd et lent à réagir.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Logement neuf : circuits protégés contre les surintensités et par un différentiel 30 mA.", "sources": ["s3"]}],
+        "norme": [
+          {"texte": "Circuit de chauffage : 2,5 mm², disjoncteur 20 A, 4 500 W au plus par circuit.", "sources": ["s4"]},
+          {"texte": "Raccordement sur une sortie de câble, pas sur une prise de courant.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Tous ont le même rendement : la différence vient de la régulation, de la puissance et de l'isolation.", "sources": ["s1"]},
+          {"texte": "Baisser de 1 °C réduit la consommation d'environ 7 %.", "sources": ["s6"]},
+          {"texte": "Regarder la programmation et la détection de fenêtre ouverte.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Sortie de câble et boîte d'encastrement",
+        "Chevilles adaptées au mur et au poids",
+        "Programmateur ou module fil pilote",
+        "Détecteur de métaux et de câbles"
+      ],
+      "erreurs": [
+        {"texte": "Vendre l'inertie comme « consommant deux fois moins » : aucune source sérieuse lue ne le confirme.", "sources": ["s1"]},
+        {"texte": "Brancher un radiateur fixe sur une multiprise ou une rallonge.", "danger": true},
+        {"texte": "Choisir seulement au prix, sans regarder la pièce."},
+        {"texte": "Un seul gros radiateur dans une grande pièce : deux moyens chauffent mieux.", "sources": ["s7"]}
+      ],
+      "professionnel": ["Création d'un circuit ou travaux au tableau", "Fils anciens ou absence de terre", "Disjoncteur qui saute avec les radiateurs"],
+      "faq": [
+        {"q": "Inertie sèche ou fluide ?", "r": "Sèche : sans entretien et durable. Fluide : diffusion progressive, suivi possible à long terme.", "sources": ["s1"]},
+        {"q": "Lequel consomme le moins ?", "r": "À température égale, l'écart vient surtout du réglage et de la programmation.", "sources": ["s1"]},
+        {"q": "Je peux remplacer mon vieux convecteur moi-même ?", "r": "Oui, sur une ligne dédiée en bon état. Couper au tableau, puis vérifier l'absence de tension entre tous les fils, fil pilote compris. Installation ancienne ou couleurs de fils différentes : électricien.", "sources": ["s8"]},
+        {"q": "Le rayonnant est mauvais pour la santé ?", "r": "Nous n'avons trouvé aucun avis officiel sur les panneaux rayonnants de maison. Ne pas affirmer qu'ils sont dangereux, ni qu'ils sont sans aucun effet.", "aVerifier": true}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Quel radiateur électrique choisir ?", "editeur": "La Prime Énergie", "url": "https://www.laprimeenergie.fr/les-travaux/le-radiateur/electrique-meilleur", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Normes électriques de la salle de bains (septembre 2025)", "editeur": "Promotelec", "url": "https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-de-votre-salle-de-bains/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Arrêté du 3 août 2016, installations électriques des logements neufs (texte reproduit)", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/arrete-du-3-aout-2016-portant-reglementation-des-installations-electriques-des-batiments-d-habitation", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "NF C 15-100 pour la cuisine (tableau des circuits)", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fil pilote : fonctionnement et branchement (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/chauffage-electrique/fil-pilote-fonctionnement-ordres-branchement/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Les bons gestes de chauffage", "editeur": "France Rénov'", "url": "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Calcul de puissance d'un radiateur électrique (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/calcul-puissance-radiateur-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Comment brancher un radiateur électrique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/utiliser/comment-brancher-un-radiateur-electrique", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "puissance-radiateur-electrique",
+      "titre": "Calculer la puissance d'un radiateur électrique",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["puissance", "watts", "m²", "m³", "isolation", "surface", "circuit", "4500 W"],
+      "synonymes": ["combien de watts", "quelle puissance pour 20 m2", "dimensionner un radiateur", "radiateur 1000 W 1500 W"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Repère : 100 W par m² en logement ancien, 75 W par m² en logement bien isolé, pour une hauteur de 2,50 m. Ajouter environ 10 % si le plafond est haut ou la région froide.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Quelle surface et quelle hauteur sous plafond ?",
+        "Année de construction, isolation, double vitrage ?",
+        "Quelle pièce ?",
+        "Région froide ou altitude ?",
+        "Combien de radiateurs déjà sur le circuit ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Pièce de 12 m² : environ 1 200 W en logement ancien, 900 W en logement bien isolé.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Salle de bains", "texte": "Environ 125 W par m², car on y veut 22 °C.", "sources": ["s1"]},
+          {"cas": "Grande pièce", "texte": "Partager en deux appareils : deux de 1 500 W plutôt qu'un de 3 000 W pour 30 m².", "sources": ["s1"]},
+          {"cas": "Altitude", "texte": "Ajouter 10 % au-dessus de 500 m, 20 % au-dessus de 1 000 m.", "sources": ["s1"]},
+          {"cas": "Plafond haut", "texte": "Raisonner en volume, avec le calculateur de l'application.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Logement neuf : circuits protégés contre les surintensités et par un différentiel 30 mA.", "sources": ["s2"]}],
+        "norme": [{"texte": "Un circuit en 2,5 mm² avec disjoncteur 20 A porte 4 500 W au plus.", "sources": ["s3"]}],
+        "conseil": [
+          {"texte": "Prendre la puissance commerciale juste au-dessus du calcul."},
+          {"texte": "Isoler ou changer un vieux vitrage peut coûter moins cher que surdimensionner."}
+        ]
+      },
+      "complements": ["Calculateur « Puissance de radiateur » de l'application", "Sortie de câble", "Chevilles adaptées", "Thermostat ou programmateur"],
+      "erreurs": [
+        {"texte": "Prendre beaucoup trop puissant « pour être sûr » : température instable et circuit surchargé."},
+        {"texte": "Ajouter un radiateur sans compter la puissance totale du circuit.", "danger": true, "sources": ["s3"]},
+        {"texte": "Oublier la hauteur sous plafond."},
+        {"texte": "Compter la surface de toute la maison au lieu de la pièce."}
+      ],
+      "professionnel": ["Plus de 4 500 W sur un même circuit", "Compteur qui disjoncte quand tout chauffe", "Étude pour une maison entière"],
+      "faq": [
+        {"q": "Combien pour 20 m² ?", "r": "Environ 2 000 W en ancien, 1 500 W bien isolé.", "sources": ["s1"]},
+        {"q": "Combien de radiateurs sur une ligne ?", "r": "Autant que l'on veut jusqu'à 4 500 W au total, en 2,5 mm² et 20 A.", "sources": ["s3"]},
+        {"q": "Trop puissant, ça consomme plus ?", "r": "Surtout si la régulation est mauvaise. Avec un bon thermostat, l'écart est faible.", "sources": ["s4"], "aVerifier": true},
+        {"q": "Pourquoi les sites donnent des chiffres différents ?", "r": "Ce sont des repères. L'isolation, la hauteur sous plafond et le climat changent le résultat. Une étude thermique est plus précise."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Calcul de puissance d'un radiateur électrique (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/calcul-puissance-radiateur-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Arrêté du 3 août 2016, installations électriques des logements neufs (texte reproduit)", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/arrete-du-3-aout-2016-portant-reglementation-des-installations-electriques-des-batiments-d-habitation", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "NF C 15-100 pour la cuisine (tableau des circuits)", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Quel radiateur électrique choisir ?", "editeur": "La Prime Énergie", "url": "https://www.laprimeenergie.fr/les-travaux/le-radiateur/electrique-meilleur", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "fil-pilote-raccordement",
+      "titre": "Fil pilote et raccordement",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["fil pilote", "fil noir", "programmateur", "sortie de câble", "confort", "éco", "hors gel"],
+      "synonymes": ["troisième fil", "fil noir radiateur", "brancher un radiateur", "pas de fil pilote au mur", "6 ordres"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Le fil pilote est le fil noir du radiateur : il reçoit les ordres du programmateur. S'il ne sert pas, on l'isole, et on ne le relie jamais à la terre.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Combien de fils sortent du mur, et de quelles couleurs ?",
+        "Y a-t-il un programmateur au tableau ?",
+        "Remplacement d'un ancien radiateur ?",
+        "Le client veut-il piloter depuis son téléphone ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Phase sur phase, neutre sur neutre, fil pilote sur fil pilote, dans une sortie de câble.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Pas de fil pilote au mur", "texte": "Isoler le fil noir dans une borne : le radiateur marche avec son propre thermostat.", "sources": ["s1"]},
+          {"cas": "Le client veut programmer sans tirer de fil", "texte": "Module ou radiateur connecté, ou programmation intégrée.", "sources": ["s2"]},
+          {"cas": "Programmateur 6 ordres et vieux radiateur", "texte": "Un radiateur 4 ordres ne comprend que confort, éco, hors gel et arrêt.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Logement neuf : circuits protégés contre les surintensités et par un différentiel 30 mA.", "sources": ["s3"]}],
+        "norme": [
+          {"texte": "Raccordement sur sortie de câble, pas sur prise.", "sources": ["s1"]},
+          {"texte": "Circuit de fil pilote : 1,5 mm², disjoncteur 2 A au plus.", "sources": ["s1"]},
+          {"texte": "Circuit de chauffage : 2,5 mm² et 20 A, 4 500 W au plus.", "sources": ["s4"]}
+        ],
+        "conseil": [
+          {"texte": "Photographier les anciens branchements avant de démonter."},
+          {"texte": "Vérifier l'absence de tension sur tous les fils, y compris le noir.", "sources": ["s1"]}
+        ]
+      },
+      "complements": ["Sortie de câble", "Bornes de connexion", "Vérificateur d'absence de tension", "Module fil pilote ou programmateur compatible"],
+      "erreurs": [
+        {"texte": "Couper seulement le disjoncteur du radiateur : le fil pilote peut rester sous tension. Couper le général.", "danger": true, "sources": ["s1"]},
+        {"texte": "Relier le fil noir à la terre.", "danger": true, "sources": ["s1"]},
+        {"texte": "Relier le fil noir à la phase : le radiateur reste en mode éco.", "sources": ["s1"]},
+        {"texte": "Se fier aux couleurs du mur dans un logement ancien.", "danger": true, "sources": ["s1"]}
+      ],
+      "professionnel": ["Fils non identifiés ou tension qui reste après coupure", "Ajout d'un programmateur au tableau", "Installation sans différentiel 30 mA"],
+      "faq": [
+        {"q": "Je n'ai que deux fils au mur, je fais quoi du noir ?", "r": "On l'isole dans une borne, seul. Le radiateur fonctionne normalement.", "sources": ["s1"]},
+        {"q": "Et la terre ?", "r": "Un radiateur de classe II n'a pas de fil de terre, et la notice Atlantic lue interdit de le relier à la terre. Le fil vert-jaune du mur reste isolé dans la boîte. Ne jamais relier le fil pilote à la terre.", "sources": ["s5", "s6"]},
+        {"q": "Mon radiateur ne chauffe plus après un orage", "r": "Vérifier le mode affiché et le programmateur : un ordre « arrêt » coupe la chauffe.", "sources": ["s1"]},
+        {"q": "Fil pilote ou connecté ?", "r": "Le fil pilote est simple si le fil existe déjà. Sinon, le sans-fil évite les travaux.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fil pilote : fonctionnement et branchement (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/chauffage-electrique/fil-pilote-fonctionnement-ordres-branchement/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Installer et utiliser le thermostat en maison", "editeur": "France Rénov'", "url": "https://france-renov.gouv.fr/renovation/regulation/thermostat/maison", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Arrêté du 3 août 2016, installations électriques des logements neufs (texte reproduit)", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/arrete-du-3-aout-2016-portant-reglementation-des-installations-electriques-des-batiments-d-habitation", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "NF C 15-100 pour la cuisine (tableau des circuits)", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Notice du radiateur Irisium", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--mkIugAL5--/v1/documents/16/notice-irisium-complet.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Comment brancher un radiateur électrique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/utiliser/comment-brancher-un-radiateur-electrique", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chauffage-salle-de-bains",
+      "titre": "Chauffage de salle de bains et sèche-serviettes",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["salle de bains", "sèche-serviettes", "volume", "IPX4", "classe II", "30 mA", "baignoire", "douche"],
+      "synonymes": ["radiateur salle de bain", "seche serviette", "porte-serviettes chauffant", "chauffage douche", "volume 2"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Placer l'appareil hors volumes, à plus de 60 cm de la baignoire ou de la douche. En volume 2 : seulement classe II et IPX4 au minimum.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "À quelle distance de la douche ou de la baignoire ?",
+        "Douche avec paroi fixe ou à l'italienne ?",
+        "Que dit l'étiquette : classe II, IPX4 ?",
+        "Eau chaude, électrique ou mixte ?",
+        "Quelle surface, et une soufflerie est-elle souhaitée ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Sèche-serviettes électrique classe II, hors volumes, sur sortie de câble et différentiel 30 mA.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Petite pièce, pose en volume 2", "texte": "Classe II et IPX4 au minimum, raccordement fixe.", "sources": ["s2"]},
+          {"cas": "Chauffage central déjà présent", "texte": "Sèche-serviettes à eau, ou mixte avec résistance pour la mi-saison."},
+          {"cas": "Besoin de chaleur rapide", "texte": "Modèle avec soufflerie, en respectant les mêmes volumes."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Logement neuf : différentiel 30 mA, mise à la terre et liaison équipotentielle dans la pièce avec douche ou baignoire.", "sources": ["s3"]}
+        ],
+        "norme": [
+          {"texte": "Volume 1, au-dessus de la baignoire ou de la douche jusqu'à 2,25 m : aucun chauffage 230 V.", "sources": ["s2"]},
+          {"texte": "Volume 2, bande de 60 cm autour : classe II et IPX4.", "sources": ["s1", "s2"]},
+          {"texte": "Prises de courant à plus de 60 cm de la baignoire ou de la douche.", "sources": ["s1"]},
+          {"texte": "Tous les circuits de la salle de bains sur un différentiel 30 mA.", "sources": ["s1"]},
+          {"texte": "Raccordement fixe : pas de fiche ni de prise pour le sèche-serviettes.", "sources": ["s2"]},
+          {"texte": "Douche carrelée, sans receveur fini : le volume 1 va jusqu'à 1,20 m autour de la douche de tête ou du départ du flexible, et le volume 2 ajoute 60 cm. Seule une paroi fixe, durable et jointive au sol les limite.", "sources": ["s7", "s8"]}
+        ],
+        "conseil": [{"texte": "Viser 22 °C quand la pièce est occupée.", "sources": ["s4"]}, {"texte": "Compter environ 125 W par m².", "sources": ["s5"]}]
+      },
+      "complements": ["Sortie de câble avec l'indice de protection adapté", "Chevilles pour carrelage et mur creux", "Foret à carrelage", "Patères et programmateur"],
+      "erreurs": [
+        {"texte": "Poser un chauffage mobile ordinaire près de l'eau. Que Choisir conseille 3 m de la baignoire ou de la douche et 1,20 m du lavabo. La notice de l'appareil décide.", "danger": true, "sources": ["s9"]},
+        {"texte": "Poser un appareil sans regarder les volumes.", "danger": true, "sources": ["s1"]},
+        {"texte": "Percer sans chercher les tuyaux et câbles derrière le carrelage.", "danger": true, "sources": ["s6"]},
+        {"texte": "Couvrir entièrement une soufflerie avec des serviettes."}
+      ],
+      "professionnel": [
+        "Pas de liaison équipotentielle ou doute sur la terre",
+        "Pas de différentiel 30 mA",
+        "Création de l'arrivée électrique",
+        "Volumes difficiles à déterminer"
+      ],
+      "faq": [
+        {"q": "Le client n'a que 50 cm entre la douche et le mur ?", "r": "C'est le volume 2 : classe II et IPX4 obligatoires selon la norme, raccordement fixe.", "sources": ["s2"]},
+        {"q": "Je peux le brancher sur une prise ?", "r": "Non, sur une sortie de câble.", "sources": ["s2"]},
+        {"q": "C'est quoi la classe II ?", "r": "Double isolation : un carré dans un carré sur l'étiquette, sans fil de terre.", "sources": ["s10", "s11"]},
+        {"q": "Un sèche-serviettes suffit à chauffer ?", "r": "Oui, si sa puissance correspond à la pièce et à son isolation. Les serviettes posées dessus freinent la chaleur : laisser des tubes libres.", "sources": ["s12", "s13"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Normes électriques de la salle de bains (septembre 2025)", "editeur": "Promotelec", "url": "https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-de-votre-salle-de-bains/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Volumes de la salle de bains (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/normes-electriques/norme-electricite-nf-c-15-100/les-nouveaux-volumes-dans-la-salle-de-bain/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Arrêté du 3 août 2016, installations électriques des logements neufs (texte reproduit)", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/arrete-du-3-aout-2016-portant-reglementation-des-installations-electriques-des-batiments-d-habitation", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Les bons gestes de chauffage", "editeur": "France Rénov'", "url": "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Calcul de puissance d'un radiateur électrique (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/calcul-puissance-radiateur-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Hauteur et distances d'un radiateur (décembre 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-radiateurs/hauteur-radiateur.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Guide des salles d'eau avec douche sans ressaut (2022)", "editeur": "Pôle Habitat FFB", "url": "https://www.polehabitat-ffb.com/media/guide-douches-sans-ressaut.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Salle d'eau : la norme NF C 15-100 demeure la référence", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/electricite-courant-fort-courant-faible/dossier-bam/la-norme-nf-c-15-100-demeure-la-reference", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Radiateurs soufflants : conseils d'utilisation", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-radiateurs-soufflants-electriques-conseils-d-utilisation-n9317/", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Prévention du risque électrique : classes de matériels", "editeur": "INRS", "url": "https://www.inrs.fr/risques/electriques/prevention-risque-electrique.html", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Les classes de matériel électrique", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/classe-materiel-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Consommation d'un sèche-serviettes électrique (source secondaire)", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/consommation-seche-serviette-electrique-calcul.html", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Quelle puissance pour un sèche-serviettes ? (source secondaire)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/puissance-seche-serviette-electrique", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "thermostat-programmation",
+      "titre": "Thermostat et programmation",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["thermostat", "programmation", "température", "19 degrés", "zone", "régulation", "obligation 2030"],
+      "synonymes": ["thermostat connecté", "thermostat d'ambiance", "programmateur chauffage", "thermostat obligatoire", "quelle température"],
+      "reponse": "Un thermostat programmable baisse le chauffage la nuit et pendant les absences. L'obligation d'équiper les logements, prévue pour 2027, est reportée au 1er janvier 2030.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel chauffage : chaudière, pompe à chaleur, radiateurs électriques, poêle ?",
+        "Quelle marque et quel modèle de chaudière ?",
+        "Y a-t-il déjà un thermostat filaire ?",
+        "Horaires réguliers ou variables ?",
+        "Veut-il un pilotage à distance ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Thermostat programmable compatible avec le générateur, dans la pièce de vie.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Radiateurs électriques avec fil pilote", "texte": "Programmateur fil pilote, par zones.", "sources": ["s1", "s3"]},
+          {"cas": "Radiateurs électriques sans fil pilote", "texte": "Récepteur sans fil par radiateur, ou radiateurs programmables.", "sources": ["s1"]},
+          {"cas": "Radiateurs à eau, température par pièce", "texte": "Compléter avec des robinets thermostatiques.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Régulation par pièce ou par zone : obligatoire au 1er janvier 2030 pour les logements existants. Dans le neuf, elle l'est si le permis ou la déclaration est déposé à partir du 1er janvier 2027. Des exemptions existent.", "sources": ["s6"]}
+        ],
+        "norme": [{"texte": "Pose à 1,50 m du sol, sur un mur intérieur, à plus d'un mètre d'une source de chaleur ou d'une ouverture.", "sources": ["s1"]}],
+        "conseil": [
+          {"texte": "19 °C dans les pièces de vie, 16 à 17 °C la nuit.", "sources": ["s5", "s1"]},
+          {"texte": "Absence courte : 16 °C. Absence longue : 12 °C ou hors gel.", "sources": ["s5"]},
+          {"texte": "Un degré de moins : environ 7 % de consommation en moins.", "sources": ["s5"]},
+          {"texte": "Un thermostat connecté n'est pas exigé : un modèle programmable suffit.", "sources": ["s2"]}
+        ]
+      },
+      "complements": ["Piles", "Robinets thermostatiques", "Câble deux fils pour un modèle filaire", "Socle ou support de table"],
+      "erreurs": [
+        {"texte": "Poser le thermostat près d'un radiateur, d'un poêle ou en plein soleil.", "sources": ["s1"]},
+        {"texte": "Monter la consigne à 25 °C pour chauffer plus vite."},
+        {"texte": "Acheter un thermostat connecté sans vérifier la compatibilité."},
+        {"texte": "Ouvrir la chaudière pour raccorder les fils soi-même.", "danger": true}
+      ],
+      "professionnel": ["Raccordement dans une chaudière ou une pompe à chaleur", "Thermostat 230 V à remplacer sans repérage", "Plancher chauffant ou plusieurs zones"],
+      "faq": [
+        {"q": "C'est obligatoire en 2027 ?", "r": "Non pour les logements existants : l'échéance est reportée au 1er janvier 2030.", "sources": ["s2"]},
+        {"q": "Il faut un modèle connecté ?", "r": "Non, un thermostat programmable sans internet suffit.", "sources": ["s2"]},
+        {"q": "Couper ou baisser la nuit ?", "r": "Baisser à 16 ou 17 °C.", "sources": ["s1"]},
+        {"q": "Compatible avec ma chaudière ?", "r": "Vérifier sur le site du fabricant avec le modèle exact. Ne pas répondre au hasard."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Installer et utiliser le thermostat en maison", "editeur": "France Rénov'", "url": "https://france-renov.gouv.fr/renovation/regulation/thermostat/maison", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Thermostat programmable : obligation reportée à 2030 (janvier 2026)", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/actualite-thermostat-programmable-l-obligation-d-equipement-bel-et-bien-reportee-a-2030-n173570/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fil pilote : fonctionnement et branchement (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/chauffage-electrique/fil-pilote-fonctionnement-ordres-branchement/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Hauteur et distances d'un radiateur (décembre 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-radiateurs/hauteur-radiateur.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Les bons gestes de chauffage", "editeur": "France Rénov'", "url": "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Thermostat : l'obligation reportée à 2030 dans l'existant", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18805?lang=fr", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "remplacer-radiateur-eau",
+      "titre": "Remplacer un radiateur à eau",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": ["radiateur à eau", "entraxe", "15/21", "té de réglage", "delta T", "acier", "aluminium", "fonte"],
+      "synonymes": ["changer un radiateur", "radiateur chauffage central", "raccorder un radiateur", "demi pouce", "vidanger"],
+      "reponse": "Relever l'entraxe, la position des arrivées et le filetage, puis choisir une puissance au moins égale à l'ancienne. Avec une pompe à chaleur, il faut environ le double de la puissance affichée à ΔT 50.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Chaudière ou pompe à chaleur ?",
+        "Dimensions, et entraxe entre les deux raccords ?",
+        "Arrivées par le mur, le sol ou les côtés ?",
+        "Matériau des autres radiateurs et des tuyaux ?",
+        "Maison individuelle ou chauffage collectif ?",
+        "Une photo des raccords ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Radiateur acier de même entraxe, robinet thermostatique, té de réglage et purgeur neufs.", "sources": ["s2", "s3"]},
+        "alternatives": [
+          {"cas": "Pompe à chaleur ou basse température", "texte": "Un radiateur annoncé 2 000 W à ΔT 50 donne environ 1 000 W à ΔT 30.", "sources": ["s1"]},
+          {"cas": "Entraxe différent", "texte": "Adapter la tuyauterie ou choisir un modèle à raccordement central ou multiple."},
+          {"cas": "Pas de vidange possible", "texte": "Fermer robinet et té de réglage, ou congeler le tube avec un kit.", "sources": ["s4"]},
+          {"cas": "Aluminium", "texte": "Inhibiteur de corrosion nécessaire, surtout avec du cuivre.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Chauffage collectif : intervention sur la colonne avec l'accord du syndic.", "sources": ["s4"]}],
+        "norme": [
+          {"texte": "Puissances comparées à ΔT 50, selon la norme EN 442.", "sources": ["s1", "s5"]},
+          {"texte": "Filetages courants : 1/2 pouce (15/21) ou 3/8 pouce (12/17).", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Fonte et acier vont bien ensemble sur un même circuit.", "sources": ["s3"]},
+          {"texte": "Repères de puissance : 60 à 75 W/m² bien isolé, 75 à 100 moyen, 100 à 120 mal isolé.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Robinet et té de réglage aux bons filetages",
+        "Consoles et chevilles adaptées au mur",
+        "Purgeur et bouchons",
+        "Joints, filasse et pâte ou ruban PTFE",
+        "Inhibiteur de corrosion",
+        "Seau, bâche et serpillière"
+      ],
+      "erreurs": [
+        {"texte": "Démonter un radiateur chaud ou sous pression.", "danger": true},
+        {"texte": "Mesurer la largeur du radiateur au lieu de l'entraxe."},
+        {"texte": "Serrer avec une seule clé : le tube cuivre se tord.", "sources": ["s2"]},
+        {"texte": "Comparer une puissance à ΔT 60 ou ΔT 30 avec une autre à ΔT 50.", "sources": ["s5"]},
+        {"texte": "Oublier de purger et de remettre la pression.", "sources": ["s4"]}
+      ],
+      "professionnel": ["Chauffage collectif", "Tuyaux anciens, rouillés ou encastrés", "Radiateur en fonte : souvent plus de 100 kg", "Passage à une pompe à chaleur"],
+      "faq": [
+        {"q": "Il faut vidanger toute l'installation ?", "r": "Pas toujours : on peut isoler le radiateur avec le robinet et le té de réglage.", "sources": ["s4"]},
+        {"q": "C'est quoi le ΔT 50 ?", "r": "L'écart entre l'eau (75/65 °C) et la pièce (20 °C). Il sert à comparer les radiateurs.", "sources": ["s1"]},
+        {"q": "Mélanger alu et fonte ?", "r": "Possible, mais des métaux différents peuvent créer de la corrosion et des boues. Un inhibiteur adapté à tous les métaux du circuit est alors conseillé. Demander l'avis d'un chauffagiste.", "sources": ["s6", "s7"]},
+        {"q": "Quel diamètre pour mon raccord ?", "r": "Le plus souvent 1/2 pouce, soit 15/21. Vérifier avec l'ancienne pièce.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Puissance d'un radiateur à eau (juillet 2026)", "editeur": "Selectra", "url": "https://climate.selectra.com/fr/renovation-energetique/radiateur-eau-chaude/puissance", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Installer un kit thermostatique (2026)", "editeur": "Discount Plomberie", "url": "https://discount-plomberie.com/blog/installer-kit-thermostatique-radiateur", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Radiateur fonte, acier ou aluminium", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/quel-type-de-radiateur-choisir-materiaux-performances.html", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Changer un robinet de radiateur sans vidanger (2025)", "editeur": "Ouest-France Bricoleur Pro", "url": "https://bricoleurpro.ouest-france.fr/dossier-3164-comment-changer-robinet-radiateur-sans-vidanger-ensemble-circuit.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Qu'est-ce que la norme EN 442 ? (2026)", "editeur": "Bricozor", "url": "https://comptoir.bricozor.com/quest-ce-que-la-norme-en-442.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice d'installation de la chaudière Naema 3 Micro", "editeur": "Atlantic", "url": "https://izi-by-edf.fr/api/media/file/notice-installation-atlantic-chaudiere-gaz-naema-3-micro.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche E.03 : corrosion et embouage des circuits de chauffage (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E03-Corrosion-Embouage-Circuits-Chauffage-AQC.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "robinet-thermostatique",
+      "titre": "Robinet thermostatique",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": ["robinet", "tête thermostatique", "M30", "corps", "équerre", "réglage", "20 degrés"],
+      "synonymes": ["vanne thermostatique", "tête de radiateur", "vanne radiateur", "réglage 1 à 5", "tête connectée"],
+      "reponse": "La tête règle la température de la pièce : le repère 3 correspond à environ 20 °C. On peut changer la tête seule sans vidanger, à condition que la fixation soit compatible.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Remplacer la tête seule, ou tout le robinet ?",
+        "Quelle marque est gravée sur le corps ?",
+        "Fixation vissée M30 × 1,5 ou à clipser ?",
+        "Tuyau du mur, du sol, et quel filetage ?",
+        "Où est le thermostat d'ambiance ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Tête M30 × 1,5 sur un corps thermostatisable existant : c'est le montage le plus courant.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Robinet manuel non compatible", "texte": "Remplacer le corps : circuit à isoler ou à vidanger.", "sources": ["s2"]},
+          {"cas": "Fixation propre à une marque", "texte": "Prendre la tête de la marque ou un adaptateur.", "sources": ["s3"]},
+          {"cas": "Rideau, niche ou coffrage", "texte": "Tête à sonde à distance.", "sources": ["s1"]},
+          {"cas": "Le client veut programmer", "texte": "Tête connectée, après contrôle de la fixation."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Chauffage collectif : intervention avec l'accord du syndic ou du gestionnaire.", "sources": ["s4", "s2"]}],
+        "norme": [{"texte": "Tête en position horizontale, dégagée, sans rideau ni soleil direct.", "sources": ["s1"]}],
+        "conseil": [
+          {"texte": "Repères : 2 pour environ 17 °C (chambre), 3 pour environ 20 °C (séjour). Ils varient selon la marque.", "sources": ["s3", "s1"]},
+          {"texte": "Pas de tête qui ferme dans la pièce du thermostat d'ambiance : les deux réglages se contrarient.", "sources": ["s2"]},
+          {"texte": "Conseil courant : garder un radiateur sans tête thermostatique, pour que l'eau circule toujours. Cela dépend de la chaudière : voir sa notice.", "aVerifier": true},
+          {"texte": "Ouvrir à fond l'été et manœuvrer de temps en temps pour éviter le blocage.", "sources": ["s5"]}
+        ]
+      },
+      "complements": ["Tête et adaptateur éventuel", "Corps équerre ou droit au bon filetage", "Té de réglage assorti", "Joints ou filasse", "Dégrippant"],
+      "erreurs": [
+        {"texte": "Mettre sur 5 pour chauffer plus vite : la pièce sera juste trop chaude."},
+        {"texte": "Monter la tête à la verticale au-dessus du tuyau.", "sources": ["s1"]},
+        {"texte": "Dévisser le corps du robinet en croyant changer la tête : l'eau sort.", "danger": true},
+        {"texte": "Tirer sur la tige avec une pince.", "sources": ["s5"]}
+      ],
+      "professionnel": ["Changement du corps si le circuit ne s'isole pas", "Chauffage collectif", "Fuite au niveau de la tige"],
+      "faq": [
+        {"q": "Je dois vidanger pour changer la tête ?", "r": "Non, la tête seule n'ouvre pas le circuit.", "sources": ["s2"]},
+        {"q": "Comment savoir si c'est du M30 ?", "r": "Mesurer la bague : 30 mm de diamètre. Sinon, apporter l'ancienne tête.", "sources": ["s3"]},
+        {"q": "Quel réglage pour 19 °C ?", "r": "Un peu en dessous de 3, à ajuster avec un thermomètre.", "sources": ["s1"]},
+        {"q": "Il en faut sur tous les radiateurs ?", "r": "Pas dans la pièce du thermostat d'ambiance.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique de la tête thermostatique R470", "editeur": "Giacomini", "url": "https://dam.giacomini.com/fr.giacomini.com/product_documentations/datasheets/R470.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Installation d'un robinet thermostatique", "editeur": "Dépanneo", "url": "https://www.depanneo.com/guide/installation-robinet-thermostatique/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Installer un kit thermostatique (2026)", "editeur": "Discount Plomberie", "url": "https://discount-plomberie.com/blog/installer-kit-thermostatique-radiateur", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Changer un robinet de radiateur sans vidanger (2025)", "editeur": "Ouest-France Bricoleur Pro", "url": "https://bricoleurpro.ouest-france.fr/dossier-3164-comment-changer-robinet-radiateur-sans-vidanger-ensemble-circuit.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Débloquer un robinet thermostatique", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-bricolage-comment-debloquer-un-robinet-thermostatique-n100728", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "purger-radiateur",
+      "titre": "Purger un radiateur",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": ["purge", "purger", "air", "pression", "bar", "manomètre", "clé de purge"],
+      "synonymes": ["radiateur froid en haut", "bruit d'eau dans le radiateur", "glouglou", "enlever l'air", "remettre de la pression"],
+      "reponse": "Radiateur froid en haut : il y a de l'air, il faut purger. Chauffage arrêté et radiateurs froids, ouvrir la vis jusqu'à l'eau, refermer, puis vérifier la pression de la chaudière.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Froid en haut, en bas ou partout ?",
+        "Un seul radiateur ou plusieurs ?",
+        "Chauffage individuel ou collectif ?",
+        "Quelle pression indique la chaudière ?",
+        "L'eau sort-elle claire ou noire ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Clé de purge, un récipient et un chiffon : un quart de tour, puis refermer dès que l'eau coule sans bulles.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Plusieurs étages", "texte": "Commencer au rez-de-chaussée, près de la chaudière, puis monter.", "sources": ["s1"]},
+          {"cas": "Air qui revient souvent", "texte": "Purgeur automatique, et recherche d'une fuite ou d'un vase d'expansion fatigué.", "sources": ["s2"]},
+          {"cas": "Radiateur froid en bas", "texte": "Ce n'est pas de l'air mais de la boue : voir le désembouage.", "sources": ["s2", "s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Pression à froid : 1 à 1,5 bar en appartement ou plain-pied, jusqu'à 2 bars avec des étages. La notice prime.", "sources": ["s2", "s4"]},
+          {"texte": "Au-delà de 3 bars, la pression est trop haute.", "sources": ["s2", "s1"]}
+        ],
+        "conseil": [{"texte": "Purger une fois par an, avant l'hiver."}, {"texte": "Repérer le robinet de remplissage avant de commencer."}]
+      },
+      "complements": ["Clé de purge ou tournevis plat selon la vis", "Purgeur de rechange", "Récipient et chiffon", "Purgeur automatique"],
+      "erreurs": [
+        {"texte": "Purger un radiateur chaud : risque de brûlure.", "danger": true, "sources": ["s1"]},
+        {"texte": "Oublier de remettre la pression après la purge.", "sources": ["s2"]},
+        {"texte": "Dévisser complètement la vis de purge."},
+        {"texte": "Laisser le robinet de remplissage ouvert."}
+      ],
+      "professionnel": ["Chauffage collectif : prévenir le gestionnaire.", "Pression qui baisse sans arrêt", "Eau noire à la purge", "Purge sans effet"],
+      "faq": [
+        {"q": "À quelle fréquence ?", "r": "Une fois par an avant l'hiver, ou en cas de bruit.", "sources": ["s5", "s6"]},
+        {"q": "Quelle pression après ?", "r": "Entre 1 et 1,5 bar à froid en général. Suivre la notice de la chaudière.", "sources": ["s2", "s4"]},
+        {"q": "Rien ne sort de la vis ?", "r": "La pression est peut-être trop basse, ou la vis est bouchée.", "sources": ["s3"]},
+        {"q": "L'eau est noire", "r": "Il y a des boues dans le circuit : la purge ne suffira pas.", "sources": ["s2", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide de la purge (décembre 2026)", "editeur": "Choisir Son Chauffage", "url": "https://choisir-son-chauffage.fr/radiateur/purge-radiateur-guide-complet/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Pourquoi mon radiateur ne chauffe pas ? (2025)", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/pourquoi-mon-radiateur-ne-chauffe-pas-nos-explications.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Vérifier ses radiateurs, étape par étape", "editeur": "Danfoss", "url": "https://assets.danfoss.com/documents/54990/BC174986460874fr-000101.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Changer un robinet de radiateur sans vidanger (2025)", "editeur": "Ouest-France Bricoleur Pro", "url": "https://bricoleurpro.ouest-france.fr/dossier-3164-comment-changer-robinet-radiateur-sans-vidanger-ensemble-circuit.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Purger un radiateur", "editeur": "EDF", "url": "https://particulier.edf.fr/fr/accueil/guide-energie/gaz/purger-un-radiateur-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Radiateur qui fait du bruit", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-radiateurs/radiateur-qui-fait-du-bruit.html", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "desembouer-chauffage",
+      "titre": "Désembouer un circuit de chauffage",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": ["désembouage", "boue", "inhibiteur", "pot à boues", "filtre magnétique", "circuit"],
+      "synonymes": ["radiateur froid en bas", "nettoyer le circuit", "eau noire", "boues radiateur", "produit désembouant"],
+      "reponse": "Radiateur froid en bas et chaud en haut : des boues bloquent la circulation. Le désembouage nettoie tout le circuit, de préférence par un professionnel.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Froid en bas sur un ou plusieurs radiateurs ?",
+        "Quelle couleur à la purge ?",
+        "Âge de l'installation et dernier nettoyage ?",
+        "Chaudière ou pompe à chaleur ?",
+        "Radiateurs, plancher chauffant, ou les deux ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Désembouage par un professionnel, puis inhibiteur et filtre magnétique.", "sources": ["s3", "s4"]},
+        "alternatives": [
+          {"cas": "Un seul radiateur touché", "texte": "L'isoler, le déposer et le rincer à l'eau claire, puis le remplir et le purger. Les boues circulent partout : prévoir aussi de traiter le circuit.", "sources": ["s7", "s5", "s8"]},
+          {"cas": "Le client veut le faire lui-même", "texte": "Produit désembouant dans le circuit, rinçage complet, puis inhibiteur. Suivre la notice et la garantie de la chaudière.", "sources": ["s9", "s10"]},
+          {"cas": "Installation neuve ou rénovée", "texte": "Nettoyer et rincer le circuit avant la mise en service. Ajouter un inhibiteur si la notice le demande ou si le circuit mélange des métaux.", "sources": ["s11", "s10"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Prime énergie : chauffage individuel à eau de 70 kW au plus, bâtiment de plus de 2 ans, sans pompe à chaleur (même hybride) sur le circuit. Travaux par un professionnel qualifié.", "sources": ["s12", "s13"]}
+        ],
+        "norme": [{"texte": "Étapes : rinçage, produit avec pompe dans les deux sens, rinçage à l'eau claire, filtre et inhibiteur.", "sources": ["s3", "s4"]}],
+        "conseil": [
+          {"texte": "Fréquence citée par un distributeur : tous les 5 à 10 ans selon l'eau et l'installation.", "sources": ["s1"]},
+          {"texte": "Contrôler l'eau à chaque purge."}
+        ]
+      },
+      "complements": [
+        "Produit désembouant et inhibiteur compatibles avec les métaux du circuit",
+        "Filtre magnétique ou pot à boues",
+        "Joints de robinets et de tés",
+        "Bâche et tuyau d'évacuation"
+      ],
+      "erreurs": [
+        {"texte": "Purger encore et encore un radiateur froid en bas : l'air n'est pas en cause.", "sources": ["s1"]},
+        {"texte": "Oublier le rinçage : le produit et les boues restent dans le circuit.", "sources": ["s3"]},
+        {"texte": "Mettre un produit non prévu pour l'aluminium."},
+        {"texte": "Ouvrir le circuit chaud ou sous pression.", "danger": true}
+      ],
+      "professionnel": ["Plusieurs radiateurs ou plancher chauffant", "Chaudière sous garantie ou bruyante", "Pompe à chaleur", "Tuyaux très anciens : risque de fuite"],
+      "faq": [
+        {"q": "Comment savoir si c'est de la boue ?", "r": "Froid en bas, eau brune ou noire à la purge.", "sources": ["s1", "s2"]},
+        {"q": "Le produit seul suffit ?", "r": "Pas toujours. Le produit ne débouche pas un circuit complètement obstrué. Une pompe de désembouage nettoie mieux et plus vite.", "sources": ["s9", "s12"]},
+        {"q": "Il y a une aide ?", "r": "Oui, une prime énergie, sous conditions : chauffage individuel, bâtiment de plus de 2 ans, professionnel qualifié. Pas d'aide si une pompe à chaleur chauffe le circuit. Demander la prime avant de signer le devis.", "sources": ["s12", "s13"]},
+        {"q": "À quoi sert l'inhibiteur ?", "r": "À limiter la corrosion, donc la formation de nouvelles boues.", "sources": ["s6", "s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Pourquoi mon radiateur ne chauffe pas ? (2025)", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/pourquoi-mon-radiateur-ne-chauffe-pas-nos-explications.html", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Guide de la purge (décembre 2026)", "editeur": "Choisir Son Chauffage", "url": "https://choisir-son-chauffage.fr/radiateur/purge-radiateur-guide-complet/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Désembouage et prime CEE", "editeur": "Sentinel", "url": "https://www.sentinelprotects.com/fr/pageid/sentinel-home-cee-desembouage", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Désembouage individuel : conditions CEE (source secondaire)", "editeur": "Réseau CEE", "url": "https://reseau-cee.fr/solutions/desembouage/individuel", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Changer un robinet de radiateur sans vidanger (2025)", "editeur": "Ouest-France Bricoleur Pro", "url": "https://bricoleurpro.ouest-france.fr/dossier-3164-comment-changer-robinet-radiateur-sans-vidanger-ensemble-circuit.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Radiateur fonte, acier ou aluminium", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/quel-type-de-radiateur-choisir-materiaux-performances.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Désembouage d'un radiateur (source secondaire)", "editeur": "Habitatpresto", "url": "https://www.habitatpresto.com/mag/chauffage/desembouage-radiateur-comment", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Désembouage des radiateurs", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-radiateurs/desembouage-radiateur-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche produit du désembouant X400", "editeur": "Sentinel", "url": "https://res.cloudinary.com/afdb/raw/upload/s--X6NvrOJh--/v1/documents/260001_desembouant_sentinel_.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Notice d'installation de la chaudière Naema 3 Micro", "editeur": "Atlantic", "url": "https://izi-by-edf.fr/api/media/file/notice-installation-atlantic-chaudiere-gaz-naema-3-micro.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Fiche E.03 : corrosion et embouage des circuits de chauffage (édition 2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-E03-Corrosion-Embouage-Circuits-Chauffage-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Fiche CEE BAR-SE-108, désembouage individuel (à compter du 1er août 2025)", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/BAR-SE-108%20vA71-3%20%C3%A0%20compter%20du%2001-08-2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Fiche CEE BAR-SE-108, attestation applicable au 1er juillet 2026", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/BAR-SE-108%20vA71-3%20%C3%A0%20compter%20du%2001-08-2025%20-%20Partie%20A%20%C3%A0%20compter%20du%2001-07-2026.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "radiateur-chauffe-mal",
+      "titre": "Radiateur à eau qui chauffe mal",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": ["radiateur froid", "bloqué", "pointeau", "circulateur", "pression", "diagnostic", "panne"],
+      "synonymes": ["radiateur ne chauffe pas", "radiateur tiède", "robinet bloqué", "radiateur froid", "plus de chauffage dans une pièce"],
+      "reponse": "Froid en haut : purger. Froid en bas : boues ; froid partout : robinet souvent bloqué.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Où est-il froid : en haut, en bas, partout ?",
+        "Un seul radiateur ou toute la maison ?",
+        "Est-ce depuis la remise en route d'automne ?",
+        "Quelle pression sur la chaudière ?",
+        "Robinet thermostatique ou manuel ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Un seul radiateur froid après l'été : la tige du robinet est coincée, on la débloque sans vidanger.", "sources": ["s3", "s1"]},
+        "alternatives": [
+          {"cas": "Froid en haut, bruits d'eau", "texte": "Purger, puis vérifier la pression.", "sources": ["s1"]},
+          {"cas": "Froid en bas", "texte": "Boues : désembouage.", "sources": ["s1"]},
+          {"cas": "Tous les radiateurs froids", "texte": "Pression, thermostat, circulateur ou chaudière : souvent un professionnel.", "sources": ["s1"]},
+          {"cas": "Radiateurs du fond tièdes", "texte": "Équilibrage : réduire le débit des plus proches de la chaudière.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "La tige du robinet doit s'enfoncer de 2 à 3 mm et revenir seule.", "sources": ["s2"]},
+          {"texte": "Pression à froid : 1 à 1,5 bar en général, jusqu'à 2 bars avec des étages.", "sources": ["s1"]}
+        ],
+        "conseil": [{"texte": "Vérifier d'abord le simple : robinet ouvert, thermostat, pression, meuble ou rideau devant."}]
+      },
+      "complements": ["Clé de purge", "Dégrippant", "Tête thermostatique de rechange", "Thermomètre d'ambiance"],
+      "erreurs": [
+        {"texte": "Tirer sur la tige avec une pince : elle peut s'arracher et fuir.", "sources": ["s3"]},
+        {"texte": "Taper fort sur le robinet ou le dévisser sous pression.", "danger": true},
+        {"texte": "Changer le radiateur avant d'avoir testé le robinet."},
+        {"texte": "Purger un radiateur froid en bas.", "sources": ["s1"]}
+      ],
+      "professionnel": ["Toute la maison est froide", "Pression qui baisse ou qui monte trop", "Tige arrachée ou fuite", "Chauffage collectif"],
+      "faq": [
+        {"q": "Comment débloquer le robinet ?", "r": "Retirer la tête, appuyer doucement sur la tige, tapoter le côté du corps, un peu de dégrippant.", "sources": ["s3", "s2"]},
+        {"q": "Et si la tige ne revient pas ?", "r": "Le corps du robinet est à remplacer.", "sources": ["s3"]},
+        {"q": "Pourquoi celui du fond chauffe moins ?", "r": "Les premiers prennent tout le débit : il faut équilibrer avec les tés de réglage.", "sources": ["s4"]},
+        {"q": "Il faut vidanger ?", "r": "Pas pour débloquer la tige ni changer la tête.", "sources": ["s3", "s5"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Pourquoi mon radiateur ne chauffe pas ? (2025)", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/pourquoi-mon-radiateur-ne-chauffe-pas-nos-explications.html", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Vérifier ses radiateurs, étape par étape", "editeur": "Danfoss", "url": "https://assets.danfoss.com/documents/54990/BC174986460874fr-000101.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Débloquer un robinet thermostatique", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-bricolage-comment-debloquer-un-robinet-thermostatique-n100728", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Installer un kit thermostatique (2026)", "editeur": "Discount Plomberie", "url": "https://discount-plomberie.com/blog/installer-kit-thermostatique-radiateur", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Installation d'un robinet thermostatique", "editeur": "Dépanneo", "url": "https://www.depanneo.com/guide/installation-robinet-thermostatique/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "vmc-humidite",
+      "titre": "VMC, aération et humidité",
+      "sousCategorie": "air",
+      "motsCles": [
+        "VMC",
+        "ventilation",
+        "simple flux",
+        "hygroréglable",
+        "autoréglable",
+        "double flux",
+        "extracteur",
+        "aérateur",
+        "bouche",
+        "condensation",
+        "moisissure"
+      ],
+      "synonymes": [
+        "buée sur les vitres",
+        "moisi dans la salle de bain",
+        "taches noires au plafond",
+        "odeur d'humidité",
+        "vmc bruyante",
+        "bouche d'aération",
+        "mur humide"
+      ],
+      "avertissement": "tableau-electrique",
+      "reponse": "L'air neuf entre par les chambres et le séjour, l'air humide sort par la cuisine, la salle de bains et les WC. La VMC tourne en permanence et on ne bouche jamais une grille.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Où sont les traces : angle de mur, plafond, tour de fenêtre ?",
+        "Y a-t-il une VMC, et aspire-t-elle une feuille de papier ?",
+        "Y a-t-il des entrées d'air au-dessus des fenêtres ?",
+        "Maison ou immeuble ?",
+        "Fenêtres changées récemment ?",
+        "Linge séché dedans, chauffage au gaz ou au pétrole ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Maison sans ventilation : VMC simple flux avec une bouche dans chaque pièce d'eau et des entrées d'air dans chambres et séjour.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Débit constant, simple", "texte": "Autoréglable : le débit reste le même, quelle que soit l'humidité.", "sources": ["s3"]},
+          {"cas": "Limiter les pertes de chaleur", "texte": "Hygro A : les bouches s'ouvrent selon l'humidité. Hygro B : les entrées d'air s'adaptent aussi.", "sources": ["s3"]},
+          {"cas": "Construction neuve, grosse rénovation", "texte": "Double flux : l'air sortant réchauffe l'air entrant. Il faut deux réseaux de gaines.", "sources": ["s3"]},
+          {"cas": "Pas de place pour une VMC", "texte": "Extracteur dans chaque pièce humide, avec minuterie ou détecteur d'humidité, et des entrées d'air.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Logements soumis à l'arrêté du 24 mars 1982 : aération générale et permanente.", "sources": ["s3", "s1"]},
+          {"texte": "Cuisine, débit maximal exigé selon le nombre de pièces principales : 75 m³/h (1 pièce), 90 (2), 105 (3), 120 (4), 135 (5 et plus).", "sources": ["s3", "s4"]},
+          {"texte": "Salle de bains : 15 m³/h pour 1 ou 2 pièces principales, 30 à partir de 3. WC unique : 15, puis 30 à partir de 4.", "sources": ["s3", "s4"]},
+          {"texte": "Hygroréglable : débits minimaux plus bas admis par l'arrêté du 28 octobre 1983.", "sources": ["s3", "s4"]},
+          {"texte": "Location : la ventilation doit être en bon état et évacuer l'humidité.", "sources": ["s5"]},
+          {"texte": "Immeuble avec extraction collective : pas de hotte à moteur raccordée dessus (arrêté du 24 mars 1982, article 14).", "sources": ["s6", "s13"]}
+        ],
+        "norme": [
+          {"texte": "Extracteur en 230 V, volume 2 : classe II et IPX4 au minimum.", "sources": ["s7", "s8"]},
+          {"texte": "Volume 1, au-dessus de la douche : modèle en très basse tension, transformateur hors volumes.", "sources": ["s9", "s8"]},
+          {"texte": "Circuit réservé à la VMC, disjoncteur de 2 A en général, selon la notice : voir la fiche « Circuits spécialisés ».", "sources": ["s10"]},
+          {"texte": "Bouche d'extraction : au moins 1,80 m du sol, et 20 cm entre son axe et les parois.", "sources": ["s1"]},
+          {"texte": "VMC hygroréglable : suivre l'avis technique du système, sans mélanger les pièces.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Nettoyer les bouches une fois par trimestre à l'eau savonneuse. Entrée d'air hygroréglable : dépoussiérer seulement.", "sources": ["s2", "s3"]},
+          {"texte": "Double flux : filtres nettoyés une fois par an, changés si besoin.", "sources": ["s3"]},
+          {"texte": "Viser 40 à 60 % d'humidité, avec un hygromètre.", "sources": ["s11", "s2"]},
+          {"texte": "Ouvrir en grand au moins 10 minutes, deux fois par jour.", "sources": ["s11"]},
+          {"texte": "Laisser environ 3 cm entre un meuble et un mur froid.", "sources": ["s12"]}
+        ]
+      },
+      "complements": [
+        "Bouches d'extraction et entrées d'air assorties",
+        "Gaine isolée, colliers et ruban adhésif aluminium",
+        "Hygromètre",
+        "Filtres de rechange pour double flux",
+        "Détalonnage ou grille de porte",
+        "Nettoyant et gants pour moisissures"
+      ],
+      "erreurs": [
+        {"texte": "Boucher les grilles parce que l'air est froid.", "sources": ["s2"]},
+        {"texte": "Peindre sur les moisissures sans chercher la cause.", "sources": ["s11"]},
+        {"texte": "Rejeter l'air de la VMC dans les combles.", "sources": ["s1"]},
+        {"texte": "Poser un extracteur en 230 V dans le volume de la douche.", "danger": true, "sources": ["s8"]},
+        {"texte": "Boucher une aération avec un appareil à gaz ou un poêle dans le logement : risque de monoxyde.", "danger": true, "sources": ["s2"]}
+      ],
+      "professionnel": [
+        "Création d'une VMC et de son circuit électrique",
+        "VMC gaz : entretien annuel par un spécialiste",
+        "Immeuble : bouche ou gaine collective, prévenir le syndic",
+        "Grande surface moisie, infiltration ou remontée d'eau"
+      ],
+      "faq": [
+        {"q": "Je peux couper la VMC la nuit ?", "r": "Non, elle est prévue pour tourner en permanence.", "sources": ["s2"]},
+        {"q": "Comment savoir si elle marche ?", "r": "Approcher une feuille de papier toilette de la bouche : elle doit être attirée.", "sources": ["s2"]},
+        {"q": "Pourquoi de la buée depuis que j'ai changé les fenêtres ?", "r": "Souvent parce que l'air ne se renouvelle plus assez. Les fenêtres neuves des pièces principales doivent avoir des entrées d'air, sauf si la pièce est déjà ventilée autrement.", "sources": ["s2", "s3", "s14"]},
+        {"q": "Comment enlever les taches noires ?", "r": "Gants, masque, fenêtre ouverte, lingette avec un détergent au savon, rincer puis sécher. Ne pas gratter à sec.", "sources": ["s12", "s11"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "VMC simple flux autoréglable et hygroréglable (janvier 2023)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Qualite-Reglementaire-D01-VMC-Simple-Flux-Autoreglable-Hygroreglable-Types-A-B-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Un air sain chez soi, guide pratique", "editeur": "ADEME", "url": "https://www.var.gouv.fr/index.php/contenu/telechargement/28745/194139/file/guide-pratique-un-air-sain-chez-soi.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "La ventilation du logement : types, débits, entretien", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/content/dam/pdf/actu-et-conseils/ventilation.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Arrêté du 24 mars 1982 modifié : tableau des débits", "editeur": "Xpair", "url": "https://conseils.xpair.com/consulter_savoir_faire/ventilation-habitat-qualite-air/arrete-mars-1982-octobre-1983.htm", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Décret n° 2002-120, logement décent (texte reproduit)", "editeur": "CAF", "url": "https://www.caf.fr/sites/default/files/medias/101/OFFRE-DE-SERVICE/Logement/logement_decent_criteres.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Hotte et extraction collective, arrêté du 24 mars 1982 (source secondaire)", "editeur": "Kohen Avocats", "url": "https://kohenavocats.fr/?p=2157491", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Normes électriques de la salle de bains (septembre 2025)", "editeur": "Promotelec", "url": "https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-de-votre-salle-de-bains/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Volumes de la salle de bains (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/normes-electriques/norme-electricite-nf-c-15-100/les-nouveaux-volumes-dans-la-salle-de-bain/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Extracteur EcoAir Design : fiche technique et kit très basse tension", "editeur": "Soler & Palau", "url": "https://statics.solerpalau.com/media/import/documentation/FR_ECOAIR_DESIGN_ECOWATT.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Quel disjoncteur pour un circuit dédié à une VMC ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quel-disjoncteur-pour-proteger-un-circuit-electrique-dedie-a-une-vmc", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Comment limiter l'humidité dans son logement ? (juillet 2025)", "editeur": "Santé.fr", "url": "https://sante.fr/comment-limiter-lhumidite-dans-son-logement", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Moisissures dans le logement : comment agir ?", "editeur": "ARS Nouvelle-Aquitaine", "url": "https://www.nouvelle-aquitaine.ars.sante.fr/moisissures-dans-le-logement-comment-agir-0", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Circulaire du 17 mars 1986, contrôle de la ventilation", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/sites/aida/files/2025-05/cir_27086_170386_4.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Entrées d'air sur les menuiseries (2017)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/chauffage-ventilation-climatisation/dossier-bam/savoir-l-essentiel-pour-les-entrees-d-air-sur-les-menuiseries", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "clim-reversible-kit",
+      "titre": "Climatisation réversible et kit à poser",
+      "sousCategorie": "air",
+      "motsCles": [
+        "climatisation",
+        "split",
+        "bi-bloc",
+        "monobloc",
+        "pompe à chaleur air-air",
+        "fluide frigorigène",
+        "R32",
+        "R290",
+        "attestation de capacité",
+        "Cerfa 15498",
+        "F-Gaz"
+      ],
+      "synonymes": ["clim réversible", "clim prête à poser", "kit clim", "installer une clim moi-même", "clim sans unité extérieure", "papier pour acheter une clim"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Bi-bloc prérempli de gaz fluoré : pas de remise au client sans contrat signé avec un installateur attesté (Cerfa 15498). Monobloc déjà étanche : le client peut le poser lui-même.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Bi-bloc avec unité dehors, ou monobloc ?",
+        "Le client a-t-il un installateur avec attestation de capacité ?",
+        "Quel fluide est écrit sur l'étiquette : R32, R290 ?",
+        "Maison ou copropriété, propriétaire ou locataire ?",
+        "Quelle surface, quelle isolation, quelle hauteur sous plafond ?",
+        "Où mettre l'unité extérieure, à quelle distance des voisins ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Bi-bloc : vendre avec la pose, ou après avoir reçu le Cerfa 15498 signé par le client et par l'installateur attesté.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Pas d'unité extérieure possible", "texte": "Monobloc fixe étanche, à percer en façade : raccordement électrique et d'air seulement.", "sources": ["s1"]},
+          {"cas": "Locataire, ou besoin court", "texte": "Climatiseur mobile avec tuyau d'évacuation : pas de circuit à assembler."},
+          {"cas": "Le client a acheté sans installateur", "texte": "Faire faire l'assemblage et la mise en service par une entreprise attestée.", "sources": ["s1"]},
+          {"cas": "Rafraîchir sans clim", "texte": "Volets, stores extérieurs et ventilateur de plafond.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "VENDEUR : un bi-bloc prérempli se cède seulement à un distributeur, à un opérateur attesté, ou à un client qui prouve avoir signé le contrat de pose.", "sources": ["s1"]},
+          {"texte": "VENDEUR : exiger le contrat signé au moment de la vente, puis tenir un registre des ventes gardé 5 ans.", "sources": ["s1", "s2"]},
+          {"texte": "VENDEUR : afficher au rayon ou sur l'emballage les conditions d'assemblage et de mise en service.", "sources": ["s1"]},
+          {"texte": "CLIENT : relier les tuyaux de fluide, charger ou mettre en service, c'est pour un opérateur avec attestation de capacité.", "sources": ["s1"]},
+          {"texte": "Exception : circuit étanche, moins de 2 kg de fluide, avec seulement de l'électricité, de l'eau ou de l'air à raccorder.", "sources": ["s1"]},
+          {"texte": "Unité extérieure visible : déclaration préalable en mairie.", "sources": ["s4", "s5"]},
+          {"texte": "Copropriété : vote de l'assemblée générale si l'aspect extérieur change.", "sources": ["s5"]},
+          {"texte": "Bruit : l'appareil ne doit pas gêner les voisins par sa durée, sa répétition ou son intensité, de jour comme de nuit.", "sources": ["s6"]},
+          {"texte": "Au 1er janvier 2027 : fin de la mise sur le marché des monoblocs jusqu'à 12 kW avec un gaz fluoré de PRP 150 ou plus (effet sur le climat ; le R32 dépasse 150), sauf raison de sécurité.", "sources": ["s7"]},
+          {"texte": "Bi-bloc air-air jusqu'à 12 kW : la même limite arrive au 1er janvier 2029.", "sources": ["s7"]}
+        ],
+        "norme": [
+          {"texte": "Lire l'étiquette : nom du fluide, charge en kg et équivalent CO2.", "sources": ["s8"]},
+          {"texte": "Appareil fixe : circuit réservé, avec un différentiel 30 mA. Le calibre du disjoncteur est celui de la notice, sans dépasser 20 A sur du 2,5 mm².", "sources": ["s13"]}
+        ],
+        "conseil": [
+          {"texte": "Repère de puissance sous 2,50 m : 65 W/m² en BBC, 75 en RT 2012, 100 pour moins de 10 ans, 125 au-delà. Un professionnel calcule plus juste.", "sources": ["s9", "s14"]},
+          {"texte": "Aides : prime énergie possible. Pas de MaPrimeRénov' par geste, d'éco-prêt ni de TVA à 5,5 % pour l'air-air seule.", "sources": ["s3", "s10"]},
+          {"texte": "Monoblocs en stock au 1er janvier 2027 : ceux déjà mis sur le marché légalement peuvent encore être vendus. Pendant un an, il faut pouvoir prouver qu'ils l'ont été avant cette date.", "sources": ["s15"]},
+          {"texte": "Un projet de décret modifie les règles de vente. Aucune publication trouvée en décembre 2026 : à surveiller.", "sources": ["s12"], "aVerifier": true},
+          {"texte": "Régler autour de 26 °C en été, sans trop grand écart avec l'extérieur.", "sources": ["s16"]},
+          {"texte": "Éloigner l'unité extérieure des fenêtres voisines et la poser sur des plots antivibratiles."}
+        ]
+      },
+      "complements": [
+        "Support mural ou plots antivibratiles",
+        "Goulotte et manchon de traversée de mur",
+        "Pompe ou tuyau pour les condensats",
+        "Interrupteur de proximité et câble selon la notice",
+        "Forets longs ou carotteuse en location",
+        "Formulaire Cerfa 15498"
+      ],
+      "erreurs": [
+        {"texte": "Remettre un bi-bloc contre une simple promesse de le faire poser.", "sources": ["s1"]},
+        {"texte": "Croire que « prérempli » ou « raccords rapides » dispense d'un installateur attesté : relier les tuyaux de fluide, c'est assembler le circuit.", "sources": ["s1"]},
+        {"texte": "Ouvrir ou purger le circuit soi-même : rejeter le gaz dans l'air est interdit.", "danger": true, "sources": ["s1"]},
+        {"texte": "Dire que toutes les clims au R32 sont interdites en 2027.", "sources": ["s7"]},
+        {"texte": "Percer la façade avant l'accord de la copropriété.", "sources": ["s5"]}
+      ],
+      "professionnel": [
+        "Assemblage et mise en service d'un bi-bloc",
+        "Nouveau circuit électrique",
+        "Recharge, fuite ou démontage de l'appareil",
+        "Logement entier ou plusieurs unités intérieures"
+      ],
+      "faq": [
+        {"q": "Je peux poser le kit moi-même ?", "r": "Les supports et le perçage, oui. Le raccordement du fluide et la mise en service, non : opérateur attesté.", "sources": ["s1"]},
+        {"q": "Pourquoi vous me demandez un papier ?", "r": "La loi interdit au magasin de céder l'appareil sans preuve du contrat avec un installateur attesté.", "sources": ["s1", "s2"]},
+        {"q": "Ma clim au R32 sera interdite en 2027 ?", "r": "Non pour un appareil déjà installé : il reste utilisable et réparable. Le bi-bloc air-air neuf est visé en 2029.", "sources": ["s7", "s11"]},
+        {"q": "Un appareil au propane (R290) demande-t-il ce papier ?", "r": "Le R290 n'est pas un gaz fluoré et le ministère le met hors de cette réglementation. Il est inflammable : suivre la notice et l'avis du responsable.", "sources": ["s8", "s1"], "aVerifier": true}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Code de l'environnement, articles R. 543-76 à R. 543-123, fluides frigorigènes", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/livre-v-prevention-pollutions-risques-nuisances-titre-iv-dechets-chapitre-iii", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Cerfa n° 15498*02, contrat d'assemblage et de mise en service", "editeur": "Service-Public", "url": "https://www.formulaires.service-public.gouv.fr/gf/cerfa_15498.do", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Aides pour une climatisation réversible (juillet 2026)", "editeur": "ADIL de Loire-Atlantique", "url": "https://www.anil.org/adil-44/les-info-semaines-de-ladil/030726-la-canicule-etant-dactualite-quelles-sont-les-aides-pour-linstallation-dune-climatisation-reversible/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Déclaration préalable de travaux", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17578", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Installer une climatisation en copropriété (octobre 2023)", "editeur": "ANIL", "url": "https://www.anil.org/parole-expert-logement-copropriete-installation-climatisation/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Bruits des pompes à chaleur (mars 2023)", "editeur": "CidB", "url": "https://www.bruit.fr/images/ressources/fiche_pompe_a_chaleur_cidB.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Climatiseurs et pompes à chaleur : dates d'interdiction du règlement (UE) 2024/573 (en anglais)", "editeur": "Commission européenne", "url": "https://climate.ec.europa.eu/eu-action/fluorinated-greenhouse-gases/climate-friendly-alternatives-f-gases/air-conditioning_en", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fluides frigorigènes : questions fréquentes (février 2024)", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologique-solidaire.gouv.fr/sites/default/files/FAQ%20%20vf.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Puissance d'une climatisation au m² (source secondaire)", "editeur": "Hello Watt", "url": "https://www.hellowatt.fr/pompe-a-chaleur/climatisation/puissance-m2", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Aides pour la climatisation réversible (juin 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-installation-climatisation/aides-climatisation-reversible.html", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "F-Gaz 2027 : quels appareils sont interdits ? (source secondaire)", "editeur": "Projet Celsius", "url": "https://projetcelsius.com/blog/f-gaz-climatisation-interdite-2027/", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Projet de décret sur les gaz fluorés, version de consultation", "editeur": "Ministère de la Transition écologique", "url": "https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/docx/projet_texte_decret-gesf_pc_vconsultation_publique.docx", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Quel disjoncteur pour un climatiseur ?", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/tableau-electrique/appareillage-du-tableau-electrique/quel-disjoncteur-climatiseur/", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Calculer la puissance d'une climatisation", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-installation-climatisation/calcul-puissance-clim.html", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Règlement (UE) 2024/573, article 11 (texte du Journal officiel)", "editeur": "Union européenne, copie Climalife", "url": "https://climalife.com/wp-content/uploads/2024/03/OJ-L_202400573-FR-TXT.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "La climatisation : stop aux idées reçues (août 2026)", "editeur": "EDF", "url": "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/climatisation-reversible-inconvenients.html", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "poele-encrasse-eteint",
+      "titre": "Poêle qui s'éteint, s'encrasse ou fume",
+      "sousCategorie": "poeles",
+      "motsCles": ["poêle à granulés", "poêle à bûches", "creuset", "vitre noire", "code erreur", "alarme", "pressostat", "bougie", "tirage", "mâchefer", "extinction"],
+      "synonymes": ["mon poêle s'arrête tout seul", "vitre noire", "poêle à pellets en panne", "ça fume dans la pièce", "poêle qui ne s'allume pas", "code erreur"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Granulés : nettoyer d'abord le creuset, poêle froid, puis vérifier la porte, l'arrivée d'air et les granulés. Fumée dans la pièce ou maux de tête : arrêter, aérer, sortir et appeler les secours.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Granulés ou bûches ?",
+        "Quel code ou message s'affiche, et à quel moment ?",
+        "Dernier nettoyage du creuset, dernier ramonage ?",
+        "La vitre noircit-elle vite, même à forte allure ?",
+        "Changement récent de granulés ou de bois ?",
+        "De la fumée ou une odeur dans la pièce ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Poêle éteint et froid : vider les cendres, déboucher tous les trous du creuset, nettoyer la vitre, bien fermer la porte, puis relancer.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Vitre noire, granulés", "texte": "Manque d'air, mauvais granulés, poêle encrassé, ou trop de marche au ralenti.", "sources": ["s1"]},
+          {"cas": "Vitre noire, bûches", "texte": "Bois humide ou manque d'air : ouvrir les entrées d'air, prendre du bois à 23 % d'humidité au plus.", "sources": ["s3"]},
+          {"cas": "Ne s'allume pas", "texte": "Creuset sale, réservoir vide, granulés humides ou bougie usée.", "sources": ["s1", "s4"]},
+          {"cas": "Alarme de pression ou de dépression", "texte": "Porte mal fermée, conduit encrassé ou vent fort. Si l'alarme revient : professionnel.", "sources": ["s5", "s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Ramonage et entretien au moins tous les 12 mois par une personne qualifiée.", "sources": ["s7"]}],
+        "norme": [
+          {"texte": "Codes d'erreur : ils changent selon la marque et le modèle, seule la notice fait foi.", "sources": ["s5"]},
+          {"texte": "Creuset : à nettoyer tous les jours ou tous les deux jours, selon la qualité des granulés.", "sources": ["s1"]},
+          {"texte": "Granulés certifiés ENplus, DINplus ou NF.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Noter ou photographier le code avant de relancer.", "sources": ["s5"]},
+          {"texte": "Vérifier l'arrivée d'air extérieure et nettoyer sa grille deux fois par an.", "sources": ["s1"]},
+          {"texte": "Éviter le ralenti : il encrasse le poêle.", "sources": ["s1", "s3"]},
+          {"texte": "Vent violent : éviter d'utiliser le poêle à granulés, ou rester à côté.", "sources": ["s1"]},
+          {"texte": "Bûches : allumer par le haut, avec du petit bois sec.", "sources": ["s3"]},
+          {"texte": "Vitre : la nettoyer à froid, avec un chiffon humide et un peu de cendre fine.", "sources": ["s3"]}
+        ]
+      },
+      "complements": [
+        "Aspirateur à cendres",
+        "Brosse et grattoir pour creuset",
+        "Nettoyant pour vitre d'insert",
+        "Joint de porte et colle adaptés au modèle",
+        "Granulés certifiés",
+        "Détecteur de monoxyde de carbone"
+      ],
+      "erreurs": [
+        {"texte": "Relancer plusieurs fois avec un creuset plein : un feu qui couve produit du monoxyde.", "danger": true, "sources": ["s1"]},
+        {"texte": "Aspirer des cendres chaudes avec un aspirateur de maison.", "danger": true},
+        {"texte": "Débrancher ou contourner une sécurité pour faire marcher le poêle.", "danger": true},
+        {"texte": "Laisser le poêle au ralenti toute la journée.", "sources": ["s1"]},
+        {"texte": "Changer la bougie avant d'avoir nettoyé le creuset."}
+      ],
+      "professionnel": [
+        "Alarme qui revient après nettoyage",
+        "Fumée qui refoule : ne pas rallumer",
+        "Conduit encrassé, ramonage en retard ou odeur de brûlé",
+        "Bougie, sonde, ventilateur ou pressostat à remplacer"
+      ],
+      "faq": [
+        {"q": "Il démarre puis s'éteint au bout de quelques minutes ?", "r": "Nettoyer le creuset, vérifier granulés et porte. Ensuite, penser à la sonde de fumées : dépanneur.", "sources": ["s8", "s4"]},
+        {"q": "Pourquoi des blocs durs dans le creuset ?", "r": "Ce sont des résidus appelés mâchefers. Souvent un manque d'air ou de mauvais granulés.", "sources": ["s1"]},
+        {"q": "C'est quoi l'alarme pressostat ?", "r": "Ce capteur surveille l'évacuation des fumées. Il arrête le poêle si elles sortent mal ou si la porte est mal fermée.", "sources": ["s6"]},
+        {"q": "Quand faut-il appeler tout de suite ?", "r": "Maux de tête, nausées ou alarme CO : aérer, arrêter, sortir, appeler le 18 ou le 112. Voir la fiche « Gestes d'urgence : eau, gaz, électricité, CO, feu ».", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Installer et utiliser un poêle à granulés (mars 2023)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7764/fiche-installation-utilisation-poele-granules.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Se protéger des intoxications au monoxyde de carbone (2023)", "editeur": "ARS Bourgogne-Franche-Comté / ministère de la Santé", "url": "https://bourgogne-franche-comte.ars.sante.fr/media/117335/download", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Bien se chauffer au bois (juin 2026)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/8931/guide-comment-bien-chauffer-bois.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Problèmes de poêle à granulés : comment réagir ?", "editeur": "TotalEnergies", "url": "https://services.totalenergies.fr/particuliers/conseils/energies-habitat/granules-bois/reparation-poele-granules", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Codes d'erreur d'un poêle à granulés (source secondaire)", "editeur": "MesDépanneurs.fr", "url": "https://www.mesdepanneurs.fr/blog/code-erreur-poele-a-granules", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Pourquoi un poêle à granulés se met en sécurité (source secondaire)", "editeur": "MesDépanneurs.fr", "url": "https://www.mesdepanneurs.fr/blog/mise-en-securite-poele", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Décret n° 2023-641, entretien et ramonage", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2023-641-200723-relatif-a-lentretien-foyers-appareils-chauffage-cuisine", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Poêle à granulés qui s'éteint seul (source secondaire)", "editeur": "Habitatpresto", "url": "https://www.habitatpresto.com/mag/chauffage/poele-granules-eteindre-seul", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chauffage-appoint",
+      "titre": "Chauffage d'appoint : lequel, et sans danger",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["chauffage d'appoint", "bain d'huile", "soufflant", "céramique", "pétrole", "gaz", "catalyse", "multiprise", "monoxyde", "2000 W"],
+      "synonymes": [
+        "petit chauffage",
+        "radiateur mobile",
+        "radiateur à huile",
+        "poêle à pétrole",
+        "chauffage bouteille de gaz",
+        "chauffer une pièce vite",
+        "panne de chaudière"
+      ],
+      "reponse": "Pièce occupée longtemps : bain d'huile. Besoin de quelques minutes : soufflant ou céramique, toujours branché seul sur une prise murale.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quelle pièce, et combien d'heures par jour ?",
+        "Dépannage de quelques jours, ou tout l'hiver ?",
+        "Y a-t-il une prise murale libre, avec la terre ?",
+        "Des enfants ou des animaux dans la pièce ?",
+        "La pièce s'aère-t-elle facilement ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Radiateur à bain d'huile avec thermostat, sur prise murale, loin des tissus.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Chaleur tout de suite", "texte": "Soufflant : rapide mais bruyant, la chaleur retombe dès l'arrêt.", "sources": ["s1"]},
+          {"cas": "Compromis", "texte": "Céramique : monte vite. Attention, le mot désigne des soufflants comme des modèles à inertie : lire la fiche.", "sources": ["s1", "s4"]},
+          {"cas": "Pas d'électricité", "texte": "Pétrole ou gaz : quelques heures, pièce aérée, détecteur de CO. Jamais en continu.", "sources": ["s5", "s6", "s3"]},
+          {"cas": "Tous les hivers", "texte": "Poser un vrai radiateur fixe : voir la fiche « Choisir un radiateur électrique »."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Poêle à pétrole : vendu seulement s'il est fabriqué, marqué et étiqueté selon le décret n° 92-1280.", "sources": ["s7"]}],
+        "norme": [
+          {"texte": "Notice Supra citée en exemple : ni rallonge multiprise, ni adaptateur, ni minuterie.", "sources": ["s2"]},
+          {"texte": "Prise murale : 16 A, soit 3 680 W. Multiprise : 3 500 W au plus, parfois 2 300 W.", "sources": ["s2"]},
+          {"texte": "Salle de bains : appareil protégé contre l'eau, hors volumes, donc à plus de 60 cm de la baignoire ou de la douche.", "sources": ["s3", "s8"]}
+        ],
+        "conseil": [
+          {"texte": "Pétrole ou gaz : deux heures de suite au maximum.", "sources": ["s6"]},
+          {"texte": "Ces appareils produisent beaucoup d'humidité et un risque de monoxyde.", "sources": ["s9", "s10"]},
+          {"texte": "Remplir un poêle à pétrole éteint et froid, sans le déplacer allumé.", "sources": ["s3"]},
+          {"texte": "Éteindre en quittant la pièce et avant de dormir.", "sources": ["s3"]},
+          {"texte": "Appartement : pas d'interdiction nationale trouvée pour le pétrole, mais le bail ou le règlement de copropriété l'interdit souvent. Les lire avant d'acheter.", "sources": ["s11", "s13"]}
+        ]
+      },
+      "complements": [
+        "Détecteur de fumée",
+        "Détecteur de monoxyde de carbone pour pétrole ou gaz",
+        "Thermomètre d'ambiance",
+        "Prise programmable seulement si la notice l'accepte",
+        "Combustible prévu par la notice",
+        "Bas de porte contre les courants d'air"
+      ],
+      "erreurs": [
+        {"texte": "Brancher le chauffage sur une multiprise ou une rallonge enroulée.", "danger": true, "sources": ["s2"]},
+        {"texte": "Faire sécher du linge dessus ou le coller à un rideau.", "danger": true, "sources": ["s3"]},
+        {"texte": "Se chauffer avec un barbecue, un brasero ou une cuisinière.", "danger": true, "sources": ["s6"]},
+        {"texte": "Dormir avec un appareil à pétrole ou à gaz allumé.", "danger": true},
+        {"texte": "Croire qu'un modèle à catalyse peut se passer d'aération."}
+      ],
+      "professionnel": [
+        "Disjoncteur qui saute ou prise qui chauffe",
+        "Panne du chauffage principal",
+        "Alarme CO ou maux de tête : sortir et appeler le 18, le 15 ou le 112",
+        "Pièce toujours froide : isolation ou radiateur fixe à étudier"
+      ],
+      "faq": [
+        {"q": "Lequel consomme le moins ?", "r": "À puissance et durée égales, tous consomment pareil : 2 000 W pendant 1 heure font 2 kWh. Le thermostat fait la différence.", "sources": ["s2", "s12"]},
+        {"q": "Je peux le laisser allumé la nuit ?", "r": "Non pour le pétrole et le gaz. Électrique : l'éteindre aussi, c'est le conseil le plus sûr.", "sources": ["s3"]},
+        {"q": "Et dans la salle de bains ?", "r": "Loin de l'eau, protégé contre les projections, sur différentiel 30 mA. Un appareil fixe est préférable.", "sources": ["s3", "s8"]},
+        {"q": "La catalyse, c'est sans danger ?", "r": "Non : c'est un appareil à gaz, il faut aérer, limiter la durée et poser un détecteur de CO.", "sources": ["s5", "s6"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Radiateur d'appoint : bain d'huile, céramique ou soufflant", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/radiateur-appoint-bain-huile-ceramique-soufflant", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Radiateur d'appoint et multiprise : notice Supra et repères Legrand cités (2026)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/radiateur-appoint-multiprise-interdit", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Les risques du chauffage d'appoint (janvier 2022)", "editeur": "Matmut", "url": "https://www.matmut.fr/assurance/habitation/conseils/risques-chauffage-appoint-gaz-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Choisir son chauffage d'appoint électrique", "editeur": "TotalEnergies", "url": "https://www.totalenergies.fr/particuliers/parlons-energie/dossiers-energie/chauffage-et-climatisation/comment-choisir-son-chauffage-d-appoint-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Un air sain chez soi, guide pratique", "editeur": "ADEME", "url": "https://www.var.gouv.fr/index.php/contenu/telechargement/28745/194139/file/guide-pratique-un-air-sain-chez-soi.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Se protéger des intoxications au monoxyde de carbone (2023)", "editeur": "ARS Bourgogne-Franche-Comté / ministère de la Santé", "url": "https://bourgogne-franche-comte.ars.sante.fr/media/117335/download", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Appareils mobiles de chauffage à combustible liquide, décret n° 92-1280", "editeur": "Direction générale des Entreprises", "url": "https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/appareils-mobiles-de-chauffage-combustible", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Normes électriques de la salle de bains (septembre 2025)", "editeur": "Promotelec", "url": "https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-de-votre-salle-de-bains/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Bien chauffer son logement (décembre 2025)", "editeur": "ARS Normandie", "url": "https://www.normandie.ars.sante.fr/system/files/2026-03/A5-chauffage.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Moisissures dans le logement : comment agir ?", "editeur": "ARS Nouvelle-Aquitaine", "url": "https://www.nouvelle-aquitaine.ars.sante.fr/moisissures-dans-le-logement-comment-agir-0", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Poêle à pétrole en appartement (source secondaire)", "editeur": "Selectra", "url": "https://selectra.info/energie/renovation-energetique/poele/petrole-interdiction", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Quel radiateur électrique choisir ?", "editeur": "La Prime Énergie", "url": "https://www.laprimeenergie.fr/les-travaux/le-radiateur/electrique-meilleur", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Poêle à pétrole en appartement (2026)", "editeur": "Cabinet Kohen Avocats", "url": "https://kohenavocats.fr/?p=2142533", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "plancher-chauffant",
+      "titre": "Plancher chauffant",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": [
+        "plancher chauffant",
+        "chauffage au sol",
+        "basse température",
+        "28 °C",
+        "collecteur",
+        "boucle",
+        "PER",
+        "plancher rayonnant électrique",
+        "résistance thermique",
+        "désembouage"
+      ],
+      "synonymes": ["chauffage par le sol", "sol chauffant", "percer un sol chauffant", "parquet sur sol chauffant", "zone froide au sol", "jambes lourdes"],
+      "reponse": "La surface du sol ne doit pas dépasser 28 °C, avec une eau à 40 °C au plus. Le système réagit en plusieurs heures : garder une température stable, et ne jamais percer sans repérage.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "À eau ou électrique ?",
+        "Quel revêtement, et quelle résistance thermique sur la fiche ?",
+        "Une pièce froide, ou toute la maison ?",
+        "Y a-t-il un plan des boucles ou des câbles ?",
+        "Date du dernier désembouage ?",
+        "Chaudière ou pompe à chaleur ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Carrelage, ou parquet collé donné compatible par son fabricant, avec réglage pièce par pièce.", "sources": ["s2", "s4"]},
+        "alternatives": [
+          {"cas": "Parquet flottant", "texte": "Possible pour certains parquets contrecollés avec une sous-couche fine prévue pour. Vérifier la fiche du fabricant.", "sources": ["s4"]},
+          {"cas": "Moquette ou tapis", "texte": "Fine et sans mousse. Les tapis épais freinent la chaleur.", "sources": ["s2", "s5"]},
+          {"cas": "Fixer une butée ou un rail au sol", "texte": "Coller plutôt que percer. Sinon, retrouver le plan des boucles et faire repérer les tubes par un professionnel.", "sources": ["s6"]},
+          {"cas": "Zone froide", "texte": "Purger au collecteur, régler les débits, puis penser au désembouage.", "sources": ["s7", "s8", "s9"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Température du sol fini : 28 °C au plus en tout point, dans les conditions de base du calcul.", "sources": ["s1"]}],
+        "norme": [
+          {"texte": "Résistance thermique du revêtement et de sa sous-couche : 0,15 m²·K/W au plus au total.", "sources": ["s5", "s10"]},
+          {"texte": "Plancher électrique : ne pas percer ni sceller. Pas de matelas, de tapis épais ni de gros meuble sans pieds posés dessus : le sol surchauffe.", "sources": ["s11"]},
+          {"texte": "Exécution à eau selon le NF DTU 65.14.", "sources": ["s6", "s2"]},
+          {"texte": "Pas de tubes ni de câbles sous les charges lourdes et les meubles fixes.", "sources": ["s6"]},
+          {"texte": "Mise en chauffe progressive avant de poser le revêtement.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Une fois par an : nettoyer le filtre, purger au collecteur, vérifier la pression. Giacomini donne 1 à 2,5 bars.", "sources": ["s7"]},
+          {"texte": "Contrôler l'eau tous les 3 à 5 ans.", "sources": ["s7"]},
+          {"texte": "Désembouage : tous les 5 à 10 ans, ou dès qu'une zone reste froide.", "sources": ["s9"]},
+          {"texte": "La nuit, baisser très peu : 1 à 2 °C au plus. La dalle met des heures à remonter en température.", "sources": ["s3", "s12"]},
+          {"texte": "Changer un réglage à la fois et attendre plusieurs jours.", "sources": ["s8"]}
+        ]
+      },
+      "complements": [
+        "Colle et sous-couche marquées « sol chauffant »",
+        "Thermostat d'ambiance ou moteurs de collecteur compatibles",
+        "Produit désembouant et inhibiteur pour tubes en plastique",
+        "Colle de fixation pour butée de porte",
+        "Thermomètre de surface"
+      ],
+      "erreurs": [
+        {"texte": "Percer un plancher électrique : risque de toucher un câble.", "danger": true, "sources": ["s6"]},
+        {"texte": "Percer un plancher à eau sans repérer les tubes.", "danger": true, "sources": ["s6", "s2"]},
+        {"texte": "Additionner parquet épais et sous-couche acoustique sans regarder le total.", "sources": ["s5"]},
+        {"texte": "Monter à 25 °C pour aller plus vite : la chaleur arrive des heures plus tard.", "sources": ["s3"]},
+        {"texte": "Poser un meuble plein ou un matelas à même le sol chauffant.", "sources": ["s5"]}
+      ],
+      "professionnel": [
+        "Tube percé ou pression qui baisse",
+        "Création ou rénovation d'un plancher chauffant",
+        "Désembouage de plusieurs boucles",
+        "Plancher électrique qui fait sauter le différentiel"
+      ],
+      "faq": [
+        {"q": "Ça donne mal aux jambes ?", "r": "Les anciens sols étaient bien plus chauds. Aujourd'hui, la surface reste à 28 °C au plus.", "sources": ["s1", "s2"]},
+        {"q": "J'ai percé un tuyau, je fais quoi ?", "r": "Arrêter la circulation, fermer la boucle au collecteur et appeler un chauffagiste. Il ouvre la chape à cet endroit et pose un kit de réparation prévu pour les tubes noyés.", "sources": ["s13"]},
+        {"q": "Je peux mettre du stratifié ?", "r": "Oui, si sa fiche ou son avis technique accepte le sol chauffant, et si le total avec la sous-couche reste sous 0,15 m²·K/W.", "sources": ["s10", "s5"]},
+        {"q": "Combien de temps pour chauffer ?", "r": "Plusieurs heures. Une baisse faite le soir se sent surtout le lendemain matin.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Arrêté du 23 juin 1978, article 35, planchers chauffants", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230678-relatif-installations-fixes-destinees-chauffage-a-lalimentation-eau", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Le plancher chauffant basse température", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/content/dam/pdf/actu-et-conseils/plancher-chauffant.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Inertie et remise en route d'un plancher chauffant (août 2026, cite Viessmann)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/plancher-chauffant-remise-en-route-inertie", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Compatibilité des parquets sur sol chauffant", "editeur": "FCBA / CODIFAB", "url": "https://www.codifab.fr/uploads/media/61b09e3d2440b/synthese-compatibilite-des-parquets-sur-sol-chauffant-rafraichissant-fcba-2016.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Tapis, moquette et parquet sur plancher chauffant (2026, source secondaire)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/tapis-moquette-parquet-sur-plancher-chauffant", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Plancher chauffant avec revêtement de sol (2014)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Interfaces-E02-Plancher-Chauffant-Revetement-Sol-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Notice d'entretien du plancher chauffant GiacoConfort (2023)", "editeur": "Giacomini", "url": "https://fr.giacomini.com/dam/jcr:9d0f92b3-11a2-4fdc-bfb3-aa8b6eb10b01/Notice%20d%20entretien%20PCBT.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Réglage et température d'un plancher chauffant", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/fiche-conseil/reglage-et-temperature-d-un-plancher-chauffant.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Désembouage d'un plancher chauffant", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/tout-savoir-sur-le-desembouage-d-un-plancher-chauffant.html", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Guide de pose GiacoConfort (2020)", "editeur": "Giacomini", "url": "https://fr.giacomini.com/dam/jcr:f0e9e28a-93d0-4478-8c34-44d3fd1915ac/Guide%20de%20pose%20GiacoConfort%202020.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice du plancher rayonnant électrique Domocâble", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--JjvqlqCo--/v1/documents/16/domocable-notice-installation-utilisation-atlantic.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Réduit de nuit selon le chauffage (cite Energuide et Viessmann)", "editeur": "JeChange", "url": "https://www.jechange.fr/energie/gaz/news/chaudiere-gaz-reduit-de-nuit-contraire-pompe-a-chaleur", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Kit de réparation des tubes noyés dans la chape", "editeur": "Thermacome", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--7Xho5nA4--/v1/documents/7201/2101251151472506317789.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    }
+  ]
+}

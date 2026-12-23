@@ -1,0 +1,81 @@
+{
+  "radiateur": {
+    "niveaux": [
+      {"id": "bonne", "nom": "Bonne (récent ou rénové)", "min": 24, "max": 30},
+      {"id": "moyenne", "nom": "Moyenne", "min": 30, "max": 40},
+      {"id": "faible", "nom": "Faible (ancien, non isolé)", "min": 40, "max": 48}
+    ],
+    "hypotheses": [
+      "Puissance = surface × hauteur × besoin par m³ (24 à 48 W selon l'isolation).",
+      "Repères au m² sous 2,50 m : 60 à 75 W bien isolé, 75 à 100 W moyen, 100 à 120 W mal isolé.",
+      "Pièce chauffée à 19 °C. Salle de bains, région froide ou altitude : prendre la valeur haute, ou 10 % de plus.",
+      "Radiateur à eau : comparer avec la puissance à ΔT 50. Avec une pompe à chaleur, prévoir environ le double."
+    ],
+    "sources": [
+      {"titre": "Puissance d'un radiateur à eau (juillet 2026)", "editeur": "Selectra", "url": "https://climate.selectra.com/fr/renovation-energetique/radiateur-eau-chaude/puissance"},
+      {"titre": "Puissance d'un radiateur électrique (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/calcul-puissance-radiateur-electrique"}
+    ]
+  },
+  "cable": {
+    "usages": [
+      {"nom": "Prises, circuit de 8 au plus", "section": "1,5 mm²", "disjoncteur": "16 A", "limite": "8 prises maximum", "sources": ["leg_disj", "pro_salon"]},
+      {"nom": "Prises, circuit de 12 au plus", "section": "2,5 mm²", "disjoncteur": "20 A", "limite": "12 prises maximum", "sources": ["leg_disj", "pro_salon"]},
+      {"nom": "Prises de la cuisine", "section": "2,5 mm²", "disjoncteur": "20 A", "limite": "6 prises maximum, circuit réservé", "sources": ["legr"]},
+      {"nom": "Plaque de cuisson (monophasé)", "section": "6 mm²", "disjoncteur": "32 A", "limite": "Circuit dédié", "sources": ["leg_plaque", "prom_gaz"]},
+      {"nom": "Plaque livrée avec une prise 16 A", "section": "2,5 mm²", "disjoncteur": "20 A", "limite": "Prise dédiée, si la notice l'autorise (3 680 W maximum)", "aVerifier": true, "sources": ["legr"]},
+      {"nom": "Four, lave-linge, lave-vaisselle, sèche-linge ou congélateur", "section": "2,5 mm²", "disjoncteur": "20 A", "limite": "Un circuit dédié par appareil", "sources": ["legr"]},
+      {"nom": "Chauffage électrique", "section": "2,5 mm²", "disjoncteur": "20 A", "limite": "Un circuit par tranche de 4 500 W", "sources": ["legr", "a_nex"]},
+      {"nom": "Éclairage", "section": "1,5 mm²", "disjoncteur": "10 ou 16 A", "limite": "8 points lumineux maximum", "sources": ["a_lum", "c_leg_norme"]},
+      {"nom": "Chauffe-eau électrique", "section": "2,5 mm²", "disjoncteur": "20 A", "limite": "Circuit dédié", "sources": ["a_nex"]},
+      {"nom": "VMC", "section": "1,5 mm²", "disjoncteur": "2 A", "limite": "Circuit dédié ; jusqu'à 16 A si la notice le demande", "sources": ["a_vmc", "a_vmc2"]},
+      {"nom": "Volets roulants", "section": "1,5 mm²", "disjoncteur": "16 A", "limite": "Circuit réservé aux volets", "sources": ["a_vol", "c_leg_norme"]}
+    ],
+    "hypotheses": [
+      "Logement, fils en cuivre, section minimale et calibre maximal.",
+      "Non pris en compte : grande longueur de câble, triphasé, câble enterré, borne de recharge.",
+      "Un différentiel 30 mA protège l'ensemble des circuits."
+    ],
+    "sources": [
+      {"id": "leg_disj", "titre": "Combien de prises de courant par disjoncteur ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/combien-de-prises-de-courant-par-disjoncteur"},
+      {"id": "pro_salon", "titre": "Normes électriques dans votre salon (2025)", "editeur": "Promotelec", "url": "https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-dans-votre-salon/"},
+      {"id": "legr", "titre": "NF C 15-100 pour la cuisine (tableau des circuits)", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-cuisine"},
+      {"id": "leg_plaque", "titre": "Quel disjoncteur pour des plaques à induction ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quel-disjoncteur-installer-pour-proteger-des-plaques-a-induction"},
+      {"id": "prom_gaz", "titre": "Circuit 6 mm² pour plaque : obligatoire avec une cuisinière à gaz ?", "editeur": "Promotelec", "url": "https://www.promotelec.com/faq/professionnels/le-circuit-6-mm%c2%b2-alimentant-une-plaque-de-cuisson-est-il-obligatoire-dans-le-cas-dune-cuisiniere-a-gaz/"},
+      {"id": "a_nex", "titre": "Tableau des sections et calibres, NF C 15-100 (2022)", "editeur": "Nexans", "url": "https://home.nexans.fr/app/uploads/2022/03/Tableau-section-et-calibres.pdf"},
+      {"id": "a_lum", "titre": "Norme NF C 15-100 en 2026 : les lumières", "editeur": "Legrand", "url": "https://www.legrand.fr/actualites/norme-nf-c-15-100-les-lumieres"},
+      {"id": "c_leg_norme", "titre": "Norme NF C 15-100 dans l'habitat : éclairage et volets (mise à jour 2026)", "editeur": "Legrand", "url": "https://www.legrand.fr/pro/normes/Norme_NFC_15-100_installation_electrique_habitations"},
+      {"id": "a_vmc", "titre": "Quel disjoncteur pour une VMC ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quel-disjoncteur-pour-une-vmc"},
+      {"id": "a_vmc2", "titre": "Quel disjoncteur pour un circuit dédié à une VMC ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quel-disjoncteur-pour-proteger-un-circuit-electrique-dedie-a-une-vmc"},
+      {"id": "a_vol", "titre": "Combien de volets roulants par disjoncteur ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/combien-de-volets-roulants-par-disjoncteur"}
+    ]
+  },
+  "cheville": {
+    "murs": [
+      {"id": "plein", "nom": "Béton, pierre ou brique pleine", "legere": "Cheville nylon à expansion, 6 × 30.", "moyenne": "Cheville nylon plus grosse, 8 × 40 ou 10 × 50.", "lourde": "Béton : goujon métallique ou grosse cheville nylon. Brique pleine ou pierre : scellement chimique.", "sources": ["qa_duo", "qa_cat"]},
+      {"id": "creux", "nom": "Brique creuse ou parpaing", "legere": "Cheville nylon universelle, qui se noue dans le vide. Percer sans percussion.", "moyenne": "Cheville nylon longue ou grosse (8 × 40, 12 × 60), ou métallique à expansion prévue pour ce mur.", "lourde": "Scellement chimique avec tamis et tige filetée.", "sources": ["qa_duo", "qa_zen", "qa_cat", "qa_char"]},
+      {"id": "placo", "nom": "Plaque de plâtre (BA13)", "legere": "Cheville autoforeuse pour plaque.", "moyenne": "Cheville métallique à expansion (type Molly) ou à bascule, à 40 cm au moins l'une de l'autre.", "lourde": "Aucune cheville seule : fixer dans l'ossature, un renfort ou le mur derrière.", "sources": ["qa_cat", "qa_dri", "qa_zen", "qa_plad"]},
+      {"id": "cellulaire", "nom": "Béton cellulaire", "legere": "Cheville nylon universelle 8 × 40, en rotation seule.", "moyenne": "Cheville spéciale béton cellulaire, à spirale.", "lourde": "Cheville métallique dédiée au béton cellulaire, fixation traversante ou résine prévue pour ce matériau.", "sources": ["qa_duo", "qa_cat", "qa_xel"]}
+    ],
+    "charges": [
+      {"id": "legere", "nom": "Légère : moins de 10 kg par point"},
+      {"id": "moyenne", "nom": "Moyenne : 10 à 30 kg par point"},
+      {"id": "lourde", "nom": "Lourde : plus de 30 kg par point"}
+    ],
+    "hypotheses": [
+      "Poids par point de fixation, objet rempli compris. Les seuils de 10 et 30 kg viennent de la règle des plaques de plâtre ; pour les autres murs, ce sont des repères.",
+      "Donne un type de cheville, pas un poids garanti : la charge admise est dans la notice du produit.",
+      "Télé sur bras, étagère profonde : l'effet de levier multiplie l'effort. Voir la fiche « Fixer une charge lourde ».",
+      "Plafond en plaques de plâtre : 2 kg au plus. Au-delà, fixer au plancher ou à la charpente.",
+      "Chauffe-eau, garde-corps, store ou charge au-dessus d'un lit : avis d'un professionnel."
+    ],
+    "sources": [
+      {"id": "qa_duo", "titre": "Fiche technique de la cheville DuoPower (2020)", "editeur": "fischer (copie d'un distributeur)", "url": "https://www.robinetterie-hammel.fr/var/docs/produits/fiches/H_801013018.pdf"},
+      {"id": "qa_cat", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf"},
+      {"id": "qa_zen", "titre": "Fiche technique de la cheville métallique Zentech (2018)", "editeur": "SPIT (copie d'un distributeur)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--hZlaS8si--/v1/documents/51/561919.pdf"},
+      {"id": "qa_char", "titre": "Fiche technique du scellement chimique Charcot (2017)", "editeur": "Legallais", "url": "https://cdn.legallais.com/pm_11812_28_28951-ux8pg3urqs.pdf"},
+      {"id": "qa_dri", "titre": "Fiche technique de la cheville Driva TF5 (2020)", "editeur": "SPIT (copie d'un distributeur)", "url": "https://res.cloudinary.com/afdb/raw/upload/s--SAY-UBY9--/v1/documents/1464260_chevilles_spit_driva.pdf"},
+      {"id": "qa_plad", "titre": "Guide de mise en œuvre : fixation d'objets, NF DTU 25.41 et 25.42 (2018)", "editeur": "Pladur", "url": "https://corporate.pladur.com/siteassets/page-assets/interactive-selector/guidemiseenoeuvre-pladur.pdf"},
+      {"id": "qa_xel", "titre": "Béton cellulaire : clouage, scellement et chevillage", "editeur": "Xella Thermopierre (copie d'un distributeur)", "url": "https://www.ciffreobona.fr/userfiles/file/PDF/15/36/411/12687/fasciculexella.pdf"}
+    ]
+  }
+}

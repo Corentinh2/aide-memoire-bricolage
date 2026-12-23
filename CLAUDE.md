@@ -1,0 +1,42 @@
+# Aide-mémoire bricolage
+
+PWA statique en français pour un conseiller de vente : trouver une réponse fiable en moins de 15 secondes, devant un client, d'une main. Le contenu est public.
+
+## Règles de fiabilité (prioritaires)
+
+- Vérifier chaque norme et chaque chiffre par une recherche web avant de l'écrire. Rien de mémoire.
+- Sources préférées : Légifrance, AIDA/Ineris, Service-Public, ministères, ADEME, France Rénov', INRS, ANSES, Consuel, Promotelec, AFNOR, CSTB, AQC, notices de fabricants. Un forum seul ne suffit jamais.
+- Vérifier la version en vigueur, surtout NF C 15-100, règles des poêles, gaz et aides financières.
+- Ne citer une source que si la page lue dit vraiment la phrase. Lue seulement en extrait : l'écrire dans son titre.
+- Pas de confirmation solide, ou sources contradictoires : `aVerifier: true`. Ne jamais inventer une valeur ni une source.
+- Reformuler. Ne pas recopier le texte des normes.
+- Gaz, tableau électrique, conduit de fumée : avertissement de sécurité et renvoi vers un professionnel.
+- `obligatoire` = loi ou règlement. `norme` = NF, DTU, notice. `conseil` = le reste.
+- Un chiffre présent dans plusieurs fiches doit être le même partout : chercher dans `data/` avant d'écrire.
+
+## Interdits (site public)
+
+Pas de logo ni de nom d'enseigne de bricolage, pas de prix, pas d'information interne ou personnelle.
+
+## Publication
+
+- **Demander l'accord avant chaque push.**
+- Avant de proposer un push : `node outils/verifier.mjs` sans erreur, et essai au format téléphone.
+
+## Technique
+
+- HTML, CSS et JavaScript sans framework ni dépendance, sans étape de construction. Hébergé sur GitHub Pages, donc **chemins relatifs partout**.
+- `js/app.js` : pages et navigation par `#/…`. `js/recherche.js` : recherche. `js/stockage.js` : données du téléphone (clés `amb:`). `js/calculateurs.js` : calculs.
+- `sw.js` : tout est servi depuis le cache, puis comparé au site à l'ouverture. Pas de numéro de version à changer. Nouveau fichier : l'ajouter à `FICHIERS`. Ne jamais supprimer d'autres caches que le sien : l'adresse peut être partagée avec d'autres sites.
+- Tout texte venant de `data/` ou des notes passe par `esc()`.
+- Contenu dans `data/`, code ailleurs. Format des fiches : voir `README.md`.
+- Écran de 375 px sans débordement, thèmes clair et sombre, boutons d'au moins 48 px.
+
+## Style des textes
+
+Phrases courtes, français simple, mots techniques expliqués. Réponse principale : 2 phrases, 230 caractères environ.
+
+## À revoir
+
+- Janvier 2027 : prime énergie des chauffe-eau thermodynamiques, aides, règles de vente des climatiseurs.
+- Points ouverts : `node outils/verifier.mjs` les liste.

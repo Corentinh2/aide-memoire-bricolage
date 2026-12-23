@@ -1,0 +1,1711 @@
+{
+  "fiches": [
+    {
+      "id": "identifier-mur",
+      "titre": "Reconnaître son mur avant de percer",
+      "sousCategorie": "chevilles",
+      "motsCles": ["mur", "brique", "parpaing", "béton", "béton cellulaire", "plaque de plâtre", "BA13", "carreau de plâtre", "torchis", "pierre", "détecteur"],
+      "synonymes": ["c'est quoi mon mur", "placo ou brique", "mur qui sonne creux", "poussière rouge", "quelle cheville pour mon mur", "siporex"],
+      "reponse": "Percer un petit trou d'essai et regarder la poussière : rouge, brique ; blanche, plâtre ; grise, béton ; sableuse, pierre. C'est un indice ; avant 1997, penser d'abord à l'amiante.",
+      "reponseSources": ["s1", "s10", "s2", "s4"],
+      "questionsClient": [
+        "Le mur sonne-t-il creux ou plein, partout pareil ?",
+        "Avez-vous déjà percé : quelle couleur de poussière ?",
+        "La mèche tombe-t-elle dans un vide ?",
+        "Mur extérieur ou cloison entre deux pièces ?",
+        "De quand date le logement, et a-t-il été isolé par l'intérieur ?",
+        "Avez-vous une photo du trou ou de la poussière ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Passer le détecteur, couper le courant, puis percer un petit trou d'essai sans percussion. Avant 1997, vérifier d'abord le diagnostic amiante. Porter un masque et humidifier.", "sources": ["s2", "s11", "s4"]},
+        "alternatives": [
+          {"cas": "Poussière rouge", "texte": "Brique. Si la mèche avance par à-coups et tombe dans des vides, elle est creuse.", "sources": ["s1", "s10"]},
+          {"cas": "Poussière blanche, mèche vite dans le vide", "texte": "Plaque de plâtre. Si l'on touche ensuite de l'isolant puis du dur, c'est un doublage : collé, ou sur ossature métallique. Un aimant aide à trancher.", "sources": ["s1", "s12"]},
+          {"cas": "Poussière blanche, matière tendre sans vide", "texte": "Carreau de plâtre ou béton cellulaire. Certaines chevilles universelles vont dans les deux pour du léger. Pour plus lourd, le béton cellulaire a ses propres chevilles, comme la GB de fischer.", "sources": ["s13", "s11"]},
+          {"cas": "Colombages, terre et fibres", "texte": "Torchis : ce remplissage ne porte rien, il faut se fixer dans le bois.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Amiante : interdit en 1997, mais encore présent dans beaucoup de bâtiments plus anciens. Percer peut libérer des fibres.", "sources": ["s4"]},
+          {"texte": "Détecteur Bosch UniversalDetect : jusqu'à 100 mm pour le métal, 50 mm pour un câble sous tension, 25 mm pour le bois.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Avant 1948 : pierre, brique, bois ou terre selon la région.", "sources": ["s6"]},
+          {"texte": "De 1948 aux années 70 : souvent parpaing ou brique creuse.", "sources": ["s7"]},
+          {"texte": "Première règle d'isolation des logements neufs : avril 1974. Avant, les murs sont rarement isolés d'origine. Un doublage a pu être ajouté depuis.", "sources": ["s14", "s15"]},
+          {"texte": "L'année donne un indice, jamais une preuve : le trou d'essai tranche."},
+          {"texte": "Un aimant accroche les vis des plaques et les montants en acier : pratique pour les repérer."}
+        ]
+      },
+      "complements": [
+        "Détecteur de câbles, tuyaux et montants",
+        "Petit foret à matériaux",
+        "Aimant puissant",
+        "Masque et lunettes : voir la fiche EPI",
+        "Enduit de rebouchage pour le trou d'essai",
+        "Chevilles tous matériaux en dépannage"
+      ],
+      "erreurs": [
+        {"texte": "Percer au-dessus, au-dessous ou à côté d'une prise, d'un interrupteur ou d'un robinet sans détecter.", "danger": true, "sources": ["s8"]},
+        {"texte": "Percer sans couper le courant dans la zone.", "danger": true, "sources": ["s2"]},
+        {"texte": "Poncer ou percer à sec un vieux revêtement sans se renseigner sur l'amiante.", "danger": true, "sources": ["s4"]},
+        {"texte": "Croire que toute la maison a le même mur : cloisons et murs extérieurs diffèrent souvent."},
+        {"texte": "Prendre l'enduit ou le plâtre de surface pour le mur : il ne porte pas la charge.", "sources": ["s9"]}
+      ],
+      "professionnel": [
+        "Logement d'avant 1997 et doute sur l'amiante : diagnostiqueur certifié",
+        "Câble ou tuyau touché, ou zone impossible à identifier",
+        "Charge lourde sur un mur ancien ou inconnu : essais de tenue sur place",
+        "Mur fissuré, humide ou qui sonne creux par endroits"
+      ],
+      "faq": [
+        {"q": "Mon mur sonne creux, c'est du placo ?", "r": "Pas forcément : un parpaing ou une brique creuse peuvent aussi sonner creux. Faire un petit trou d'essai pour trancher.", "sources": ["s1", "s2"]},
+        {"q": "Comment reconnaître un doublage collé ?", "r": "La mèche traverse la plaque, puis un isolant, puis touche un mur dur. Mesurer cette épaisseur : au-delà de 30 kg, la fixation doit aller jusqu'au mur.", "sources": ["s12"]},
+        {"q": "Le détecteur ne trouve pas mon câble ?", "r": "Allumer un appareil sur ce circuit, bien plaquer le détecteur et repasser plusieurs fois.", "sources": ["s2"]},
+        {"q": "Quelle cheville si je ne sais vraiment pas ?", "r": "Une cheville universelle, pour un objet léger seulement : la même tient bien moins dans une plaque que dans du béton. Pour du lourd, identifier d'abord le mur.", "sources": ["s13", "s16"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment fixer un radiateur électrique au mur", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/radiateur-electrique-comment-fixer-mur", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Percer en toute sécurité", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-en-toute-securite", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Guide technique du bâti à pans de bois et torchis", "editeur": "Parc naturel régional des Caps et Marais d'Opale", "url": "https://www.parc-opale.fr/bibliotheque/guide%20torchis%20BD.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Bricolage dans votre logement : attention à l'amiante", "editeur": "Ministères de la Transition écologique et de la Cohésion des territoires", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/dgaln_plaquette_bricolage_amiante_decembre_2018_0.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Détecteur UniversalDetect : profondeurs de détection", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/p/universaldetect-0603681301", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Année de construction des logements", "editeur": "Effy", "url": "https://www.effy.fr/renovation-energetique/annee-de-construction-des-logements", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Pavillons de la Reconstruction, de 1948 au début des années 70", "editeur": "ProReno", "url": "https://media.proreno.fr/storage/media/shares/pdf/00784/RENOSTANDARD-F_TYPO_Pavillons_Reconstruction-1948-debut-annees-70-1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Discussion : reconnaître son mur et le percer", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-499690-difficile.php", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Drilling in stone and concrete: the differences (en anglais)", "editeur": "Klium", "url": "https://www.klium.be/en/blog/drilling-in-stone-and-concrete-the-differences/", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Fiche technique : cheville GB pour béton cellulaire (2011)", "editeur": "fischer", "url": "https://media.trenois.com/static/cheville-nylon-a-frapper-gb-speciale-beton-cellulaire_fis003_fiche-technique.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Guide de mise en œuvre : fixation d'objets, NF DTU 25.41 et 25.42 (2018)", "editeur": "Pladur", "url": "https://corporate.pladur.com/siteassets/page-assets/interactive-selector/guidemiseenoeuvre-pladur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Fiche DUOPOWER : supports et charges (2017)", "editeur": "fischer", "url": "https://www.batirmoinscher.com/media/pdf/d/u/duopower09122017_105111.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Rénovation d'une maison des années 70", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/renovation-maison-annees-70", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Rénovation d'une maison des années 70", "editeur": "Quelle Énergie", "url": "https://www.quelleenergie.fr/economies-energie/eco-travaux/renovation-maison-ancienne/annee-70", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Fixations en rénovation : choisir selon le support et la charge", "editeur": "Batiweb", "url": "https://www.batiweb.com/actualites/publi-redactionnels/fixations-renovation-choisir-support-charge-49601", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chevilles-mur-plein",
+      "titre": "Chevilles pour mur plein : béton, brique pleine, pierre",
+      "sousCategorie": "chevilles",
+      "motsCles": ["béton", "brique pleine", "pierre", "cheville nylon", "goujon", "expansion", "SX", "DuoPower", "perforateur"],
+      "synonymes": ["cheville pour béton", "mur dur", "cheville normale", "cheville à expansion", "fixer dans la pierre", "cheville grise"],
+      "reponse": "Cheville nylon à expansion pour la plupart des objets. Charge lourde : cheville longue, goujon métallique dans le béton, ou scellement chimique dans la brique et la pierre.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Béton, brique pleine ou pierre ?",
+        "Quel objet, et quel poids une fois chargé ?",
+        "Y a-t-il de l'enduit, du plâtre ou du carrelage devant ?",
+        "À quelle distance d'un bord ou d'un angle ?",
+        "Avez-vous un perforateur ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cheville nylon 8 × 40 avec vis de 5 : 110 kg dans le béton et 62 kg dans la brique pleine pour la DuoPower de fischer.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Objet léger", "texte": "Cheville 6 × 30, vis de 4,5 : 95 kg dans le béton et 50 kg dans la brique pleine (DuoPower).", "sources": ["s2"]},
+          {"cas": "Charge lourde dans le béton", "texte": "Goujon d'ancrage métallique ou cheville nylon de gros diamètre.", "sources": ["s1", "s2"]},
+          {"cas": "Charge lourde dans la brique pleine ou la pierre", "texte": "Scellement chimique : c'est lui qui transmet les plus fortes charges à la maçonnerie.", "sources": ["s1"]},
+          {"cas": "Enduit épais", "texte": "Cheville plus longue, pour s'ancrer dans le mur et non dans l'enduit.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Les charges d'un fabricant valent pour un produit, un diamètre de vis et un support précis.", "sources": ["s2"]},
+          {"texte": "Trou plus profond que la cheville : 50 mm pour une DuoPower de 8 × 40.", "sources": ["s2"]},
+          {"texte": "DuoPower 8 × 40 : rester à 50 mm au moins du bord.", "sources": ["s2"]},
+          {"texte": "Longueur de vis : cheville + épaisseur à fixer + une fois le diamètre de la vis.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Percussion ou perforateur : seulement dans un matériau plein et dense.", "sources": ["s1"]},
+          {"texte": "Nettoyer le trou : la poussière réduit la tenue.", "sources": ["s1"]},
+          {"texte": "Viser la brique ou la pierre, pas le joint.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Foret béton du bon diamètre",
+        "Vis adaptées à la cheville",
+        "Soufflette ou aspirateur",
+        "Détecteur",
+        "Perforateur",
+        "Lunettes, masque et protection auditive"
+      ],
+      "erreurs": [
+        {"texte": "Percer sans chercher câbles et tuyaux.", "danger": true, "sources": ["s3"]},
+        {"texte": "Mettre un goujon métallique à expansion dans la brique : il est en général inadapté à la maçonnerie.", "sources": ["s1"]},
+        {"texte": "Vis trop fine ou trop courte : la cheville ne s'ouvre pas bien.", "sources": ["s4"]},
+        {"texte": "Fixer trop près d'un bord : le support peut éclater.", "danger": true, "sources": ["s1"]},
+        {"texte": "Compter l'enduit ou le plâtre comme partie porteuse.", "danger": true, "sources": ["s1"]}
+      ],
+      "professionnel": [
+        "Garde-corps, store, auvent ou toute fixation dont la chute peut blesser",
+        "Ferraillage touché en perçant",
+        "Mur ancien, pierre friable ou joints vides",
+        "Béton fissuré : cheville prévue pour cet usage"
+      ],
+      "faq": [
+        {"q": "Quel foret pour une cheville de 8 ?", "r": "Un foret de 8. Attention aux chevilles nommées par leur vis : lire le diamètre de perçage sur le paquet.", "sources": ["s5"]},
+        {"q": "Le béton est trop dur, ma perceuse n'avance pas", "r": "Utiliser un perforateur et un foret béton en bon état. Si l'on touche du fer, ne pas insister : le couper peut affaiblir l'ouvrage. Décaler le trou et suivre la notice de la cheville.", "sources": ["s1"], "aVerifier": true},
+        {"q": "Et dans la pierre ?", "r": "Pierre dure : comme un mur plein. Pierre tendre ou poreuse : toutes les résines ne conviennent pas, une notice lue l'exclut. Vérifier la notice et demander un avis de pro avant de charger.", "sources": ["s6", "s7"]},
+        {"q": "Cheville plastique ou métal ?", "r": "Le nylon suffit souvent : une 10 × 50 DuoPower tient 215 kg dans le béton. Le métal sert aux grosses charges dans le béton.", "sources": ["s2", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Fiche technique de la cheville DuoPower (2020)", "editeur": "fischer (copie d'un distributeur)", "url": "https://www.robinetterie-hammel.fr/var/docs/produits/fiches/H_801013018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Percer en toute sécurité", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-en-toute-securite", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide des chevilles murales", "editeur": "Fabory", "url": "https://www.fabory.com/fr/knowledge-hub/wall-plugs-guide", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Discussion : quel foret pour quelle cheville", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-230058.php", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche technique : résine Parachim Polyester (2019)", "editeur": "DL Chemicals", "url": "https://cdn.quable.com/bouyerlerouxgrp/be315910-f511-43d8-bc22-front/original/afd2e1c95cb57ec3adec9ff42e8fd985_compressed.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fixations en rénovation : choisir selon le support et la charge", "editeur": "Batiweb", "url": "https://www.batiweb.com/actualites/publi-redactionnels/fixations-renovation-choisir-support-charge-49601", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chevilles-brique-creuse-parpaing",
+      "titre": "Chevilles pour brique creuse et parpaing creux",
+      "sousCategorie": "chevilles",
+      "motsCles": ["brique creuse", "parpaing", "bloc béton creux", "cheville longue", "tamis", "rotation", "alvéole", "brique plâtrière"],
+      "synonymes": ["cheville pour brique rouge", "cheville pour parpaing", "la cheville tombe dans le trou", "mur creux", "cheville qui fait un nœud"],
+      "reponse": "Cheville nylon universelle, qui fait un nœud dans le vide, ou cheville longue qui prend plusieurs parois. Percer sans percussion ; pour du lourd, scellement chimique avec tamis.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Brique rouge ou parpaing gris ?",
+        "Quel poids, et l'objet s'avance-t-il loin du mur ?",
+        "Mur extérieur ou cloison fine en brique ?",
+        "Épaisseur d'enduit ou de plâtre ?",
+        "Y a-t-il un doublage devant ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cheville nylon bi-matière 8 × 40 : 25 kg par point dans la brique creuse pour la DuoPower de fischer.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Charge moyenne", "texte": "Cheville plus grosse ou plus longue : 35 kg pour une DuoPower 12 × 60 dans la brique creuse.", "sources": ["s3"]},
+          {"cas": "Vis à démonter souvent", "texte": "Cheville métallique à expansion compatible : la Zentech de SPIT donne 20 kg en traction en brique creuse et en bloc béton.", "sources": ["s4"]},
+          {"cas": "Charge lourde", "texte": "Scellement chimique, tamis et tige filetée : 43 à 57 kg en traction par point avec la résine FIS HT II de fischer.", "sources": ["s1"]},
+          {"cas": "Mur creux avec doublage devant", "texte": "Traverser l'isolant et s'ancrer dans le mur : voir « Fixer une charge lourde »."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Percer la brique creuse sans percussion : les parois ne cassent pas et le trou reste au bon diamètre.", "sources": ["s1"]},
+          {"texte": "Scellement dans un matériau creux : tamis obligatoire selon la notice, rempli entièrement de résine.", "sources": ["s5", "s6"]},
+          {"texte": "Charges données pour l'élément lui-même, pas pour le joint de mortier.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Commencer doucement, avec un foret au carbure bien affûté.", "sources": ["s1"]},
+          {"texte": "Répartir la charge sur plusieurs points avec un rail ou une planche."},
+          {"texte": "Dans le parpaing creux, percer au même endroit deux fois élargit le trou : bien marquer avant."}
+        ]
+      },
+      "complements": ["Foret multi-matériaux affûté", "Chevilles longues", "Tamis, résine et tiges filetées", "Rail ou tasseau de répartition", "Soufflette et écouvillon"],
+      "erreurs": [
+        {"texte": "Percer en percussion : les parois de la brique éclatent.", "danger": true, "sources": ["s1"]},
+        {"texte": "Prendre une cheville courte qui ne tient que dans l'enduit.", "sources": ["s1"]},
+        {"texte": "Injecter la résine sans tamis : elle part dans les vides.", "sources": ["s5"]},
+        {"texte": "Accrocher un ballon d'eau chaude avec des chevilles légères.", "danger": true, "sources": ["s7"]},
+        {"texte": "Appliquer la charge du béton à la brique : 110 kg contre 25 kg pour la même cheville de 8.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Cloison fine en brique et charge lourde",
+        "Chauffe-eau, radiateur en fonte ou store",
+        "Briques cassées derrière l'enduit",
+        "Charge de sécurité : essais sur place"
+      ],
+      "faq": [
+        {"q": "Ma cheville s'enfonce dans le vide, que faire ?", "r": "Prendre une cheville à collerette plus longue ou une cheville qui fait un nœud. Sinon, scellement avec tamis.", "sources": ["s1"]},
+        {"q": "Le trou s'est agrandi", "r": "Souvent à cause de la percussion. Voir la fiche « Trou trop grand ».", "sources": ["s1"]},
+        {"q": "Une cheville Molly marche dans la brique creuse ?", "r": "Certaines, oui, si la notice le dit et si leur longueur convient à la paroi. La Zentech de SPIT annonce 20 kg en traction.", "sources": ["s4"]},
+        {"q": "Quelle longueur choisir ?", "r": "Assez pour dépasser l'enduit et toucher au moins deux parois. Une cheville 8 × 65 existe, au lieu de 8 × 40.", "sources": ["s2", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Discussion : chevilles pour brique creuse", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-32582.php", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fiche technique de la cheville DuoPower (2020)", "editeur": "fischer (copie d'un distributeur)", "url": "https://www.robinetterie-hammel.fr/var/docs/produits/fiches/H_801013018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche technique de la cheville métallique Zentech (2018)", "editeur": "SPIT (copie d'un distributeur)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--hZlaS8si--/v1/documents/51/561919.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche technique du scellement chimique Charcot (2017)", "editeur": "Legallais", "url": "https://cdn.legallais.com/pm_11812_28_28951-ux8pg3urqs.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche technique du scellement chimique polyester F300 / F380 (2018)", "editeur": "Scell-it (copie d'un distributeur)", "url": "https://www.envain-materiaux.fr/ressources/images/articles/ficheTechnique/FT_Scellement%20chimique%20polyvalent.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Notice du chauffe-eau Aquéo (2023)", "editeur": "Atlantic (copie d'un distributeur)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--2OYZ3xmu--/v1/documents/16/aqueo-notice-dutilisation-et-dinstallation-2023.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chevilles-plaque-platre",
+      "titre": "Chevilles pour plaque de plâtre (BA13)",
+      "sousCategorie": "chevilles",
+      "motsCles": [
+        "BA13",
+        "plaque de plâtre",
+        "autoforeuse",
+        "Molly",
+        "expansion métallique",
+        "bascule",
+        "ossature",
+        "montant",
+        "doublage collé",
+        "plafond",
+        "DTU 25.41"
+      ],
+      "synonymes": [
+        "cheville placo",
+        "cheville molly",
+        "visser dans le placo",
+        "combien de kilos sur du placo",
+        "cheville parapluie",
+        "cheville papillon",
+        "plafond placo"
+      ],
+      "reponse": "Jusqu'à 10 kg : cheville adaptée, directement dans la plaque. De 10 à 30 kg par point : cheville métallique à expansion ou à bascule, à 40 cm au moins l'une de l'autre ; au-delà, un renfort ou le mur porteur.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel poids total, contenu compris ?",
+        "L'objet s'avance-t-il de combien ?",
+        "Mur, doublage collé ou plafond ?",
+        "Une ou deux plaques, et quelle épaisseur ?",
+        "Savez-vous où sont les montants ?",
+        "L'objet sera-t-il démonté ou manipulé souvent ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cheville métallique à expansion (type Molly) choisie selon l'épaisseur de la plaque : 20 kg par point pour la HM de fischer en plaque de 12,5 mm.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Petit objet : cadre, patère", "texte": "Cheville autoforeuse : 8 kg en traction pour la GK de fischer, 6 kg pour la Driva TF5 de SPIT.", "sources": ["s3", "s4"]},
+          {"cas": "Charge moyenne ou plaque isolée derrière", "texte": "Cheville à bascule : 20 kg pour la DuoTec de fischer, 43 kg sur deux plaques. Prévoir 40 mm de vide pour le modèle de 10.", "sources": ["s1"]},
+          {"cas": "Plus de 30 kg", "texte": "Traverse ou bois fixé dans l'ossature, ou report sur le mur porteur.", "sources": ["s1", "s2"]},
+          {"cas": "Plaque haute dureté", "texte": "Habito de Placo : 20 kg avec une vis à bois de 5, 60 kg avec une cheville métallique, à 40 cm d'écart.", "sources": ["s5"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "NF DTU 25.41 : 30 kg au plus par point, et un effet de levier limité à 30 kg à 1 m du mur.", "sources": ["s1", "s2"]},
+          {"texte": "Meubles en ligne, comme en cuisine : effet de levier limité à 15 kg à 1 m, par mètre de mur.", "sources": ["s1", "s2"]},
+          {"texte": "Plafond en plaques sur ossature : 2 kg au plus, tous les 1,20 m, repris par l'ossature. Au-delà, fixer au plancher ou à la charpente.", "sources": ["s2"]},
+          {"texte": "Doublage collé (NF DTU 25.42) : mêmes seuils de 10 et 30 kg ; au-delà, fixation directe dans le mur derrière.", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Répartir sur plusieurs points, et sur les montants quand c'est possible."},
+          {"texte": "Molly : la longueur doit correspondre à l'épaisseur de la plaque. Poser avec une pince à expansion, c'est plus sûr.", "sources": ["s3"]},
+          {"texte": "La limite la plus basse l'emporte : celle de la cheville ou celle de la plaque. Même si la cheville annonce plus, ne pas dépasser 30 kg dans la plaque.", "sources": ["s8", "s2"]}
+        ]
+      },
+      "complements": [
+        "Pince à expansion",
+        "Foret ou mèche au bon diamètre",
+        "Détecteur de montants ou aimant",
+        "Vis pour montants métalliques",
+        "Rail ou planche de répartition",
+        "Crochets pour suspension"
+      ],
+      "erreurs": [
+        {"texte": "Suspendre un lustre lourd à la plaque du plafond.", "danger": true, "sources": ["s2"]},
+        {"texte": "Additionner les chevilles sans regarder l'effet de levier ni la limite de la plaque.", "danger": true, "sources": ["s2"]},
+        {"texte": "Percer en percussion."},
+        {"texte": "Trop serrer une autoforeuse : le plâtre se broie et elle tourne.", "sources": ["s3"]},
+        {"texte": "Employer une autoforeuse GK dans une plaque carrelée : fischer l'exclut.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Plus de 30 kg, ou meuble haut sans renfort",
+        "Plafond et charge de plus de 2 kg",
+        "Lavabo ou WC suspendu : bâti-support",
+        "Plaque humide, molle ou fissurée"
+      ],
+      "faq": [
+        {"q": "Combien tient une Molly ?", "r": "Cela dépend du modèle et du sens : la Zentech M5 de SPIT donne 20 kg vers le bas et 20 kg en traction.", "sources": ["s6"]},
+        {"q": "Le paquet annonce 50 kg, je peux ?", "r": "Pas sur une plaque ordinaire : la règle s'arrête à 30 kg par point, et l'effet de levier compte.", "sources": ["s2"]},
+        {"q": "Molly ou bascule ?", "r": "La bascule répartit mieux l'effort derrière la plaque, mais il lui faut du vide. La Molly est plus discrète et se dévisse.", "sources": ["s7", "s3"]},
+        {"q": "Un crochet au plafond pour une suspension ?", "r": "Jusqu'à 2 kg sur l'ossature. Plus lourd : dans la solive ou la dalle, même si la cheville annonce davantage.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique de la cheville DuoTec et rappel du NF DTU 25.41 (2017)", "editeur": "fischer (copie d'un distributeur)", "url": "https://medias.descours-cabaud.com/d180001/medias/docus/274/2017.06.07-DuoTec_fiche%20technique-V1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Guide de mise en œuvre : fixation d'objets, NF DTU 25.41 et 25.42 (2018)", "editeur": "Pladur", "url": "https://corporate.pladur.com/siteassets/page-assets/interactive-selector/guidemiseenoeuvre-pladur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche technique de la cheville Driva TF5 (2020)", "editeur": "SPIT (copie d'un distributeur)", "url": "https://res.cloudinary.com/afdb/raw/upload/s--SAY-UBY9--/v1/documents/1464260_chevilles_spit_driva.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Guide rénovation 2021 : plaque Habito", "editeur": "Placo (diffusé par la CAPEB)", "url": "https://www.capeb.fr/www/capeb/media/document/placo-guidereno-2021-2-bdf-pap.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche technique de la cheville métallique Zentech (2018)", "editeur": "SPIT (copie d'un distributeur)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--hZlaS8si--/v1/documents/51/561919.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Discussion : cheville Molly ou cheville à bascule", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/946139-cheville-molly-vs-cheville-a-bascule.html", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche Placo Plume 13 : fixation des charges selon NF DTU 25.41 P1-1 (2024)", "editeur": "Placo", "url": "https://medias.bigmat.fr/data_medias/medias_finaux/documents/3496250458437-egeNWZctQr.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chevilles-beton-cellulaire",
+      "titre": "Chevilles pour béton cellulaire",
+      "sousCategorie": "chevilles",
+      "motsCles": ["béton cellulaire", "Siporex", "Ytong", "Thermopierre", "cheville hélicoïdale", "GB", "FTP", "rotation", "carreau de plâtre"],
+      "synonymes": ["cheville siporex", "cheville ytong", "mur blanc tendre", "ça s'effrite", "cheville à visser grosse spirale", "carreau de plâtre"],
+      "reponse": "Prendre une cheville spéciale béton cellulaire, à spirale, qui se visse ou s'enfonce au marteau. Percer en rotation seule, sans percussion ; charge lourde : cheville métallique dédiée ou scellement adapté.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Est-ce bien du béton cellulaire et non un carreau de plâtre ?",
+        "Quelle épaisseur de mur ?",
+        "Quel poids, et l'objet s'avance-t-il du mur ?",
+        "Mur enduit ou carrelé ?",
+        "Intérieur ou extérieur ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cheville à spirale type GB de fischer : 40 kg en traction pour la GB 8, dans un béton cellulaire de 4 N/mm².", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Objet léger", "texte": "Cheville nylon universelle, mais tenue faible : 10 kg pour une DuoPower 8 × 40.", "sources": ["s4"]},
+          {"cas": "Étagère, radiateur, support TV fixe", "texte": "Cheville à visser métallique type FTP M de fischer.", "sources": ["s1"]},
+          {"cas": "Meuble de cuisine, charge lourde", "texte": "Cheville métallique FPX-I de fischer : 40 kg en traction dans le béton cellulaire le plus tendre.", "sources": ["s1"]},
+          {"cas": "Charge très lourde ou qui bouge", "texte": "Fixation traversante, ou résine prévue pour ce matériau.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Cheville GB : perçage en rotation uniquement, puis pose au marteau.", "sources": ["s2", "s1"]},
+          {"texte": "FPX-I : mur de 100 mm au moins et 100 mm entre deux chevilles.", "sources": ["s1"]},
+          {"texte": "La tenue dépend de la résistance du bloc : la FPX-I passe de 40 à 90 kg entre un bloc de 2 et un bloc de 4 N/mm².", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "En cas de doute sur la résistance du bloc, prendre la valeur la plus basse. Vérifier aussi le bloc minimal : la GB de fischer demande au moins PB2 ou PP2.", "sources": ["s6"]},
+          {"texte": "Mortier de scellement au ciment : attendre 48 h avant de charger.", "sources": ["s3"]},
+          {"texte": "Clouage : clous spéciaux coniques seulement.", "sources": ["s3"]}
+        ]
+      },
+      "complements": [
+        "Chevilles spéciales béton cellulaire",
+        "Outil de pose ou clé six pans selon la cheville",
+        "Vis au bon diamètre",
+        "Mortier de réparation",
+        "Rail de répartition"
+      ],
+      "erreurs": [
+        {"texte": "Percer en percussion : le trou s'élargit et la cheville ne tient plus.", "sources": ["s1", "s2"]},
+        {"texte": "Employer une cheville pour béton ordinaire : le matériau est tendre.", "sources": ["s1"]},
+        {"texte": "Accrocher un chauffe-eau sans vérifier que le mur porte l'appareil plein.", "danger": true, "sources": ["s5"]},
+        {"texte": "Serrer trop fort : la matière est tendre. Respecter le couple de serrage de la notice.", "aVerifier": true}
+      ],
+      "professionnel": ["Chauffe-eau, auvent ou barre d'appui", "Cloison mince et charge lourde", "Fixation proche d'un angle ou d'une ouverture", "Mur fissuré ou humide"],
+      "faq": [
+        {"q": "Une cheville ordinaire tient-elle ?", "r": "Pour du léger seulement : 10 kg pour une DuoPower 8 × 40, contre 40 kg pour une GB 8, qui est spéciale.", "sources": ["s4", "s1"]},
+        {"q": "Je peux visser directement ?", "r": "Mieux vaut une cheville. Pour clouer, il faut des clous coniques spéciaux.", "sources": ["s3"]},
+        {"q": "C'est pareil pour un carreau de plâtre ?", "r": "Pas toujours. Les chevilles FTP de fischer sont prévues pour les deux ; la GB est spéciale béton cellulaire.", "sources": ["s1"]},
+        {"q": "Peut-on y accrocher une cuisine ?", "r": "Oui avec des chevilles spéciales et un rail : fischer cite les meubles de cuisine pour la FPX-I. Vérifier l'épaisseur du mur.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Cheville nylon GB pour béton cellulaire", "editeur": "Legallais", "url": "https://www.legallais.com/product-page-pdf//9024.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Béton cellulaire : clouage, scellement et chevillage", "editeur": "Xella Thermopierre (copie d'un distributeur)", "url": "https://www.ciffreobona.fr/userfiles/file/PDF/15/36/411/12687/fasciculexella.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche technique de la cheville DuoPower (2020)", "editeur": "fischer (copie d'un distributeur)", "url": "https://www.robinetterie-hammel.fr/var/docs/produits/fiches/H_801013018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Notice du chauffe-eau Aquéo (2023)", "editeur": "Atlantic (copie d'un distributeur)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--2OYZ3xmu--/v1/documents/16/aqueo-notice-dutilisation-et-dinstallation-2023.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche technique : cheville GB pour béton cellulaire (2011)", "editeur": "fischer", "url": "https://media.trenois.com/static/cheville-nylon-a-frapper-gb-speciale-beton-cellulaire_fis003_fiche-technique.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "scellement-chimique",
+      "titre": "Scellement chimique",
+      "sousCategorie": "chevilles",
+      "motsCles": ["scellement chimique", "résine", "tamis", "tige filetée", "cartouche", "vinylester", "polyester", "temps de prise", "écouvillon"],
+      "synonymes": ["cheville chimique", "résine pour sceller", "colle pour tige filetée", "combien de temps ça sèche", "pistolet à résine", "sceller un gond"],
+      "reponse": "Une résine à deux composants colle une tige filetée dans le trou : sans tamis dans un mur plein, avec tamis dans un mur creux. Nettoyer le trou et attendre le temps de prise avant de charger.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Mur plein ou creux ?",
+        "Quelle pièce à fixer, et quel poids ?",
+        "Quel diamètre de tige ?",
+        "Quelle température dans la pièce ou dehors ?",
+        "Trou sec ou humide ?",
+        "Avez-vous un pistolet adapté à la cartouche ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cartouche de résine, tige filetée, embout mélangeur, et tamis si le mur est creux.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Mur plein", "texte": "Trou un peu plus large que la tige : 10 mm pour du M8, 12 mm pour du M10 (résine Scell-it). Remplir de la moitié aux deux tiers.", "sources": ["s1"]},
+          {"cas": "Brique creuse ou parpaing", "texte": "Trou au diamètre du tamis, puis tamis rempli en entier.", "sources": ["s1", "s2"]},
+          {"cas": "Béton cellulaire", "texte": "Résine dont la notice cite ce matériau.", "sources": ["s3", "s4"]},
+          {"cas": "Temps froid", "texte": "Résine utilisable à basse température, et attente plus longue.", "sources": ["s4", "s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Mur plein : souffler, brosser, et recommencer. Une notice demande 2 soufflages, 2 brossages, 2 soufflages, 2 brossages, 2 soufflages.", "sources": ["s2"]},
+          {"texte": "Jeter le début du cordon, environ 5 cm, jusqu'à une couleur uniforme.", "sources": ["s1"]},
+          {"texte": "Résine Scell-it à 20 °C : 6 min pour placer la tige, 45 min avant de charger. À 5 °C : 25 min et 120 min.", "sources": ["s1"]},
+          {"texte": "Résine FIS V Plus de fischer : 60 min entre 10 et 20 °C, 3 h entre 0 et 5 °C. Béton humide ou trou plein d'eau : doubler. Versions rapide et lente : autres temps.", "sources": ["s7"]},
+          {"texte": "Résine vinylester : peut provoquer une allergie de la peau et irriter les voies respiratoires. Gants et lunettes.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Le délai à respecter est celui imprimé sur la cartouche. Il change avec la température du mur.", "sources": ["s1"]},
+          {"texte": "Remplir du fond vers l'extérieur et enfoncer la tige en tournant lentement.", "sources": ["s1"]},
+          {"texte": "Cartouche entamée : réutilisable en changeant l'embout, si la notice le permet.", "sources": ["s4"]}
+        ]
+      },
+      "complements": [
+        "Embouts mélangeurs de rechange",
+        "Tamis au bon diamètre",
+        "Tiges filetées, écrous et rondelles",
+        "Pompe soufflante et écouvillon",
+        "Pistolet compatible",
+        "Gants adaptés aux produits chimiques et lunettes"
+      ],
+      "erreurs": [
+        {"texte": "Charger avant la fin du temps de prise.", "danger": true, "sources": ["s1"]},
+        {"texte": "Ne pas nettoyer le trou : la poussière empêche la résine d'accrocher.", "danger": true, "sources": ["s4"]},
+        {"texte": "Oublier le tamis dans un mur creux.", "sources": ["s2"]},
+        {"texte": "Travailler sans gants ni lunettes, ou sans aérer.", "danger": true, "sources": ["s5"]},
+        {"texte": "Bouger la tige pendant la prise.", "sources": ["s8"]}
+      ],
+      "professionnel": [
+        "Garde-corps, barre d'appui, ancrage de sécurité",
+        "Fixation au plafond",
+        "Mur ancien qui s'effrite sur toute la profondeur",
+        "Trou plein d'eau ou carotté au diamant"
+      ],
+      "faq": [
+        {"q": "Combien de temps avant d'accrocher ?", "r": "De 45 min à plusieurs heures selon la résine et le froid. Exemple Scell-it : 45 min à 20 °C, 3 h à 0 °C.", "sources": ["s1"]},
+        {"q": "Ça tient dans le placo ?", "r": "Non, pas dans la plaque seule : la notice lue ne prévoit que le béton, la maçonnerie et la pierre dure. Traverser et sceller dans le mur derrière.", "sources": ["s8", "s9", "s6"]},
+        {"q": "Une seule cartouche suffit pour combien de trous ?", "r": "Cela dépend du diamètre et de la profondeur : regarder le tableau de la notice. Un tamis se remplit entièrement.", "sources": ["s2"]},
+        {"q": "C'est démontable ?", "r": "La pièce fixée, oui, en dévissant l'écrou. La tige reste dans le mur ; on peut la couper à ras."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique du scellement chimique polyester F300 / F380 (2018)", "editeur": "Scell-it (copie d'un distributeur)", "url": "https://www.envain-materiaux.fr/ressources/images/articles/ficheTechnique/FT_Scellement%20chimique%20polyvalent.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Fiche technique du scellement chimique Charcot (2017)", "editeur": "Legallais", "url": "https://cdn.legallais.com/pm_11812_28_28951-ux8pg3urqs.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Béton cellulaire : clouage, scellement et chevillage", "editeur": "Xella Thermopierre (copie d'un distributeur)", "url": "https://www.ciffreobona.fr/userfiles/file/PDF/15/36/411/12687/fasciculexella.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche de données de sécurité d'une résine vinylester", "editeur": "Foussier", "url": "https://static.foussier.fr/document/fds/FDS%20-%20315262.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Guide de mise en œuvre : fixation d'objets, NF DTU 25.41 et 25.42 (2018)", "editeur": "Pladur", "url": "https://corporate.pladur.com/siteassets/page-assets/interactive-selector/guidemiseenoeuvre-pladur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Évaluation technique européenne ETA-20/0603, FIS V Plus (traduction fischer)", "editeur": "fischer", "url": "https://www.anjou-connectique.com/media/wysiwyg/Fischer/ZD_ETAB_F_20-0603_SFR_AIP_V1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche technique : résine Parachim Polyester (2019)", "editeur": "DL Chemicals", "url": "https://cdn.quable.com/bouyerlerouxgrp/be315910-f511-43d8-bc22-front/original/afd2e1c95cb57ec3adec9ff42e8fd985_compressed.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche Placo Plume 13 : fixation des charges selon NF DTU 25.41 P1-1 (2024)", "editeur": "Placo", "url": "https://medias.bigmat.fr/data_medias/medias_finaux/documents/3496250458437-egeNWZctQr.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "trou-trop-grand",
+      "titre": "Trou trop grand, cheville qui tourne, mur qui s'effrite",
+      "sousCategorie": "chevilles",
+      "motsCles": ["trou trop grand", "cheville qui tourne", "mur friable", "rebouchage", "enduit", "durcisseur", "kit de réparation", "plâtre"],
+      "synonymes": ["ma cheville tourne dans le vide", "la cheville ressort", "le mur part en poussière", "reboucher un trou de cheville", "trou raté"],
+      "reponse": "Ne pas remettre la même cheville telle quelle : elle tourne ou s'arrache. Kit de réparation pour cheville plastique, cheville plus grosse, résine de scellement, ou nouveau trou dans une partie saine.",
+      "reponseSources": ["s7", "s9"],
+      "questionsClient": [
+        "Quel mur : plaque de plâtre, plâtre, brique, béton ?",
+        "Quelle taille fait le trou maintenant ?",
+        "Quel poids faut-il accrocher ?",
+        "Le mur s'effrite-t-il en surface ou en profondeur ?",
+        "Peut-on déplacer la fixation de quelques centimètres ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Mur sain et trou un peu large : cheville de diamètre supérieur, trou repris au bon foret.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Trou à peine trop grand", "texte": "Disque de réparation humide, enroulé autour de la cheville nylon : il durcit en 3 minutes environ.", "sources": ["s2"]},
+          {"cas": "Brique ou parpaing éclaté", "texte": "Nettoyer, puis tamis et résine de scellement.", "sources": ["s10"]},
+          {"cas": "Plaque de plâtre abîmée", "texte": "Reboucher et percer plus loin. Si le trou est net et pas plus grand que prévu : cheville à bascule, qui s'appuie derrière la plaque. La DUOTEC demande 10 mm.", "sources": ["s11", "s12"]},
+          {"cas": "Plâtre ou enduit poudreux", "texte": "Durcisseur de mur, puis enduit de rebouchage. La fixation doit s'ancrer dans le mur derrière.", "sources": ["s4", "s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Logement loué : reboucher les trous revient au locataire quand leur nombre, leur taille et leur place en font une réparation locative.", "sources": ["s5"]}
+        ],
+        "norme": [
+          {"texte": "Enduit de rebouchage : le fond doit être dur, propre, sain et sec.", "sources": ["s6"]},
+          {"texte": "Durcisseur Toupret : entre 5 et 35 °C, en aérant, loin de toute flamme.", "sources": ["s4"]},
+          {"texte": "Trou raté dans du béton : le reboucher au mortier à haute résistance et décaler, en général, du double de sa profondeur.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "L'enduit de rebouchage sert à finir le mur, pas à porter. La fiche d'un enduit courant n'annonce aucune charge pour une cheville.", "sources": ["s12"]},
+          {"texte": "Tester en tirant sur la vis avant d'accrocher l'objet."},
+          {"texte": "Chercher la cause : percussion, foret trop gros ou mauvaise cheville.", "sources": ["s3", "s7"]}
+        ]
+      },
+      "complements": [
+        "Kit de réparation pour cheville",
+        "Chevilles du diamètre au-dessus",
+        "Enduit de rebouchage et couteau",
+        "Durcisseur de mur",
+        "Résine et tamis",
+        "Foret neuf"
+      ],
+      "erreurs": [
+        {"texte": "Raccrocher un objet lourd sur une cheville qui tourne.", "danger": true, "sources": ["s7"]},
+        {"texte": "Bourrer le trou d'allumettes ou de papier pour une charge lourde.", "aVerifier": true},
+        {"texte": "Percer deux trous trop proches : la matière entre les deux casse.", "sources": ["s3"]},
+        {"texte": "Fumer ou approcher une flamme en passant le durcisseur.", "danger": true, "sources": ["s4"]},
+        {"texte": "Percer dans l'enduit avant séchage complet : compter 24 à 48 h en moyenne pour une pâte courante. Mieux vaut percer à côté, dans le mur sain.", "sources": ["s12"]}
+      ],
+      "professionnel": [
+        "Le mur s'effrite sur toute l'épaisseur",
+        "Trace d'humidité ou fissure",
+        "Objet lourd ou placé au-dessus d'un lit ou d'un passage",
+        "Fixation de sécurité à refaire"
+      ],
+      "faq": [
+        {"q": "Pourquoi ma cheville tourne ?", "r": "Le trou est trop large pour elle, ou la matière autour s'est cassée. Elle n'est plus serrée.", "sources": ["s7", "s8"]},
+        {"q": "Je peux mettre de la colle ou du plâtre autour ?", "r": "Aucun fabricant lu ne le garantit. Il existe un kit prévu pour cela, avec une cheville plastique. Pour une vraie charge : résine de scellement, ou nouveau trou.", "sources": ["s9", "s10"]},
+        {"q": "Et un morceau de bois dans le trou ?", "r": "Vieille astuce citée sur les forums, si le tour du trou est solide. Aucun fabricant lu ne la garantit.", "sources": ["s1"], "aVerifier": true},
+        {"q": "L'enduit rapide, quand peut-on peindre ?", "r": "Environ 3 heures pour le RB+ de Toupret, une fois bien sec.", "sources": ["s6"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Discussion : trou abîmé dans un mur en plâtre", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-366598-probleme-fixation-cheville-platre.php", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Kit de réparation fischer SOS Perçage", "editeur": "Zone Outillage", "url": "https://www.zone-outillage.fr/fiche-produit/fischer/kit-de-reparation/sos-percage", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche technique du Durcisseur de mur (2019)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_DURCISSEUR_DE_MUR_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Décret n° 87-712 du 26 août 1987, réparations locatives (texte commenté)", "editeur": "BailFacile", "url": "https://www.bailfacile.fr/guides/decret-87-712-26-aout-1987", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche technique du Rebouchage Express RB+ (2023)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_REBOUCHAGE%20EXPRESS_RB+.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Guide des chevilles murales", "editeur": "Fabory", "url": "https://www.fabory.com/fr/knowledge-hub/wall-plugs-guide", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Discussion : quel foret pour quelle cheville", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-230058.php", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "SOS Réparation fischer : la gamme de réparation", "editeur": "Zone Outillage", "url": "https://www.zone-outillage.fr/actus/fischer/sos-reparation-fischer-la-nouvelle-gamme-de-fixation-pour-les-reparations-du-quotidien", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Fiche technique : résine Parachim Polyester (2019)", "editeur": "DL Chemicals", "url": "https://cdn.quable.com/bouyerlerouxgrp/be315910-f511-43d8-bc22-front/original/afd2e1c95cb57ec3adec9ff42e8fd985_compressed.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Fiche technique : cheville à bascule DUOTEC (2017)", "editeur": "fischer", "url": "https://medias.descours-cabaud.com/d180001/medias/docus/274/2017.06.07-DuoTec_fiche%20technique-V1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Fiche technique : enduit de rebouchage en pâte (juin 2024)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_ENDUIT_DE_REBOUCHAGE_PATE_FR.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "fixer-charge-lourde",
+      "titre": "Fixer une charge lourde : télé, meuble, radiateur, chauffe-eau",
+      "sousCategorie": "chevilles",
+      "motsCles": ["charge lourde", "télé", "support TV", "bras", "meuble haut", "cuisine", "radiateur", "chauffe-eau", "étagère", "rail", "renfort", "doublage"],
+      "synonymes": ["accrocher une télé au mur", "fixer un meuble de cuisine", "support tv orientable", "étagère lourde", "ballon au mur", "meuble haut placo"],
+      "reponse": "Chercher d'abord le point solide : mur plein, montant ou renfort. Sur une plaque de plâtre, pas plus de 30 kg par point ; au-delà, reprendre la charge sur l'ossature ou le mur derrière.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel poids, objet rempli compris ?",
+        "À quelle distance du mur arrive l'objet ou le bras ?",
+        "Quel mur, et y a-t-il un doublage ?",
+        "Savez-vous où sont les montants ou les renforts ?",
+        "Que dit la notice de l'appareil sur les fixations ?",
+        "Y a-t-il un passage, un lit ou des enfants dessous ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Rail horizontal ou planche bien ancrés en plusieurs points solides, puis l'objet accroché dessus.", "sources": ["s11", "s12"]},
+        "alternatives": [
+          {"cas": "Télé", "texte": "Support plat de préférence. Vogel's fournit des fixations pour brique pleine, béton ou bois massif seulement, et demande un avis pour le reste.", "sources": ["s4"]},
+          {"cas": "Télé sur bras, mur en plaques de plâtre", "texte": "Le bras fait levier : viser les montants ou un renfort, jamais la plaque seule.", "sources": ["s5", "s2"]},
+          {"cas": "Meuble haut de cuisine", "texte": "Rail mural, avec des fixations choisies selon le mur. Plaque de plâtre : renfort dans l'ossature.", "sources": ["s3", "s2"]},
+          {"cas": "Chauffe-eau", "texte": "Fixations de 10 mm au moins. Mur non porteur et plus de 100 L : trépied obligatoire selon la notice Atlantic, étrier du haut fixé.", "sources": ["s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Plaque de plâtre : 30 kg au plus par point ; meubles en ligne, effet de levier limité à 15 kg à 1 m, par mètre de mur.", "sources": ["s1", "s2"]},
+          {"texte": "Doublage collé : au-delà de 30 kg, fixation directe dans le mur derrière l'isolant.", "sources": ["s2"]},
+          {"texte": "Chauffe-eau plein, notice Atlantic Aquéo : environ 150 kg pour 100 L, 250 kg pour 200 L.", "sources": ["s6"]},
+          {"texte": "La charge annoncée d'une cheville vaut pour son support et sa vis, pas pour un autre mur.", "sources": ["s7", "s8"]}
+        ],
+        "conseil": [
+          {"texte": "Effet de levier : poids multiplié par la distance au mur. Une télé de 25 kg à 50 cm donne 12,5 kg à 1 m. Limite sur plaques et ossature : 30 kg à 1 m, et 30 kg par point.", "sources": ["s2", "s12"]},
+          {"texte": "Radiateur : utiliser tous les points de fixation prévus par la notice et des chevilles adaptées au mur. Si la notice interdit une cheville, la suivre.", "sources": ["s13"]},
+          {"texte": "Étagère : plus elle est profonde, plus l'effet de levier tire sur la cheville du haut. Des équerres hautes réduisent cet effort.", "sources": ["s12"]},
+          {"texte": "Travaux en cours : poser une planche de renfort derrière la plaque avant de fermer.", "sources": ["s9", "s2"]}
+        ]
+      },
+      "complements": [
+        "Rail ou tasseau de répartition",
+        "Chevilles ou scellement selon le mur",
+        "Kit de fixation pour chauffe-eau",
+        "Trépied pour chauffe-eau",
+        "Détecteur de montants, câbles et tuyaux",
+        "Niveau à bulle"
+      ],
+      "erreurs": [
+        {"texte": "Fixer un bras de télé orientable dans la plaque seule.", "danger": true, "sources": ["s5"]},
+        {"texte": "Peser le meuble vide et oublier la vaisselle ou l'eau.", "danger": true, "sources": ["s6"]},
+        {"texte": "Accrocher un chauffe-eau à une cloison sans trépied.", "danger": true, "sources": ["s6"]},
+        {"texte": "Prendre les vis et chevilles de la boîte sans regarder le mur.", "sources": ["s4"]},
+        {"texte": "Percer sans détecter : salle de bains et cuisine cachent des tuyaux et des câbles.", "danger": true, "sources": ["s10"]}
+      ],
+      "professionnel": [
+        "Chauffe-eau sur un mur douteux",
+        "Mur inconnu, ancien ou qui s'effrite",
+        "Radiateur en fonte, bibliothèque ou grande télé sur bras",
+        "Renfort à créer dans une cloison existante"
+      ],
+      "faq": [
+        {"q": "Je peux mettre une télé de 25 kg sur du placo ?", "r": "Support plat : possible jusqu'à 30 kg, support compris, avec chevilles à expansion espacées d'au moins 40 cm. Avec un bras, l'effort augmente : viser les montants, un renfort ou le mur derrière, selon la notice.", "sources": ["s14", "s12"]},
+        {"q": "Et avec un doublage polystyrène ?", "r": "Au-delà de 30 kg, aller chercher le mur derrière : scellement ou cheville longue dont la notice permet de traverser l'isolant.", "sources": ["s2", "s14"]},
+        {"q": "Combien de chevilles pour un meuble haut ?", "r": "Pas de nombre fixe : il dépend du poids chargé, de la profondeur et du mur. Sur plaque de plâtre, au-delà de 30 kg, il faut une traverse fixée aux montants, ou le mur derrière.", "sources": ["s14", "s11", "s12"]},
+        {"q": "Mon radiateur est tombé du placo, je fais quoi ?", "r": "Ne pas le remettre dans les mêmes trous. Au-delà de 30 kg : sur une cloison, traverse fixée aux montants ; sur un mur doublé, fixation jusqu'au mur derrière.", "sources": ["s14", "s2", "s12"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique de la cheville DuoTec et rappel du NF DTU 25.41 (2017)", "editeur": "fischer (copie d'un distributeur)", "url": "https://medias.descours-cabaud.com/d180001/medias/docus/274/2017.06.07-DuoTec_fiche%20technique-V1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Guide de mise en œuvre : fixation d'objets, NF DTU 25.41 et 25.42 (2018)", "editeur": "Pladur", "url": "https://corporate.pladur.com/siteassets/page-assets/interactive-selector/guidemiseenoeuvre-pladur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Rail de suspension METOD", "editeur": "IKEA", "url": "https://www.ikea.com/be/fr/p/metod-rail-de-suspension-acier-zingue-60205664", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Notice du support TV TVM 3445", "editeur": "Vogel's (copie d'un distributeur)", "url": "https://www.easylounge.com/cdn/shop/files/cbf4ff8a5db39c859fdc39699b6c2ff39e32459a_VOGELTVM3445NR_01_notice.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fixer sa TV sur un mur en plaques de plâtre (lu en extrait)", "editeur": "Son-Vidéo", "url": "https://www.son-video.com/guide/comment-fixer-sa-tv-sur-un-mur-en-placoplatre", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice du chauffe-eau Aquéo (2023)", "editeur": "Atlantic (copie d'un distributeur)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--2OYZ3xmu--/v1/documents/16/aqueo-notice-dutilisation-et-dinstallation-2023.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche technique de la cheville DuoPower (2020)", "editeur": "fischer (copie d'un distributeur)", "url": "https://www.robinetterie-hammel.fr/var/docs/produits/fiches/H_801013018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Catalogue général (octobre 2025) : supports, perçage, chevilles et charges", "editeur": "fischer", "url": "https://www.fischer.fr/-/media/fixing-systems/rebrush/fifr/documents-a-telecharger/catalogues/00936-25-06-catalogue-gnral-10_2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Discussion : radiateur tombé d'une paroi isolée", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-448048-fixer-radiateur-paroi-isolee.php", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Percer en toute sécurité", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-en-toute-securite", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Guide d'installation de cuisine : rail et fixation au mur", "editeur": "IKEA", "url": "https://www.ikea.com/fr/fr/rooms/kitchen/how-to/guide-dinstallation-pas-a-pas-de-cuisine-pub8ca836a1/", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Fixations en rénovation : choisir selon le support et la charge", "editeur": "Batiweb", "url": "https://www.batiweb.com/actualites/publi-redactionnels/fixations-renovation-choisir-support-charge-49601", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Notice du radiateur rayonnant Altea : fixation du dosseret", "editeur": "Campa", "url": "https://www.batirmoinscher.com/media/pdf/n/o/notice_altea.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Fiche Placo Plume 13 : fixation des charges selon NF DTU 25.41 P1-1 (2024)", "editeur": "Placo", "url": "https://medias.bigmat.fr/data_medias/medias_finaux/documents/3496250458437-egeNWZctQr.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-vis",
+      "titre": "Choisir une vis",
+      "sousCategorie": "visserie",
+      "motsCles": [
+        "vis à bois",
+        "aggloméré",
+        "VBA",
+        "TTPC",
+        "placo",
+        "terrasse",
+        "autoforeuse",
+        "tôle",
+        "tirefond",
+        "Torx",
+        "Pozidriv",
+        "Phillips",
+        "avant-trou",
+        "zingué",
+        "bichromaté",
+        "inox"
+      ],
+      "synonymes": ["quelle vis", "vis pour bois", "vis placo", "vis étoile", "vis cruciforme", "vis qui rouille", "vis autoperceuse", "longueur de vis"],
+      "reponse": "Choisir d'abord le support, puis la longueur : bois sur bois, environ 2,5 fois l'épaisseur de la pièce à fixer. Dehors ou en milieu humide, prendre de l'inox.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Dans quoi visse-t-on : bois, aggloméré, rail métallique, tôle, mur ?",
+        "Quelle épaisseur a la pièce à fixer ?",
+        "Dedans, dehors ou en bord de mer ?",
+        "Bois tendre, dur ou exotique ?",
+        "Quel embout avez-vous sur la visseuse ?",
+        "Quel poids à tenir ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Bois ou aggloméré à l'intérieur : vis à bois zinguée, empreinte Torx (étoile), environ 2,5 fois l'épaisseur à fixer.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Plaque de plâtre (BA13)", "texte": "Vis TTPC : 25 mm sur rail métallique, 35 mm sur bois.", "sources": ["s3"]},
+          {"cas": "Terrasse", "texte": "Vis inox A2 ou A4 à tête réduite ; pré-percer les bois durs selon la notice.", "sources": ["s4", "s1"]},
+          {"cas": "Tôle et profilé acier", "texte": "Autoforeuse : elle perce seule, dans la limite de sa fiche (exemple : 1,5 à 6 mm). La vis à tôle simple demande un avant-trou.", "sources": ["s5", "s6"]},
+          {"cas": "Grosse pièce de bois", "texte": "Tirefond : grosse vis à tête à clé, avec avant-trou et rondelle.", "sources": ["s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Vis TTPC : marquage CE selon la norme NF EN 14566.", "sources": ["s3"]},
+          {"texte": "TTPC : épaisseur de plaque + 10 mm au moins sur métal, + 20 mm au moins sur bois.", "sources": ["s3"]},
+          {"texte": "TTPC : garder au moins 10 mm entre la vis et le bord de la plaque.", "sources": ["s3"]},
+          {"texte": "Terrasse : visser à 2 cm au moins du bord de la lame, selon une notice conforme au DTU 51.4.", "sources": ["s4"]}
+        ],
+        "conseil": [
+          {"texte": "Avant-trou, s'il est nécessaire : environ 70 % du diamètre de la vis.", "sources": ["s1"]},
+          {"texte": "Pré-percer les bois très durs et les bouts de poutre.", "sources": ["s1"]},
+          {"texte": "Torx : tient mieux et glisse moins. Pozidriv : appuyer fort et prendre l'embout exact.", "sources": ["s1", "s2"]},
+          {"texte": "Zingué : intérieur sec. Bichromaté (jaune) : un peu mieux protégé, mais ce n'est pas de l'inox.", "sources": ["s2", "s1"]},
+          {"texte": "Filetage partiel : il plaque deux bois l'un contre l'autre. Filetage total : ferrures et tôles fines.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Embouts Torx, PZ et PH de la bonne taille",
+        "Forets à bois pour l'avant-trou",
+        "Fraise pour noyer la tête",
+        "Rondelles pour tirefonds",
+        "Chevilles si le support est un mur (voir la fiche chevilles)"
+      ],
+      "erreurs": [
+        {"texte": "Mettre un embout Phillips (PH) dans une vis Pozidriv (PZ) : il glisse et abîme la tête.", "sources": ["s7"]},
+        {"texte": "Poser des vis zinguées sur une terrasse : elles sont faites pour l'intérieur sec.", "sources": ["s2"]},
+        {"texte": "Visser près du bord sans avant-trou : le bois fend."},
+        {"texte": "Visser dans un mur sans chercher les câbles et les tuyaux.", "danger": true},
+        {"texte": "Percer sans lunettes de protection : voir la fiche EPI.", "danger": true}
+      ],
+      "professionnel": ["Charpente, balcon, garde-corps : fixations calculées", "Charge lourde au-dessus des personnes", "Structure métallique porteuse"],
+      "faq": [
+        {"q": "Comment reconnaître une vis Pozidriv ?", "r": "Elle a une petite croix fine en plus, décalée de 45 degrés. La Phillips a une croix simple.", "sources": ["s7"]},
+        {"q": "Quelle longueur pour une planche de 20 mm sur du bois ?", "r": "Environ 50 mm : 2,5 fois l'épaisseur. Vérifier qu'elle ne traverse pas le support.", "sources": ["s1"]},
+        {"q": "Quel avant-trou pour un tirefond de 10 mm ?", "r": "7 mm pour la partie filetée, et 10 mm pour la partie lisse. Ce sont les valeurs d'un fabricant, selon l'Eurocode 5. Vérifier la notice du tirefond.", "sources": ["s8"]},
+        {"q": "Je peux mettre des vis à placo dans du bois ?", "r": "Elles servent à fixer la plaque, sur rail ou sur ossature bois. Pour assembler deux bois, prendre une vis à bois.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide de choix des vis : revêtements, empreintes, avant-trou, longueur", "editeur": "SPAX", "url": "https://cdn.manomano.com/files/pdf/3259857.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Guide de sélection de la visserie (juin 2016)", "editeur": "RS Components", "url": "https://fr.rs-online.com/euro/img/global/documents/guide_de_selection_visserie.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fiche technique des vis TTPC pour plaque de plâtre (octobre 2020)", "editeur": "Gypso", "url": "https://chausson.fr/media/article-document/273453", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche technique, vis de terrasse inox A2 et A4 (mars 2019)", "editeur": "Acton", "url": "https://res.cloudinary.com/afdb/raw/upload/s--lEGnq4YJ--/v1/documents/183317_vis_terrasse_acton_a_.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche produit, vis autoperceuse 6,3 x 22 mm", "editeur": "Gefix", "url": "https://www.gefix.fr/produit/fiche-technique/56942", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Vis autotaraudeuse ou autoperceuse : la différence (lu en extrait)", "editeur": "Accu", "url": "https://accu-components.com/fr/p/115-whats-the-difference-between-self-tapping-and-self-drilling-screws", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Différence entre Phillips et Pozidriv (lu en extrait)", "editeur": "Accu", "url": "https://accu-components.com/fr/p/126-quelle-est-la-difference-entre-des-tetes-de-vis-phillips-et-pozi", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche technique : tirefond KOP, pré-perçage selon EN 1995 (Eurocode 5)", "editeur": "Rothoblaas", "url": "https://www.rothoblaas.com/attachments/261939/KOP-fr-technical-data-sheet.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "boulons-inox",
+      "titre": "Boulons, écrous et inox",
+      "sousCategorie": "visserie",
+      "motsCles": ["boulon", "écrou", "rondelle", "8.8", "10.9", "A2", "A4", "pas métrique", "écrou frein", "nylstop", "frein filet", "grippage", "bord de mer"],
+      "synonymes": ["écrou bloqué", "boulon qui se desserre", "inox marine", "inox 316", "vis M8", "écrou nylon", "Loctite", "boulon rouillé"],
+      "reponse": "Bord de mer : inox A4 ; dehors ailleurs : inox A2. Lubrifier l'inox avant de serrer, sinon l'écrou peut se bloquer pour de bon.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quel diamètre et quel pas ? Avez-vous l'ancienne pièce ?",
+        "Dedans, dehors, bord de mer ou piscine ?",
+        "Y a-t-il des vibrations ?",
+        "Qu'y a-t-il d'écrit sur la tête de la vis ?",
+        "Faudra-t-il démonter plus tard ?",
+        "Est-ce une pièce de sécurité : remorque, levage, véhicule ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Boulon, écrou et rondelle du même métal, au pas standard. Exemple : M8 au pas de 1,25 mm.", "sources": ["s4", "s5"]},
+        "alternatives": [
+          {"cas": "Vibrations, à démonter un jour", "texte": "Écrou frein à bague nylon, ou frein filet moyen (type Loctite 243), qui se démonte à l'outil à main.", "sources": ["s6"]},
+          {"cas": "Fixation à ne plus démonter", "texte": "Frein filet fort (type 270) : il faut chauffer pour le démonter.", "sources": ["s6"]},
+          {"cas": "Forte charge mécanique", "texte": "Acier 8.8 ou 10.9, selon la notice de la machine.", "sources": ["s4"]},
+          {"cas": "Intérieur sec", "texte": "Acier zingué : suffisant.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "8.8 : résistance de 800 MPa environ ; 10.9 : plus résistante, mais moins souple.", "sources": ["s4"]},
+          {"texte": "L'écrou doit suivre : classe 8 pour une vis 8.8, classe 10 pour une vis 10.9.", "sources": ["s4"]},
+          {"texte": "A2-70 et A4-80 : la lettre et le premier chiffre disent la nuance, le nombre dit la résistance (700 et 800 MPa).", "sources": ["s4"]},
+          {"texte": "Pas standard : M5 0,8 ; M6 1 ; M8 1,25 ; M10 1,5 ; M12 1,75 mm.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Pâte ou lubrifiant sur la pièce que l'on tourne, vis ou écrou.", "sources": ["s3"]},
+          {"texte": "Sur l'inox, lubrifier avant montage, visser lentement à la main et s'arrêter dès que ça force.", "sources": ["s3", "s8"]},
+          {"texte": "L'A2 ne convient pas à l'eau de mer ni aux piscines.", "sources": ["s2"]},
+          {"texte": "Grande rondelle sur le bois : elle répartit l'effort.", "sources": ["s1"]},
+          {"texte": "Vis inox avec une pièce d'un autre métal : voir la fiche sur les fixations extérieures."}
+        ]
+      },
+      "complements": ["Rondelles plates et larges", "Écrous frein", "Frein filet", "Pâte de montage pour inox", "Deux clés à la bonne taille"],
+      "erreurs": [
+        {"texte": "Mélanger vis A2 et écrou A4 pour éviter le blocage : cela ne marche pas vraiment.", "sources": ["s2"]},
+        {"texte": "Remplacer un boulon 8.8 ou 10.9 par de l'inox sans validation : l'A2-70 commence à se déformer plus tôt.", "danger": true, "sources": ["s4"]},
+        {"texte": "Forcer un écrou qui accroche : il se soude ou la vis casse.", "sources": ["s2"]},
+        {"texte": "Confondre pas fin et pas standard : ils ne vont pas ensemble.", "sources": ["s5"]},
+        {"texte": "Réutiliser ou remplacer au hasard un boulon de frein, de levage ou d'attelage : suivre la notice du constructeur.", "danger": true, "aVerifier": true}
+      ],
+      "professionnel": ["Levage, attelage, véhicule, structure porteuse", "Boulon cassé dans une pièce à garder", "Couple de serrage imposé par la notice"],
+      "faq": [
+        {"q": "A2 ou A4, comment choisir ?", "r": "A2 (304) : extérieur courant. A4 (316) : bord de mer et milieux corrosifs.", "sources": ["s1", "s2"]},
+        {"q": "Mon écrou inox est bloqué, pourquoi ?", "r": "Les filets se sont collés en frottant : c'est le grippage. Souvent, il faut couper et remettre du neuf avec du lubrifiant.", "sources": ["s2", "s3"]},
+        {"q": "L'inox est-il plus solide que l'acier 8.8 ?", "r": "Non. L'inox résiste surtout à la rouille ; l'A2-70 est moins résistant qu'une 8.8.", "sources": ["s4"]},
+        {"q": "L'écrou nylon supporte-t-il la chaleur ?", "r": "Jusqu'à 120 °C environ, selon deux fiches. Au-delà, la bague ne freine plus de façon sûre : demander un écrou frein tout métal.", "sources": ["s9", "s7"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide de sélection de la visserie (juin 2016)", "editeur": "RS Components", "url": "https://fr.rs-online.com/euro/img/global/documents/guide_de_selection_visserie.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Information technique sur l'acier inoxydable (ISO 3506)", "editeur": "Béné Inox", "url": "https://www.bene-inox.com/custom/images/rtf/information-technique-sur-acier-inoxydable-acier-llie2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Grippage et lubrification des fixations en inox", "editeur": "Emile Maurin", "url": "https://fixation.emile-maurin.fr/custom/images/rtf/grippage-lubrification-acier-inoxydable-fix-ldoc38.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Classes 8.8, 10.9, A2-70, A4-80 : marquage et résistance", "editeur": "Travail Industrie", "url": "https://travail-industrie.com/blog/article-titre/vis-classe-8-8-10-9-12-9-inox-a2-70-a4-80-marquage-resistance", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Filetage métrique ISO : tableau des pas", "editeur": "Travail Industrie", "url": "https://travail-industrie.com/blog/article-titre/filetage-metrique-iso-tableau-pas-diametre-percage-taraudage", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Freinfilets Loctite 243 et 270", "editeur": "Henkel", "url": "https://dm.henkel-dam.com/is/content/henkel/flyer-loctite-freinfilets-vrm", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Écrou frein M6 en inox A2 (lu en extrait)", "editeur": "RS PRO", "url": "https://fr.rs-online.com/web/p/ecrous-hexagonaux/0521945", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Le grippage des filets (lu en extrait)", "editeur": "Accu Components", "url": "https://accu-components.com/fr/p/151-quest-ce-que-le-fil-irritant", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche écrou frein nylon DIN 985 (en anglais)", "editeur": "Fiche de distributeur", "url": "https://cdn.shopify.com/s/files/1/0056/7856/3437/files/Metnutd985.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "cylindre-serrure",
+      "titre": "Mesurer et remplacer un cylindre",
+      "sousCategorie": "portes",
+      "motsCles": [
+        "cylindre européen",
+        "barillet",
+        "canon",
+        "cote A",
+        "cote B",
+        "débrayable",
+        "double entrée",
+        "bouton",
+        "s'entrouvrant",
+        "A2P",
+        "carte de propriété",
+        "arrachement"
+      ],
+      "synonymes": ["changer le barillet", "canon de serrure", "dimension du barillet", "30x40", "clé perdue", "même clé pour deux portes", "clé dedans et dehors"],
+      "reponse": "Mesurer du centre du trou de vis jusqu'à chaque bout : côté extérieur (A), puis intérieur (B). Côté rue, le cylindre ne doit pas dépasser de plus de 3 mm.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Avez-vous l'ancien cylindre avec vous ?",
+        "Quelle mesure côté extérieur, et côté intérieur ?",
+        "Clé des deux côtés, ou bouton à l'intérieur ?",
+        "Laissez-vous la clé dedans le soir ?",
+        "Votre serrure est-elle certifiée A2P ?",
+        "Voulez-vous la même clé pour plusieurs portes ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cylindre européen double entrée débrayable, aux mêmes cotes que l'ancien.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Porte sans vitre à portée de main", "texte": "Cylindre à bouton : pas de clé à chercher à l'intérieur. Le bouton n'a qu'un seul côté possible.", "sources": ["s1"]},
+          {"cas": "Une clé pour plusieurs portes", "texte": "Cylindres s'entrouvrants : une même clé les ouvre tous. À commander ensemble.", "sources": ["s4"]},
+          {"cas": "Porte de garage ou local, un seul côté", "texte": "Demi-cylindre : le petit côté mesure 10 mm.", "sources": ["s1"]},
+          {"cas": "Plus de sécurité", "texte": "Modèle A2P avec carte de propriété, demandée pour refaire une clé.", "sources": ["s5", "s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "A2P : 1 étoile résiste 5 minutes au moins, 2 étoiles 10, 3 étoiles 15.", "sources": ["s5", "s3"]},
+          {"texte": "Sur une serrure A2P, remettre un cylindre de même marque et de même niveau.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Démonter pour mesurer : le centre du trou de vis ne se voit pas du dehors.", "sources": ["s1"]},
+          {"texte": "Dépose : ôter la vis sur la tranche de la porte, tourner la clé de 20 à 30 degrés, tirer sans forcer.", "sources": ["s1"]},
+          {"texte": "Essayer la clé porte ouverte avant de refermer."},
+          {"texte": "Garder la carte de propriété à part des clés."}
+        ]
+      },
+      "complements": ["Vis de fixation neuve", "Protecteur ou rosace de sécurité", "Lubrifiant sec pour serrure", "Clés supplémentaires", "Réglet et tournevis"],
+      "erreurs": [
+        {"texte": "Donner seulement la longueur totale : un 30 x 50 ne remplace pas un 40 x 40.", "sources": ["s1"]},
+        {"texte": "Laisser dépasser le cylindre dehors : il offre une prise pour l'arracher.", "sources": ["s2", "s1"]},
+        {"texte": "Inverser les côtés extérieur et intérieur."},
+        {"texte": "Mettre un cylindre ordinaire dans une serrure A2P : la certification ne vaut plus.", "sources": ["s5"]},
+        {"texte": "Fermer la porte avant d'avoir testé : on peut rester dehors.", "danger": true}
+      ],
+      "professionnel": [
+        "Cylindre bloqué ou vis cassée",
+        "Porte blindée ou serrure d'une marque à clé spéciale",
+        "Traces d'effraction : prévenir la police et l'assurance avant de réparer"
+      ],
+      "faq": [
+        {"q": "Comment lire 30 x 40 ?", "r": "30 mm d'un côté, 40 mm de l'autre, depuis le centre du trou de vis. Noter lequel est dehors.", "sources": ["s1"]},
+        {"q": "Débrayable, ça veut dire quoi ?", "r": "On peut ouvrir de l'extérieur même si une clé est restée dedans.", "sources": ["s3"]},
+        {"q": "Le cylindre ne sort pas, que faire ?", "r": "La petite pièce du milieu bloque : tourner la clé de 20 à 30 degrés et réessayer.", "sources": ["s1"]},
+        {"q": "Je suis locataire, je peux le changer ?", "r": "Oui, pendant le bail. Garder l'ancien pour le remettre au départ.", "sources": ["s7"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment mesurer un cylindre de porte (source secondaire)", "editeur": "Info.fr", "url": "https://info.fr/comment-mesurer-un-cylindre-de-porte/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Comment mesurer son cylindre", "editeur": "Vachette", "url": "https://www.vachette.fr/site-images/cote-professionnel/nos-projets-et-solutions/je-passe-a-laction/conseils-commande/mesurer-cylindre.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Comment choisir un cylindre de serrure ?", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-choisir-cylindre-serrure-9689/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Cylindre s'entrouvrant : définition", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/cylindre-sentrouvrant", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "A2P, la marque de résistance à l'effraction", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/a2p-la-marque-synonyme-de-resistance-a-leffraction-et-aux-cambriolages", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Bien choisir sa serrure", "editeur": "Matmut", "url": "https://www.matmut.fr/assurance/habitation/conseils/securite-choisir-serrure", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Clés du logement loué : droits du locataire", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/proprietaire-garder-double-cles-logement-locataire", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-serrure",
+      "titre": "Choisir une serrure",
+      "sousCategorie": "portes",
+      "motsCles": ["serrure à larder", "encastrer", "applique", "multipoint", "axe", "entraxe", "têtière", "gâche", "droite", "gauche", "A2P", "assurance", "location"],
+      "synonymes": [
+        "changer la serrure",
+        "serrure 3 points",
+        "serrure porte d'entrée",
+        "serrure encastrée",
+        "serrure en saillie",
+        "sens de la porte",
+        "serrure assurance"
+      ],
+      "reponse": "Reprendre le même type et les mêmes cotes que l'ancienne : axe, entraxe, têtière et sens. Pour une porte d'entrée, viser plusieurs points et vérifier ce que demande l'assurance.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Porte d'entrée ou porte intérieure ?",
+        "La serrure est-elle dans la porte ou posée dessus ?",
+        "Avez-vous l'ancienne serrure ou une photo avec les cotes ?",
+        "Porte à droite ou à gauche ?",
+        "Que demande votre assurance ?",
+        "Locataire ou propriétaire ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Remplacement à l'identique. Cotes fréquentes en serrure à larder : axe 40 ou 50 mm, entraxe 70 mm.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Porte que l'on ne veut pas entailler", "texte": "Serrure en applique : le boîtier est posé sur la porte et reste visible.", "sources": ["s1", "s3"]},
+          {"cas": "Porte d'entrée à renforcer", "texte": "Multipoint 3 ou 5 points, certifiée A2P.", "sources": ["s2"]},
+          {"cas": "Chambre ou WC", "texte": "Serrure à larder à clé simple ou à condamnation, sans cylindre."},
+          {"cas": "Une seule serrure un point", "texte": "Ajouter un verrou, si le contrat d'assurance l'accepte.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Location : le locataire graisse les serrures et remplace les petites pièces ; il fait refaire une clé perdue ou abîmée.", "sources": ["s4"]}
+        ],
+        "norme": [
+          {"texte": "A2P : 1 étoile 5 minutes, 2 étoiles 10, 3 étoiles 15 au moins.", "sources": ["s5", "s2"]},
+          {"texte": "Vraie A2P : la marque et les étoiles sont poinçonnées sur le pêne central, les clés et le cylindre.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Axe : du bord de la porte au centre du cylindre.", "sources": ["s1"]},
+          {"texte": "Entraxe : du centre de la poignée au centre du cylindre.", "sources": ["s1", "s3"]},
+          {"texte": "Têtière : plaque sur la tranche de la porte, qui tient le boîtier. Relever longueur, largeur et bouts ronds ou carrés.", "sources": ["s3"]},
+          {"texte": "Sens : se placer du côté où l'on voit les paumelles. Serrure à droite, main droite ; à gauche, main gauche. À encastrer, le pêne se retourne en général. Vérifier le schéma de l'emballage.", "sources": ["s7", "s8"], "aVerifier": true},
+          {"texte": "La porte et le cadre comptent autant : le point le plus faible cède en premier.", "sources": ["s5"]}
+        ]
+      },
+      "complements": [
+        "Cylindre aux bonnes cotes",
+        "Gâche (pièce côté cadre)",
+        "Poignée au bon entraxe",
+        "Vis adaptées à la porte",
+        "Protecteur de cylindre",
+        "Lubrifiant sec"
+      ],
+      "erreurs": [
+        {"texte": "Mesurer la poignée et oublier l'axe."},
+        {"texte": "Croire que des étoiles suffisent : sans la marque A2P, ce n'est pas certifié.", "sources": ["s5"]},
+        {"texte": "Acheter avant d'avoir relu son contrat d'assurance.", "sources": ["s2"]},
+        {"texte": "Creuser une porte mince ou creuse pour une grosse serrure."},
+        {"texte": "Percer ou entailler une porte coupe-feu sans l'accord du fabricant : sa tenue au feu est prouvée par un essai sur un modèle précis. Une porte de palier peut être coupe-feu : vérifier avant.", "danger": true, "sources": ["s9", "s10"]}
+      ],
+      "professionnel": ["Porte blindée ou de palier", "Multipoint complète ou porte à entailler", "Porte en PVC ou en aluminium", "Pose exigée par l'assurance"],
+      "faq": [
+        {"q": "Larder ou encastrer, c'est différent ?", "r": "Non : la serrure est cachée dans l'épaisseur de la porte. En applique, elle est posée dessus.", "sources": ["s1"]},
+        {"q": "Mon assurance exige quoi ?", "r": "Cela dépend du contrat. Exemple : un assureur demande une porte blindée ou au moins deux points.", "sources": ["s2"]},
+        {"q": "Locataire, dois-je demander l'accord ?", "r": "Pas d'interdiction pendant le bail, mais il faut remettre l'ancienne au départ. Prévenir le propriétaire évite un litige.", "sources": ["s6"]},
+        {"q": "3 points ou 5 points ?", "r": "3 points : le plus répandu. 5 points : conseillé au dernier étage ou en maison isolée.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment choisir sa serrure ?", "editeur": "Bobex", "url": "https://www.bobex.be/fr-be/chassis-portes-et-fenetres/mettre-serrure-porte/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Bien choisir sa serrure", "editeur": "Matmut", "url": "https://www.matmut.fr/assurance/habitation/conseils/securite-choisir-serrure", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Lexique de la porte d'entrée", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/vocabulaire-porte", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Réparations locatives à la charge du locataire", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "A2P, la marque de résistance à l'effraction", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/a2p-la-marque-synonyme-de-resistance-a-leffraction-et-aux-cambriolages", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Clés du logement loué : droits du locataire", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/proprietaire-garder-double-cles-logement-locataire", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Serrure à larder Vachette : réponse d'expert sur la main", "editeur": "Bricozor", "url": "https://www.bricozor.com/serrure-larder-pene-dormant-demi-tour-d25-tetiere-bouts-ronds-vachette.html", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Comment remplacer une serrure encastrée", "editeur": "UFC-Que Choisir", "url": "https://www.quechoisir.org/conseils-bricolage-comment-remplacer-une-serrure-encastree-n100748/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Instructions de montage et de maintenance, éléments coupe-feu (février 2024)", "editeur": "Forster", "url": "https://www.forster-profile.ch/fileadmin/media/forster-profile/documents/anleitungen/bro_montage_wartungsanleitung_brandschutz_fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Dossier portes techniques et coupe-feu (novembre 2023)", "editeur": "Les Cahiers techniques du bâtiment, relayé par Jeld-Wen", "url": "https://www.jeld-wen.fr/getmedia/a57745d2-2730-4652-bdc4-409dfed6a8d9/2023-11-24-LES-CAHIERS-TECHNIQUES-DU-BATIMENT-Novembre-2023-10000000066035130.pdf.aspx", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "cle-tourne-vide",
+      "titre": "Clé qui tourne dans le vide, serrure bloquée",
+      "sousCategorie": "portes",
+      "motsCles": [
+        "clé",
+        "tourne dans le vide",
+        "serrure bloquée",
+        "clé cassée",
+        "porte claquée",
+        "lubrifiant",
+        "graphite",
+        "serrurier",
+        "devis",
+        "SignalConso",
+        "DGCCRF"
+      ],
+      "synonymes": ["barillet cassé", "clé coincée", "serrure dure", "enfermé dehors", "ouvrir une porte claquée", "arnaque serrurier", "huile serrure", "WD-40"],
+      "reponse": "La clé tourne sans rien entraîner : le cylindre est souvent usé ou cassé, il faut le remplacer. Essayer d'abord un double de la clé et ne jamais forcer.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "La porte est-elle ouverte ou fermée en ce moment ?",
+        "Est-elle claquée ou fermée à clé ?",
+        "Avez-vous essayé un double de la clé ?",
+        "La clé est-elle cassée dedans ?",
+        "Voyez-vous des traces d'effraction ?",
+        "Quelqu'un est-il en danger à l'intérieur ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Porte ouverte : démonter le cylindre, le mesurer et le changer. Voir la fiche « Mesurer et remplacer un cylindre ».", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Clé dure, serrure qui accroche", "texte": "Essayer un double, nettoyer, puis lubrifiant spécial serrure.", "sources": ["s1", "s3"]},
+          {"cas": "Clé cassée, un bout dépasse", "texte": "Pince fine ou extracteur de clé, sans enfoncer le morceau.", "sources": ["s4"]},
+          {"cas": "Clé cassée, porte ouverte", "texte": "Sortir le cylindre et pousser le morceau, ou changer le cylindre.", "sources": ["s4"]},
+          {"cas": "Porte claquée, sans clé", "texte": "Chercher un double chez un proche, puis un serrurier choisi avec un devis.", "sources": ["s5"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Dépannage : devis détaillé remis avant toute intervention, même en urgence.", "sources": ["s6", "s7"]},
+          {"texte": "Facture détaillée remise avant le paiement, sauf pour les très petites sommes.", "sources": ["s6", "s7"]},
+          {"texte": "Le client peut garder les pièces remplacées.", "sources": ["s6", "s7"]},
+          {"texte": "Urgence demandée par le client : pas de droit de rétractation. Travaux ajoutés en plus : 14 jours pour se rétracter.", "sources": ["s7"]}
+        ],
+        "norme": [{"texte": "Suivre la notice du fabricant de la serrure pour le lubrifiant.", "sources": ["s9", "s10"]}],
+        "conseil": [
+          {"texte": "Lubrifiant : prendre un spray pour cylindre, celui de la marque si possible. Bricard et ABUS refusent le dégrippant ; ABUS refuse aussi l'huile et le graphite. Une fois par an chez Bricard.", "sources": ["s9", "s10", "s8"]},
+          {"texte": "Noter à l'avance un serrurier recommandé, et laisser un double à un proche.", "sources": ["s5"]},
+          {"texte": "Traces d'effraction : appeler le 17 et ne toucher à rien, même la porte. Porter plainte, même pour une tentative. Demander l'accord de l'assureur avant de réparer.", "sources": ["s11", "s12"]},
+          {"texte": "Appeler son assurance : elle couvre parfois le dépannage.", "sources": ["s6"]}
+        ]
+      },
+      "complements": ["Lubrifiant spécial cylindre", "Extracteur de clé cassée", "Cylindre neuf débrayable", "Réglet et tournevis", "Boîte à clés sécurisée"],
+      "erreurs": [
+        {"texte": "Forcer sur la clé : elle casse dans le cylindre.", "sources": ["s4"]},
+        {"texte": "Mettre de la colle pour sortir le morceau : elle peut bloquer tout le mécanisme.", "sources": ["s4"]},
+        {"texte": "Appeler le numéro d'un tract reçu dans la boîte aux lettres.", "sources": ["s5"]},
+        {"texte": "Accepter tout de suite de changer toute la serrure, ou signer un devis flou.", "sources": ["s5", "s7"]},
+        {"texte": "Passer par une fenêtre ou un balcon pour rentrer : risque de chute.", "danger": true}
+      ],
+      "professionnel": [
+        "Porte fermée à clé et cylindre cassé",
+        "Porte blindée, multipoint ou serrure électronique",
+        "Morceau de clé trop enfoncé",
+        "Enfant ou personne en danger à l'intérieur : appeler les secours"
+      ],
+      "faq": [
+        {"q": "Je peux mettre du dégrippant ?", "r": "Mieux vaut éviter : un guide le déconseille car il encrasse, et ABUS l'exclut.", "sources": ["s3", "s8"]},
+        {"q": "Claquée ou verrouillée, ça change quoi ?", "r": "Claquée, un serrurier peut souvent ouvrir sans casser. Fermée à clé, c'est plus difficile.", "sources": ["s13", "s14"]},
+        {"q": "Le serrurier m'a fait payer trop, que faire ?", "r": "Écrire au professionnel, signaler sur SignalConso, puis médiateur ou conciliateur de justice. En cas d'escroquerie : plainte.", "sources": ["s6"]},
+        {"q": "Il faut plusieurs tours pour fermer, c'est grave ?", "r": "C'est un signe d'usure. Un client avec ce problème l'a réglé en changeant le barillet.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Serrure qui tourne dans le vide", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/serrure-tourne-dans-le-vide", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Clé qui tourne dans le barillet, porte trois points (résolu)", "editeur": "Forum Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/942754-cle-tourne-barillet-fermeture-porte-entree-resolu.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Serrure bloquée : que faire ?", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/serrure-bloquee", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Clé cassée dans la serrure : que faire ?", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/cle-cassee-dans-serrure", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Dépannage à domicile : attention aux abus, avec la DGCCRF", "editeur": "Institut national de la consommation", "url": "https://www.inc-conso.fr/content/depannage-domicile-attention-aux-abus-avec-la-dgccrf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Dépannage à domicile", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/depannage-domicile", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche pratique : le dépannage à domicile (octobre 2018)", "editeur": "DGCCRF", "url": "https://bretagne.dreets.gouv.fr/sites/bretagne.dreets.gouv.fr/IMG/pdf/2018_10_fiche_pratique_dgccrf_depannage-a-domicile.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Spray d'entretien pour cylindres (lu en extrait)", "editeur": "ABUS", "url": "https://www.abus.com/fr/Particuliers/Spray-d-entretien-pour-cylindres-de-serrure", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Conseils d'entretien n° 01 : entretenir son cylindre et ses clés", "editeur": "Bricard", "url": "https://m.media-amazon.com/images/I/91hfCBL4pvL.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Kaba cleaner : entretien des cylindres", "editeur": "dormakaba", "url": "https://dormakaba-res.cloudinary.com/image/upload/v1777331127/dormakaba-prod/1557735998-fp-dormakaba-cleaner-mks-dormakaba-2018.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Contre les cambriolages, ayez les bons réflexes", "editeur": "Ministère de l'Intérieur, préfecture du Puy-de-Dôme", "url": "https://www.puy-de-dome.gouv.fr/contenu/telechargement/8508/103785/file/depliant.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Cambriolage : que faire ?", "editeur": "Groupama", "url": "https://www.groupama.fr/assurance-habitation/conseils/cambriolage-que-faire/", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Arnaque au serrurier : que faire ?", "editeur": "Groupama", "url": "https://www.groupama.fr/assurance-habitation/conseils/arnaque-serrurier-que-faire/", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Porte claquée : que faire ?", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/porte-claquee", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "charnieres-paumelles",
+      "titre": "Charnières de meuble et paumelles de porte",
+      "sousCategorie": "portes",
+      "motsCles": [
+        "charnière invisible",
+        "35 mm",
+        "recouvrement total",
+        "semi-recouvrement",
+        "encloisonnée",
+        "réglage",
+        "paumelle",
+        "gond",
+        "droite",
+        "gauche",
+        "charge",
+        "porte qui frotte",
+        "porte qui grince"
+      ],
+      "synonymes": ["charnière de cuisine", "charnière de placard", "porte de placard de travers", "gonds", "porte qui racle", "porte qui couine", "charnière à clip"],
+      "reponse": "Meuble : charnière invisible, trou de 35 mm, à choisir selon la place de la porte devant le caisson. Porte de maison : paumelle de même taille et de même sens que l'ancienne.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Porte de meuble ou porte de maison ?",
+        "La porte couvre-t-elle le côté du meuble : en entier, à moitié, pas du tout ?",
+        "Quelle épaisseur, quelle hauteur et quel poids ?",
+        "Avez-vous l'ancienne charnière ?",
+        "Quand on pousse la porte, de quel côté sont les gonds ?",
+        "Où frotte-t-elle : en bas, en haut, sur le côté ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Porte de placard courante : charnière 110° à recouvrement total, avec sa platine.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Deux portes sur la même cloison", "texte": "Semi-recouvrement, dite « semi-applique » : chaque porte couvre une partie du côté.", "sources": ["s1"]},
+          {"cas": "Porte à l'intérieur du caisson", "texte": "Charnière pour porte encloisonnée.", "sources": ["s1"]},
+          {"cas": "Porte de maison qui grince", "texte": "Un peu d'huile de paraffine, puis ouvrir et fermer plusieurs fois.", "sources": ["s2"]},
+          {"cas": "Porte de maison qui frotte", "texte": "Resserrer les vis, puis rondelles sur les gonds s'il y a de la place en haut.", "sources": ["s3", "s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Location : le locataire graisse les gonds et charnières et répare les petites pièces.", "sources": ["s5"]}],
+        "norme": [
+          {"texte": "Perçage d'une charnière Blum : 35 mm de diamètre, 12 mm de profondeur au moins, 13 mm avec amortisseur, à 3 à 7 mm du bord.", "sources": ["s1", "s6"]},
+          {"texte": "Réglages courants : côté ± 2 mm, hauteur ± 2 mm, profondeur + 3 / - 2 mm.", "sources": ["s7"]},
+          {"texte": "Charge : suivre la fiche. Exemple d'une paumelle invisible : 50 kg avec 2 paumelles, 70 kg avec 3.", "sources": ["s8"]}
+        ],
+        "conseil": [
+          {"texte": "Plus la porte est haute et lourde, plus il faut de charnières. Voir le tableau du fabricant.", "sources": ["s7"]},
+          {"texte": "Relever sur l'ancienne paumelle : hauteur, largeur, bouts ronds ou carrés, sens."},
+          {"texte": "Sens d'une paumelle : les vendeurs ne disent pas tous pareil. Apporter l'ancienne, ou une photo de la porte prise du côté des paumelles.", "sources": ["s9"], "aVerifier": true},
+          {"texte": "Raboter en dernier, et protéger ensuite le bois mis à nu.", "sources": ["s4"]}
+        ]
+      },
+      "complements": [
+        "Mèche à charnières de 35 mm (voir la fiche mèches)",
+        "Gabarit de perçage",
+        "Platines et vis à aggloméré",
+        "Amortisseurs de porte",
+        "Rondelles ou bagues de paumelle",
+        "Huile de paraffine ou lubrifiant silicone"
+      ],
+      "erreurs": [
+        {"texte": "Percer sans butée : un panneau mince se traverse vite."},
+        {"texte": "Choisir la charnière sans regarder le recouvrement : la porte ne ferme pas.", "sources": ["s1"]},
+        {"texte": "Raboter alors que les vis des gonds sont desserrées.", "sources": ["s4"]},
+        {"texte": "Dégonder seul une porte lourde : elle peut tomber. Se mettre à deux.", "danger": true},
+        {"texte": "Percer sans serrer la pièce ni porter de lunettes : voir la fiche EPI.", "danger": true}
+      ],
+      "professionnel": ["Porte d'entrée, blindée ou coupe-feu", "Porte vitrée ou très lourde", "Cadre déformé ou mur qui bouge"],
+      "faq": [
+        {"q": "Ma porte de placard est de travers, je règle où ?", "r": "Vis avant : droite ou gauche. Vis arrière : profondeur. Platine : hauteur.", "sources": ["s7"]},
+        {"q": "Comment savoir quel recouvrement il me faut ?", "r": "Regarder le côté du meuble porte fermée : caché en entier, à moitié, ou visible des deux côtés.", "sources": ["s1"]},
+        {"q": "Ma porte frotte seulement en hiver ?", "r": "Le bois gonfle avec l'humidité. Attendre ou poncer peu, puis protéger le bois.", "sources": ["s4"]},
+        {"q": "La porte d'entrée frotte en bas, je fais quoi ?", "r": "Si les paumelles sont réglables : retirer le cache, tourner la vis de hauteur avec une clé Allen, souvent 4 ou 5 mm. En général, le sens horaire remonte. Aller doucement et suivre la notice du modèle.", "sources": ["s10", "s11"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique, charnières CLIP top 110°", "editeur": "Blum", "url": "https://res.cloudinary.com/afdb/raw/upload/s--V9a6PmMM--/v1/documents/83640_charniere_invisible_cl.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Réparer une porte qui grince", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-reparer-porte-grince-2211/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Porte qui frotte au sol", "editeur": "Luko", "url": "https://fr.luko.eu/conseils/guide/porte-qui-frotte-au-sol/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Porte qui frotte : causes et réparations", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/porte-qui-frotte", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Réparations locatives à la charge du locataire", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche des charnières Blum CLIP top (catalogue)", "editeur": "Blum (catalogue de distributeur)", "url": "https://res.cloudinary.com/afdb/raw/upload/s--xRzIfYVQ--/v1/documents/192101_charniere_blum_clip_t.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Charnières CLIP et CLIP top : spécifications et réglages (2004)", "editeur": "Blum / Richelieu", "url": "https://static.richelieu.com/documents/docsGr/100/761/4/1007614/1395144.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Paumelle invisible réglable pour porte intérieure", "editeur": "Häfele / Batiproduits", "url": "https://www.batiproduits.com/fiche/produits/paumelle-invisible-pour-portes-interieures-regl-p225041940.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Porte droite ou gauche : comment dire ?", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-190015.php", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Réglage d'une porte d'entrée", "editeur": "La Maison Saint-Gobain", "url": "https://www.lamaisonsaintgobain.fr/guides-travaux/menuiseries-exterieures/reglage-porte-entree", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice de pose de porte : réglage des paumelles", "editeur": "K-Line", "url": "https://www.pro.k-line.fr/pdf/noticepose/107312.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-colle",
+      "titre": "Choisir une colle",
+      "sousCategorie": "collage",
+      "motsCles": ["colle", "vinylique", "néoprène", "polyuréthane", "époxy", "cyanoacrylate", "MS polymère", "D3", "D4", "sans clou"],
+      "synonymes": ["colle forte", "colle à bois", "super glue", "ni clou ni vis", "colle contact", "colle plastique", "recoller"],
+      "reponse": "Trois questions : quels matériaux, sec ou humide, et quelle charge ? Bois : colle vinylique ; matériaux différents : mastic-colle hybride ; petite casse nette : cyanoacrylate.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quels sont les deux matériaux à coller ?",
+        "Dedans, pièce humide ou dehors ?",
+        "Les pièces s'emboîtent bien, ou il y a un vide à combler ?",
+        "L'objet est lourd, ou il va bouger ?",
+        "Si c'est du plastique, y a-t-il un sigle PE, PP ou PVC dessous ?",
+        "Faut-il peindre après ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Bois sur bois, dedans : colle vinylique, dite colle blanche, avec serrage. En classe D3, elle va aussi dans les pièces humides.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Bois dehors, ou pièces mal ajustées", "texte": "Colle polyuréthane classée D4. Elle gonfle en séchant : couche très fine, et serrage.", "sources": ["s4"]},
+          {"cas": "Grande surface à plaquer (stratifié, cuir, liège)", "texte": "Colle néoprène, dite contact : une couche sur chaque face, attendre 10 à 20 min, puis presser fort.", "sources": ["s5"]},
+          {"cas": "Métal, pierre, vide à combler", "texte": "Époxy à deux composants : très dure, elle se ponce et se perce.", "sources": ["s6"]},
+          {"cas": "Plinthe, moulure, miroir, objet lourd", "texte": "Colle de fixation. L'acrylique veut une face poreuse ; l'hybride accepte deux faces lisses.", "sources": ["s7", "s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Classe D3 (NF EN 204) : pièces humides et extérieur abrité.", "sources": ["s1"]},
+          {"texte": "Classe D4 (NF EN 204) : meilleure résistance à l'eau, pour le bois dehors. Le protéger quand même par une finition.", "sources": ["s4", "s11"]},
+          {"texte": "Suivre la fiche technique : elle liste les matériaux exclus. PE, PP et Téflon reviennent presque toujours.", "sources": ["s3", "s6", "s2"]}
+        ],
+        "conseil": [
+          {"texte": "Surfaces propres, sèches et dégraissées : c'est la première cause de réussite.", "sources": ["s2", "s3"]},
+          {"texte": "Plastique PE ou PP : prendre une colle avec activateur, prévue pour ces plastiques.", "sources": ["s8"]},
+          {"texte": "Prise immédiate ne veut pas dire solidité finale : étayer les objets lourds 24 à 48 h.", "sources": ["s7", "s9"]},
+          {"texte": "Le polyuréthane colle la plupart des matériaux, mais pas le polystyrène, le PE ni le PP.", "sources": ["s10"]}
+        ]
+      },
+      "complements": [
+        "Serre-joints ou ruban de maintien",
+        "Dégraissant et chiffon",
+        "Papier abrasif pour rayer les surfaces lisses",
+        "Pistolet à cartouche",
+        "Gants jetables",
+        "Spatule dentelée pour la colle contact"
+      ],
+      "erreurs": [
+        {"texte": "Coller à la cyanoacrylate sans précaution : elle colle la peau et les yeux en quelques secondes. Doigts collés : eau chaude savonneuse, sans tirer.", "danger": true, "sources": ["s8"]},
+        {"texte": "Utiliser une colle à solvant sans aérer ou près d'une flamme. Lire les pictogrammes du pot.", "danger": true, "sources": ["s12"]},
+        {"texte": "Mettre de la colle néoprène sur du polystyrène : la fiche technique l'exclut.", "sources": ["s5"]},
+        {"texte": "Assembler la colle contact trop tôt, ou vouloir repositionner : c'est impossible après contact.", "sources": ["s5"]},
+        {"texte": "Coller sur de la peinture qui s'écaille ou du papier peint : c'est le support qui lâche.", "sources": ["s7"]}
+      ],
+      "professionnel": [
+        "Objet lourd en hauteur, au-dessus d'un passage ou d'un lit : fixation mécanique",
+        "Pièce de structure : poutre, escalier, garde-corps",
+        "Objet qui contient des aliments, du gaz ou un liquide chaud"
+      ],
+      "faq": [
+        {"q": "Quelle colle pour une bassine ou un bidon en plastique ?", "r": "Souvent du PE ou du PP, difficiles à coller. Prendre une colle avec activateur, prévue pour ces plastiques rigides. La fiche ne promet rien pour un objet souple ou plein d'eau.", "sources": ["s8", "s13"]},
+        {"q": "La colle « sans clou » tient vraiment ?", "r": "Oui si le mur est sain et une face poreuse, ou avec un modèle hybride. Pour un objet lourd en hauteur, préférer des chevilles.", "sources": ["s7", "s2"]},
+        {"q": "PU ou MS polymère ?", "r": "Le MS polymère prend plus vite et ne contient ni solvant ni isocyanate. Le PU est solide, mais il faut étayer.", "sources": ["s10"]},
+        {"q": "Je peux coller sur un mur humide ?", "r": "L'hybride accepte une surface un peu humide qui pourra sécher, jamais une pièce immergée.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Colle bois Waterproof D3, fiche technique (novembre 2022)", "editeur": "Pattex / Henkel", "url": "https://datasheets.tdx.henkel.com/PATTEX-WOOD-WATERPROOF-D3-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Ni Clou Ni Vis Objets Lourds, polymère hybride, fiche technique (avril 2026)", "editeur": "Pattex / Henkel", "url": "https://datasheets.tdx.henkel.com/PATTEX-High-Tack-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Super Glue-3 Original, fiche technique (octobre 2025)", "editeur": "Loctite / Henkel", "url": "https://datasheets.tdx.henkel.com/LOCTITE-SUPER-GLUE-3-ORIGINAL-TUBE-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Colle bois polyuréthane D4, fiche technique (novembre 2022)", "editeur": "Pattex / Henkel", "url": "https://datasheets.tdx.henkel.com/PATTEX-PU-Wood-ext-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Colle contact liquide, fiche technique (novembre 2022)", "editeur": "Pattex / Henkel", "url": "https://datasheets.tdx.henkel.com/PATTEX-Contact-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Colle époxy Super Mix Metal, fiche technique en néerlandais (septembre 2023)", "editeur": "Pattex / Henkel", "url": "https://datasheets.tdx.henkel.com/Pattex-Super-Mix-Metal-nl_NL.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Ni Clou Ni Vis Extra Fort, colle acrylique, fiche technique (mars 2026)", "editeur": "Pattex / Henkel", "url": "https://datasheets.tdx.henkel.com/PATTEX-NMN-Strong-and-Easy-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Superglue-3 Spécial Plastiques, fiche technique (novembre 2022)", "editeur": "Loctite / Henkel", "url": "https://datasheets.tdx.henkel.com/LOCTITE-SUPERGLUE-All-Plastics-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Questions fréquentes sur les mastics et colles", "editeur": "Bostik", "url": "https://www.bostik.com/france/fr/bostik-academy/faq-support/", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Mastic-colle : polyuréthane ou MS polymère ?", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-choisir-mastic-colle-polyurethane-ms-polymere-15307/", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Classification des colles à bois D1 à D4 (lu en extrait)", "editeur": "Den Braven", "url": "https://www.denbraven.com/documents/62/if-11_colles_classification.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Solvants : ce qu'il faut retenir", "editeur": "INRS", "url": "https://www.inrs.fr/risques/solvants/ce-qu-il-faut-retenir.html", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Primaire LOCTITE SF 770, fiche technique (mai 2021)", "editeur": "Loctite / Henkel", "url": "https://datasheets.tdx.henkel.com/LOCTITE-SF-770-fr_FR.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-mastic",
+      "titre": "Choisir un mastic",
+      "sousCategorie": "collage",
+      "motsCles": ["mastic", "acrylique", "silicone", "acétique", "neutre", "polyuréthane", "MS polymère", "joint", "étanchéité", "coupe-feu"],
+      "synonymes": ["silicone", "joint fenêtre", "boucher une fissure", "mastic à peindre", "joint de façade", "joint marbre"],
+      "reponse": "À peindre, dedans : acrylique ; pièce d'eau : silicone sanitaire. Dehors, si ça bouge ou s'il faut peindre : polyuréthane ou MS polymère.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Dedans ou dehors ?",
+        "Le joint sera-t-il peint ?",
+        "Contact avec l'eau : éclaboussures, ou immersion ?",
+        "Quels matériaux : miroir, marbre, aluminium, plastique ?",
+        "Le joint va-t-il bouger, comme autour d'une fenêtre ou d'une dalle ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Entre un mur et une plinthe ou un cadre de porte : acrylique, qui se peint. Il ne supporte pas les mouvements.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Douche, évier, carrelage", "texte": "Silicone sanitaire anti-moisissures. Il ne se peint pas.", "sources": ["s2", "s1"]},
+          {"cas": "Marbre, granit, pierre", "texte": "Silicone neutre marqué « pierre naturelle ». Un neutre ordinaire peut tacher.", "sources": ["s3", "s1"]},
+          {"cas": "Façade, dalle, toiture", "texte": "Polyuréthane ou MS polymère : élastiques, et ils se peignent.", "sources": ["s1", "s4"]},
+          {"cas": "Piscine, bassin", "texte": "Silicone prévu pour l'immersion et le chlore, avec primaire si la fiche le demande.", "sources": ["s4", "s5"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Marquage CE selon EN 15651 : façade (partie 1), vitrage (2), sanitaire (3), sol piéton (4).", "sources": ["s5", "s1"]},
+          {"texte": "Label SNJF : F façade, G vitrage, S sanitaire ; E élastique, P plastique.", "sources": ["s1"]},
+          {"texte": "Coupe-feu : le classement EN 13501-2 vaut pour un montage précis (largeur, profondeur, paroi).", "sources": ["s10", "s11"]}
+        ],
+        "conseil": [
+          {"texte": "Acétique : odeur de vinaigre, bon sur verre et carrelage. Neutre : accepte plus de matériaux.", "sources": ["s1"]},
+          {"texte": "Pas d'acétique sur le calcaire : il est sensible aux acides.", "sources": ["s5"]},
+          {"texte": "Miroir : prendre un silicone neutre marqué « miroir ». Sa fiche garantit qu'il n'attaque pas la couche arrière. Éviter l'acétique, à odeur de vinaigre, faute de cette garantie.", "sources": ["s12"]},
+          {"texte": "Joint large ou profond (plus de 10 mm) : mettre un fond de joint avant.", "sources": ["s2"]}
+        ]
+      },
+      "complements": ["Pistolet à cartouche", "Fond de joint en mousse", "Ruban de masquage", "Lisseur", "Dégraissant ou alcool", "Primaire si le support est poreux"],
+      "erreurs": [
+        {"texte": "Vouloir peindre du silicone : la peinture ne tient pas.", "sources": ["s6", "s2"]},
+        {"texte": "Mettre de l'acrylique dehors sur un joint qui bouge : il se déforme et ne revient pas.", "sources": ["s1"]},
+        {"texte": "Peindre l'acrylique trop tôt : la peinture craquelle. Attendre une journée, sauf mention contraire.", "sources": ["s6"]},
+        {"texte": "Oublier que PE, PP et Téflon ne prennent presque aucun mastic.", "sources": ["s3", "s7"]},
+        {"texte": "Boucher un passage coupe-feu avec un mastic ordinaire ou une mousse ordinaire.", "danger": true, "sources": ["s11", "s10"]}
+      ],
+      "professionnel": ["Joint coupe-feu dans un immeuble ou une chaufferie", "Façade en hauteur", "Fuite dans un bassin ou une piscine", "Fissure de mur qui s'élargit"],
+      "faq": [
+        {"q": "Quel mastic se peint ?", "r": "Acrylique, polyuréthane et MS polymère. Jamais le silicone.", "sources": ["s6", "s1"]},
+        {"q": "Acétique ou neutre pour ma salle de bains ?", "r": "Carrelage, verre, émail : acétique. Baignoire ou receveur en acrylique : neutre indiqué pour les matières synthétiques.", "sources": ["s8", "s9"]},
+        {"q": "Pourquoi mon silicone blanc jaunit ?", "r": "Un silicone neutre peut changer de teinte dans une pièce sombre. L'acétique ne le fait pas.", "sources": ["s6", "s3"]},
+        {"q": "Un aquarium, je prends quoi ?", "r": "Seulement un silicone marqué « aquarium ». Un sanitaire ne convient pas. Laisser durcir au moins une semaine puis rincer, selon Bostik. Vérifier le volume maximal : 300 litres chez Rubson.", "sources": ["s5", "s13", "s14"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Les mastics d'étanchéité (avril 2017)", "editeur": "Baselo Presse", "url": "https://baselopresse.fr/batidistribution/produits/etancheite/les-mastics-d-etancheite/pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "SA Sanitaire, silicone acétique, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-SA-Sanitaire-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Silirub NEO5, silicone neutre, fiche technique (mars 2025)", "editeur": "Soudal", "url": "https://www.bati-avenue.com/media/akeneo_connector/media_files/S/i/Silirub_NEO5_fr_Soudal_France_bdc6.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Indicatif des mastics Sika", "editeur": "Sika Belgique", "url": "https://bel.sika.com/content/dam/dms/be01/7/Lijmen%20en%20Voegen%20wijzer%20-%20FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Mapesil AC, silicone acétique, fiche technique (2026)", "editeur": "Mapei", "url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_783878.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Questions fréquentes sur les mastics et colles", "editeur": "Bostik", "url": "https://www.bostik.com/france/fr/bostik-academy/faq-support/", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Soudaflex 36FL, mastic polyuréthane, fiche technique (2018)", "editeur": "Soudal", "url": "https://res.cloudinary.com/champion-direct/image/upload/documents/124695_id2258_soudaflex_36fl.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Bain et cuisine Express, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-BAIN--CUISINE-EXPRESS-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Silicone neutre pour baignoire synthétique, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-BAIN--CUISINE-BAIGNOIRE-SYNTHETIQUE-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Manuel technique coupe-feu, généralités (avril 2014)", "editeur": "Hilti", "url": "https://www.hilti.fr/content/dam/documents/pdf/e2/engineering/d-firestop/Manuel_technique_coupe_feu_G%C3%A9n%C3%A9ralit%C3%A9s_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "L'étanchéité résistante au feu, livre blanc (2023)", "editeur": "Bostik Benelux", "url": "https://www.bostik.com/files/live/sites/shared_bostik/files/documents-brochures/Netherlands/Whitepapers/bostik-benelux-whitepaper-etancheite-resistante-au-feu-fr-2023.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Sil Miroirs, silicone neutre, fiche technique (2018)", "editeur": "Bostik", "url": "https://www.bostik.com/files/live/sites/shared_bostik/files/import-france/ft-sil-mirror-.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Sil Aquarium, fiche technique (2018)", "editeur": "Bostik", "url": "https://www.bostik.com/files/live/sites/shared_bostik/files/import-france/ft-sil-aquarium.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Special Materials Aquarium, fiche technique (septembre 2024)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-SPECIAL-MATERIALS-AQUARIUM-fr_FR.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "refaire-joint-douche",
+      "titre": "Refaire un joint de douche ou de baignoire",
+      "sousCategorie": "collage",
+      "motsCles": ["joint", "silicone sanitaire", "douche", "baignoire", "receveur", "moisissure", "enlève-joint", "lisseur"],
+      "synonymes": ["joint noir", "joint moisi", "joint de baignoire qui se décolle", "silicone salle de bain", "fuite douche"],
+      "reponse": "Enlever tout l'ancien joint, dégraisser, sécher, puis poser un silicone sanitaire. Compter environ 48 h de séchage pour un joint de 5 mm, sauf produit express.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Douche ou baignoire ?",
+        "Émail, céramique, ou acrylique et résine ?",
+        "Joint noir, décollé ou fissuré ?",
+        "De l'eau passe-t-elle derrière, ou en dessous ?",
+        "Combien de temps la salle de bains peut-elle rester sans servir ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Couper l'ancien au cutter, finir à l'enlève-joint, nettoyer à l'alcool, masquer les bords, poser, lisser aussitôt, retirer le ruban.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Baignoire ou receveur en acrylique", "texte": "Silicone neutre prévu pour les matières synthétiques. Beaucoup d'acétiques ne conviennent pas.", "sources": ["s2", "s3"]},
+          {"cas": "Une seule salle de bains", "texte": "Silicone express : séchage annoncé en 1 h environ, selon l'épaisseur. Il faut lisser en 5 à 7 min.", "sources": ["s3"]},
+          {"cas": "Joint encore sain, un peu noir", "texte": "Nettoyer avec un détergent, rincer, sécher, et bien aérer. Si le noir reste ou si le joint se décolle, le refaire.", "sources": ["s10"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Silicone conforme à l'EN 15651-3, l'usage sanitaire : c'est écrit sur la cartouche.", "sources": ["s5", "s6"]},
+          {"texte": "Joint en triangle : au moins 6 mm de contact sur chaque côté.", "sources": ["s5"]},
+          {"texte": "Pose entre 5 ou 10 °C et 40 °C selon le produit : voir la notice.", "sources": ["s1", "s2"]}
+        ],
+        "conseil": [
+          {"texte": "Remplir la baignoire avant de poser le joint : elle descend un peu sous le poids.", "sources": ["s7"]},
+          {"texte": "Lisser dans les 7 minutes, avant que la peau se forme.", "sources": ["s1"]},
+          {"texte": "Remplir la baignoire avant de poser le joint, sans mouiller les bords, et garder l'eau jusqu'au séchage. Sinon, le poids de l'eau tire ensuite sur le joint.", "sources": ["s11", "s12"]},
+          {"texte": "Aérer au moins 10 minutes par jour contre les moisissures.", "sources": ["s4"]}
+        ]
+      },
+      "complements": ["Silicone sanitaire", "Enlève-joint et cutter ou grattoir", "Alcool ménager et chiffons", "Ruban de masquage", "Pistolet à cartouche", "Lisseur"],
+      "erreurs": [
+        {"texte": "Poser du neuf sur l'ancien : le plus souvent, il se décolle.", "sources": ["s8", "s3"]},
+        {"texte": "Poser sur un support humide ou gras.", "sources": ["s1"]},
+        {"texte": "Remettre l'eau trop tôt : le dessus est sec, mais pas le cœur.", "sources": ["s1"]},
+        {"texte": "Mélanger de la javel avec du vinaigre ou un détartrant : gaz toxique.", "danger": true, "sources": ["s13"]},
+        {"texte": "Mettre de l'acétone sur une baignoire en plastique : elle peut l'abîmer.", "sources": ["s9"]}
+      ],
+      "professionnel": [
+        "Mur mou, carrelage qui sonne creux ou plaque de plâtre moisie derrière",
+        "Tache au plafond du dessous",
+        "Receveur ou baignoire qui bouge",
+        "Le joint se décolle à nouveau en quelques semaines"
+      ],
+      "faq": [
+        {"q": "Je peux mettre le silicone par-dessus l'ancien ?", "r": "Non en règle générale. Seuls quelques produits de rénovation le permettent : lire la cartouche.", "sources": ["s8", "s5"]},
+        {"q": "Combien de temps avant de prendre une douche ?", "r": "Environ 48 h pour un joint de 5 mm avec un silicone classique. Express : voir la notice.", "sources": ["s1", "s3"]},
+        {"q": "Il redevient toujours noir, pourquoi ?", "r": "Humidité et manque d'air, ou eau derrière le joint. Aérer, et vérifier l'étanchéité.", "sources": ["s10"]},
+        {"q": "Joint silicone ou joint de carrelage dans l'angle ?", "r": "Silicone : le receveur bouge un peu, et un joint ciment dur se fissure.", "sources": ["s14"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "SA Sanitaire, silicone acétique, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-SA-Sanitaire-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Silicone neutre pour baignoire synthétique, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-BAIN--CUISINE-BAIGNOIRE-SYNTHETIQUE-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Bain et cuisine Express, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-BAIN--CUISINE-EXPRESS-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Réussir la réfection des joints de sa baignoire", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/baignoire/reussir-la-refection-des-joints-de-sa-baignoire.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "ST5 Sanitaire multi-usages, fiche technique (avril 2026)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-ST5-Multi-Purpose-Sanitary-fr_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Mapesil AC, silicone acétique, fiche technique (2026)", "editeur": "Mapei", "url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_783878.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Questions fréquentes sur les mastics et colles", "editeur": "Bostik", "url": "https://www.bostik.com/france/fr/bostik-academy/faq-support/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Discussion : joint silicone de douche à refaire (2023)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-455408-joint-silicone-douche-refaire.php", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Discussion : silicone neuf sur ancien joint", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-238616.php", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Lutter contre les moisissures dans le logement", "editeur": "ARS Auvergne-Rhône-Alpes", "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/lutter-contre-les-moisissures-dans-le-logement", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Resealing around a bathtub (en anglais)", "editeur": "Loctite / Henkel", "url": "https://www.loctiteproducts.com/ideas/build-things/resealing-around-a-bathtub.html", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Caulking the bathroom (lu en extrait, en anglais)", "editeur": "Bob Vila", "url": "https://www.bobvila.com/articles/caulking-the-bathroom/", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Fiche toxicologique n° 157 : eaux et extraits de Javel", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:47beb177-c961-48b3-a74c-2bb0fbd8eaf5/FicheTox_157.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Mémento : les joints parfaits, joints souples en silicone", "editeur": "OTTO-CHEMIE", "url": "https://cdn.archilovers.com/projects/a703961a-0e87-43b6-b797-b4f2147577cb.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "fixation-exterieure",
+      "titre": "Fixer dehors sans que ça rouille",
+      "sousCategorie": "collage",
+      "motsCles": ["extérieur", "inox", "A2", "A4", "zingué", "galvanisé", "corrosion", "bord de mer", "chêne", "ITE", "isolation extérieure"],
+      "synonymes": ["vis qui rouille", "visserie terrasse", "vis bord de mer", "fixer sur façade isolée", "vis pour portail", "coulures de rouille"],
+      "reponse": "Dehors, éviter le zingué simple : inox A2 pour un usage courant. A4 à moins d'un kilomètre de la mer, près d'une piscine ou dans le chêne.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "À quelle distance de la mer, d'une piscine ou d'une route salée l'hiver ?",
+        "Quel matériau : bois, béton, brique, aluminium ?",
+        "Si c'est du bois : pin, chêne, châtaignier, exotique ?",
+        "La façade est-elle isolée par l'extérieur ?",
+        "Quel poids, et prise au vent ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Vis à bois ou terrasse en inox A2, loin de la mer.", "sources": ["s2", "s1"]},
+        "alternatives": [
+          {"cas": "Mer à moins de 1 km, route salée à moins de 10 m", "texte": "Inox A4, vis et chevilles.", "sources": ["s1", "s3"]},
+          {"cas": "Chêne, châtaignier, douglas", "texte": "Bois acides : inox A4 conseillé s'il reste humide.", "sources": ["s3", "s2"]},
+          {"cas": "Gros boulons, ferrures, abri de jardin", "texte": "Galvanisé à chaud, bien plus épais que le zingué. Durée de vie limitée dehors.", "sources": ["s1"]},
+          {"cas": "Façade isolée par l'extérieur", "texte": "Objet léger : cheville pour isolant. Store ou charge lourde : système qui traverse l'isolant jusqu'au mur.", "sources": ["s4", "s5"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Chevilles dehors : l'inox A4 est le choix sûr. L'agrément européen réserve souvent le galvanisé et l'A2 à l'intérieur sec.", "sources": ["s1"]},
+          {"texte": "La corrosion en atmosphère est classée de C1 à C5. L'inox A4 convient en C5, près de la mer.", "sources": ["s3"]},
+          {"texte": "Connecteurs de charpente et leurs vis : même niveau de protection.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Vis plus noble que la pièce : petite vis inox sur grande tôle alu ou galva, d'accord.", "sources": ["s7"]},
+          {"texte": "L'inverse est à éviter : vis zinguée sur grande pièce inox, elle rouille vite.", "sources": ["s7"]},
+          {"texte": "Limiter les endroits où l'eau reste coincée.", "sources": ["s7"]},
+          {"texte": "Bois dur : avant-trou, et au moins 2 vis par largeur de lame.", "sources": ["s2"]},
+          {"texte": "Sur isolation extérieure, refaire l'étanchéité autour de la cheville.", "sources": ["s4"]}
+        ]
+      },
+      "complements": ["Embouts adaptés à l'empreinte", "Foret pour avant-trou", "Chevilles inox A4", "Rondelles isolantes entre deux métaux", "Mastic extérieur"],
+      "erreurs": [
+        {"texte": "Prendre du zingué blanc brillant pour dehors : il est prévu pour l'intérieur sec.", "sources": ["s1"]},
+        {"texte": "Fixer un store, une pompe à chaleur ou un garde-corps dans l'isolant seul : il s'arrache.", "danger": true, "sources": ["s4", "s5"]},
+        {"texte": "Mettre une vis en acier ordinaire dans le chêne : à l'humidité, le fer réagit avec le tanin et fait des taches noires. Prendre de l'inox A4.", "sources": ["s9", "s2"]},
+        {"texte": "Mélanger des vis inox et des ferrures zinguées en milieu très humide.", "sources": ["s7"]},
+        {"texte": "Percer une façade sans repérer les câbles et les tuyaux.", "danger": true}
+      ],
+      "professionnel": [
+        "Store banne, garde-corps, pompe à chaleur, antenne",
+        "Façade isolée sous garantie : demander d'abord à l'installateur",
+        "Bâtiment d'avant juillet 1997 en plaques de fibrociment : risque d'amiante",
+        "Structure porteuse en bord de mer"
+      ],
+      "faq": [
+        {"q": "A2 ou A4, comment les reconnaître ?", "r": "Lire la tête : « A2-70 » ou « A4-80 », par exemple. Le marquage est prévu dès 5 mm sur les têtes hexagonales ou à six pans creux. Sinon, voir la boîte. L'aimant ne prouve rien.", "sources": ["s10"]},
+        {"q": "Pourquoi ma vis inox a rouillé ?", "r": "Souvent le sel, le chlore, ou de la poussière d'acier déposée dessus. Près de la mer, prendre de l'A4. En piscine couverte, l'A4 ne suffit pas pour une charge suspendue : demander un pro.", "sources": ["s11", "s10", "s12"]},
+        {"q": "Je peux fixer ma boîte aux lettres sur l'isolation extérieure ?", "r": "Oui, si elle est légère, avec une cheville pour isolant posée étanche.", "sources": ["s4"]},
+        {"q": "Et mon store banne ?", "r": "Non dans l'isolant. Il faut un ancrage qui rejoint le mur porteur, ou des plots prévus avant l'isolation.", "sources": ["s5", "s8"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Corrosion des fixations : choix par environnement (2015)", "editeur": "Hilti", "url": "https://www.hilti.fr/content/dam/documents/pdf/e2/engineering/a-modular-support/Systemes-supportage-Corrosion.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Vis de terrasse inox A2 et A4 (2014)", "editeur": "HECO", "url": "https://toiture.bilp.fr/client/document/doc-vis-terrasses_9.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Vis SCI A4, fiche technique (août 2026)", "editeur": "Rothoblaas", "url": "https://www.rothoblaas.com/attachments/298672/08_SCI-A4-AISI316_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fixations pour isolants FID II et FID II Plus (2023)", "editeur": "fischer", "url": "https://medias.descours-cabaud.com/d180001/medias/docus/54/00986-23-09-Page-cata_FID-II-_FID-II-Plus_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fixations sur isolation par l'extérieur : gamme TherMax", "editeur": "fischer", "url": "https://www.fischer.fr/fr-fr/produits/fixation-sur-etics-isolation", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Connecteurs ZPRO pour l'extérieur (2024)", "editeur": "Simpson Strong-Tie", "url": "https://www.simpson.fr/sites/default/files/field_download_file/2024/03/13/161258/Flyer-ZPRO_2024_FR_internet.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "L'inox au contact d'autres métaux", "editeur": "Euro Inox / ISER", "url": "https://www.edelstahl-rostfrei.de/fileadmin/user_upload/ISER/downloads/Contact_with_Other_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Discussion : fixations sur façade isolée par l'extérieur", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-481315-fixations-facade-ite.php", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Blocage des tannins du chêne et du châtaignier, rapport final (2017)", "editeur": "FCBA / Codifab", "url": "https://www.codifab.fr/uploads/media/61b09e2fb7779/rapport-blocage-tannins.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Information technique sur l'acier inoxydable (ISO 3506)", "editeur": "Béné Inox", "url": "https://www.bene-inox.com/custom/images/rtf/information-technique-sur-acier-inoxydable-acier-llie2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Stainless steel FAQ (en anglais)", "editeur": "IMOA", "url": "https://www.imoa.info/molybdenum-uses/molybdenum-grade-stainless-steels/molybdenum-grade-stainless-steel-faq.php", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Safe use of stainless steel in swimming pools (en anglais)", "editeur": "Euro Inox / ISER", "url": "https://www.edelstahl-rostfrei.de/fileadmin/user_upload/ISER/downloads/Safe_use_swimmingpools_EN.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "reparer-mur",
+      "titre": "Reboucher un trou ou une fissure",
+      "sousCategorie": "collage",
+      "motsCles": ["rebouchage", "lissage", "enduit", "bande", "calicot", "fissure", "plaque de plâtre", "patch", "ponçage"],
+      "synonymes": ["boucher un trou", "trou dans le placo", "reboucher une fissure", "enduit", "trou de cheville", "mur abîmé"],
+      "reponse": "Petit trou : enduit de rebouchage, puis enduit de lissage. Trou dans une plaque : il faut un support derrière ou un patch ; fissure : reboucher et poser une bande.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quelle taille et quelle profondeur ?",
+        "Quel mur : plâtre, plaque de plâtre, béton, brique ?",
+        "Est-ce un trou ou une fissure ?",
+        "La fissure s'élargit-elle, ou revient-elle après réparation ?",
+        "Y a-t-il une tache ou de l'humidité ?",
+        "Dedans ou dehors ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Gratter, dépoussiérer, reboucher, laisser sécher, poncer, puis lisser. Enduit en pâte : 1 cm d'épaisseur au plus pour celui de Toupret.", "sources": ["s1", "s4"]},
+        "alternatives": [
+          {"cas": "Trou profond dans un mur plein", "texte": "Enduit en poudre : sans limite d'épaisseur pour Le Reboucheur, à utiliser en 30 à 40 minutes.", "sources": ["s5"]},
+          {"cas": "Trou moyen dans une plaque de plâtre", "texte": "Patch autocollant en acier plus large que le trou, recouvert d'enduit en débordant autour.", "sources": ["s2"]},
+          {"cas": "Grand trou dans une plaque", "texte": "Couper un rectangle net, visser des tasseaux derrière la plaque saine, y fixer un morceau de plaque de même épaisseur, puis bandes et enduit.", "sources": ["s9", "s10"]},
+          {"cas": "Fissure fine et stable", "texte": "Reboucher, laisser sécher, égrener, puis bande à fissures et enduit : moins de 4 mm de large pour la bande Toupret.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Fond dur, propre, sain et sec : jamais sur un mur humide ni sur du papier peint.", "sources": ["s1"]},
+          {"texte": "Pose entre 8 et 35 °C, avec 70 % d'humidité de l'air au plus.", "sources": ["s1", "s4"]},
+          {"texte": "Avant de recouvrir : 24 à 48 h pour la pâte, 12 à 24 h pour la poudre, en moyenne.", "sources": ["s1", "s5"]},
+          {"texte": "Enduit de lissage : 3 mm au plus, 4 à 6 h entre deux couches, 12 à 24 h avant peinture.", "sources": ["s4"]},
+          {"texte": "Ne pas mettre un enduit à prise sur un enduit à séchage.", "sources": ["s6"], "aVerifier": true}
+        ],
+        "conseil": [
+          {"texte": "Plusieurs passes fines plutôt qu'une couche épaisse.", "sources": ["s7"]},
+          {"texte": "Masque pour poncer, puis bien dépoussiérer.", "sources": ["s1"]},
+          {"texte": "Pour le grain, voir la fiche « Choisir le bon grain d'abrasif »."},
+          {"texte": "Passer une sous-couche avant la peinture : elle évite que la réparation se voie.", "sources": ["s7", "s10"]}
+        ]
+      },
+      "complements": [
+        "Couteau à enduire et lame large",
+        "Bande à fissures, ou bande à joint pour les plaques",
+        "Patch ou morceau de plaque",
+        "Cale à poncer, abrasif et masque FFP2",
+        "Sous-couche",
+        "Bâche et éponge"
+      ],
+      "erreurs": [
+        {"texte": "Peindre directement sur une fissure : le film de peinture ne la comble pas.", "sources": ["s7"]},
+        {"texte": "Poncer ou peindre avant séchage complet.", "sources": ["s7"]},
+        {"texte": "Reboucher sur un mur humide sans chercher d'où vient l'eau.", "sources": ["s7"]},
+        {"texte": "Refaire toujours le même rebouchage sur une fissure qui bouge.", "sources": ["s7"]},
+        {"texte": "Poncer un vieux mur sans penser au plomb et à l'amiante. Voir la fiche « Équipements de protection (EPI) ».", "danger": true}
+      ],
+      "professionnel": [
+        "Fissure de plus de 2 mm, en escalier, traversante, ou qui s'élargit",
+        "Portes ou fenêtres qui ferment mal en même temps",
+        "Plafond qui bombe ou qui craque",
+        "Tache d'humidité ou plaque molle"
+      ],
+      "faq": [
+        {"q": "Pourquoi ma fissure revient ?", "r": "Le support bouge, ou la bande a été mal posée. Reprendre le joint avec une bande ; si elle revient encore, faire chercher la cause.", "sources": ["s7"]},
+        {"q": "Comment savoir si une fissure est grave ?", "r": "Moins de 0,2 mm, et jusqu'à 2 mm si elle ne bouge pas : en général sans danger. La mesurer et la photographier avec la date pour la suivre.", "sources": ["s8"]},
+        {"q": "Rebouchage ou lissage, c'est quoi la différence ?", "r": "Le rebouchage remplit le trou. Le lissage est une couche fine, 3 mm au plus, qui rend le mur lisse avant peinture.", "sources": ["s1", "s4"]},
+        {"q": "Je peux remettre une cheville dans l'enduit ?", "r": "Non pour une charge : l'enduit finit le mur, il ne porte pas. Voir la fiche « Trou trop grand, cheville qui tourne, mur qui s'effrite »."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique : enduit de rebouchage en pâte (juin 2024)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_ENDUIT_DE_REBOUCHAGE_PATE_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Fiche produit : réparateur de plaque Patch'Up 15 cm", "editeur": "Bati-Avenue / Semin", "url": "https://www.bati-avenue.com/media/akeneo_connector/media_files/E/1/E136178055_01_0d76.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fiche technique : bande pour le traitement des fissures (mars 2025)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_BANDE_POUR_LE_TRAITEMENT_DES_FISSURES_PRO_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche technique : enduit de lissage System 1 (octobre 2025)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_SYSTEM_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche technique : Le Reboucheur, enduit en poudre (juin 2024)", "editeur": "Toupret", "url": "https://bo.toupret.com/storage/media/shares/FT_TOUPRET_LE_REBOUCHEUR_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Le compagnon Placo : les finitions (2020, lu en extrait)", "editeur": "Placo", "url": "https://www.placo.fr/documents/compagnon-placo/5-le-compagnon-placo-les-finitions-01-2020.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fissure sur une plaque de plâtre : causes et réparation", "editeur": "Habitatpresto", "url": "https://www.habitatpresto.com/mag/revetement/mur/fissure-placo", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fissures maison : quand s'inquiéter ?", "editeur": "Groupama", "url": "https://www.groupama.fr/assurance-habitation/conseils/fissure-maison/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Réparer un trou dans une plaque de plâtre", "editeur": "Les Pompiers du Bâtiment", "url": "https://www.lespompiersdubatiment.com/comment-reparer-trou-dans-un-mur-en-plaques-de-platre/", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Réparer un trou dans du placo", "editeur": "Carrément Marteau", "url": "https://carrement-marteau.com/conseils-bricolage/comment-reparer-un-trou-dans-le-placo.php", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "securite-maison",
+      "titre": "Sécuriser la maison et la boîte aux lettres",
+      "sousCategorie": "portes",
+      "motsCles": ["boîte aux lettres", "cadenas", "judas", "entrebâilleur", "verrou de fenêtre", "coffre-fort", "alarme", "caméra", "cambriolage"],
+      "synonymes": ["boite aux lettre normalisée", "antivol", "œilleton", "protéger sa maison", "caméra de surveillance", "coffre fort", "norme La Poste"],
+      "reponse": "Commencer par fermer chaque accès : porte, fenêtres, garage. L'alarme et la caméra complètent, et la caméra ne doit filmer que chez soi.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Que veut-il protéger : porte, fenêtre, cabane, courrier ?",
+        "Maison ou appartement, rez-de-chaussée ou étage ?",
+        "Que demande son contrat d'assurance ?",
+        "Locataire, propriétaire ou copropriété ?",
+        "Pour la boîte aux lettres : date du permis de construire, dedans ou dehors ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Porte : serrure fiable, judas et entrebâilleur. Voir aussi la fiche « Choisir une serrure ».", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Boîte aux lettres d'une maison", "texte": "Modèle normalisé d'extérieur NF D27-405 : 26 x 26 x 34 cm au moins, fente de 23,5 x 2,4 cm.", "sources": ["s3", "s4"]},
+          {"cas": "Fenêtre accessible", "texte": "Poignée à clé ou verrou, et anti-dégondage. Coulissante : verrou en haut et en bas du vantail.", "sources": ["s5"]},
+          {"cas": "Cabane, cave, portail", "texte": "Cadenas classé EN 12320, à anse protégée, avec un porte-cadenas aussi solide.", "sources": ["s6", "s7"]},
+          {"cas": "Papiers et bijoux", "texte": "Coffre-fort certifié, fixé au sol ou au mur, hors de la vue des visiteurs.", "sources": ["s1", "s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Boîte aux lettres normalisée si le permis de construire est postérieur au 12 juillet 1979, une par logement : arrêté du 29 juin 1979. L'AFNOR écrit 1er juillet.", "sources": ["s4", "s9", "s10"]},
+          {"texte": "Caméra : seulement l'intérieur de sa propriété, jardin et accès privé compris. Jamais la rue ni le voisin.", "sources": ["s2"]},
+          {"texte": "Prévenir les personnes qui travaillent chez soi, et ne pas les filmer en permanence.", "sources": ["s2"]},
+          {"texte": "Sirène audible de la rue : pas de limite nationale, mais la mairie peut fixer des règles.", "sources": ["s11"]},
+          {"texte": "Vol : le déclarer à l'assureur ; le contrat ne peut pas donner moins de 2 jours ouvrés.", "sources": ["s12"]}
+        ],
+        "norme": [
+          {"texte": "Boîte aux lettres : NF D27-404 dedans, NF D27-405 dehors.", "sources": ["s4", "s9"]},
+          {"texte": "Serrure de la boîte compatible avec le passe du facteur.", "sources": ["s3", "s4"]},
+          {"texte": "Cadenas EN 12320 : sécurité de 1 (faible) à 6 (très forte). Certains bons modèles ne sont pas classés.", "sources": ["s6"]},
+          {"texte": "Coffre : EN 14450 pour les niveaux S1 et S2, EN 1143-1 pour les coffres plus résistants, de 0 à VI.", "sources": ["s8"]}
+        ],
+        "conseil": [
+          {"texte": "Boîte aux lettres : dessous à plus de 1 m du sol, dessus à moins de 1,50 m.", "sources": ["s4"]},
+          {"texte": "La police et la gendarmerie proposent un conseil sur place, avec un référent sûreté.", "sources": ["s1"]},
+          {"texte": "Absence : opération tranquillité vacances, gratuite. S'inscrire au moins 3 jours avant en zone police, la veille en zone gendarmerie.", "sources": ["s13"]},
+          {"texte": "Entrebâilleur de fenêtre : 10 cm d'ouverture au plus, posé hors de portée des enfants.", "sources": ["s5"]},
+          {"texte": "Photographier les objets de valeur et garder les factures.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Vis et chevilles adaptées au mur ou à la porte",
+        "Porte-cadenas",
+        "Éclairage à détecteur ou programmateur de lampe",
+        "Piles pour l'alarme et la caméra",
+        "Plaque de nom pour la boîte aux lettres",
+        "Fixations du coffre"
+      ],
+      "erreurs": [
+        {"texte": "Régler la caméra sur le trottoir pour surveiller sa voiture : interdit.", "sources": ["s2"]},
+        {"texte": "Cacher la clé sous le paillasson, dans la boîte aux lettres ou un pot de fleurs.", "sources": ["s1"]},
+        {"texte": "Laisser une clé à l'intérieur d'une porte vitrée.", "sources": ["s1"]},
+        {"texte": "Mettre un gros cadenas sur un porte-cadenas fragile : le point faible cède en premier."},
+        {"texte": "Condamner une fenêtre ou une sortie sans garder la clé à portée : on doit pouvoir sortir en cas de feu.", "danger": true}
+      ],
+      "professionnel": [
+        "Porte blindée, ou porte de palier qui peut être coupe-feu",
+        "Alarme reliée à une société de surveillance",
+        "Coffre lourd à sceller",
+        "Copropriété : sirène ou caméra sur la façade, à faire autoriser"
+      ],
+      "faq": [
+        {"q": "Ma boîte aux lettres doit être au bord de la rue ?", "r": "La Poste le demande. Une réponse ministérielle de 2013 dit pourtant que les textes ne l'imposent pas : voir avec le facteur, surtout pour une maison ancienne.", "sources": ["s3", "s9"]},
+        {"q": "Je peux filmer la rue devant chez moi ?", "r": "Non, même pour surveiller sa voiture. Orienter ou masquer l'image pour ne voir que sa propriété.", "sources": ["s2"]},
+        {"q": "La caméra du voisin filme chez moi, que faire ?", "r": "En parler d'abord avec lui. Sinon : plainte à la CNIL, police, gendarmerie ou justice.", "sources": ["s14"]},
+        {"q": "Que faire après un cambriolage ?", "r": "Appeler le 17, ne rien toucher, porter plainte, puis prévenir l'assureur.", "sources": ["s1", "s12"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Contre les cambriolages, ayez les bons réflexes (dépliant)", "editeur": "Ministère de l'Intérieur", "url": "https://www.puy-de-dome.gouv.fr/contenu/telechargement/8508/103785/file/depliant.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "La vidéosurveillance chez soi", "editeur": "CNIL", "url": "https://cnil.fr/fr/la-videosurveillance-videoprotection-chez-soi", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Boîte aux lettres normalisée : dimensions et pose", "editeur": "La Poste", "url": "https://www.laposte.fr/normes-boite-aux-lettres-normalisee", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "L'abc de la boîte aux lettres, habitat individuel (2008)", "editeur": "La Poste / ville d'Écully", "url": "https://www.ecully.fr/fileadmin/user_upload/abc_de_la_boite_aux_lettres_-_habitats_individuels.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Améliorer la sécurité de ses fenêtres", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/securite-fenetre", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "La norme EN 12320 des cadenas, en anglais (source secondaire)", "editeur": "SBE Direct", "url": "https://sbedirect.com/en/blog/article/the-en-12320-standard-the-world-s-strongest-security-padlock-classification.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Choisir le bon cadenas", "editeur": "Reichelt", "url": "https://www.reichelt.com/magazin/fr/conseils/choisir-le-bon-cadenas-pour-une-securite-optimale/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Normes et certifications des coffres-forts, en anglais", "editeur": "Fichet-Bauche", "url": "https://fichet-bauche.com/standards-certifications", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Réponse ministérielle n° 9186 sur l'emplacement de la boîte aux lettres (2013)", "editeur": "Assemblée nationale", "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE9186.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "NF D27-405, boîtes aux lettres extérieures (décembre 2014) : présentation", "editeur": "AFNOR", "url": "https://www.boutique.afnor.org/fr-fr/norme/nf-d27405/boites-aux-lettres-a-ouverture-totale-recommandees-pour-toutes-habitations-et-faisant-l-objet-de-l-arret/fa181591/43735", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Réglementation des alarmes et caméras", "editeur": "Selectra", "url": "https://selectra.info/domotique/securite/reglementation-videosurveillance-alarme", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Assurance habitation et vol", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2028", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Opération tranquillité vacances", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34634?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Mon voisin installe une caméra qui filme mon domicile", "editeur": "CNIL", "url": "https://www.cnil.fr/fr/cnil-direct/question/mon-voisin-installe-une-camera-qui-filme-mon-domicile-quels-sont-mes-recours?visiteur=pro", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "tringle-store",
+      "titre": "Poser une tringle, un rail ou un store",
+      "sousCategorie": "chevilles",
+      "motsCles": ["tringle", "rail", "rideau", "store", "enrouleur", "vénitien", "linteau", "cordon", "sans perçage"],
+      "synonymes": ["barre à rideaux", "triangle à rideau", "accrocher des rideaux", "store sans percer", "fixer un store", "rideau trop lourd"],
+      "reponse": "Tringle : prévoir 15 à 20 cm de plus que la fenêtre de chaque côté, et un support au milieu si elle est longue. Store : tenir la chaînette tendue et hors de portée des enfants.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel mur au-dessus de la fenêtre : béton, brique, plaque ?",
+        "Quelle largeur de fenêtre, et quelle place sur les côtés ?",
+        "Voilage léger ou rideau lourd et doublé ?",
+        "Peut-on percer : location, fenêtre PVC sous garantie ?",
+        "Y a-t-il de jeunes enfants ?",
+        "Radiateur, coffre de volet ou poignée qui gêne ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Tringle au mur sur deux supports, plus un au centre pour une grande largeur, avec des chevilles choisies selon le mur.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Linteau en béton trop dur ou ferraillé", "texte": "Ne pas couper le fer : fixer de chaque côté de la fenêtre, ou poser un rail au plafond.", "sources": ["s3"]},
+          {"cas": "Pas de place au-dessus de la fenêtre", "texte": "Rail ou supports au plafond, repris dans une partie solide.", "sources": ["s3", "s1"]},
+          {"cas": "Fenêtre PVC, sans percer", "texte": "Petit store : supports serrés sur l'ouvrant, ou modèle adhésif. Limite citée pour l'adhésif : environ 1,20 m de large.", "sources": ["s4"]},
+          {"cas": "Grand store ou store lourd", "texte": "Le visser, de préférence au mur ou au plafond. Un guide limite l'adhésif à 1,5 kg en pratique et les clips à 3 kg.", "sources": ["s4", "s11"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "NF EN 13120 : sécurité des stores intérieurs, pensée pour les enfants de 0 à 42 mois.", "sources": ["s5"]},
+          {"texte": "Un avertissement sur le risque d'étranglement doit être visible sur le store à commande manuelle, sur l'emballage et dans la notice.", "sources": ["s5"]},
+          {"texte": "Commande tendue par une fixation : au moins 1,50 m entre le sol et la chaînette quand la hauteur de pose est connue, selon un fabricant.", "sources": ["s6", "s7"]},
+          {"texte": "Plafond en plaques sur ossature : 2 kg au plus, tous les 1,20 m. Plus lourd : dans la structure.", "sources": ["s8"]}
+        ],
+        "conseil": [
+          {"texte": "Compter en tissu 2 à 2,5 fois la largeur de la fenêtre.", "sources": ["s1"]},
+          {"texte": "Charge : lire la fiche de la tringle. Exemple IKEA Hugad : 10 kg bien répartis, avec un support tous les 1,40 m.", "sources": ["s12"]},
+          {"texte": "Présenter les supports au niveau à bulle avant de percer."},
+          {"texte": "Avec un enfant : choisir un store sans cordon, à ressort ou motorisé.", "sources": ["s2", "s6"]}
+        ]
+      },
+      "complements": [
+        "Chevilles adaptées au mur : voir la fiche « Reconnaître son mur avant de percer »",
+        "Support central et embouts",
+        "Anneaux, crochets ou glisseurs",
+        "Niveau, mètre et crayon",
+        "Foret béton",
+        "Fixation de chaînette pour la sécurité des enfants"
+      ],
+      "erreurs": [
+        {"texte": "Laisser pendre une boucle de cordon ou de chaînette : un enfant peut s'étrangler sans bruit, très vite.", "danger": true, "sources": ["s2"]},
+        {"texte": "Placer un lit d'enfant ou un meuble sous un store à cordon.", "danger": true, "sources": ["s2", "s9"]},
+        {"texte": "Percer au-dessus de la fenêtre sans chercher les câbles, surtout avec un volet électrique.", "danger": true},
+        {"texte": "Prendre une tringle à la largeur exacte de la fenêtre : les rideaux ouverts cachent la vitre.", "sources": ["s1"]},
+        {"texte": "Percer une fenêtre neuve en PVC sans lire sa garantie.", "sources": ["s4"]}
+      ],
+      "professionnel": [
+        "Grande baie avec rideaux très lourds",
+        "Store motorisé à raccorder au réseau électrique",
+        "Plafond ou mur qui s'effrite",
+        "Doute sur l'amiante avant de percer"
+      ],
+      "faq": [
+        {"q": "Ma perceuse n'entre pas au-dessus de la fenêtre, pourquoi ?", "r": "C'est souvent un linteau en béton armé. Perforateur si le béton est nu ; si l'on touche du fer, décaler le trou.", "sources": ["s3"]},
+        {"q": "Je peux percer ma fenêtre PVC ?", "r": "Mieux vaut éviter : le fabricant de la fenêtre peut retirer sa garantie. Choisir une fixation sans perçage ou le mur.", "sources": ["s4"]},
+        {"q": "Les fixations sans perçage tiennent bien ?", "r": "Pour un petit store, oui. Elles tiennent moins dans le temps, surtout à la chaleur, et ne vont pas sur toutes les fenêtres.", "sources": ["s10"]},
+        {"q": "Combien de supports pour une grande tringle ?", "r": "Un à chaque bout et un au centre pour qu'elle ne plie pas. Suivre la notice pour l'écart entre supports.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Mesurer et poser ses rideaux", "editeur": "Pfister", "url": "https://www.pfister.ch/fr/vorhang/vorhaenge-montieren", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Sécurité des cordons de stores", "editeur": "Santé Canada", "url": "https://www.canada.ca/fr/sante-canada/services/securite-domicile/securite-cordons-stores.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Discussion : poser une tringle sur un linteau (2024)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-477852-installation-tringles-presence.php", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Percer une fenêtre pour poser un store ?", "editeur": "Rue du Store", "url": "https://www.ruedustore.fr/blog/?p=6597", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Priorité à la sécurité des enfants : normes des stores", "editeur": "Groupement Actibaie", "url": "https://www.groupement-actibaie.org/nos-metiers/stores/en-pratique/priorite-la-securite-des-enfants", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Les stores et la sécurité des enfants : EN 13120", "editeur": "Isotra", "url": "https://www.storesisotra.fr/les-stores-ne-doivent-representer-aucun-danger-pour-les-enfants", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche d'information : stores et sécurité des enfants", "editeur": "HEMA", "url": "https://hema.com/on/demandware.static/-/Sites/fr_BE/dw6a32b489/pdf/HEMA_fiche_de-information-securite-enfant.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Guide de mise en œuvre : fixation d'objets, NF DTU 25.41 et 25.42 (2018)", "editeur": "Pladur", "url": "https://corporate.pladur.com/siteassets/page-assets/interactive-selector/guidemiseenoeuvre-pladur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Projet de décision européenne sur les stores à cordons (2011)", "editeur": "Commission européenne / Assemblée nationale", "url": "https://www.assemblee-nationale.fr/europe/pdf/doc_e/e6105.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Stores sans perçage", "editeur": "Habitatpresto", "url": "https://www.habitatpresto.com/mag/fenetres/volets-stores/stores-sans-percage-infos", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Store de fenêtre sans percer : poids et compatibilité", "editeur": "Guide Fenêtre", "url": "https://www.guidefenetre.com/blog/store-fenetre/", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Tringle Hugad, fiche produit : charge et supports", "editeur": "IKEA", "url": "https://www.ikea.com/fr/fr/p/hugad-tringle-a-rideau-blanc-30217140/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    }
+  ]
+}

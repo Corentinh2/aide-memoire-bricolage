@@ -1,0 +1,1242 @@
+{
+  "fiches": [
+    {
+      "id": "perceuse-visseuse-perforateur",
+      "titre": "Perceuse, visseuse ou perforateur ?",
+      "sousCategorie": "percage",
+      "motsCles": ["perceuse", "percussion", "perforateur", "pneumatique", "joules", "couple", "Nm", "SDS-plus", "SDS-max", "visseuse à chocs"],
+      "synonymes": ["perceuse qui tape", "marteau perforateur", "perfo", "visseuse à choc", "perceuse sans fil", "percer du béton"],
+      "reponse": "Bois, métal et vissage : perceuse-visseuse. Briques : modèle à percussion ; béton ou pierre dure : perforateur SDS-plus.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Que faut-il percer : bois, métal, brique, béton, carrelage ?",
+        "Quel diamètre et quelle profondeur ?",
+        "Combien de trous, et à quelle fréquence ?",
+        "Faut-il aussi visser, ou casser au burin ?",
+        "Une prise électrique est-elle proche ?",
+        "Le client a-t-il déjà des batteries d'une marque ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Pour un logement : une perceuse-visseuse sans fil à deux vitesses, et un perforateur SDS-plus si les murs sont en béton.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Murs en brique ou en béton tendre", "texte": "Perceuse à percussion : le foret tourne et fait de petits va-et-vient.", "sources": ["s3", "s1"]},
+          {"cas": "Gros diamètres et béton dur, usage intensif", "texte": "Perforateur SDS-max : par exemple 8,8 J, trous de 12 à 40 mm, mais 6,8 kg.", "sources": ["s4"]},
+          {"cas": "Longues vis, tire-fonds, vis autoforeuses", "texte": "Visseuse à chocs : elle frappe dans le sens de la rotation et ne tord pas le poignet.", "sources": ["s5"]},
+          {"cas": "Quelques trous dans le béton", "texte": "Perceuse filaire à percussion de plus de 500 W.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Perforer ou buriner demande des accessoires à queue SDS. Un foret à queue ronde se monte sur un mandrin adapté, sans percussion.", "sources": ["s2"]},
+          {"texte": "Perforateur : utiliser la poignée supplémentaire et tenir l'outil à deux mains.", "sources": ["s2"]},
+          {"texte": "Exemple de capacités d'un SDS-plus : 24 mm dans le béton, 13 mm dans l'acier, 30 mm dans le bois.", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Joules (J) : force de chaque frappe. Environ 3 J pour un particulier, 8,8 J sur un gros SDS-max.", "sources": ["s6", "s4"]},
+          {"texte": "Newton-mètre (Nm) : force de serrage. Une perceuse-visseuse peut aller jusqu'à 80 Nm.", "sources": ["s7"]},
+          {"texte": "Visseuses à chocs de 12 V comparées : 105 à 147 Nm.", "sources": ["s5"]},
+          {"texte": "SDS-plus et SDS-max ne sont pas interchangeables.", "sources": ["s6"]},
+          {"texte": "Les watts ne suffisent pas pour comparer : certains modèles de 1 000 W ne font pas mieux que des 750 W.", "sources": ["s8"]}
+        ]
+      },
+      "complements": [
+        "Forets adaptés à chaque matériau",
+        "Embouts de vissage, renforcés pour une visseuse à chocs",
+        "Deuxième batterie et chargeur",
+        "Détecteur de câbles et de tuyaux",
+        "Lunettes, casque antibruit et masque : voir la fiche EPI",
+        "Mandrin à queue SDS pour les forets ronds"
+      ],
+      "erreurs": [
+        {"texte": "Vendre une perceuse à percussion sans fil pour un immeuble en béton : elle reste limitée, même en 18 V.", "sources": ["s7"]},
+        {"texte": "Laisser la percussion pour le bois, le métal ou le vissage : elle ne sert à rien.", "sources": ["s1"]},
+        {"texte": "Monter un foret SDS-max sur un perforateur SDS-plus.", "sources": ["s6"]},
+        {"texte": "Tenir un perforateur d'une seule main : si le foret se bloque, l'outil peut échapper.", "danger": true, "sources": ["s2"]},
+        {"texte": "Percer sans lunettes ni protection des oreilles : éclats et bruit.", "danger": true, "sources": ["s9"]}
+      ],
+      "professionnel": [
+        "Gros trous traversants dans un mur en béton : carottage",
+        "Perçage d'un mur porteur, d'une poutre ou d'une dalle",
+        "Démolition lourde : location ou artisan",
+        "Doute sur la présence d'amiante"
+      ],
+      "faq": [
+        {"q": "Ma perceuse à percussion n'avance plus dans le béton, pourquoi ?", "r": "Le béton dur demande un perforateur : sa frappe est plus puissante et il faut moins appuyer. Vérifier aussi l'usure du foret.", "sources": ["s10", "s11"]},
+        {"q": "Quelle différence entre percussion et pneumatique ?", "r": "La perceuse à percussion fait vibrer le mandrin. Le perforateur a une course de frappe plus longue et plus puissante.", "sources": ["s3", "s8"]},
+        {"q": "Une visseuse à chocs perce-t-elle les murs ?", "r": "Non, elle est faite pour visser : ses chocs aident la rotation, ils ne poussent pas vers l'avant. Pour la brique ou le béton tendre, une perceuse à percussion ; pour le béton dur, un perforateur.", "sources": ["s5", "s10", "s11"]},
+        {"q": "Un perforateur peut-il remplacer la perceuse ?", "r": "Oui pour percer sans frappe avec un mandrin adapté, mais il est plus lourd pour visser des meubles.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide d'achat des perceuses sans fil", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-perceuses-sans-fil-n4305", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Notice du perforateur GBH 240 (décembre 2025)", "editeur": "Bosch", "url": "https://www.bosch-pt.co.kr/manuals/professional/kr/ko/online-manual/200624448/Resources/pdf/GBH%20240_GBH%20240%20F__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Glossaire des perceuses sans fil", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/glossaire-perceuses-sans-fil-glossaire-n15937/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Fiche du perforateur SDS-max GBH 5-40 DCE", "editeur": "Bosch", "url": "https://res.cloudinary.com/afdb/raw/upload/s--DeXj8wVG--/v1/documents/867383_perforateur_sds_max_b.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Comparatif des visseuses à chocs sans fil", "editeur": "Zone Outillage", "url": "https://www.zone-outillage.fr/comparatif-outillage/batiment/visseuse-chocs-sans-fil", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Comparatif des perforateurs", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/comparatifs/meilleur-perforateur-comparatif/", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Choisir une perceuse-visseuse à batterie", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-choisir-perceuse-visseuse-batterie-9120/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Guide d'achat des perceuses à percussion", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-perceuses-a-percussion-n6299/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Conseils pour les perceuses sans fil", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-perceuses-sans-fil-n6447/", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Perceuses à percussion : ce qu'il faut savoir", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/article/perceuses-a-percussion", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Marteaux perforateurs", "editeur": "Bosch", "url": "https://www.bosch-diy.com/be/fr/all-about-diy/marteaux-perforateurs", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "forets-materiau",
+      "titre": "Quel foret pour quel matériau ?",
+      "sousCategorie": "percage",
+      "motsCles": ["foret", "mèche", "béton", "bois", "métal", "HSS", "cobalt", "inox", "multi-matériaux", "carrelage", "verre", "vitesse", "diamètre"],
+      "synonymes": ["mèche à béton", "mèche à fer", "foret inox", "foret universel", "foret qui chauffe", "quel diamètre de foret"],
+      "reponse": "Choisir le foret selon la matière : pointe carbure pour le mur, pointe centrale pour le bois, HSS pour le métal. Inox : HSS au cobalt.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quel matériau exactement ?",
+        "Quel diamètre, et pour quelle cheville ou vis ?",
+        "Quelle épaisseur à traverser ?",
+        "Quelle machine : mandrin rond ou SDS ?",
+        "Combien de trous à faire ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Un petit jeu pour chaque famille : bois, métal et béton. C'est mieux qu'un grand coffret bas de gamme.", "sources": ["s4"]},
+        "alternatives": [
+          {"cas": "Le client change souvent de matériau", "texte": "Foret multi-matériaux : béton, brique, carrelage tendre, bois, plastique, acier et aluminium.", "sources": ["s5"]},
+          {"cas": "Inox", "texte": "Foret HSS-Co : acier rapide avec du cobalt, résistant à la chaleur et à l'usure.", "sources": ["s3"]},
+          {"cas": "Carrelage dur ou grès cérame", "texte": "Foret diamanté ou carbure spécial : voir la fiche « Percer du carrelage ».", "sources": ["s6", "s7"]},
+          {"cas": "Verre", "texte": "Foret pour verre, basse vitesse, refroidi à l'eau. Jamais sur du verre trempé : il éclate.", "sources": ["s12", "s13", "s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Foret multi-matériaux : percussion pour béton, pierre et brique pleine ; rotation seule pour métal, bois, plastique, brique creuse et carrelage.", "sources": ["s5"]},
+          {"texte": "Perforateur : foret à queue SDS du bon type, SDS-plus ou SDS-max.", "sources": ["s8"]}
+        ],
+        "conseil": [
+          {"texte": "Plus le matériau est dur, plus on tourne lentement.", "sources": ["s9"]},
+          {"texte": "Plus le trou est grand, plus on tourne lentement.", "sources": ["s10"]},
+          {"texte": "Métal : percer d'abord un petit trou si le diamètre final dépasse 6 mm.", "sources": ["s9"]},
+          {"texte": "Vis à bois : avant-trou d'environ 2/3 du diamètre de la vis.", "sources": ["s11"]},
+          {"texte": "Cheville : le diamètre du foret est écrit sur l'emballage. En cas de doute, percer plus petit puis élargir.", "sources": ["s10"]},
+          {"texte": "Métal : une goutte d'huile de coupe limite l'échauffement.", "sources": ["s14", "s6"]}
+        ]
+      },
+      "complements": [
+        "Coffrets bois, métal et béton",
+        "Huile de coupe",
+        "Pointeau pour marquer le métal",
+        "Butée de profondeur",
+        "Serre-joints ou étau",
+        "Lunettes et masque : voir la fiche EPI"
+      ],
+      "erreurs": [
+        {"texte": "Percer du béton avec un foret à métaux : il est détruit très vite.", "sources": ["s1"]},
+        {"texte": "Percer le métal ou le bois avec la percussion.", "sources": ["s5"]},
+        {"texte": "Appuyer plus fort quand le foret n'avance plus : la pointe s'abîme et le trou ne va pas plus vite.", "sources": ["s11"]},
+        {"texte": "Tenir la pièce à la main : elle peut tourner avec le foret. La serrer dans un étau.", "danger": true, "sources": ["s11"]},
+        {"texte": "Relâcher sa prise en fin de perçage : l'effort est brutal quand le foret traverse.", "danger": true, "sources": ["s11"]}
+      ],
+      "professionnel": ["Verre trempé : perçage impossible après fabrication, voir un vitrier", "Acier très dur ou pièce de sécurité", "Trous nombreux dans du béton armé"],
+      "faq": [
+        {"q": "Comment reconnaître un foret à béton ?", "r": "Sa pointe porte une plaquette en carbure, en forme de V. Le foret à bois a une pointe centrale fine.", "sources": ["s1"]},
+        {"q": "Mon foret bleuit et ne perce plus l'inox", "r": "Il a trop chauffé. Prendre un foret au cobalt, tourner lentement et lubrifier.", "sources": ["s14", "s3"]},
+        {"q": "Un foret HSS perce-t-il le bois ?", "r": "Oui, mais surtout pour les petits diamètres. Au-delà, une mèche à bois est plus nette.", "sources": ["s1"]},
+        {"q": "Un seul foret pour tout, c'est vrai ?", "r": "Il existe des multi-matériaux, mais il faut changer de mode et de vitesse. Pas pour le grès cérame dur.", "sources": ["s5"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Glossaire des perceuses sans fil", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/glossaire-perceuses-sans-fil-glossaire-n15937/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Choisir ses mèches et forets", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-choisir-meches-forets-13037/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Forets au cobalt pour inox (HSS-Co)", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/pro-stainless-steel-hss-co-spiraalboorset-3089841-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide d'achat des perceuses à percussion", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-perceuses-a-percussion-n6299/", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Foret multi-matériaux EXPERT CYL-9", "editeur": "Bosch", "url": "https://www.bosch-professional.com/fr/fr/foret-expert-cyl-9-multi-construction-2867205-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Percer du carrelage", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-du-carrelage", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Percer du carrelage dur avec un foret carbure", "editeur": "Bosch", "url": "https://www.bosch-professional.com/fr/fr/innovation/tile-drilling/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Notice du perforateur GBH 240 (décembre 2025)", "editeur": "Bosch", "url": "https://www.bosch-pt.co.kr/manuals/professional/kr/ko/online-manual/200624448/Resources/pdf/GBH%20240_GBH%20240%20F__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Questions fréquentes sur les outils électriques", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/questions-frequemment-posees", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Conseils pour les perceuses sans fil", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-perceuses-sans-fil-n6447/", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice de la perceuse-visseuse à percussion DHP486 (2025)", "editeur": "Makita", "url": "https://www.makita.ca/data/upload/owners_manuals/DHP486%20-%20EN%20FR%20SP_Bill29.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "La trempe du verre", "editeur": "Infovitrail", "url": "https://infovitrail.com/contenu.php/fr/d/---la-trempe-du-verre/2968c3df-85c7-482a-bf07-a4c3c64d3c59", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Verre trempé : définition", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/definitions/maison-verre-trempe-10971/", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Perçage inox et métaux durs : choisir les bons forets", "editeur": "Pièces et Pneus (blog)", "url": "https://blog.piecesetpneus.com/?p=158428", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "foret-bloque-perce-pas",
+      "titre": "Foret bloqué ou qui ne perce plus",
+      "sousCategorie": "percage",
+      "motsCles": ["foret coincé", "armature", "fer à béton", "linteau", "foret usé", "marche arrière", "limiteur de couple", "tuyau percé", "câble"],
+      "synonymes": ["le foret n'avance plus", "mèche coincée dans le mur", "je tombe sur du métal", "ça ne perce pas", "j'ai percé un tuyau"],
+      "reponse": "Arrêter d'appuyer, puis vérifier le sens de rotation, le mode et l'usure du foret. S'il bute net sur du métal, c'est peut-être une armature : déplacer le trou.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Le foret est-il coincé, ou tourne-t-il sans avancer ?",
+        "À quelle profondeur bute-t-il ?",
+        "Est-ce au-dessus d'une porte ou d'une fenêtre ?",
+        "Quelle machine, quel foret, quel mode ?",
+        "Quelle poussière sort : grise, rouge, noire, métallique ?",
+        "Un tuyau ou un câble peut-il passer là ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Foret coincé dans une perceuse : inverser le sens et reculer doucement, en tenant fermement.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Foret coincé dans un perforateur", "texte": "Éteindre, libérer l'outil du foret resté dans le mur, puis débloquer le foret. Ne pas redémarrer outil bloqué.", "sources": ["s3"]},
+          {"cas": "Trou bouché par la poussière", "texte": "Tourner au ralenti et ressortir un peu le foret, plusieurs fois.", "sources": ["s1"]},
+          {"cas": "Fer à béton touché", "texte": "Déplacer le trou. S'il faut vraiment traverser : perforateur, foret à tête carbure et avis d'un professionnel.", "sources": ["s4", "s2"]},
+          {"cas": "Au-dessus d'une fenêtre", "texte": "Souvent un linteau armé : fixer de chaque côté, ou au plafond.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Le limiteur de couple (débrayage) coupe l'entraînement quand le foret se coince. Tenir quand même l'outil à deux mains.", "sources": ["s3"]},
+          {"texte": "Changer le sens de rotation uniquement machine arrêtée.", "sources": ["s3", "s1"]},
+          {"texte": "Percer le mur en rotation à droite, avec le mode percussion pour le béton.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Vérifier dans l'ordre : sens de rotation, mode, foret adapté, foret usé, machine assez puissante."},
+          {"texte": "Passer un détecteur bien à plat sur le mur, plusieurs fois au même endroit.", "sources": ["s5"]},
+          {"texte": "Couper le courant avant de percer près d'un câble possible.", "sources": ["s5"]},
+          {"texte": "Prendre un foret neuf et de qualité : un foret usé frotte et se bloque plus.", "sources": ["s6"]}
+        ]
+      },
+      "complements": [
+        "Foret béton neuf, à tête carbure",
+        "Détecteur de matériaux",
+        "Poire soufflante ou aspirateur",
+        "Chevilles plus courtes, si la charge le permet",
+        "Enduit pour reboucher l'ancien trou"
+      ],
+      "erreurs": [
+        {"texte": "Redémarrer la machine avec le foret bloqué : la réaction peut être violente.", "danger": true, "sources": ["s3"]},
+        {"texte": "Couper une armature de linteau ou de poutre pour passer une cheville : elle participe à la solidité. Déplacer le trou ; en cas de doute, demander à un professionnel de la structure.", "danger": true, "aVerifier": true},
+        {"texte": "Continuer après avoir touché un câble. Lâcher l'outil, ne toucher ni la mèche ni le mur, couper le disjoncteur général, laisser le trou ouvert et appeler un électricien. Ne pas remettre le courant avant.", "danger": true, "aVerifier": true, "sources": ["s9", "s10"]},
+        {"texte": "Appuyer de tout son poids : le foret chauffe et s'use, sans avancer.", "sources": ["s1"]},
+        {"texte": "Rester en marche arrière ou sans percussion dans le béton.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Câble électrique touché, même si tout semble marcher",
+        "Tuyau d'eau ou de gaz percé",
+        "Armature dans une poutre, un linteau ou une dalle",
+        "Élément en béton précontraint : ne pas percer sans avis"
+      ],
+      "faq": [
+        {"q": "Ça bloque à 1 cm partout dans mon immeuble, est-ce du métal ?", "r": "Pas forcément : un béton dur ou ses cailloux arrêtent aussi une perceuse à percussion. Essayer un perforateur avec un foret neuf. Si ça bloque encore, déplacer le trou.", "sources": ["s11", "s12"]},
+        {"q": "Je peux percer le fer avec un foret à métaux ?", "r": "Déconseillé dans un linteau : on affaiblit la structure. Décaler le trou.", "sources": ["s2"]},
+        {"q": "J'ai percé un tuyau d'eau, que faire ?", "r": "Couper l'eau, puis le courant si l'eau coule beaucoup. Appeler un plombier et prévenir l'assurance.", "sources": ["s7"]},
+        {"q": "Et si c'est un tuyau de gaz ?", "r": "Ne toucher à aucun interrupteur, sortir, puis appeler dehors le 0 800 47 33 33, ou le 18 ou 112.", "sources": ["s8"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Notice de la perceuse-visseuse à percussion DHP486 (2025)", "editeur": "Makita", "url": "https://www.makita.ca/data/upload/owners_manuals/DHP486%20-%20EN%20FR%20SP_Bill29.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Discussion : poser une tringle sur un linteau (2024)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-477852-installation-tringles-presence.php", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice du perforateur GBH 240 (décembre 2025)", "editeur": "Bosch", "url": "https://www.bosch-pt.co.kr/manuals/professional/kr/ko/online-manual/200624448/Resources/pdf/GBH%20240_GBH%20240%20F__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Les forets à béton et l'armature", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/innovation/the-best-concrete-drill-bits/", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Percer en toute sécurité, détecteur de matériaux", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-en-toute-securite", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Questions fréquentes sur les outils électriques", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/questions-frequemment-posees", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Conduite d'eau percée : que faire ?", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/conduite-deau-percee", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Que faire en cas de fuite de gaz ? (novembre 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/gaz-naturel/conseils-gaz-naturel/conseils-normes-securite-gaz-naturel/que-faire-fuite-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Percer un mur sans toucher un câble", "editeur": "JeChange", "url": "https://www.jechange.fr/energie/electricite/news/percer-mur-sans-toucher-cable-detecteur-regles-norme-prises", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Détecter un câble électrique avant de percer", "editeur": "123elec", "url": "https://www.123elec.com/detecter-cable-electrique-dans-mur-avant-de-percer", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Marteaux perforateurs", "editeur": "Bosch", "url": "https://www.bosch-diy.com/be/fr/all-about-diy/marteaux-perforateurs", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Perceuses à percussion : ce qu'il faut savoir", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/article/perceuses-a-percussion", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "percer-carrelage",
+      "titre": "Percer du carrelage sans le casser",
+      "sousCategorie": "percage",
+      "motsCles": ["carrelage", "faïence", "grès cérame", "foret diamant", "foret carrelage", "ruban adhésif", "refroidir", "scie cloche diamant"],
+      "synonymes": ["trou dans carreau", "percer faïence salle de bain", "foret qui glisse", "carreau fendu", "percer du grès"],
+      "reponse": "Percer sans percussion, lentement et sans forcer, avec un foret plus dur que le carreau. Grès cérame : foret diamanté ou carbure spécial.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Faïence murale, grès ou grès cérame ?",
+        "Quel diamètre, et combien de trous ?",
+        "Le trou est-il près d'un bord ou d'un joint ?",
+        "Qu'y a-t-il derrière : plaque de plâtre, brique, béton ?",
+        "Des tuyaux ou des câbles passent-ils là ?",
+        "La machine a-t-elle un réglage de vitesse ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Faïence : foret à carrelage, rotation seule, vitesse lente. Une fois le carreau traversé, changer pour le foret du mur.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Grès cérame, petits trous", "texte": "Foret diamanté à eau, ou à sec avec cire intégrée selon le modèle.", "sources": ["s1", "s4"]},
+          {"cas": "Grès cérame, sans eau", "texte": "Foret carbure spécial céramique dure : rotation lente, sans arrosage.", "sources": ["s2"]},
+          {"cas": "Grand trou : robinet, prise, évacuation", "texte": "Scie cloche diamant, sans percussion, en démarrant lentement.", "sources": ["s3"]},
+          {"cas": "Petite charge et joint assez large", "texte": "Percer dans le joint : plus facile à reboucher, mais pas pour un meuble lourd.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Percussion coupée tant que le carreau n'est pas traversé.", "sources": ["s1", "s5"]},
+          {"texte": "Suivre la vitesse écrite sur le foret : les fabricants donnent des valeurs très différentes.", "sources": ["s4", "s6", "s5"]},
+          {"texte": "Forets carbure multi-matériaux : 500 tr/min au plus sur carrelage.", "sources": ["s5"]},
+          {"texte": "Exemple de scie cloche diamant de 68 mm : 2 000 à 2 800 tr/min, arrosage obligatoire.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Coller du ruban de masquage en croix : le foret glisse moins et le bord s'abîme moins.", "sources": ["s1"]},
+          {"texte": "Taper sur le carreau : un son creux signale un vide, donc un risque de casse.", "sources": ["s1"]},
+          {"texte": "Rester loin des bords et des angles du carreau, et ne pas percer au croisement des joints."},
+          {"texte": "Scie cloche diamant sans guide : démarrer en biais, déjà en rotation, puis redresser.", "sources": ["s6"]}
+        ]
+      },
+      "complements": [
+        "Ruban de masquage",
+        "Guide de perçage à ventouse",
+        "Pulvérisateur d'eau ou bouteille d'arrosage",
+        "Foret adapté au mur derrière",
+        "Chevilles et mastic sanitaire",
+        "Lunettes : voir la fiche EPI"
+      ],
+      "erreurs": [
+        {"texte": "Laisser la percussion : le carreau éclate.", "sources": ["s1"]},
+        {"texte": "Vendre un foret à faïence pour du grès cérame dur.", "sources": ["s1"]},
+        {"texte": "Appuyer fort : le carreau peut fendre.", "sources": ["s1"]},
+        {"texte": "Arroser la perceuse électrique : seul le foret se mouille. Eau et courant sont dangereux ensemble.", "danger": true, "sources": ["s7", "s1"]},
+        {"texte": "Percer sans chercher les tuyaux et les câbles, surtout en salle de bains.", "danger": true, "sources": ["s1"]}
+      ],
+      "professionnel": [
+        "Grand trou dans du grès cérame déjà posé",
+        "Carreaux anciens impossibles à remplacer",
+        "Douche : étanchéité derrière le carrelage à préserver",
+        "Tuyau encastré à proximité"
+      ],
+      "faq": [
+        {"q": "Comment savoir si c'est du grès cérame ?", "r": "Essayer de rayer une chute. Les carreaux de 30 × 30 cm ou plus sont généralement durs.", "sources": ["s1", "s5"]},
+        {"q": "Mon foret diamant est mort après 3 trous", "r": "Souvent la chaleur : une surchauffe abîme le foret. Le refroidir à l'eau, appuyer peu, couper la percussion et rester sous 1 000 tours par minute.", "sources": ["s1"]},
+        {"q": "Avec ou sans eau ?", "r": "Cela dépend du foret : certains exigent l'eau, d'autres ont une cire qui refroidit. Lire l'emballage.", "sources": ["s4", "s6"]},
+        {"q": "Je peux remettre la percussion ensuite ?", "r": "Oui, une fois le carreau traversé, si le mur est en béton ou en brique pleine.", "sources": ["s1", "s5"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Percer du carrelage", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-du-carrelage", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Percer du carrelage dur avec un foret carbure", "editeur": "Bosch", "url": "https://www.bosch-professional.com/fr/fr/innovation/tile-drilling/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Percer votre carrelage", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/carrelage/comment-effectuer-le-percage-de-votre-carrelage.html", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Forets diamantés à sec pour carrelage", "editeur": "REMS", "url": "https://www.rems.de/dl/10_cat/fra-FRA/sections/REMS-Fliesenbohrer-fra-FRA.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Foret multi-matériaux EXPERT CYL-9", "editeur": "Bosch", "url": "https://www.bosch-professional.com/fr/fr/foret-expert-cyl-9-multi-construction-2867205-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche d'une scie-trépan diamant de 68 mm", "editeur": "Sonepar (catalogue)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--aDtbZo1n--/v1/documents/79/062551.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Notice du perforateur GBH 240 (décembre 2025)", "editeur": "Bosch", "url": "https://www.bosch-pt.co.kr/manuals/professional/kr/ko/online-manual/200624448/Resources/pdf/GBH%20240_GBH%20240%20F__fr.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "meches-scies-cloches",
+      "titre": "Mèches à bois et scies cloches",
+      "sousCategorie": "percage",
+      "motsCles": ["mèche plate", "mèche hélicoïdale", "Forstner", "scie cloche", "trépan", "bimétal", "carbure", "diamant", "35 mm", "67 mm", "68 mm"],
+      "synonymes": ["mèche à grand trou", "cloche pour prise", "trou pour spot", "mèche charnière", "trou pour tuyau", "emporte-pièce"],
+      "reponse": "Petit trou net : mèche hélicoïdale ; trou à fond plat : Forstner ; grand trou traversant : scie cloche. Boîte électrique en cloison creuse : 67 mm, à vérifier sur la boîte.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Que faut-il faire passer ou encastrer ?",
+        "Quel matériau : bois, plaque de plâtre, métal, brique, carrelage ?",
+        "Trou traversant ou à fond plat ?",
+        "Quel diamètre extérieur de tube ou de boîte ?",
+        "Quelle épaisseur à traverser ?",
+        "Quelle machine et quel mandrin ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cloison en plaque de plâtre : scie cloche bimétal de 67 mm, avec foret de centrage et ressort d'éjection.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Charnière invisible de meuble", "texte": "Mèche Forstner ou à charnière de 35 mm, le plus souvent. Il existe aussi du 26 et du 30 mm.", "sources": ["s4", "s5"]},
+          {"cas": "Trou rapide, aspect peu important", "texte": "Mèche plate : grands diamètres, mais moins précise.", "sources": ["s1"]},
+          {"cas": "Brique, parpaing, béton", "texte": "Brique pleine ou béton cellulaire : scie cloche au carbure, sans percussion, si sa notice le permet. Béton dur : prendre un outil prévu pour le béton et vérifier le diamètre maximal de la machine.", "sources": ["s14", "s6"]},
+          {"cas": "Carrelage, grès cérame", "texte": "Scie cloche diamant, sans percussion.", "sources": ["s7", "s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Boîtier de charnière Blum de 35 mm : profondeur de 12 mm au moins, 13 mm avec amortisseur. Vérifier que la porte est assez épaisse.", "sources": ["s5"]},
+          {"texte": "Scies cloches bimétal courantes : environ 38 à 40 mm de profondeur.", "sources": ["s9", "s10"]},
+          {"texte": "Vitesse à suivre sur la fiche. Exemple bimétal de 16 mm : 550 tr/min dans l'acier, 275 dans l'inox ; plus c'est grand, plus c'est lent.", "sources": ["s10", "s11"]}
+        ],
+        "conseil": [
+          {"texte": "Bimétal : bois, plaque de plâtre, plastique ; le métal seulement si la fiche l'indique.", "sources": ["s10", "s3"]},
+          {"texte": "Tuyau d'évacuation : mesurer le diamètre extérieur du tube et prévoir un peu de jeu."},
+          {"texte": "Bois : placer une chute derrière, ou finir par l'autre face, pour éviter les éclats."},
+          {"texte": "Métal : ajouter de l'huile de coupe.", "sources": ["s10"]}
+        ]
+      },
+      "complements": [
+        "Arbre porte-scie et foret de centrage compatibles",
+        "Rallonge de mèche",
+        "Butée de profondeur ou gabarit de charnière",
+        "Boîtes d'encastrement",
+        "Serre-joints",
+        "Huile de coupe pour le métal"
+      ],
+      "erreurs": [
+        {"texte": "Oublier l'arbre porte-scie, vendu à part selon les modèles."},
+        {"texte": "Prendre une scie cloche pour plaque de plâtre afin de percer de l'acier.", "sources": ["s3"]},
+        {"texte": "Traverser la porte en perçant la charnière : régler la butée avant.", "sources": ["s5"]},
+        {"texte": "Tenir la machine d'une main avec un gros diamètre : si la scie accroche, elle tord le poignet.", "danger": true, "sources": ["s12"]},
+        {"texte": "Percer une cloison sans vérifier l'absence de câble ou de tuyau.", "danger": true, "sources": ["s13"]}
+      ],
+      "professionnel": [
+        "Gros passage dans un mur en béton : carottage",
+        "Trou dans un mur porteur, une poutre ou une solive",
+        "Traversée de façade avec étanchéité à refaire"
+      ],
+      "faq": [
+        {"q": "67 ou 68 mm pour une prise ?", "r": "Legrand prévoit 67 mm pour ses boîtes en cloison sèche. Suivre le diamètre écrit sur la boîte.", "sources": ["s3"]},
+        {"q": "Quel trou pour un conduit de 125 ?", "r": "Plus grand que 125 mm : suivre la notice du conduit ou de la grille. Exemple : un fabricant demande un trou de 117 mm pour un conduit de 100.", "sources": ["s15"]},
+        {"q": "Quelle mèche pour mes charnières de cuisine ?", "r": "Le plus souvent 35 mm. Mesurer l'ancien boîtier, car le 26 mm existe aussi.", "sources": ["s4", "s5"]},
+        {"q": "La rondelle de bois reste coincée dans la cloche", "r": "Un modèle à ressort d'éjection évite ce problème. Débrancher avant de la retirer.", "sources": ["s9", "s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Choisir ses mèches et forets", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-choisir-meches-forets-13037/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Mèches Forstner", "editeur": "Bosch", "url": "https://www.boschtools.com/ca/fr/meches-forstner-43523-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Scie cloche de 67 mm pour boîtes en cloison sèche", "editeur": "Legrand", "url": "https://www.legrand.fr/pro/catalogue/scie-cloche-o67mm-pour-boite-batibox-cloisons-seches-1-a-4-postes", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Mèches pour charnières invisibles", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/meches-a-faconner-pour-charnieres-invisibles-sans-tete-en-carbure-2868439-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche des charnières Blum CLIP top (catalogue)", "editeur": "Blum (catalogue de distributeur)", "url": "https://res.cloudinary.com/afdb/raw/upload/s--xRzIfYVQ--/v1/documents/192101_charniere_blum_clip_t.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice du perforateur GBH 240 (décembre 2025)", "editeur": "Bosch", "url": "https://www.bosch-pt.co.kr/manuals/professional/kr/ko/online-manual/200624448/Resources/pdf/GBH%20240_GBH%20240%20F__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Percer votre carrelage", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/carrelage/comment-effectuer-le-percage-de-votre-carrelage.html", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche d'une scie-trépan diamant de 68 mm", "editeur": "Sonepar (catalogue)", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--aDtbZo1n--/v1/documents/79/062551.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche des scies cloches bimétal", "editeur": "DeWalt", "url": "https://docs.rs-online.com/ba5c/A700000010218141.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Fiche d'une scie cloche bimétal de 16 mm (2025)", "editeur": "Hoffmann Group", "url": "https://cdn.hoffmann-group.com/dsh/fr-FR/dsh_fr-fr_58870.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Conseils pour les perceuses sans fil", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-perceuses-sans-fil-n6447/", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Questions fréquentes sur les outils électriques", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/questions-frequemment-posees", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Percer en toute sécurité, détecteur de matériaux", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/all-about-diy/percer-en-toute-securite", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Scie cloche universelle Pionier, fiche produit", "editeur": "Metabo", "url": "https://be.prod.metabo.com/download/fr/fr/pdf/4520", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Notice de la traversée de mur KTM 100", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--URIfI_fE--/v1/documents/15/ni-4127-ktm-100-atlantic.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "disques-meuleuse",
+      "titre": "Disques de meuleuse : lequel choisir ?",
+      "sousCategorie": "coupe",
+      "motsCles": ["meuleuse", "disqueuse", "disque", "tronçonner", "ébarber", "diamant", "lamelles", "inox", "115", "125", "230", "date de péremption", "carter"],
+      "synonymes": ["disque à métal", "disque pour carrelage", "disque béton", "meule", "disque périmé", "disque qui éclate", "couper avec une meuleuse"],
+      "reponse": "Prendre un disque prévu pour la matière et le travail, au diamètre de la machine. Sa vitesse maximale doit être au moins égale à celle de la meuleuse.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel matériau : acier, inox, béton, carrelage ?",
+        "Couper, ébarber ou poncer ?",
+        "Quel diamètre de meuleuse : 115, 125 ou 230 mm ?",
+        "Quelle vitesse maximale est écrite sur la machine ?",
+        "Le carter et la poignée sont-ils en place ?",
+        "Y a-t-il des matières inflammables autour ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Couper de l'acier : disque à tronçonner fin, avec le carter de tronçonnage.", "sources": ["s3", "s1"]},
+        "alternatives": [
+          {"cas": "Inox", "texte": "Disque marqué inox, sans fer : il ne laisse pas de rouille sur la pièce.", "sources": ["s4"]},
+          {"cas": "Béton, brique, parpaing", "texte": "Diamant segmenté : les encoches évacuent la poussière et refroidissent.", "sources": ["s5"]},
+          {"cas": "Carrelage, faïence, grès", "texte": "Diamant à jante continue : moins d'éclats.", "sources": ["s5"]},
+          {"cas": "Enlever une soudure, lisser le métal", "texte": "Disque à ébarber épais, ou disque à lamelles pour les formes bombées.", "sources": ["s3", "s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Marquage du disque abrasif : matières, dimensions, vitesse maximale, date limite d'utilisation et protections à porter.", "sources": ["s2", "s6"]},
+          {"texte": "Disque diamant : vitesse maximale, sens de rotation et restrictions d'emploi marqués.", "sources": ["s2"]}
+        ],
+        "norme": [
+          {"texte": "Date limite des disques agglomérés : 3 ans après fabrication. Non demandée pour les disques diamant et à lamelles.", "sources": ["s3"]},
+          {"texte": "Lecture de la date : V01, V04, V07 ou V10 pour le trimestre, puis l'année.", "sources": ["s3"]},
+          {"texte": "Tronçonnage : carter spécial, réglé pour couvrir le disque côté utilisateur.", "sources": ["s1"]},
+          {"texte": "Disque diamant : la flèche doit suivre le sens de rotation de la machine.", "sources": ["s1"]},
+          {"texte": "Exemples de vitesse à vide : 11 800 tr/min en 125 mm, 6 500 tr/min en 230 mm.", "sources": ["s1", "s7"]}
+        ],
+        "conseil": [
+          {"texte": "Repère d'épaisseur : tronçonner jusqu'à 3 mm, ébarber 4 mm et plus.", "sources": ["s3"]},
+          {"texte": "Le 125 mm est maniable. Le 230 mm coupe plus profond, 59 mm dans l'acier sur un modèle, mais il est lourd et puissant.", "sources": ["s7"]},
+          {"texte": "Faire tourner un disque neuf à vide avant de couper, à l'écart des personnes.", "sources": ["s8"]},
+          {"texte": "Tenir à deux mains, le corps hors de l'axe du disque.", "sources": ["s9"]}
+        ]
+      },
+      "complements": [
+        "Visière ou lunettes enveloppantes, casque antibruit, masque : voir la fiche EPI",
+        "Carter de tronçonnage adapté à la machine",
+        "Clé ou écrou de serrage rapide",
+        "Serre-joints ou étau",
+        "Bâche et extincteur",
+        "Aspirateur pour les poussières minérales"
+      ],
+      "erreurs": [
+        {"texte": "Ébarber avec un disque à tronçonner : une poussée de côté peut le faire éclater.", "danger": true, "sources": ["s3", "s1"]},
+        {"texte": "Enlever le carter, ou monter un grand disque usé sur une petite meuleuse.", "danger": true, "sources": ["s1"]},
+        {"texte": "Monter une lame de scie dentée ou un disque à chaîne pour couper du bois : rebond et perte de contrôle.", "danger": true, "sources": ["s1"]},
+        {"texte": "Utiliser un disque périmé, fissuré ou tombé.", "danger": true, "sources": ["s3", "s1"]},
+        {"texte": "Travailler près de produits inflammables : les étincelles peuvent mettre le feu.", "danger": true, "sources": ["s1", "s8"]}
+      ],
+      "professionnel": [
+        "Saignées ou coupes longues dans du béton : découpeuse et aspiration",
+        "Coupe d'un mur porteur",
+        "Travail près du gaz ou de matières inflammables",
+        "Matériau pouvant contenir de l'amiante"
+      ],
+      "faq": [
+        {"q": "Mon disque est périmé depuis un an, je peux le finir ?", "r": "Non : le liant vieillit et le disque peut éclater. Le jeter.", "sources": ["s3"]},
+        {"q": "Un disque de 125 sur une meuleuse de 115 ?", "r": "Non : il dépasse la capacité prévue et le carter ne le protège plus.", "sources": ["s1"]},
+        {"q": "Le même disque pour l'acier et l'inox ?", "r": "Un disque inox sans fer évite la rouille. Le garder réservé à l'inox.", "sources": ["s4"]},
+        {"q": "Je peux mouiller pour couper du carrelage ?", "r": "Pas avec une meuleuse électrique ordinaire : risque d'électrocution. Prendre une scie à carrelage à eau.", "sources": ["s1", "s10"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Notice de la meuleuse GWS 1400 (septembre 2025)", "editeur": "Bosch", "url": "https://www.bosch-pt.com.au/manuals/professional/au/en/online-manual/200606642/Resources/pdf/GWS%201400%20C_GWS%201400_GWS14-125__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Décret n° 2003-158, annexe 3 : marquage des disques", "editeur": "OPPBTP", "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/annexe-3-du-decret-n-2003-158-du-25-fevrier-2003-sur-la-securite-des-produits-abrasifs-agglomeres-rotatifs-pour-les-operations-de-meulage-et-de-tronconnage-a-l-aide-de-machines-electroportatives.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Disques à tronçonner et à ébarber, date limite (2019)", "editeur": "Ethias", "url": "https://www.ethias.be/pro/pdf/disqueuseFR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Disque à tronçonner pour inox", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/disque-a-tronconner-pro-stainless-steel-longlife-pour-petite-meuleuse-angulaire-et-alesage-22-23-mm-3090748-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Disques diamant : types de jante (2025)", "editeur": "Flexovit / Saint-Gobain", "url": "https://media.saint-gobain.com/Abrasives/Flexovit/France/2025/FLEXOVIT-AU-SERVICE-DE-LA-PERFORMANCE-INDUSTRIELLE-2025/187/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Produits abrasifs agglomérés rotatifs : réglementation", "editeur": "Ministère de l'Économie", "url": "https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/produits-abrasifs-agglomeres-rotatifs", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche de la meuleuse de 230 mm GWS 30-230 B", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/products/gws-30-230-b-06018G1000", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "L'utilisation d'une meuleuse d'angle (2017)", "editeur": "Centre de gestion de la Vendée", "url": "https://www.maisondescommunes85.fr/sites/default/files/fiches-prevention/lutilisation_dune_meuleuse_dangle_-_juin_2017.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Meuleuses et disqueuses : prévenir l'effet rebond (2024)", "editeur": "INRS", "url": "https://www.inrs.fr/actualites/meuleuses-decoupeuses-disqueuses-effet-rebond.html", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Disque diamanté multi-matériaux turbo", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/expert-multi-material-turbo-diamantdoorslijpschijf-3009595-ocs-ac/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-scie",
+      "titre": "Quelle scie choisir ?",
+      "sousCategorie": "coupe",
+      "motsCles": ["scie sauteuse", "scie circulaire", "scie plongeante", "scie à onglet", "scie sabre", "scie sur table", "égoïne", "scie à carreaux", "coupe"],
+      "synonymes": ["scie pour plan de travail", "couper des plinthes", "couper une planche", "scie pour parquet", "scie électrique", "couper du carrelage"],
+      "reponse": "Courbes : scie sauteuse ; longues lignes droites : circulaire ou plongeante sur rail. Plinthes et angles : scie à onglet ; démolition : scie sabre.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quel matériau et quelle épaisseur ?",
+        "Coupe droite, courbe, en angle ou au milieu d'un panneau ?",
+        "La coupe restera-t-elle visible ?",
+        "Combien de coupes à faire ?",
+        "Y a-t-il de la place pour une machine fixe ?",
+        "Filaire ou batterie ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Pour débuter en rénovation : une scie sauteuse avec variateur, et une scie à main pour les petites coupes.", "sources": ["s4", "s1"]},
+        "alternatives": [
+          {"cas": "Panneaux, plan de travail, portes", "texte": "Scie plongeante sur rail : lame couverte au repos et coupe possible au milieu du panneau.", "sources": ["s2"]},
+          {"cas": "Plinthes, tasseaux, lames de parquet", "texte": "Scie à onglet, radiale pour les pièces plus larges.", "sources": ["s5", "s6"]},
+          {"cas": "Vieux bois, tubes, endroits difficiles", "texte": "Scie sabre : rapide, mais coupe grossière.", "sources": ["s3", "s1"]},
+          {"cas": "Carrelage", "texte": "Coupe-carreaux à main pour les coupes droites, machine à eau pour le grès cérame et les grands formats.", "sources": ["s7"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Scie circulaire : préférer un modèle avec couteau diviseur, la pièce derrière la lame qui limite le rejet de la machine.", "sources": ["s2"]},
+          {"texte": "Régler la profondeur : moins d'une dent complète doit dépasser sous la pièce.", "sources": ["s8"]},
+          {"texte": "Ne jamais bloquer le protecteur de lame en position ouverte.", "sources": ["s8", "s9"]}
+        ],
+        "conseil": [
+          {"texte": "Scie sauteuse : pratique jusqu'à environ 10 cm dans du bois pas trop dur ; droite parfaite difficile.", "sources": ["s4"]},
+          {"texte": "Scie circulaire : bien soutenir les grands panneaux des deux côtés de la coupe.", "sources": ["s8"]},
+          {"texte": "Scie sur table : pousser les petites pièces avec un poussoir, jamais avec les doigts.", "sources": ["s10"]},
+          {"texte": "Scie à onglet : fixer la pièce et attendre la pleine vitesse avant de couper.", "sources": ["s5"]},
+          {"texte": "Scie sabre : garder le patin plaqué contre la pièce.", "sources": ["s3"]}
+        ]
+      },
+      "complements": [
+        "Lame adaptée au matériau : voir la fiche des lames",
+        "Rail ou guide parallèle",
+        "Serre-joints et tréteaux",
+        "Aspirateur à copeaux",
+        "Lunettes, casque antibruit et masque : voir la fiche EPI",
+        "Poussoir pour scie sur table"
+      ],
+      "erreurs": [
+        {"texte": "Vendre une scie sauteuse pour de longues coupes droites et nettes.", "sources": ["s4"]},
+        {"texte": "Retirer ou bloquer un protecteur de lame pour mieux voir.", "danger": true, "sources": ["s8", "s10"]},
+        {"texte": "Couper à main levée sur une scie sur table : la pièce peut être rejetée vers l'utilisateur.", "danger": true, "sources": ["s10"]},
+        {"texte": "Sortir la lame du bois avant son arrêt complet : risque de recul.", "danger": true, "sources": ["s8"]},
+        {"texte": "Porter des vêtements amples ou des gants larges près d'une lame qui tourne.", "danger": true, "sources": ["s11", "s12"]}
+      ],
+      "professionnel": [
+        "Grandes séries ou coupes très précises : atelier de découpe",
+        "Coupe d'une poutre ou d'un élément porteur",
+        "Plan de travail en pierre ou en quartz",
+        "Matériau pouvant contenir de l'amiante"
+      ],
+      "faq": [
+        {"q": "Quelle scie pour un plan de travail ?", "r": "Une scie plongeante sur rail pour la coupe droite, une scie sauteuse pour l'évier.", "sources": ["s2", "s1"]},
+        {"q": "Quelle scie pour poser du parquet ?", "r": "Scie à onglet pour les coupes en bout, scie sauteuse pour les contours.", "sources": ["s6", "s4"]},
+        {"q": "Circulaire ou plongeante ?", "r": "La plongeante protège mieux la lame et plonge facilement. La circulaire classique est courante et maniable en petit diamètre.", "sources": ["s2"]},
+        {"q": "Une scie sabre remplace-t-elle une circulaire ?", "r": "Non pour une coupe propre et droite. Oui pour démonter, ou couper des endroits difficiles.", "sources": ["s1", "s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Quelle scie pour quel usage ?", "editeur": "Testachats", "url": "https://www.test-achats.be/maison-energie/bricolage/dossier/scies", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Choisir sa scie circulaire portative (ED 6182)", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:f2eadb56-fc6f-4918-b239-76fd27d98f33/ed6182.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Choisir et utiliser une scie sabre", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/outillage-choisir-utiliser-scie-sabre-10529/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide d'achat des scies sauteuses", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-scie-sauteuse-n3783/", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Comparatif des scies à onglet radiales", "editeur": "Futura", "url": "https://www.futura-sciences.com/conso/comparatifs/meilleure-scie-a-onglet-radiale-comparatif/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Choisir une scie stationnaire", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-artisans-scie-stationnaire-professionnelle-choisir-16100/", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Couper du carrelage", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/carrelage/comment-realiser-parfaitement-et-facilement-une-coupe-du-carrelage.html", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Notice de la scie circulaire GKS 18V-68", "editeur": "Bosch", "url": "https://www.bosch-pt.com.au/manuals/professional/au/en/online-manual/200637498/Resources/pdf/GKS%2018V-68%20G_GKS%2018V-68__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Scies circulaires portatives : sécurité (2025)", "editeur": "CCHST (Canada)", "url": "https://www.cchst.ca/oshanswers/safety_haz/power_tools/saw_circ.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Scies circulaires à table : sécurité (2025)", "editeur": "CCHST (Canada)", "url": "https://www.cchst.ca/oshanswers/safety_haz/woodwork/tbl_saw.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Choisir une machine portative (ED 6561)", "editeur": "INRS", "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6561.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Prévenir les risques pour les mains (ED 6499)", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:cd912671-9252-4bc0-a941-21efbc69ab58/ed6499.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-lame",
+      "titre": "Choisir sa lame de scie",
+      "sousCategorie": "coupe",
+      "motsCles": ["lame", "dents", "TPI", "emmanchement T", "emmanchement U", "alésage", "bague de réduction", "mélaminé", "aluminium", "denture inversée", "éclats"],
+      "synonymes": ["lame scie sauteuse", "lame qui fait des éclats", "lame pour métal", "lame stratifié", "lame 160", "trou de la lame trop grand"],
+      "reponse": "Beaucoup de petites dents : coupe fine et lente ; peu de grosses dents : coupe rapide et grossière. Vérifier aussi l'attache, le diamètre et le trou central.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quelle scie, et quel modèle exact ?",
+        "Quel matériau et quelle épaisseur ?",
+        "Coupe visible ou cachée ?",
+        "Scie sauteuse : attache en T ou en U ?",
+        "Scie circulaire : quel diamètre et quel alésage ?",
+        "A-t-il l'ancienne lame ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Scie circulaire de 160 mm : une lame de 24 dents pour un usage général.", "sources": ["s4"]},
+        "alternatives": [
+          {"cas": "Mélaminé ou stratifié", "texte": "Lame de 160 mm à 48 dents environ, prévue pour panneaux revêtus.", "sources": ["s5"]},
+          {"cas": "Aluminium et plastique dur", "texte": "Denture trapézoïdale plate. Sur une scie à onglet, choisir un angle négatif, par exemple -5°.", "sources": ["s6", "s7"]},
+          {"cas": "Bois, courbes ou coupe propre à la scie sauteuse", "texte": "Denture fine, pas de 2,5 à 2,7 mm, pour du bois tendre de 3 à 30 mm.", "sources": ["s8", "s9"]},
+          {"cas": "Tôle d'acier à la scie sauteuse", "texte": "Pas très fin, 1,1 à 1,5 mm, pour 1 à 3 mm d'épaisseur.", "sources": ["s9"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "La vitesse maximale écrite sur la lame doit dépasser celle de la scie.", "sources": ["s3"]},
+          {"texte": "Le trou central (alésage) doit correspondre à la scie.", "sources": ["s3"]},
+          {"texte": "La flèche de la lame suit la flèche du capot.", "sources": ["s3"]},
+          {"texte": "Bague de réduction : bon diamètre extérieur, bon trou, et épaisseur plus fine que le corps de la lame. Certains fabricants de scies déconseillent les bagues : lire la notice.", "sources": ["s12", "s13", "s14"]}
+        ],
+        "conseil": [
+          {"texte": "Formes de dents : alternée pour le bois, trapézoïdale plate pour alu et revêtements durs, plate pour l'acier.", "sources": ["s6"]},
+          {"texte": "Bois massif dans le sens des fibres : peu de dents. En travers ou en panneau : dents plus serrées.", "sources": ["s2"]},
+          {"texte": "TPI veut dire dents par pouce, soit 25,4 mm. Un pas de 2,5 mm donne environ 10 TPI.", "sources": ["s15"]},
+          {"texte": "Scie sauteuse, coupe rapide de 5 à 50 mm : pas de 4 à 5,2 mm. Aluminium de 3 à 15 mm : pas de 3 mm.", "sources": ["s9"]},
+          {"texte": "Scie sauteuse, bois : 2 000 à 3 000 courses par minute ; acier dur : 500 à 1 000.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Assortiment de lames bois et métal",
+        "Bague de réduction à la bonne taille",
+        "Ruban de masquage",
+        "Pare-éclats, si la scie en accepte un",
+        "Nettoyant pour lames encrassées",
+        "Lunettes et gants pour manipuler les lames : voir la fiche EPI"
+      ],
+      "erreurs": [
+        {"texte": "Acheter une lame circulaire au bon diamètre mais au mauvais alésage.", "sources": ["s3"]},
+        {"texte": "Confondre les attaches T et U : une lame en T va sur une scie à emmanchement en T, une lame en U sur une scie en U. Vérifier la notice.", "sources": ["s15", "s16"]},
+        {"texte": "Couper un mélaminé avec une lame à grosses dents : éclats garantis.", "sources": ["s2"]},
+        {"texte": "Changer la lame sans débrancher la scie ou retirer la batterie.", "danger": true, "sources": ["s10"]},
+        {"texte": "Garder une lame usée ou voilée : elle coince et provoque un recul.", "danger": true, "sources": ["s3", "s10"]}
+      ],
+      "professionnel": ["Affûtage des lames au carbure", "Grande série de panneaux mélaminés : découpe à la scie à panneaux", "Lame introuvable pour une machine ancienne"],
+      "faq": [
+        {"q": "Comment éviter les éclats sur un panneau ?", "r": "Scie sauteuse ordinaire : face visible dessous, dents fines, ruban sur le trait.", "sources": ["s1", "s11"]},
+        {"q": "À quoi sert une lame à denture inversée ?", "r": "Le dessus reste net : pratique pour couper avec la belle face vers soi.", "sources": ["s8", "s1"]},
+        {"q": "Et avec une scie circulaire à main ?", "r": "Les dents remontent : mettre la belle face dessous. Sur une scie sur table, belle face dessus. Tester sur une chute.", "sources": ["s17", "s18"]},
+        {"q": "Le trou de ma lame est trop grand, que faire ?", "r": "Le plus sûr : une lame au bon trou. Sinon, une bague de réduction plus fine que le corps de la lame, seulement si la notice de la scie ne l'interdit pas.", "sources": ["s12", "s13", "s14"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Scie sauteuse : le choix des lames", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/decryptage-scie-sauteuse-le-choix-des-lames-n8127/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Lames pour scies circulaires à table (forum d'ébénistes)", "editeur": "WoodWeb", "url": "https://woodweb.com/knowledge_base/fr/Choix_de_lames_pour_scies_circulaires__table.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice de la scie circulaire GKS 18V-68", "editeur": "Bosch", "url": "https://www.bosch-pt.com.au/manuals/professional/au/en/online-manual/200637498/Resources/pdf/GKS%2018V-68%20G_GKS%2018V-68__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Choisir sa scie circulaire portative (ED 6182)", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:f2eadb56-fc6f-4918-b239-76fd27d98f33/ed6182.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Lame de scie circulaire pour panneaux mélaminés", "editeur": "Legallais", "url": "https://www.legallais.com/product-page-pdf//79810.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Lames de scie circulaire : formes de dents", "editeur": "Festool", "url": "https://res.cloudinary.com/afdb/raw/upload/s--avRwvXI3--/v1/documents/530334_lame_de_scie_festool_.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Lames « multi cut » pour scies à onglet", "editeur": "Metabo", "url": "https://be.prod.metabo.com/download/variants/ch/fr/10615", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Lame de scie sauteuse T 101 BR", "editeur": "Bosch", "url": "https://www.bosch-professional.com/fr/fr/lames-de-scie-sauteuse-t-101-br-clean-for-wood-2867903-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Lames de scie sauteuse bois et métal en T", "editeur": "Bosch", "url": "https://www.bosch-professional.com/dz/fr/10-piece-wood-and-metal-jigsaw-blade-sets-with-t-shank-2867324-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Scies circulaires portatives : sécurité (2025)", "editeur": "CCHST (Canada)", "url": "https://www.cchst.ca/oshanswers/safety_haz/power_tools/saw_circ.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Guide d'achat des scies sauteuses", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-scie-sauteuse-n3783/", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Fiche de la bague de réduction 2 600 100 214", "editeur": "Bosch", "url": "https://media.bosch-pt.com/ac/datasheets/2600100214_3165140433808_Reduction_ring_for_circular_saw_blades-fr-FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Notice de scie circulaire 604320", "editeur": "Silverline", "url": "https://www.manualslib.fr/manual/83396/Silverline-604320.html", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Fiche sécurité scie circulaire", "editeur": "Makita", "url": "https://res.cloudinary.com/champion-direct/image/upload/documents/569271_10_fiche_securite_201.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Lame de scie sauteuse T 144 DP", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/lame-de-scie-sauteuse-pro-wood-precise-t144dp-3076975-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Lame de scie sauteuse U 234 X", "editeur": "Bosch", "url": "https://www.bosch-professional.com/fr/fr/lames-de-scie-sauteuse-u-234-x-progressor-for-wood-2867353-ocs-ac/", "consulteLe": "2026-12-23"},
+        {"id": "s17", "titre": "Notice de scie circulaire DC390, en anglais", "editeur": "DeWalt", "url": "https://www.manualslib.com/manual/885854/Dewalt-Dc390.html?page=19", "consulteLe": "2026-12-23"},
+        {"id": "s18", "titre": "Éviter les éclats à la scie sur table, en anglais", "editeur": "Woodcraft", "url": "https://www.woodcraft.com/blogs/shop-knowledge-guides/tackling-tear-out-at-the-tablesaw-6-simple-steps-for-cleaner-cuts", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-ponceuse",
+      "titre": "Choisir une ponceuse",
+      "sousCategorie": "poncage",
+      "motsCles": ["ponceuse", "excentrique", "orbitale", "vibrante", "bande", "delta", "girafe", "parquet", "plâtre", "aspiration"],
+      "synonymes": ["machine à poncer", "ponceuse à parquet", "poncer un mur", "poncer un plafond", "décaper une porte", "ponceuse triangle"],
+      "reponse": "L'excentrique est la plus polyvalente, du dégrossissage à la finition. Bande pour enlever beaucoup de bois, vibrante pour les surfaces planes, delta pour les angles, girafe pour les murs en plaques de plâtre.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Que voulez-vous poncer : bois, plâtre, peinture, métal ?",
+        "Quelle surface, et y a-t-il des angles ?",
+        "Enlever beaucoup de matière, ou juste finir ?",
+        "Une fois, ou souvent ?",
+        "La maison ou le meuble date d'avant 1949 ?",
+        "Avez-vous un aspirateur à brancher ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Ponceuse excentrique branchée sur un aspirateur : meubles, portes, plateaux.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Volets bruts, poutre, grosse épaisseur à enlever", "texte": "Ponceuse à bande, puis excentrique pour finir.", "sources": ["s1"]},
+          {"cas": "Angles, escalier, persiennes", "texte": "Delta ou outil multifonction.", "sources": ["s1"]},
+          {"cas": "Murs et plafonds en plaques de plâtre", "texte": "Girafe, à louer si c'est pour une fois. Petite surface : cale à main.", "sources": ["s2", "s4"]},
+          {"cas": "Parquet entier", "texte": "Ponceuse à parquet et bordeuse, en location.", "sources": ["s5"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Poussières de chêne et de hêtre : cancérogènes. Notice : aspirer, aérer, et masque P2 au minimum.", "sources": ["s6"]},
+          {"texte": "Aspirateur : classe L pour le plâtre. Pour le béton, classe M au minimum, parfois H, à cause de la silice.", "sources": ["s8"]}
+        ],
+        "conseil": [
+          {"texte": "Garder la machine en mouvement et ne pas appuyer.", "sources": ["s2"]},
+          {"texte": "Bande : suivre le sens des fibres du bois.", "sources": ["s1"]},
+          {"texte": "Un variateur évite de ramollir la peinture ou le vernis, qui encrasse le papier.", "sources": ["s3"]},
+          {"texte": "Au-dessus de 1,5 kg, elle fatigue vite, bras en l'air.", "sources": ["s3"]}
+        ]
+      },
+      "complements": [
+        "Disques ou bandes au bon format et aux bons trous",
+        "Tuyau et adaptateur d'aspiration",
+        "Masque FFP2 ou FFP3 : voir la fiche EPI",
+        "Lunettes",
+        "Protection auditive",
+        "Cale à poncer pour les bords"
+      ],
+      "erreurs": [
+        {"texte": "Poncer une peinture ancienne sans savoir si elle contient du plomb. Voir la fiche EPI.", "danger": true, "sources": ["s6", "s7"]},
+        {"texte": "Laisser le sac plein de poussière chaude : elle peut s'enflammer seule. Le vider avant chaque pause.", "danger": true, "sources": ["s6"]},
+        {"texte": "Prendre une bande sur un placage ou une plaque de plâtre : elle enlève trop de matière. On peut traverser le placage. Pour la plaque de plâtre, préférer une vibrante.", "sources": ["s1", "s9"]},
+        {"texte": "Rester sur place avec la machine : traces et creux."},
+        {"texte": "Acheter un abrasif sans vérifier le diamètre, la fixation et les trous."}
+      ],
+      "professionnel": [
+        "Peinture d'avant 1949, ou doute sur le plomb",
+        "Dalles de sol ou enduit suspects dans un logement d'avant 1997",
+        "Parquet très abîmé, ou lames minces déjà poncées",
+        "Grande surface de béton"
+      ],
+      "faq": [
+        {"q": "Une seule ponceuse pour tout faire ?", "r": "L'excentrique, avec une cale à main ou une delta pour les angles.", "sources": ["s1"]},
+        {"q": "Je peux faire mon parquet à l'excentrique ?", "r": "Pour une petite zone, oui. Pour une pièce, louer une ponceuse à parquet et une bordeuse.", "sources": ["s5", "s1"]},
+        {"q": "Comment poncer mes bandes de placo sans poussière partout ?", "r": "Girafe ou cale branchée sur aspirateur, abrasif en treillis, bâches et masque.", "sources": ["s2", "s4"]},
+        {"q": "Mon papier s'encrasse tout de suite, pourquoi ?", "r": "Souvent la vitesse : trop élevée, elle ramollit la peinture ou le vernis, qui colmate le papier. Baisser la vitesse et changer le papier encrassé.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Les types de ponceuses", "editeur": "Bosch", "url": "https://www.bosch-diy.com/be/fr/outils-electroportatifs/ponceuses", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Poncer un mur : machines et grains", "editeur": "Bosch", "url": "https://www.bosch-diy.com/be/fr/all-about-diy/poncer-un-mur", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Guide d'achat ponceuse", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-ponceuse-n4231", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Les ponceuses à bras (juillet 2015)", "editeur": "Baselo Presse", "url": "https://www.baselopresse.fr/batidistribution/produits/outillage-electroportatif/les-ponceuses-a-bras/pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Vitrificateur Océanic et annexe ponçage du parquet (2022)", "editeur": "Blanchon", "url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_337190.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice de la ponceuse excentrique PEX 220 A", "editeur": "Bosch", "url": "https://www.outilonline.com/catalog/bosch/notice_ponceuse_PEX220A_Bosch.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Interventions sur les peintures au plomb, ED 6374 (2020)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6374.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Les types de poussières", "editeur": "Bosch", "url": "https://www.bosch-professional.com/be/fr/solutions-contre-la-poussiere/types-de-poussieres/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Le ponçage du placage, en anglais", "editeur": "Höchsmann", "url": "https://wtp.hoechsmann.com/en/lexikon/92/veneer_sanding.html", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "grains-abrasifs",
+      "titre": "Choisir le bon grain d'abrasif",
+      "sousCategorie": "poncage",
+      "motsCles": ["grain", "abrasif", "papier de verre", "P80", "P120", "P180", "treillis", "égrenage", "corindon", "carbure"],
+      "synonymes": ["quel papier de verre", "grain 80 120", "papier à poncer", "poncer entre deux couches", "toile émeri", "égrener"],
+      "reponse": "Plus le chiffre est petit, plus ça arrache : 40 à 80 pour décaper, 120 pour lisser, 180 et plus pour finir. Monter par étapes, sans en sauter une grosse.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Sur quoi : bois, plâtre, peinture, métal ?",
+        "Décaper, lisser, ou accrocher une couche ?",
+        "À la main ou à la machine ?",
+        "Quelle finition après : huile, vernis, peinture ?",
+        "Quel format de machine, et combien de trous ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Meuble en bois : 80, puis 120, puis 180 dans le sens du fil. Dépoussiérer entre chaque passage.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Parquet à remettre à nu", "texte": "24 à 36, puis 50 ou 60, puis 100 ou 120.", "sources": ["s3", "s4"]},
+          {"cas": "Joints de plaque de plâtre", "texte": "Le plus souvent entre 140 et 220 selon l'enduit : voir le sac. Poncer à la main ou avec un outil adapté aux joints.", "sources": ["s5"], "aVerifier": true},
+          {"cas": "Mur : restes de colle et de papier peint", "texte": "80 ou plus gros, puis jusqu'à 220 pour un plâtre bien lisse.", "sources": ["s2"]},
+          {"cas": "Entre deux couches de vitrificateur", "texte": "Grain 120 à la main légère, puis dépoussiérer. Voir la notice du produit.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Le « P » devant le chiffre indique la norme européenne des grains, dite FEPA.", "sources": ["s9", "s10"]},
+          {"texte": "Suivre la notice du vernis ou de l'enduit : elle donne le grain et le délai.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Corindon : bois, bois durs et acier.", "sources": ["s6"]},
+          {"texte": "Carbure de silicium : peinture, vernis, plastique, verre et métaux non ferreux.", "sources": ["s6", "s11"]},
+          {"texte": "Zirconium : gros enlèvement de matière. Céramique : aciers, sous forte pression.", "sources": ["s6"]},
+          {"texte": "Treillis : dure plus longtemps et laisse passer la poussière vers l'aspirateur.", "sources": ["s2", "s7"]},
+          {"texte": "Avant une huile, finir plus fin : 280 dans l'exemple d'une table.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Assortiment de grains",
+        "Cale à poncer",
+        "Brosse, aspirateur et chiffon légèrement humide",
+        "Masque FFP2 ou FFP3 : voir la fiche EPI",
+        "Éponge abrasive pour les moulures"
+      ],
+      "erreurs": [
+        {"texte": "Sauter du 40 au 180 : les rayures du 40 peuvent rester visibles. Ne pas sauter plus d'un grain à la fois.", "sources": ["s12", "s1"]},
+        {"texte": "Laine d'acier avec un vitrificateur à l'eau : certains fabricants l'interdisent.", "sources": ["s3"]},
+        {"texte": "Poncer à sec une peinture qui peut contenir du plomb. Voir la fiche EPI.", "danger": true, "sources": ["s8"]},
+        {"texte": "Poncer le carton de la plaque de plâtre autour du joint : il s'arrache et peluche."},
+        {"texte": "Laisser traîner un chiffon imbibé d'huile : selon l'huile, il peut prendre feu. Le laver à l'eau et le ranger dans une boîte prévue pour cela.", "danger": true, "sources": ["s1"]}
+      ],
+      "professionnel": ["Parquet ancien de valeur ou lames très minces", "Peinture d'avant 1949", "Colle noire ou dalles de sol d'avant 1997 : risque d'amiante"],
+      "faq": [
+        {"q": "Quel grain entre deux couches de peinture ou de vernis ?", "r": "Un grain fin, en ponçant légèrement pour accrocher sans traverser. Exemple : 120 entre deux couches du vitrificateur Océanic. La notice du produit décide.", "sources": ["s3"]},
+        {"q": "Quel grain avant de peindre une porte déjà peinte ?", "r": "Un grain fin, en ponçant légèrement, après lessivage et si la peinture tient bien. Si elle s'écaille, la retirer d'abord. Peinture ancienne : elle peut contenir du plomb, ne pas poncer sans vérifier.", "sources": ["s13"]},
+        {"q": "Papier ou treillis pour le plâtre ?", "r": "Le treillis s'encrasse moins et dure plus longtemps.", "sources": ["s2"]},
+        {"q": "Dans quel sens poncer ?", "r": "Au dernier passage, dans le sens du fil du bois, sinon les rayures se voient.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Poncer une table en bois, étape par étape", "editeur": "Bosch", "url": "https://www.bosch-diy.com/be/fr/all-about-diy/step-by-step-projects/poncer-une-table-en-bois", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Poncer un mur : machines et grains", "editeur": "Bosch", "url": "https://www.bosch-diy.com/be/fr/all-about-diy/poncer-un-mur", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Vitrificateur Océanic et annexe ponçage du parquet (2022)", "editeur": "Blanchon", "url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_337190.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Vitrificateur Intensiv, fiche technique (mars 2018)", "editeur": "Blanchon", "url": "https://www.parquetsprotat.com/media/catalog/product/f/t/ft_intensiv_fr_03_2018_5.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Le compagnon Placo : les finitions (2020, lu en extrait)", "editeur": "Placo", "url": "https://www.placo.fr/documents/compagnon-placo/5-le-compagnon-placo-les-finitions-01-2020.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Les types de grains abrasifs, en anglais (2024)", "editeur": "Norton / Saint-Gobain", "url": "https://media.saint-gobain.com/Abrasives/Norton/Nordics/2024/SURFACE-SOLUTIONS-INDUSTRIAL-APPLICATIONS/46/", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Guide des abrasifs (mai 2025)", "editeur": "Festool", "url": "https://www.festool.fr/-/media/tts/fcp/festool-france/downloads/guide-abrasifs_festool.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Interventions sur les peintures au plomb, ED 6374 (2020)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6374.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Normes des abrasifs, en anglais", "editeur": "FEPA", "url": "https://fepa-abrasives.org/abrasives/standards/", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Définition de FEPA, en anglais", "editeur": "VSM", "url": "https://www.vsmabrasives.com/en/grindopedia/fepa-2", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Feuilles abrasives pour peinture, enduits et plastiques", "editeur": "Metabo", "url": "https://be.prod.metabo.com/download/variants/ch/fr/12839", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Comprendre le ponçage, en anglais", "editeur": "Université Purdue", "url": "https://ag.purdue.edu/department/fnr/lab-sites/woodresearch/safety/understanding-sanding-grit.html", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Comment peindre du bois", "editeur": "La Maison Saint-Gobain", "url": "https://www.lamaisonsaintgobain.fr/guides-travaux/amenagement-interieur/comment-peindre-du-bois", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "batteries-outils",
+      "titre": "Batteries d'outils",
+      "sousCategorie": "commun",
+      "motsCles": ["batterie", "lithium-ion", "volts", "ampères-heures", "Ah", "Wh", "12 V", "18 V", "36 V", "chargeur", "recyclage", "compatibilité"],
+      "synonymes": ["accu", "batterie 18V", "combien de Ah", "batterie qui ne charge plus", "batterie compatible", "recycler une batterie", "pile de perceuse"],
+      "reponse": "Les volts donnent la famille d'outils, les ampères-heures (Ah) l'autonomie. Une batterie ne va en général que sur les outils de sa marque et de sa gamme.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Quelle marque et quelle gamme avez-vous déjà ?",
+        "Combien de volts sur l'ancienne batterie ?",
+        "Pour quel outil : visser, ou meuler et scier ?",
+        "Outil léger, ou longue autonomie ?",
+        "L'ancienne est-elle gonflée, percée ou chaude ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Garder une seule gamme 18 V. Les Ah sont la réserve : 2 à 2,5 Ah pour les petits travaux, 4 Ah et plus pour poncer, scier ou meuler longtemps.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Petits travaux, meubles, endroits étroits", "texte": "12 V : plus compact, moins puissant.", "sources": ["s12"]},
+          {"cas": "Outils gourmands : tronçonneuse, tondeuse, grosse scie", "texte": "36 V, ou deux batteries 18 V ensemble selon la marque.", "sources": ["s3"]},
+          {"cas": "Plusieurs marques à la maison", "texte": "Alliances 18 V entre marques : une même batterie pour toutes. Vérifier le logo exact.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Une batterie usagée ne va pas à la poubelle : point de collecte séparé. Règlement européen 2023/1542.", "sources": ["s4"]},
+          {"texte": "Les distributeurs reprennent gratuitement les batteries usagées, sans achat, quelle que soit la marque.", "sources": ["s4"]},
+          {"texte": "Avion : batterie de rechange en cabine seulement. Libre sous 100 Wh, 2 au plus avec accord de 100 à 160 Wh, interdite au-delà.", "sources": ["s5"]}
+        ],
+        "norme": [
+          {"texte": "Charge entre 10 et 40 °C, jamais une batterie brûlante.", "sources": ["s6"]},
+          {"texte": "Stockage sous 50 °C : ni voiture au soleil, ni radiateur.", "sources": ["s6"]},
+          {"texte": "Bornes protégées, jamais en vrac avec des vis ou des clés.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Énergie en wattheures = volts × Ah. Une 18 V et 4 Ah fait 72 Wh, une 18 V et 6 Ah fait 108 Wh.", "sources": ["s1"]},
+          {"texte": "Longue pause : la laisser à 40 à 60 %, retirée de l'outil, au sec.", "sources": ["s7"]},
+          {"texte": "La recharger si elle dort plus de six mois.", "sources": ["s6"]},
+          {"texte": "Froid : moins d'autonomie. La laisser revenir à température avant de l'utiliser ou de la charger.", "sources": ["s8", "s9"]}
+        ]
+      },
+      "complements": [
+        "Chargeur de la même gamme",
+        "Deuxième batterie",
+        "Mallette ou support de rangement",
+        "Ruban isolant pour les bornes",
+        "Détecteur de fumée près du coin de charge"
+      ],
+      "erreurs": [
+        {"texte": "Charger ou garder une batterie gonflée, percée ou tombée fort. L'isoler et la porter en déchèterie.", "danger": true, "sources": ["s1", "s10"]},
+        {"texte": "Utiliser un chargeur inadapté ou contrefait : risque d'incendie.", "danger": true, "sources": ["s1"]},
+        {"texte": "Charger la nuit, sans surveillance, ou devant la seule sortie.", "danger": true, "sources": ["s10"]},
+        {"texte": "Vouloir éteindre soi-même une batterie en feu : sortir, appeler le 18 ou le 112, ne pas respirer les fumées.", "danger": true, "sources": ["s9"]},
+        {"texte": "Croire que 18 V suffit pour que ça aille : la forme et l'électronique changent selon la marque.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Batterie gonflée, qui chauffe ou qui coule",
+        "Démontage ou remplacement des cellules",
+        "Envoi d'une batterie par transporteur : règles de matières dangereuses"
+      ],
+      "faq": [
+        {"q": "Une batterie Bosch verte va sur un outil bleu ?", "r": "Non : le fabricant garde séparés les systèmes bricolage et professionnel.", "sources": ["s11"]},
+        {"q": "Une 5 Ah abîme un outil vendu avec une 2 Ah ?", "r": "Non en général, dans la même gamme : elle dure plus longtemps, mais pèse plus lourd. Il y a des exceptions : chez Bosch, deux anciens outils n'acceptent pas plus de 3 Ah.", "sources": ["s11", "s2"]},
+        {"q": "Et les batteries « compatibles » ou les adaptateurs ?", "r": "À éviter. Les notices demandent la batterie prévue pour l'outil : une autre peut provoquer une blessure ou un incendie. Power for All ne propose pas d'adaptateur, pour des raisons de sécurité.", "sources": ["s13", "s11", "s14"]},
+        {"q": "Où jeter l'ancienne ?", "r": "Au magasin qui en vend, ou en déchèterie. Mettre du ruban sur les bornes.", "sources": ["s4", "s6"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Les batteries au lithium, ED 6407 (2021)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6407.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Système Power for All 18 V", "editeur": "Bosch", "url": "https://www.bosch-diy.com/fr/fr/landing/power-for-all/power-for-all", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Comparatif des batteries d'outils, en anglais", "editeur": "Klium", "url": "https://www.klium.be/en/blog/battery-technology-compared/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Règlement (UE) 2023/1542 sur les batteries, articles 62 et 64 (texte adopté)", "editeur": "Conseil de l'Union européenne", "url": "https://data.consilium.europa.eu/doc/document/PE-2-2023-INIT/FR/pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Livret « Cabine ou soute » : batteries lithium", "editeur": "Direction générale de l'Aviation civile", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Livret_cabine_ou_soute.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Manuel d'un outil 18 V : consignes de batterie", "editeur": "Makita", "url": "https://manualslib.fr/manual/403721/Makita-Dur366L.html?page=10", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Bien stocker une batterie lithium-ion, en anglais", "editeur": "STIHL", "url": "https://stihl.com.au/en/work-technique-power-tool-maintenance/work-technology-tool-maintenance/about-proper-battery-care/guide-proper-lithium-ion-battery-storage", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Températures d'utilisation d'une batterie 36 V", "editeur": "Husqvarna", "url": "https://www.husqvarna.com/fr/assistance/husqvarna-self-service/temperatures-de-fonctionnement-optimales-pour-une-batterie-bli-x-ka-01655/", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Batteries lithium : les risques et les bons gestes", "editeur": "MAIF", "url": "https://www.maif.fr/conseils-prevention/la-vie-quotidienne/maison/risques-batteries-lithium", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Feux de batteries : conseils", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-feux-de-batteries-un-boum-qui-inquiete-n149340/", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Questions sur la batterie Power for All, en anglais", "editeur": "Power for All Alliance", "url": "https://www.powerforall-alliance.com/en/faq/power-for-all-battery/", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Système 12 V professionnel", "editeur": "Bosch Professional", "url": "https://www.bosch-professional.com/be/fr/12v-cordless-system/", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Notice de batterie 20 V (FBA20U2 / FBA20U4)", "editeur": "Builder SAS", "url": "https://media-prod-eu-1.mirakl.net/SOURCE/ee573af85b074bab9001410cef4ae47c", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Manipulation en sécurité des batteries lithium-ion (2025)", "editeur": "Metabo", "url": "https://metabo.com/t3/fileadmin/metabo/zentrale_Inhalte/060_service/Safety/Safetyinfo_Use_Batteries_FR.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "equipements-protection",
+      "titre": "Équipements de protection (EPI)",
+      "sousCategorie": "commun",
+      "motsCles": ["EPI", "lunettes", "masque", "FFP2", "FFP3", "casque", "gants", "chaussures", "silice", "amiante", "plomb", "poussière"],
+      "synonymes": ["masque poussière", "lunettes de chantier", "bouchons d'oreille", "gants de travail", "protection meuleuse", "masque peinture"],
+      "reponse": "Lunettes et protection auditive pour tout outil qui coupe, meule ou perce. Masque FFP2 au minimum pour le bois, FFP3 pour le béton, le plomb et le chêne.",
+      "reponseSources": ["s1", "s2", "s3", "s4", "s5"],
+      "questionsClient": [
+        "Quel outil allez-vous utiliser ?",
+        "Quel matériau : bois, béton, carrelage, vieille peinture ?",
+        "De quand date le logement ?",
+        "Dedans ou dehors, et avec un aspirateur ?",
+        "Portez-vous des lunettes de vue ou une barbe ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Le kit de base : lunettes EN 166, masque FFP2 ou FFP3, casque anti-bruit, gants pour la manutention, chaussures fermées solides.", "sources": ["s1", "s6"]},
+        "alternatives": [
+          {"cas": "Meuleuse, disqueuse", "texte": "Écran facial, ou au moins lunettes à protections latérales, casque anti-bruit, gants, vêtements ajustés à manches longues. Béton ou pierre : aspirer la poussière à la source, et porter un FFP3.", "sources": ["s1", "s3", "s21", "s22"]},
+          {"cas": "Perceuse, perforateur", "texte": "Lunettes, FFP3 dans le béton, protection auditive. Pas de gants près du foret qui tourne.", "sources": ["s3", "s7"]},
+          {"cas": "Ponçage du bois", "texte": "FFP2 au minimum, FFP3 pour le chêne et le hêtre, avec aspiration.", "sources": ["s2", "s5"]},
+          {"cas": "Solvant, décapant, peinture au pistolet", "texte": "Un masque à poussière n'arrête pas les vapeurs : filtre à gaz de type A.", "sources": ["s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Amiante interdit en France depuis le 1er janvier 1997.", "sources": ["s9", "s10"]},
+          {"texte": "Logement d'avant 1997 : repérage de l'amiante obligatoire avant les travaux d'un artisan. Fortement conseillé si on bricole soi-même.", "sources": ["s11"]},
+          {"texte": "Vente : diagnostic amiante si le permis date d'avant le 1er juillet 1997.", "sources": ["s12"]},
+          {"texte": "Peinture à la céruse (plomb) : interdite aux professionnels depuis le 1er janvier 1949, encore vendue ensuite.", "sources": ["s4"]},
+          {"texte": "Au travail : protections fournies dès 80 dB(A), port contrôlé dès 85 dB(A). Bon repère pour un particulier.", "sources": ["s13"]}
+        ],
+        "norme": [
+          {"texte": "Lunettes EN 166 : F résiste à un choc à 45 m/s, B à 120 m/s. Le marquage est sur l'oculaire.", "sources": ["s1"]},
+          {"texte": "Masques EN 149 : FFP1 arrête au moins 80 % des poussières d'essai, FFP2 94 %, FFP3 99 %.", "sources": ["s6"]},
+          {"texte": "Marquage CE et norme écrits sur l'équipement : sinon, ne pas l'acheter.", "sources": ["s6"]},
+          {"texte": "Gants EN 388 : risques mécaniques. EN 374 : produits chimiques.", "sources": ["s14"]},
+          {"texte": "Chaussures de sécurité EN ISO 20345 : embout testé à 200 joules.", "sources": ["s15"]}
+        ],
+        "conseil": [
+          {"texte": "Aspirer à la source et mouiller passent avant le masque.", "sources": ["s3", "s16"]},
+          {"texte": "Masque : bien serrer le nez. Une barbe, même de deux jours, le rend inefficace.", "sources": ["s17"]},
+          {"texte": "Une meuleuse atteint 90 dB(A) selon une notice : 1 h à 89 dB(A) équivaut à 8 h à 80.", "sources": ["s18", "s19"]},
+          {"texte": "Plomb : le mouiller, l'aspirer, éloigner enfants et femmes enceintes, nettoyer à l'humide.", "sources": ["s20", "s4"]}
+        ]
+      },
+      "complements": [
+        "Lunettes couvrantes par-dessus les lunettes de vue",
+        "Masques FFP3 de rechange",
+        "Bouchons d'oreille ou casque",
+        "Combinaison jetable",
+        "Aspirateur de chantier",
+        "Trousse de secours"
+      ],
+      "erreurs": [
+        {"texte": "Porter des gants près d'un outil qui tourne sans protection : le gant est happé, et la main avec.", "danger": true, "sources": ["s7"]},
+        {"texte": "Poncer, percer ou casser un matériau qui peut contenir de l'amiante : dalles de sol de 30 cm, fibrociment, calorifuge.", "danger": true, "sources": ["s10"]},
+        {"texte": "Passer l'aspirateur domestique sur de l'amiante : il renvoie les fibres dans la pièce.", "danger": true, "sources": ["s10"]},
+        {"texte": "Brûler une vieille peinture au chalumeau : les fumées de plomb sont toxiques.", "danger": true, "sources": ["s4"]},
+        {"texte": "Prendre un masque chirurgical ou en tissu pour poncer : il ne protège pas des poussières fines. Il faut un masque FFP, norme EN 149.", "sources": ["s23"]}
+      ],
+      "professionnel": [
+        "Matériau suspect dans un logement d'avant 1997 : repérage, puis entreprise certifiée",
+        "Peinture écaillée d'avant 1949, surtout avec des enfants",
+        "Toiture ou conduit en fibrociment",
+        "Bourdonnement d'oreille ou gêne respiratoire : médecin"
+      ],
+      "faq": [
+        {"q": "FFP2 ou FFP3 pour poncer du plâtre ?", "r": "FFP2 au minimum, avec aspiration. FFP3 si l'enduit ou le mur contient de la silice. Bâtiment d'avant 1997 : l'enduit peut contenir de l'amiante, ne pas poncer sans repérage. Le masque ne suffit pas.", "sources": ["s8", "s3", "s10", "s24"]},
+        {"q": "Des lunettes de vue suffisent ?", "r": "Non : elles ne sont pas prévues contre les chocs et laissent les côtés ouverts. Mettre des surlunettes de protection par-dessus, marquées EN 166 ou EN ISO 16321, la norme qui la remplace.", "sources": ["s1", "s25"]},
+        {"q": "Comment savoir s'il y a de l'amiante ou du plomb ?", "r": "On ne le voit pas à l'œil. Regarder l'année et les diagnostics, puis faire analyser par un professionnel certifié.", "sources": ["s11", "s10"]},
+        {"q": "Pourquoi pas de gants avec la perceuse ?", "r": "Le gant peut s'enrouler sur le foret. Les gants servent à porter et à manipuler, machine arrêtée.", "sources": ["s7"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Protection des yeux et du visage, ED 798 (2009)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-798.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Poussières de bois, prévenir les risques, ED 974", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:6564a351-e5ed-46cb-acb4-52d067222059/ed974.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Silice cristalline : ce qu'il faut retenir (2022)", "editeur": "INRS", "url": "https://www.inrs.fr/risques/silice-cristalline/ce-qu-il-faut-retenir.html", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Interventions sur les peintures au plomb, ED 6374 (2020)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6374.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Poussières de bois : quel masque ?", "editeur": "Suva (Suisse)", "url": "https://www.suva.ch/fr-ch/prevention/par-branche/securite-au-travail-dans-l-artisanat-et-l-industrie/transformation-du-bois-en-toute-securite/poussieres-de-bois", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Masques FFP1, FFP2, FFP3 : efficacité, ED 146 (2019)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-146.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "La main et la machine, ED 6499", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:cd912671-9252-4bc0-a941-21efbc69ab58/ed6499.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Choisir un filtre à particules ou anti-gaz", "editeur": "Suva (Suisse)", "url": "https://www.suva.ch/fr-ch/prevention/regles-vitales-et-dispositions/bien-protege-avec-un-equipement-de-protection-individuelle/masques-de-protection-respiratoire-au-travail/aide-au-choix-des-filtres-a-particules-et-des-filtres-anti-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Décret n° 96-1133 interdisant l'amiante (lu en extrait)", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/decret-ndeg-96-1133-241296-relatif-a-linterdiction-lamiante-pris-application-code", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Bricolage dans votre logement, attention à l'amiante (2018)", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/dgaln_plaquette_bricolage_amiante_decembre_2018_0.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Amiante, travaux et bricolage : le repérage", "editeur": "Ministère de la Santé", "url": "https://sante.gouv.fr/amiante-travaux-et-bricolage-le-reperage-une-etape-essentielle", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Diagnostic amiante à la vente (lu en extrait)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F742?lang=en", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Bruit : la réglementation au travail", "editeur": "INRS", "url": "https://www.inrs.fr/risques/bruit/reglementation.html", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Gants de protection : types et normes", "editeur": "Suva (Suisse)", "url": "https://www.suva.ch/fr-ch/prevention/regles-vitales-et-dispositions/bien-protege-avec-un-equipement-de-protection-individuelle/protection-de-la-peau-protection-des-mains-protection-des-bras/gants-de-protection-types-normes", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Protection du pied, ED 6509", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6509.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Poussières de bois : effets sur la santé", "editeur": "INRS", "url": "https://www.inrs.fr/risques/poussieres-bois", "consulteLe": "2026-12-23"},
+        {"id": "s17", "titre": "Les appareils de protection respiratoire, ED 98 (2008)", "editeur": "INRS", "url": "https://www.esst-inrs.fr/3rb/ressources/ed98.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s18", "titre": "Notice d'une meuleuse : bruit", "editeur": "Makita", "url": "https://manualslib.fr/manual/496666/Makita-Ga7010C.html?page=43", "consulteLe": "2026-12-23"},
+        {"id": "s19", "titre": "Guide des outils portatifs : bruit et vibrations", "editeur": "Cramif", "url": "https://cramif.fr/sites/default/files/2018-02/dte-271-guide-outils-portatifs.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s20", "titre": "Prévenir l'exposition au plomb dans son logement (2025)", "editeur": "Santé.fr", "url": "https://sante.fr/comment-prevenir-lexposition-au-plomb-dans-son-logement", "consulteLe": "2026-12-23"},
+        {"id": "s21", "titre": "Nettoyer un chantier en présence de silice (2024)", "editeur": "OPPBTP", "url": "https://content.preventionbtp.fr/solutions/wFNDRXgNyv6wpxEMniMLAD/download", "consulteLe": "2026-12-23"},
+        {"id": "s22", "titre": "L'utilisation d'une meuleuse d'angle (2017)", "editeur": "Centre de gestion de la Vendée", "url": "https://www.maisondescommunes85.fr/sites/default/files/fiches-prevention/lutilisation_dune_meuleuse_dangle_-_juin_2017.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s23", "titre": "Masques de protection respiratoire : foire aux questions", "editeur": "INRS", "url": "https://www.inrs.fr/risques/biologiques/faq-masque-protection-respiratoire.html", "consulteLe": "2026-12-23"},
+        {"id": "s24", "titre": "Le repérage de l'amiante dans les bâtiments", "editeur": "Ministère de la Santé", "url": "https://sante.gouv.fr/le-reperage-de-lamiante-dans-les-batiments", "consulteLe": "2026-12-23"},
+        {"id": "s25", "titre": "Règlement EPI : la liste des normes harmonisées est mise à jour", "editeur": "Éditions Tissot", "url": "https://www.editions-tissot.fr/actualite/sante-securite/reglement-epi-la-liste-des-normes-harmonisees-est-mise-a-jour", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "louer-acheter",
+      "titre": "Louer, emprunter ou acheter un outil",
+      "sousCategorie": "commun",
+      "motsCles": ["location", "prêt", "caution", "contrat", "assurance", "permis", "remorque", "CACES", "mini-pelle"],
+      "synonymes": ["louer un outil", "emprunter une machine", "dépôt de garantie", "location perforateur", "permis pour remorque", "faut-il un permis"],
+      "reponse": "Outil cher, lourd ou utile une seule fois : louer. Outil simple qui servira souvent : acheter, en gardant l'argent pour de bons accessoires.",
+      "questionsClient": [
+        "Combien de fois va-t-il s'en servir ?",
+        "Quel travail, quelle surface et quel délai ?",
+        "A-t-il déjà utilisé cette machine ?",
+        "Comment va-t-il la transporter ?",
+        "A-t-il une arrivée électrique suffisante ?",
+        "Que couvre son assurance ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Location avec contrat signé et machine essayée au départ. Des photos datées à l'aller et au retour aident en cas de désaccord.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Petit outil utilisé souvent", "texte": "Achat, dans une gamme de batterie déjà possédée. Voir la fiche « Batteries d'outils »."},
+          {"cas": "Ponceuse à parquet, carotteuse, gros perforateur", "texte": "Location : la machine est lourde, chère et sert rarement."},
+          {"cas": "Prêt par un voisin", "texte": "Noter la date de retour et l'état. L'emprunteur doit rendre l'objet en bon état.", "sources": ["s2"]},
+          {"cas": "Mini-pelle ou nacelle", "texte": "Location avec prise en main complète, ou artisan équipé si le terrain est difficile."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Location : contrat remis et signé avant chaque location, avec durée, tarif, dépôt de garantie, assurance éventuelle et conditions de retour.", "sources": ["s1"]},
+          {"texte": "Le loueur vérifie la machine avant et après, et fournit une notice en français.", "sources": ["s1"]},
+          {"texte": "Permis B : remorque de 750 kg de PTAC au plus, ou plus lourde si voiture + remorque ne dépassent pas 3 500 kg de PTAC.", "sources": ["s3"]},
+          {"texte": "Au-delà : mention B96 jusqu'à 4 250 kg au total, puis permis BE.", "sources": ["s3", "s4"]},
+          {"texte": "Avant de creuser : déclarer les travaux aux exploitants de réseaux, par le téléservice gratuit. Quelques petits travaux sont dispensés.", "sources": ["s5"]}
+        ],
+        "norme": [
+          {"texte": "Marquage CE obligatoire sur la machine.", "sources": ["s1"]},
+          {"texte": "Norme volontaire de la location de bricolage : NF S 55-500.", "sources": ["s1"]},
+          {"texte": "Le CACES sert aux employeurs pour vérifier leurs salariés. Il n'est pas obligatoire en soi.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Lire la franchise : c'est la part à payer même avec une assurance du loueur."},
+          {"texte": "Demander à l'assureur si le matériel loué ou prêté est couvert : ce n'est pas automatique.", "sources": ["s2"]},
+          {"texte": "Réserver, préparer le chantier avant, et compter le temps de transport et de nettoyage."},
+          {"texte": "Faire montrer l'arrêt d'urgence et le changement d'accessoire."}
+        ]
+      },
+      "complements": [
+        "Protections : lunettes, casque anti-bruit, masque, gants",
+        "Disques, forets ou abrasifs, souvent vendus à part",
+        "Rallonge adaptée à la puissance",
+        "Sangles pour le transport",
+        "Bâches et produits de nettoyage"
+      ],
+      "erreurs": [
+        {"texte": "Partir sans essayer la machine ni noter les rayures et les pièces manquantes."},
+        {"texte": "Croire que la caution est une assurance."},
+        {"texte": "Utiliser une machine sans notice ni démonstration, ou retirer une protection.", "danger": true},
+        {"texte": "Creuser sans connaître les câbles et tuyaux enterrés.", "danger": true, "sources": ["s5", "s7"]},
+        {"texte": "Dépasser le poids autorisé de la remorque ou mal attacher la machine.", "danger": true}
+      ],
+      "professionnel": ["Travaux en hauteur, démolition d'un mur, élagage", "Creusement près de réseaux ou d'une fondation", "Aucune expérience avec un engin lourd"],
+      "faq": [
+        {"q": "Faut-il un permis ou un CACES pour une mini-pelle ?", "r": "L'autorisation de conduite et le CACES concernent les employeurs et leurs salariés. Aucun texte trouvé n'en demande à un particulier chez lui, mais le loueur peut avoir ses conditions.", "sources": ["s6", "s7", "s8"]},
+        {"q": "Je peux tracter la remorque avec mon permis B ?", "r": "Oui jusqu'à 750 kg de PTAC. Plus lourde : additionner les PTAC de la voiture et de la remorque, sans dépasser 3 500 kg.", "sources": ["s3"]},
+        {"q": "La machine tombe en panne, qui paie ?", "r": "Arrêter et prévenir tout de suite le loueur, sans réparer soi-même. Le loueur doit fournir une machine en état de marche ; le contrat dit le reste.", "sources": ["s1"]},
+        {"q": "J'abîme l'outil du voisin, mon assurance paie ?", "r": "Pas toujours : cela dépend du contrat, surtout si l'outil a été mal utilisé.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Matériel de jardinage et de bricolage : la location (octobre 2024)", "editeur": "DGCCRF, copie UFC-Que Choisir Artois", "url": "https://artois.quechoisirensemble.fr/wp-content/uploads/sites/115/2025/03/DGCCRF-157-mat%c3%a9riel-de-jardinage-Octobre-2024.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Location ou prêt de matériel entre particuliers", "editeur": "MAIF", "url": "https://www.maif.fr/habitation/guide-assurance-habitation/location-materiel-particuliers", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Véhicules et remorques avec le permis B", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/vehicules-on-conduire-permis-b", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Permis BE : voiture et remorque de plus de 4 250 kg", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/permis-conduire-be-voiture-remorque-voiture-remorque-4250-kg", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Travaux à proximité des réseaux : DT et DICT (avril 2025)", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/declaration-travaux-proximite-reseaux-dt-dict", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Les principales dispositions du CACES", "editeur": "INRS", "url": "https://www.inrs.fr/publications/juridique/focus-juridiques/focus-dispositions-caces.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Mini-pelle, pelle mécanique ou manuel ? (2026, source secondaire)", "editeur": "ABC Travaux", "url": "https://abctravaux.org/mini-pelle-pelle-mecanique-ou-manuel/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Conduite d'une mini-pelle : formations et autorisation", "editeur": "Hellopro", "url": "https://conseils.hellopro.fr/guide-sur-les-formations-de-conduite-d-une-mini-pelle-1173.html", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "nettoyeur-haute-pression",
+      "titre": "Nettoyeur haute pression",
+      "sousCategorie": "commun",
+      "motsCles": ["nettoyeur haute pression", "bars", "débit", "buse", "rotabuse", "terrasse", "façade", "toiture", "voiture", "sécheresse"],
+      "synonymes": ["karcher", "karsher", "NHP", "nettoyer la terrasse", "laver la voiture", "décrasser", "jet haute pression"],
+      "reponse": "Occasionnel : 100 à 120 bars. Régulier : environ 130 à 140 bars, avec plus de débit pour aller plus vite.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quelles surfaces : béton, bois, façade, voiture, toit ?",
+        "Quelle surface en m², et combien de fois par an ?",
+        "Quel débit au robinet ?",
+        "Prise extérieure protégée ?",
+        "Y a-t-il une restriction d'eau dans la commune ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Modèle électrique à eau froide, buse à jet plat réglable, et rotabuse gardée pour le béton et la pierre dure.", "sources": ["s1", "s3", "s4"]},
+        "alternatives": [
+          {"cas": "Terrasse en bois", "texte": "Basse pression, jet plat, buse à 30 cm, dans le sens du bois, après un essai caché. La brosse est plus douce.", "sources": ["s5", "s1"]},
+          {"cas": "Lames composites", "texte": "Lire la notice : Silvadec interdit la haute pression, Fiberdeck l'accepte jusqu'à 100 bars, buse à 30 cm.", "sources": ["s6", "s15"]},
+          {"cas": "Façade enduite ou peinte", "texte": "Jet plat, à 30 cm au moins, après un essai caché. Enduit fragile : eau et brosse douce.", "sources": ["s7", "s8"]},
+          {"cas": "Graisse et huile", "texte": "Eau chaude plus efficace, mais seulement avec une machine prévue : beaucoup s'arrêtent à 40 °C à l'arrivée.", "sources": ["s1", "s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Sécheresse : suivre l'arrêté du préfet, sur VigiEau. Le lavage des voitures est limité dès l'alerte, avec une amende possible.", "sources": ["s9"]},
+          {"texte": "Exemple en alerte renforcée dans le Vaucluse : façades, toits et sols interdits au particulier. Chaque département a ses règles.", "sources": ["s10"]},
+          {"texte": "Laver sa voiture : pas d'eau sale projetée dans la rue, ni rejetée dans un cours d'eau ou à l'égout. Règlements sanitaires de la Vendée et du Lot : demander celui de son département.", "sources": ["s16", "s17"]}
+        ],
+        "norme": [
+          {"texte": "Ne pas relier l'appareil directement au réseau d'eau potable : la notice exige un séparateur, EN 12729 type BA.", "sources": ["s4", "s11"]},
+          {"texte": "Prise protégée par un différentiel 30 mA.", "sources": ["s11", "s7"]},
+          {"texte": "Rallonge extérieure : 1,5 mm² jusqu'à 10 m, 2,5 mm² de 10 à 30 m.", "sources": ["s11"]},
+          {"texte": "Exemple d'un K 5 : tuyau de 13 mm de diamètre et 7,5 m de long au moins, 10 litres par minute au robinet.", "sources": ["s4"]}
+        ],
+        "conseil": [
+          {"texte": "Regarder la pression de service, en sortie de lance, plutôt que la pression maximale.", "sources": ["s1"]},
+          {"texte": "Voiture : jet large, à 30 cm au moins de la peinture.", "sources": ["s4", "s3"]},
+          {"texte": "Finir : fermer l'eau, appuyer sur la gâchette pour vider la pression. Ranger vidé et hors gel.", "sources": ["s4"]}
+        ]
+      },
+      "complements": [
+        "Séparateur pour le réseau d'eau potable",
+        "Tuyau d'arrosage renforcé et filtre à eau",
+        "Brosse à terrasse avec capot",
+        "Lunettes, bottes et vêtements étanches",
+        "Rallonge extérieure",
+        "Produit adapté à la surface"
+      ],
+      "erreurs": [
+        {"texte": "Diriger le jet vers une personne, un animal ou un appareil électrique.", "danger": true, "sources": ["s4"]},
+        {"texte": "Négliger une piqûre par le jet : même petite, c'est une urgence. Aller à l'hôpital tout de suite.", "danger": true, "sources": ["s12"]},
+        {"texte": "Nettoyer un toit en fibrociment qui peut contenir de l'amiante.", "danger": true, "sources": ["s13"]},
+        {"texte": "Passer la haute pression sur des tuiles : elle abîme la surface et l'étanchéité.", "sources": ["s14"]},
+        {"texte": "Utiliser la rotabuse sur le bois, la peinture ou les pneus.", "sources": ["s4", "s5"]}
+      ],
+      "professionnel": [
+        "Toiture : risque de chute et tuiles abîmées",
+        "Façade ancienne, fissurée ou en étage",
+        "Fibrociment d'avant 1997 : entreprise formée à l'amiante",
+        "Moteur ou bas de caisse : aire de lavage avec séparateur d'huile"
+      ],
+      "faq": [
+        {"q": "Combien de bars pour ma terrasse ?", "r": "Terrasse dure : 110 à 140 bars, jet plat à 20 ou 30 cm. Bois : le moins possible, avec un essai caché.", "sources": ["s3", "s5"]},
+        {"q": "Pression ou débit, que regarder ?", "r": "Les deux : la pression décolle, le débit rince et fait gagner du temps.", "sources": ["s1", "s3"]},
+        {"q": "Je peux nettoyer mon toit avec ?", "r": "Déconseillé sur les tuiles par leur fédération. Préférer un traitement anti-mousse, posé par un professionnel.", "sources": ["s14"]},
+        {"q": "Je peux brancher sur ma cuve d'eau de pluie ?", "r": "Oui si la notice prévoit l'aspiration, avec un tuyau à filtre et une faible hauteur : 0,5 m au plus pour un K 5.", "sources": ["s4"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide d'achat des nettoyeurs haute pression", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-nettoyeurs-haute-pression-n1657/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Choisir un nettoyeur haute pression", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/batiment-choisir-nettoyeur-hp-10112/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Comparatif des nettoyeurs haute pression : usages et buses", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/comparatifs/meilleur-nettoyeur-haute-pression-comparatif/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Notice du nettoyeur K 5 Power Control", "editeur": "Kärcher", "url": "https://s1.kaercher-media.com/documents/manuals/html/BTA-5648400-000-04/FR.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Nettoyer une terrasse en bois", "editeur": "Kärcher", "url": "https://www.kaercher.com/ch/fr/home-garden/know-how/nettoyer-une-terrasse-en-bois-c1397", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche d'entretien des lames composites (2023)", "editeur": "Silvadec", "url": "https://fr-ch.silvadec.com/path-to-pdf/FE05.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Utiliser un nettoyeur haute pression sur une façade", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/batiment-utiliser-nettoyeur-haute-pression-facade-11668/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Discussion : nettoyer une façade en crépi (2016)", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/742945-nettoyage-facades-crepi.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Restrictions d'eau : les niveaux et les amendes (juillet 2026)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18382?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Alerte renforcée : mesures pour les particuliers (août 2026)", "editeur": "Ville d'Avignon / Vaucluse", "url": "https://www.avignon.fr/fileadmin/actualites/Documents/2026/08_Aout/Images/3_Fiche_alerte_renforcee_particuliers-ACI-LAO.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice du nettoyeur K 7 WCM", "editeur": "Kärcher", "url": "https://s1.kaercher-media.com/documents/manuals/html/BTA-5800447-000-01/FR.html", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Lésion par injection à haute pression", "editeur": "WikEM", "url": "https://wikem.org/wiki/High-pressure_injection_injury/fr", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Nettoyage d'une toiture en fibrociment", "editeur": "CAPEB", "url": "https://www.capeb.fr/actualites/nettoyage-d-039-une-toiture-en-fibro-ciment", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Haute pression sur les tuiles : l'avis de la fédération des tuiles", "editeur": "Le Tribunal du Net", "url": "https://www.letribunaldunet.fr/maison/nettoyeur-haute-pression-tuiles-terre-cuite-methode-couvreurs.html", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Notice de la lame composite Fiberdeck", "editeur": "Deck-Linea", "url": "https://s3.eu-west-1.amazonaws.com/static.deck-linea.com/assets/pdf/NOTICE+TERRASSE+COMPOSITE+-+DECKLINEA.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Règlement sanitaire départemental de la Vendée, article 99.3", "editeur": "Préfecture de la Vendée", "url": "https://www.vendee.gouv.fr/contenu/telechargement/4977/51746/file/RSD85-TITRE4-Dechets_et_salubrite_generale.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s17", "titre": "Règlement sanitaire départemental du Lot, article 90", "editeur": "Préfecture du Lot", "url": "https://lot.gouv.fr/index.php/contenu/telechargement/16858/128206/file/05_RSDtitreIV46.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "outil-multifonction",
+      "titre": "Outil multifonction oscillant",
+      "sousCategorie": "coupe",
+      "motsCles": ["oscillant", "découpeur-ponceur", "Starlock", "lame plongeante", "ponçage delta", "grattoir", "bi-métal", "carbure"],
+      "synonymes": ["multitool", "outil qui vibre", "couper une plinthe", "couper bas de porte", "lame multifonction", "ponceuse triangle"],
+      "reponse": "Il coupe, ponce et gratte dans les coins, là où une autre machine ne passe pas. Il sert aux petites retouches, pas aux longues coupes.",
+      "reponseSources": ["s1"],
+      "reponseAVerifier": true,
+      "questionsClient": [
+        "Quel travail : couper, poncer, gratter ?",
+        "Quel matériau, avec ou sans clous ?",
+        "Quelle marque et quel modèle d'outil a-t-il ?",
+        "Quelle fixation est écrite : Starlock, Plus, Max ?",
+        "Usage rare ou régulier, filaire ou batterie ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Outil à vitesse réglable et changement de lame sans clé, avec une lame bois, une lame bi-métal et un plateau de ponçage.", "sources": ["s2", "s1"]},
+        "alternatives": [
+          {"cas": "Plinthe, huisserie, plaque de plâtre", "texte": "Lame plongeante : elle entre directement dans un matériau tendre.", "sources": ["s1"]},
+          {"cas": "Bois avec clous, vis tendres", "texte": "Lame bi-métal. Une lame pour bois seul s'abîme sur le métal.", "sources": ["s1"]},
+          {"cas": "Joint de carrelage, mortier", "texte": "Lame segment au carbure ou au diamant, à vitesse réduite.", "sources": ["s1"]},
+          {"cas": "Colle, moquette, vieux mastic", "texte": "Grattoir, vitesse élevée, à plat et sans appuyer sur du bois.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Starlock : l'outil Plus prend Starlock et Plus ; l'outil Max prend les trois. Une lame Max ne va pas sur un outil Plus.", "sources": ["s3"]},
+          {"texte": "Les accessoires d'ancien type ne vont pas sur un outil Starlock. D'autres marques demandent un adaptateur.", "sources": ["s4"]},
+          {"texte": "Vitesse sur un Bosch GOP 18V-34 : position 4 au plus pour le ponçage, les plastiques et les métaux.", "sources": ["s1"]},
+          {"texte": "Ne pas dépasser la vitesse écrite sur l'accessoire.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Appuyer peu et faire de petits allers-retours : la lame chauffe et se bloque moins.", "sources": ["s1"]},
+          {"texte": "Au-delà de 1,5 kg environ, l'outil fatigue vite.", "sources": ["s2"]},
+          {"texte": "Regarder le contenu du coffret : les lames coûtent cher.", "sources": ["s2"]},
+          {"texte": "Pour le grain du plateau, voir la fiche « Choisir le bon grain d'abrasif »."}
+        ]
+      },
+      "complements": [
+        "Lames bois, bi-métal et carbure",
+        "Feuilles abrasives triangulaires à la bonne taille",
+        "Grattoir",
+        "Adaptateur de fixation si besoin",
+        "Lunettes, casque anti-bruit et masque FFP2",
+        "Batterie de la même gamme"
+      ],
+      "erreurs": [
+        {"texte": "Couper dans un mur sans chercher les câbles et les tuyaux.", "danger": true, "sources": ["s1"]},
+        {"texte": "Changer la lame avec la batterie en place, ou à mains nues : elle est coupante et chaude.", "danger": true, "sources": ["s1"]},
+        {"texte": "Poncer ou couper un matériau qui peut contenir de l'amiante. Voir la fiche « Équipements de protection (EPI) ».", "danger": true},
+        {"texte": "Acheter une lame sans vérifier la fixation.", "sources": ["s3", "s4"]},
+        {"texte": "Forcer pour aller plus vite : la lame s'use et l'outil ralentit.", "sources": ["s1"]}
+      ],
+      "professionnel": [
+        "Longue coupe droite : prendre une autre scie, voir la fiche « Quelle scie choisir ? »",
+        "Ancienne peinture au plomb ou matériau suspect",
+        "Coupe dans un élément porteur"
+      ],
+      "faq": [
+        {"q": "Ma lame va-t-elle sur ma machine ?", "r": "Comparer la fixation écrite sur l'outil et sur la lame, ou apporter l'ancienne lame. Même dans une marque, elle peut changer.", "sources": ["s3"]},
+        {"q": "Pourquoi mes lames s'usent si vite ?", "r": "Vitesse trop haute, trop de pression, ou clou touché avec une lame à bois. Le carrelage use aussi très vite.", "sources": ["s1"]},
+        {"q": "Il remplace une ponceuse ?", "r": "Non pour une grande surface. Il est utile dans les angles et les petites zones, à sec seulement.", "sources": ["s1"]},
+        {"q": "Filaire ou batterie ?", "r": "Batterie pour de petites retouches et si l'on a déjà la gamme. Filaire pour un usage long. Tester les vibrations avant d'acheter."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Notice du découpeur-ponceur GOP 18V-34 (avril 2026)", "editeur": "Bosch", "url": "https://www.bosch-pt.com.au/manuals/professional/au/en/online-manual/200641227/Resources/pdf/GOP%2018V-34__fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Guide d'achat des outils multifonctions", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-outils-multifonctions-n25908/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Le système de fixation Starlock, en anglais", "editeur": "JLC", "url": "https://www.jlconline.com/tools/fastening-tools/power-tools/the-fein-starlock-mounting-system-for-oscillating-multi-tools/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Les accessoires Starlock, en anglais (2018)", "editeur": "Axminster", "url": "https://www.axminstertools.com/ideas-advice/bosch-starlock/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    }
+  ]
+}

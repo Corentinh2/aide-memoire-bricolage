@@ -1,0 +1,1978 @@
+{
+  "fiches": [
+    {
+      "id": "choisir-tube",
+      "titre": "Choisir son tube : PER, multicouche, cuivre ou PVC",
+      "sousCategorie": "tubes",
+      "motsCles": ["PER", "multicouche", "cuivre", "PVC pression", "fourreau", "barrière anti-oxygène", "encastrement"],
+      "synonymes": ["quel tuyau prendre", "tuyau rouge et bleu", "tuyau blanc", "plomberie sans soudure", "tuyau pour eau chaude"],
+      "reponse": "Caché dans le mur ou le sol : PER sous gaine ou multicouche. Apparent : multicouche ou cuivre ; le PVC pression ne sert que pour l'eau froide.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Eau froide, eau chaude ou chauffage ?",
+        "Tuyau apparent, encastré ou dehors ?",
+        "Quel tube est déjà en place, et quel diamètre ?",
+        "Quels outils : clés, pince à sertir, chalumeau ?",
+        "Combien d'appareils à alimenter ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Rénovation apparente : multicouche. Il garde sa forme, se dilate peu et convient à l'eau chaude comme au chauffage.", "sources": ["s2", "s4"]},
+        "alternatives": [
+          {"cas": "Tube encastré, petit budget", "texte": "PER sous fourreau, d'une seule longueur, avec les raccords aux appareils laissés apparents.", "sources": ["s2"]},
+          {"cas": "Apparent, près d'une source de chaleur, réparation", "texte": "Cuivre : rigide en barre pour l'apparent, souple en couronne pour l'encastré.", "sources": ["s1"]},
+          {"cas": "Circuit de chauffage", "texte": "Multicouche ou PER avec barrière anti-oxygène (BAO), pour limiter les boues.", "sources": ["s2", "s4"]},
+          {"cas": "Eau froide seulement", "texte": "PVC pression collé. Pour l'eau chaude, il existe un autre PVC, le PVC-C.", "sources": ["s3", "s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Aucun texte de loi trouvé n'impose un matériau. La pièce doit être prévue pour l'eau potable : attestation ACS pour les plastiques et les pièces avec joint, certificat matière pour un métal seul. Dès le 31 décembre 2026, un nouveau produit doit avoir un certificat européen. Les ACS encore valides à cette date peuvent être prolongées, au plus tard jusqu'à fin 2032.", "sources": ["s12", "s13"]}
+        ],
+        "norme": [
+          {"texte": "PER et multicouche sont couverts par le NF DTU 60.1 depuis l'amendement de décembre 2019.", "sources": ["s5"]},
+          {"texte": "Tube encastré où l'eau peut dépasser 60 °C : sous fourreau.", "sources": ["s6", "s7", "s8"]},
+          {"texte": "PER, exemple de fabricant : eau chaude 70 °C à 6 bar, radiateurs haute température 80 °C à 6 bar. Lire le marquage du tube.", "sources": ["s9"]},
+          {"texte": "Acier galvanisé : jamais en aval d'un tube en cuivre.", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Garder un PER à l'abri du soleil : les UV raccourcissent sa durée de vie.", "sources": ["s10", "s1"]},
+          {"texte": "Dehors : tube protégé du soleil et du gel, avec une vanne d'arrêt et une purge à l'intérieur."},
+          {"texte": "Photographier les tubes avant de refermer le mur ou le sol.", "sources": ["s2"]}
+        ]
+      },
+      "complements": [
+        "Raccords du même système que le tube",
+        "Coupe-tube, ébavureur ou calibreur",
+        "Colliers et fixations",
+        "Fourreau et isolant",
+        "Nourrice (collecteur) et vannes d'arrêt"
+      ],
+      "erreurs": [
+        {"texte": "Laisser un PER au soleil ou l'utiliser dehors sans protection.", "sources": ["s10"]},
+        {"texte": "Poser du PER sans barrière anti-oxygène sur un chauffage : risque de boues.", "sources": ["s2"]},
+        {"texte": "Utiliser du PVC pression pour l'eau chaude : il est prévu pour l'eau froide.", "danger": true, "sources": ["s3"]},
+        {"texte": "Utiliser un tube PER ou multicouche d'eau pour le gaz : les fabricants l'excluent.", "danger": true, "sources": ["s9", "s4"]},
+        {"texte": "Mélanger tube d'une marque et raccord d'une autre sans vérifier.", "sources": ["s2"]}
+      ],
+      "professionnel": [
+        "Tuyaux en plomb ou en acier galvanisé à remplacer",
+        "Réseau complet d'une maison ou colonne d'immeuble",
+        "Tubes noyés dans une dalle",
+        "Toute conduite de gaz"
+      ],
+      "faq": [
+        {"q": "Le PER, c'est moins bien que le multicouche ?", "r": "Non, il est surtout fait pour être caché. Il se dilate beaucoup plus et craint la lumière.", "sources": ["s4", "s1"]},
+        {"q": "Rouge et bleu, c'est obligatoire ?", "r": "C'est un repère : bleu pour l'eau froide, rouge pour l'eau chaude.", "sources": ["s11", "s1"]},
+        {"q": "Je peux passer un tuyau dehors pour un robinet de jardin ?", "r": "Oui avec un tube prévu pour cela. Le PER ne doit pas rester au soleil ; un fabricant annonce son multicouche insensible aux UV. Protéger du gel.", "sources": ["s10", "s7"]},
+        {"q": "Le cuivre est-il encore utile ?", "r": "Oui : il tient bien en apparent et se répare facilement. Il est sensible à une eau qui circule trop vite.", "sources": ["s1", "s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Cuivre, PER ou multicouche", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/plomberie-tuyaux-plomberie-cuivre-per-multicouche-10143/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Réseaux hydrauliques privatifs intérieurs : points de vigilance (2022)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Reseaux-Hydrauliques-Privatifs-Interieurs-Vigilance-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Tube PVC pression pour eau froide", "editeur": "Nicoll", "url": "https://www.richardson.fr/files/richardson/technical_document/42b/301178_t169lt.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide technique du multicouche Fluxo", "editeur": "Nicoll", "url": "https://www.richardson.fr/files/richardson/technical_document/219/2883697_t57061.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Canalisations en matériaux de synthèse et NF DTU 60.1 (février 2020)", "editeur": "CAPEB 84", "url": "https://www.capeb.fr/www/capeb/media//vaucluse/document/CAPEB84-Note-Plomberie-Canalisation-Synthese-Assurance-mars2020.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Guide technique hydrodistribution (multicouche Tigris)", "editeur": "Wavin", "url": "https://mediahub.wavin.com/m/2fc798149b0410d6/original/Guide-Technique-Wavin-Hydrodistribution.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Canalisations multicouches Uni Pipe", "editeur": "Uponor", "url": "https://brandportal.uponor.com/m/71ef8b2ecd2f0774/original/Uponor-MLC-Prescription-France.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Mémo chantier : canalisations en cuivre (décembre 2021)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Memo-Chantier-Canalisation-Cuivre-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche technique du tube PER", "editeur": "Somatherm", "url": "https://res.cloudinary.com/afdb/raw/upload/s--7dQYbDh2--/v1/documents/527028_tube_per_somatherm_pr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Résistance aux UV du tube PEXa (bulletin TB218, 2011)", "editeur": "REHAU", "url": "https://www.rehau.com/downloads/710046/resistance-uv-tb218-rehau.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Quel diamètre de tube PER, pour quel appareil ? (d'après le DTU 60.11)", "editeur": "Anjou Connectique", "url": "https://www.anjou-connectique.com/media/wysiwyg/PDF/fiche-conseil-per.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Preuves de conformité sanitaire des matériaux au contact de l'eau", "editeur": "Ministère de la Santé", "url": "https://sante.gouv.fr/preuves-de-conformite-sanitaire", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Calepin plomberie, d'après les NF DTU 60.1 et 60.11", "editeur": "CAPEB", "url": "https://www.capeb.fr/www/capeb/media//herault/document/Calepin%20-%20plomberie.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "raccords-compatibilites",
+      "titre": "Raccords : lequel va avec quel tube ?",
+      "sousCategorie": "tubes",
+      "motsCles": ["compression", "glissement", "sertir", "profil TH", "profil U", "profil V", "bicône", "olive", "instantané", "encastré"],
+      "synonymes": ["raccord rapide", "raccord sans soudure", "passer du cuivre au PER", "pince à sertir", "raccord qui se clipse", "raccord dans le mur"],
+      "reponse": "Le raccord doit correspondre au tube, à son diamètre et à sa marque. Un raccord démontable (à visser, bicône, instantané) ne s'encastre pas : il doit rester accessible.",
+      "reponseSources": ["s1", "s2", "s3", "s4"],
+      "questionsClient": [
+        "Quel tube de chaque côté : cuivre, PER, multicouche, acier ?",
+        "Quel diamètre extérieur et quelle épaisseur ?",
+        "Le raccord sera-t-il visible ou caché ?",
+        "Quelle pince à sertir, et quel profil de mâchoire ?",
+        "Eau, chauffage ou gaz ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Raccord visible, sans outil spécial : compression, serré avec deux clés. Il se démonte.", "sources": ["s3", "s5"]},
+        "alternatives": [
+          {"cas": "PER encastré", "texte": "Le plus sûr : un tube d'une seule longueur sous fourreau, sans raccord caché. Raccord noyé à glissement ou à sertir : sources contradictoires, vérifier le NF DTU 60.1 et la notice.", "sources": ["s15", "s16", "s7"], "aVerifier": true},
+          {"cas": "Multicouche", "texte": "Sertir avec le profil demandé : TH chez Nicoll ; TH, H ou U chez Comap ; U, Up, H, TH ou B sur la gamme récente de Wavin.", "sources": ["s7", "s8", "s9"]},
+          {"cas": "Passer du cuivre au PER ou au multicouche", "texte": "Deux raccords filetés qui se vissent l'un dans l'autre (par exemple mâle et femelle 15/21), chacun adapté à son tube, ou un raccord instantané compatible avec insert.", "sources": ["s10"]},
+          {"cas": "Acier et cuivre", "texte": "Raccord isolant (diélectrique) entre les deux métaux.", "sources": ["s11"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Gaz : les raccords rapides à bicône ou à olive sont interdits.", "sources": ["s12"]}],
+        "norme": [
+          {"texte": "Cuivre encastré : raccord mécanique interdit, brasure admise sauf piquage, sertissage selon le NF DTU 60.5.", "sources": ["s2"]},
+          {"texte": "Raccord mécanique en gaine technique ou faux plafond : seulement si l'on y a accès.", "sources": ["s2"]},
+          {"texte": "Bicône et instantané Comap : démontables, donc pas d'encastrement.", "sources": ["s3", "s4"]},
+          {"texte": "Acier galvanisé jamais après du cuivre dans le sens de l'eau.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Faire un essai sous pression avant de refermer un mur.", "sources": ["s1"]},
+          {"texte": "Encastré : une seule longueur de tube entre la nourrice et l'appareil, sans raccord caché."},
+          {"texte": "Faire apporter un morceau de tube ou une photo du marquage."}
+        ]
+      },
+      "complements": [
+        "Coupe-tube et ébavureur",
+        "Calibreur pour multicouche",
+        "Pince à sertir avec le bon profil, ou pince à glissement",
+        "Inserts pour PER avec raccords instantanés",
+        "Deux clés plates",
+        "Raccord isolant pour ballon ou acier"
+      ],
+      "erreurs": [
+        {"texte": "Cacher un raccord à visser dans un mur ou une chape.", "danger": true, "sources": ["s2"]},
+        {"texte": "Sertir avec un mauvais profil de mâchoire.", "sources": ["s8", "s1"]},
+        {"texte": "Monter un raccord PER sur du multicouche : le tube de 16 n'a pas la même épaisseur (1,5 mm contre 2 mm).", "sources": ["s6", "s7"]},
+        {"texte": "Oublier l'insert dans le PER avec un raccord instantané.", "sources": ["s13"]},
+        {"texte": "Couper à la scie sans ébavurer : le joint s'abîme.", "sources": ["s8"]}
+      ],
+      "professionnel": [
+        "Fuite sur un raccord encastré",
+        "Raccordement en acier ancien ou rouillé",
+        "Raccord sur une conduite de gaz",
+        "Pas de pince adaptée pour un grand nombre de raccords"
+      ],
+      "faq": [
+        {"q": "Je peux mélanger PER et multicouche ?", "r": "Oui, mais avec un raccord prévu pour chaque tube. Ne pas se fier au seul diamètre extérieur.", "sources": ["s6", "s7"]},
+        {"q": "C'est quoi TH, U, V ?", "r": "La forme de la mâchoire de la pince. TH, H et U servent au multicouche ; V est cité pour le cuivre. La notice du raccord décide.", "sources": ["s8", "s7", "s9", "s14"]},
+        {"q": "Les raccords qui se clipsent sont-ils fiables ?", "r": "Ils sont prévus pour l'eau et le chauffage si le tube est propre, ébavuré et poussé jusqu'à la butée. Les laisser accessibles.", "sources": ["s13", "s4"]},
+        {"q": "Bicône sur cuivre souple, ça va ?", "r": "Oui si la notice l'accepte. Chez Comap, le cuivre recuit est admis jusqu'au 22, avec 1 mm d'épaisseur au moins.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Réseaux hydrauliques privatifs intérieurs : points de vigilance (2022)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Reseaux-Hydrauliques-Privatifs-Interieurs-Vigilance-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Mémo chantier : canalisations en cuivre (décembre 2021)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Memo-Chantier-Canalisation-Cuivre-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Raccords à compression Jevco pour cuivre", "editeur": "Comap", "url": "https://sanitaire-distribution.fr/bibl/fiches_techniques_ensemble/ds080328.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Raccords instantanés Tectite Classic : applications", "editeur": "Comap", "url": "https://res.cloudinary.com/afdb/raw/upload/s--LC5e-bl7--/v1/documents/1250618_te_egal_et_reduit_tr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Les principaux raccords de plomberie", "editeur": "La Maison Saint-Gobain", "url": "https://www.lamaisonsaintgobain.fr/guides-travaux/plomberie-sanitaire/etes-vous-raccord-question-plomberie", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Avis technique 14.1/12-1775, raccords à glissement", "editeur": "CSTB / Anquier", "url": "https://www.anjou-connectique.com/media/wysiwyg/per/avis_technique_anquier_raccord_glissement.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Guide technique du multicouche Fluxo", "editeur": "Nicoll", "url": "https://www.richardson.fr/files/richardson/technical_document/219/2883697_t57061.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Raccords à sertir pour multicouche (2018)", "editeur": "Comap", "url": "https://www.domomat.com/raccord-multicouches-comap-domomat.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Guide technique hydrodistribution (multicouche Tigris)", "editeur": "Wavin", "url": "https://mediahub.wavin.com/m/2fc798149b0410d6/original/Guide-Technique-Wavin-Hydrodistribution.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Raccorder un tube cuivre avec du PER ou du multicouche", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/maison-raccorder-tube-cuivre-per-multicouche-10376/", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Raccords isolants diélectriques", "editeur": "Watts", "url": "https://www.richardson.fr/files/richardson/technical_document/aa7/548997_t86147.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Arrêté du 23 février 2018 modifié en 2021, installations de gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230218-relatif-regles-techniques-securite-applicables-installations-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Raccords instantanés Tectite Classic : montage", "editeur": "Comap", "url": "https://www.sanitaire-distribution.fr/bibl/fiches_techniques_ensemble/95459.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Sertisseuses : critères de choix et profils (lu en extrait)", "editeur": "Hellopro", "url": "https://conseils.hellopro.fr/sertisseuse-electrique-professionnelle-criteres-de-choix-et-applications-metiers-4663.html", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Les canalisations en matériaux de synthèse dans le domaine traditionnel (2019)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/plomberie-sanitaire/dossier-bam/les-canalisations-en-materiaux-de-synthese-dans-le-domaine-traditionnel", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Canalisation sous dallage : DTU et mise en œuvre (2018)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/plomberie-sanitaire/dossier-bam/quelles-regles-de-mise-en-uvre", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "filetages",
+      "titre": "Filetages : pouces, 12/17, 15/21, 20/27…",
+      "sousCategorie": "tubes",
+      "motsCles": ["filetage", "pouce", "12/17", "15/21", "20/27", "26/34", "mâle", "femelle", "conique", "cylindrique"],
+      "synonymes": ["demi pouce", "trois quarts", "quel pas de vis", "diamètre du raccord", "raccord qui ne se visse pas", "embout de robinet"],
+      "reponse": "12/17 = 3/8 pouce, 15/21 = 1/2, 20/27 = 3/4, 26/34 = 1 pouce. Le deuxième chiffre est à peu près le diamètre extérieur du filetage mâle, en millimètres.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Pour quel appareil ?",
+        "Le filetage est-il dehors (mâle) ou dedans (femelle) ?",
+        "Quel diamètre au pied à coulisse ?",
+        "A-t-il l'ancienne pièce ou une photo ?",
+        "Y a-t-il un joint plat au fond de l'écrou ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Mesurer l'extérieur du mâle : environ 17 mm = 12/17, 21 mm = 15/21, 26 mm = 20/27, 33 mm = 26/34.", "sources": ["s2", "s1"]},
+        "alternatives": [
+          {"cas": "Deux filetages différents", "texte": "Réduction ou mamelon : par exemple femelle 20/27 vers mâle 15/21.", "sources": ["s1"]},
+          {"cas": "Deux mâles face à face", "texte": "Manchon femelle-femelle."},
+          {"cas": "Deux femelles face à face", "texte": "Mamelon mâle-mâle."},
+          {"cas": "Grands diamètres", "texte": "33/42 = 1 pouce 1/4, 40/49 = 1 pouce 1/2, 50/60 = 2 pouces.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Gaz : étanchéité par filasse ou par ruban interdite.", "sources": ["s3"]}],
+        "norme": [
+          {"texte": "Filetage cylindrique : ISO 228, lettre G. Filetage conique : ISO 7, lettre R.", "sources": ["s2", "s1"]},
+          {"texte": "Un mâle conique va dans une femelle conique ou cylindrique. Un mâle cylindrique va seulement dans une femelle cylindrique.", "sources": ["s4"]},
+          {"texte": "Le filetage américain NPT a un autre angle et souvent un autre pas : ne pas le mélanger.", "sources": ["s2", "s4"]}
+        ],
+        "conseil": [
+          {"texte": "Repères : flexible de douche en 15/21.", "sources": ["s5"]},
+          {"texte": "Repères : robinet de machine à laver, arrivée 15/21 et sortie 20/27.", "sources": ["s6"]},
+          {"texte": "Repères : radiateur en 15/21 ou 12/17.", "sources": ["s7"]},
+          {"texte": "Repères : flexible de lavabo, souvent écrou femelle 12/17. Vérifier l'ancien.", "sources": ["s8"]},
+          {"texte": "Visser d'abord à la main : la pièce doit prendre sur plusieurs tours sans forcer."}
+        ]
+      },
+      "complements": [
+        "Pied à coulisse ou gabarit de filetage",
+        "Réductions, mamelons et manchons",
+        "Joints plats aux bons diamètres",
+        "Ruban PTFE ou filasse et pâte",
+        "Deux clés plates"
+      ],
+      "erreurs": [
+        {"texte": "Confondre le diamètre du tube et celui du filetage : un tube de 16 n'est pas un filetage de 16."},
+        {"texte": "Chercher un filetage de 12,7 mm pour du 1/2 pouce : le mâle mesure environ 21 mm.", "sources": ["s2"]},
+        {"texte": "Forcer un filetage qui coince après un tour : mauvais diamètre, mauvais pas ou départ de travers."},
+        {"texte": "Adapter un filetage de gaz avec un raccord d'eau.", "danger": true, "sources": ["s3"]}
+      ],
+      "professionnel": ["Filetage abîmé dans un mur", "Filetage inconnu sur une vieille installation", "Tout raccord de gaz", "Raccord en acier grippé qui risque de casser"],
+      "faq": [
+        {"q": "Le demi-pouce, c'est 15/21 ou 20/27 ?", "r": "15/21. Le 20/27 correspond au 3/4 de pouce.", "sources": ["s1"]},
+        {"q": "Mâle ou femelle ?", "r": "Mâle : le filetage est à l'extérieur. Femelle : il est à l'intérieur, comme dans un écrou."},
+        {"q": "Pourquoi mon 1/2 pouce mesure 21 mm ?", "r": "« 1/2 pouce » est un nom de taille, pas une mesure du filetage. Le même filetage s'appelle aussi 15/21. Son mâle mesure 20,955 mm, soit environ 21 mm.", "sources": ["s2", "s1"]},
+        {"q": "Conique ou cylindrique, comment voir ?", "r": "Mesurer au pied à coulisse le premier, le quatrième et le dernier filet. Trois mesures identiques : cylindrique, souvent avec un joint. Mesures différentes : conique, l'étanchéité se fait dans les filets.", "sources": ["s9", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Équivalences de dimensions et filetages", "editeur": "Christaud", "url": "https://www.christaud.com/media/pages/Catalogues/Guide_E_quivalences_de_dimensions_XS.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Tableaux de filetages (ISO 7-1 et ISO 228-1)", "editeur": "REMS", "url": "https://www.rems.de/dl/10_cat/fra-BEL/sections/Gewindetabellen-fra-BEL.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Arrêté du 23 février 2018 modifié en 2021, installations de gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230218-relatif-regles-techniques-securite-applicables-installations-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Compatibilité des filetages de tuyaux", "editeur": "Ajax Systems", "url": "https://ajax.systems/fr/support/posts/pipe-threads-compatibility/", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Flexible de douche Relexaflex, raccord G 1/2", "editeur": "Grohe", "url": "https://www.grohe.com/fr-FR/produit/28154001", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Robinets d'arrosage et de machine à laver", "editeur": "Somatherm", "url": "https://www.sanitaire-distribution.fr/bibl/fiches_techniques_article/L05869.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Installer un kit thermostatique (2026)", "editeur": "Discount Plomberie", "url": "https://discount-plomberie.com/blog/installer-kit-thermostatique-radiateur", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche d'un flexible sanitaire, écrou tournant 3/8 (12/17)", "editeur": "Ayor / Somatherm", "url": "https://www.robinetterie-hammel.fr/var/docs/produits/fiches/Somatherm_2985-45.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Guide d'identification des filetages (MS-13-77)", "editeur": "Swagelok", "url": "https://www.swagelok.com/downloads/webcatalogs/fr/MS-13-77.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "etancheite-filetages",
+      "titre": "Étanchéité des filetages : téflon, filasse, résine ou joint",
+      "sousCategorie": "tubes",
+      "motsCles": ["PTFE", "téflon", "filasse", "pâte à joint", "résine anaérobie", "joint plat", "joint torique", "fibre"],
+      "synonymes": ["ruban blanc", "chanvre", "raccord qui goutte", "quel joint mettre", "combien de tours de téflon", "colle pour raccord"],
+      "reponse": "Joint plat ou torique prévu : le joint seul, sans téflon ni filasse. Filetage contre filetage, sans joint : ruban PTFE, filasse avec pâte, ou résine.",
+      "reponseSources": ["s1", "s2", "s3", "s4"],
+      "questionsClient": [
+        "Y a-t-il un joint ou une surface plate au fond de l'écrou ?",
+        "Raccord en métal ou en plastique ?",
+        "Eau froide, eau chaude, chauffage ou gaz ?",
+        "Faudra-t-il orienter ou démonter le raccord ?",
+        "Le filetage est-il neuf, lisse ou abîmé ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Eau, raccord en métal sans joint : ruban PTFE sur le mâle, dans le sens du vissage, chaque tour recouvrant la moitié du précédent.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Raccord à orienter après serrage", "texte": "Fibre d'étanchéité : elle accepte un retour jusqu'à 45°. Le ruban PTFE ne se repositionne pas.", "sources": ["s5", "s3"]},
+          {"cas": "Gros filetage ou acier", "texte": "Filasse avec pâte : pâte sur le mâle, filasse dans le sens du vissage, puis encore un peu de pâte.", "sources": ["s4"]},
+          {"cas": "Raccord métallique à laisser en place", "texte": "Résine anaérobie : elle durcit sans air. Choisir la version prévue pour le fluide.", "sources": ["s6"]},
+          {"cas": "Écrou de flexible, compteur, radiateur", "texte": "Joint plat neuf au bon diamètre, fibre ou caoutchouc selon la température.", "sources": ["s7"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Gaz : étanchéité par filasse et par rubans interdite dans les logements.", "sources": ["s8"]}],
+        "norme": [
+          {"texte": "Eau potable avec filasse : pâte à joint avec attestation sanitaire (ACS).", "sources": ["s9"]},
+          {"texte": "Résine GEB Gaz : raccords métalliques seulement, plastiques à proscrire.", "sources": ["s6"]},
+          {"texte": "Joint fibre Watts : 70 °C au plus, pour l'eau froide. Joint EPDM Watts : 120 °C au plus, eau froide et chaude.", "sources": ["s7"]}
+        ],
+        "conseil": [
+          {"texte": "Peu de filasse et peu de ruban : l'excès peut abîmer le filetage ou fendre la pièce femelle.", "sources": ["s9", "s10"]},
+          {"texte": "Regarder le filetage mâle de face, bout vers soi : enrouler dans le sens des aiguilles d'une montre."},
+          {"texte": "Changer le joint plat à chaque démontage.", "sources": ["s2"]}
+        ]
+      },
+      "complements": [
+        "Ruban PTFE adapté au diamètre",
+        "Filasse et pâte à joint pour eau potable",
+        "Joints plats 12/17, 15/21 et 20/27",
+        "Brosse et dégraissant",
+        "Deux clés plates"
+      ],
+      "erreurs": [
+        {"texte": "Ajouter du téflon ou de la filasse sur un joint plat : le joint s'appuie mal.", "sources": ["s2"]},
+        {"texte": "Enrouler à l'envers : le ruban se défait au vissage."},
+        {"texte": "Desserrer un peu un raccord au téflon pour l'orienter : il faut tout refaire.", "sources": ["s3", "s11"]},
+        {"texte": "Mettre du téflon ou de la filasse sur du gaz.", "danger": true, "sources": ["s8"]},
+        {"texte": "Mettre une résine pour métal sur un raccord en plastique.", "sources": ["s6"]}
+      ],
+      "professionnel": ["Toute fuite ou odeur de gaz", "Raccord fendu dans un mur", "Fuite qui revient après deux essais", "Tuyauterie en acier très rouillée"],
+      "faq": [
+        {"q": "Téflon ou filasse ?", "r": "Le téflon est simple et propre sur du neuf. La filasse avec pâte rattrape mieux le jeu. Les deux tiennent si le filetage est propre.", "sources": ["s4", "s11"]},
+        {"q": "Combien de tours de téflon ?", "r": "Cela dépend de l'épaisseur et du jeu. La notice GEB demande un recouvrement de moitié, sans nombre de tours.", "sources": ["s3"]},
+        {"q": "Dans quel sens ?", "r": "Dans le sens du vissage. C'est la consigne des notices de ruban et de pâte.", "sources": ["s3", "s4"]},
+        {"q": "Ça goutte sur l'écrou du flexible, je mets du téflon ?", "r": "Non : vérifier d'abord le joint plat, sa place et son état, puis resserrer sans forcer.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Robinets d'arrosage et de machine à laver", "editeur": "Somatherm", "url": "https://www.sanitaire-distribution.fr/bibl/fiches_techniques_article/L05869.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Joint plat ou filasse ? (discussion)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-376553-joint-filasse.php", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Ruban d'étanchéité PTFE, fiche technique (2016)", "editeur": "GEB", "url": "https://res.cloudinary.com/afdb/raw/upload/s--9rw-G8tV--/v1/documents/148115_ruban_ptfe_geb_specia.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Pâte à joint Gebatout 2, fiche technique (2008)", "editeur": "GEB", "url": "https://www.dod.fr/PartageWeb/Fiche_Tech/60871_t_fr_gebatout_2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fibre d'étanchéité Loctite 55, fiche technique (2016)", "editeur": "Henkel", "url": "https://batpro-madagascar.com/wp-content/uploads/2024/01/24920-LOCTITE-55-FIBRE-DETANCHEITE-fr_FR-REF.483283.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Résine Gebétanche Gaz et tableau de la gamme (2021)", "editeur": "GEB", "url": "https://res.cloudinary.com/afdb/raw/upload/s--prAXoP7x--/v1/documents/427193_t_fr_gebetanche_gaz.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Guide de choix des joints d'étanchéité", "editeur": "Watts", "url": "https://dam.watts.com/AssetLink/637112.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Arrêté du 23 février 2018 modifié en 2021, installations de gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230218-relatif-regles-techniques-securite-applicables-installations-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Guide technique hydrodistribution (multicouche Tigris)", "editeur": "Wavin", "url": "https://mediahub.wavin.com/m/2fc798149b0410d6/original/Guide-Technique-Wavin-Hydrodistribution.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Réseaux hydrauliques privatifs intérieurs : points de vigilance (2022)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Reseaux-Hydrauliques-Privatifs-Interieurs-Vigilance-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Téflon ou filasse ? (discussion, 2018)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-366936-teflon-filasse.php", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "diametres-alimentation",
+      "titre": "Diamètres des tubes d'arrivée d'eau",
+      "sousCategorie": "tubes",
+      "motsCles": ["diamètre", "alimentation", "DTU 60.11", "débit", "cuivre 14x1", "PER 16", "multicouche 20", "nourrice"],
+      "synonymes": ["quel diamètre de tuyau", "tuyau pour douche", "manque de débit", "PER 12 ou 16", "équivalence cuivre multicouche"],
+      "reponse": "C'est le diamètre intérieur qui compte : 10 mm au moins pour lavabo, WC et lave-linge, 12 mm pour évier et douche, 13 mm pour baignoire.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel appareil à alimenter ?",
+        "Quel tube : cuivre, PER ou multicouche ?",
+        "Quelle longueur depuis la nourrice ou l'arrivée ?",
+        "Un seul appareil sur ce tube, ou plusieurs ?",
+        "Quelle pression dans la maison ?",
+        "Douche avec grande pomme ou jets ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Douche ou évier : PER 16 (intérieur 13), multicouche 16 (intérieur 12) ou cuivre 14x1 (intérieur 12).", "sources": ["s1", "s3", "s2"]},
+        "alternatives": [
+          {"cas": "Lavabo, WC, lave-linge, lave-vaisselle", "texte": "PER 12 (intérieur 10) ou cuivre 12x1 ; en multicouche, le 16.", "sources": ["s1", "s2"]},
+          {"cas": "Baignoire", "texte": "PER 16 (intérieur 13) ou cuivre 16x1 (intérieur 14). En multicouche, passer au 20 : le 16 n'a que 12 mm.", "sources": ["s1", "s2", "s3"]},
+          {"cas": "Douche à fort débit", "texte": "Suivre la notice de la robinetterie : elle peut demander un tube plus gros."},
+          {"cas": "Plusieurs appareils sur un même tube", "texte": "Tube plus gros, à calculer selon les débits et le nombre d'appareils qui coulent ensemble. En multicouche, après le 16 viennent le 20 (16 mm à l'intérieur) et le 26 (20 mm à l'intérieur).", "sources": ["s3", "s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Les diamètres viennent d'une norme, le NF DTU 60.11 ; aucun arrêté trouvé ne les fixe. Le code de la santé publique demande, lui, une pression minimale à chaque point d'eau : 3 m de hauteur d'eau, environ 0,3 bar.", "sources": ["s2", "s7", "s8"]}
+        ],
+        "norme": [
+          {"texte": "Minimums par appareil : NF DTU 60.11. Valeurs lues dans des documents qui le citent, pas dans la norme.", "sources": ["s1", "s2"]},
+          {"texte": "Le DTU de 1988 est remplacé par la version d'août 2013.", "sources": ["s4"]},
+          {"texte": "On peut prendre plus gros, jamais plus petit.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Une nourrice avec un tube par appareil évite les baisses de débit quand on ouvre deux robinets."},
+          {"texte": "Ne pas trop grossir le tube d'eau chaude : l'attente au robinet augmente."},
+          {"texte": "Intérieur = extérieur moins deux fois l'épaisseur : cuivre 14x1 = 12 mm."}
+        ]
+      },
+      "complements": [
+        "Nourrice et vannes d'arrêt",
+        "Raccords et réductions au bon diamètre",
+        "Tube, gaine et colliers",
+        "Réducteur de pression et manomètre",
+        "Isolant pour l'eau chaude"
+      ],
+      "erreurs": [
+        {"texte": "Remplacer du cuivre 16 par du multicouche 16 en croyant garder le même passage : 14 mm contre 12 mm.", "sources": ["s5", "s3"]},
+        {"texte": "Alimenter une douche en PER 12.", "sources": ["s1"]},
+        {"texte": "Oublier que le raccord réduit aussi le passage.", "sources": ["s5", "s3"]},
+        {"texte": "Brancher plusieurs appareils sur un petit tube."},
+        {"texte": "Confondre diamètre du tube et filetage."}
+      ],
+      "professionnel": ["Réseau complet d'une maison à calculer", "Débit faible partout", "Immeuble ou colonne montante", "Pression trop forte ou trop faible à l'arrivée"],
+      "faq": [
+        {"q": "PER 12 ou 16 pour un lavabo ?", "r": "Le 12 suffit pour un lavabo seul. Le 16 est possible aussi.", "sources": ["s1"]},
+        {"q": "Quel multicouche remplace mon cuivre 16 ?", "r": "Pour garder le passage, le 20 (intérieur 16). Le 16 n'a que 12 mm à l'intérieur.", "sources": ["s3"]},
+        {"q": "J'ai moins de débit depuis les travaux, pourquoi ?", "r": "Tube ou raccords trop étroits, filtre bouché ou vanne mal ouverte. Comparer les diamètres intérieurs.", "sources": ["s5"]},
+        {"q": "Quel tube pour l'arrivée principale ?", "r": "Il dépend du nombre d'appareils, de la longueur et de la pression : à faire calculer.", "sources": ["s6"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Quel diamètre de tube PER, pour quel appareil ? (d'après le DTU 60.11)", "editeur": "Anjou Connectique", "url": "https://www.anjou-connectique.com/media/wysiwyg/PDF/fiche-conseil-per.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Calepin plomberie, d'après le NF DTU 60.11 (lu en extrait)", "editeur": "CAPEB Hérault", "url": "https://www.capeb.fr/www/capeb/media//herault/document/Calepin%20-%20plomberie.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Guide technique du multicouche Fluxo", "editeur": "Nicoll", "url": "https://www.richardson.fr/files/richardson/technical_document/219/2883697_t57061.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "NF DTU 60.11, règles de calcul (lu en extrait)", "editeur": "AFNOR", "url": "https://www.boutique.afnor.org/fr-fr/norme/nf-dtu-6011/travaux-de-batiment-regles-de-calcul-des-installations-de-plomberie-sanitaire/fa183834/1390", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Perte de débit après remplacement du cuivre (discussion)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-390530-probleme-debit-eau-changement-cuivre.php", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Calcul des tuyauteries d'alimentation, d'après le DTU 60.11", "editeur": "Delabie", "url": "https://delabie.com/ftp/documents/fre-FR/nos-services/aide-a-la-prescription/calcul-tuyauteries-alimentation.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "La réglementation sur la distribution de l'eau dans la maison", "editeur": "Xpair", "url": "https://conseils.xpair.com/consulter_savoir_faire/maitriser-distribution-eau-dans-les-batiments/reglementation-sur-distribution-eau-dans-maison.htm", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Article R. 1321-58 du code de la santé publique, traduction anglaise d'après Légifrance", "editeur": "French Business Law", "url": "https://french-business-law.com/rench-legislation-art/article-r1321-58-of-the-french-public-health-code", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "souder-cuivre",
+      "titre": "Souder du cuivre : étain ou brasure forte",
+      "sousCategorie": "tubes",
+      "motsCles": ["brasage tendre", "brasage fort", "étain", "décapant", "flux", "chalumeau", "écroui", "recuit", "cuivre"],
+      "synonymes": ["soudure à l'étain", "souder un tuyau", "soudure qui fuit", "lampe à souder", "baguette de brasure", "soudure cuivre argent"],
+      "reponse": "Brasage tendre : à l'étain, sous 450 °C, le plus simple pour l'eau. Brasage fort : au-dessus de 450 °C, plus résistant ; pour le gaz, c'est un professionnel.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Eau potable, chauffage ou gaz ?",
+        "Diamètre et type : barre rigide ou couronne souple ?",
+        "Le tuyau peut-il être complètement vidé ?",
+        "Qu'y a-t-il derrière : bois, isolant, câbles ?",
+        "Quel chalumeau a-t-il déjà ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Eau et chauffage : étain-cuivre sans plomb (97 % étain, 3 % cuivre) avec décapant, jusqu'à 110 °C.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Assemblage plus résistant", "texte": "Baguette cuivre-phosphore ou argent : environ 620 à 890 °C, avec un chalumeau plus puissant.", "sources": ["s1", "s3"]},
+          {"cas": "Pas de flamme possible", "texte": "Raccord à compression ou instantané, laissé accessible.", "sources": ["s4", "s5"]},
+          {"cas": "Tuyau encastré", "texte": "Brasure admise, sauf piquage. Faire un essai de pression avant de refermer.", "sources": ["s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Eau potable : brasure contenant du plomb ajouté interdite.", "sources": ["s7"]},
+          {"texte": "Gaz : brasure tendre interdite dans plusieurs cas, dont les installations collectives et les parties communes.", "sources": ["s8"]},
+          {"texte": "Gaz : installation neuve ou modifiée par un installateur avec certificat de conformité, sauf exceptions prévues.", "sources": ["s8"]}
+        ],
+        "norme": [
+          {"texte": "Jeu entre tube et raccord : 0,05 à 0,1 mm. Le métal fondu y monte tout seul (capillarité).", "sources": ["s1"]},
+          {"texte": "Le tube et le raccord doivent être sans oxyde, sans graisse et ébavurés, avec du décapant dans le joint.", "sources": ["s1"]},
+          {"texte": "Travaux avec flamme en entreprise : matières inflammables à 10 m au moins, extincteur à portée, surveillance de 2 h au moins après.", "sources": ["s9"]}
+        ],
+        "conseil": [
+          {"texte": "À la maison, appliquer les mêmes précautions : écran, extincteur ou seau d'eau, 2 h de surveillance.", "sources": ["s9"]},
+          {"texte": "Chauffer le raccord, pas le fil : l'étain doit fondre au contact du cuivre chaud."},
+          {"texte": "Ne pas surchauffer : cela fragilise le cuivre et favorise la corrosion.", "sources": ["s10"]},
+          {"texte": "Essuyer les restes de décapant et rincer le réseau après refroidissement."}
+        ]
+      },
+      "complements": [
+        "Étain sans plomb et décapant assorti",
+        "Toile abrasive ou brosse, ébavureur",
+        "Coupe-tube",
+        "Écran de protection thermique",
+        "Gants, lunettes et extincteur",
+        "Chalumeau et cartouche de gaz compatible"
+      ],
+      "erreurs": [
+        {"texte": "Souder contre du bois ou un isolant sans protection : le feu peut couver et partir après le départ.", "danger": true, "sources": ["s9"]},
+        {"texte": "Chauffer un tuyau fermé ou plein d'eau : l'eau empêche la soudure et la vapeur peut projeter de l'eau brûlante. Par prudence, vider le tuyau et laisser un robinet ouvert.", "danger": true, "aVerifier": true},
+        {"texte": "Souder soi-même une conduite de gaz.", "danger": true},
+        {"texte": "Souder sans aérer : les fumées de décapant irritent.", "danger": true, "sources": ["s2"]},
+        {"texte": "Utiliser un vieil étain au plomb sur l'eau potable.", "sources": ["s7"]}
+      ],
+      "professionnel": [
+        "Toute conduite de gaz",
+        "Tuyau contre une charpente, un isolant ou dans un faux plafond",
+        "Eau qui continue de couler dans le tube",
+        "Colonne d'immeuble ou grand diamètre"
+      ],
+      "faq": [
+        {"q": "L'étain tient-il sur le chauffage ?", "r": "Oui : l'étain-cuivre lu est donné pour le chauffage jusqu'à 110 °C.", "sources": ["s3"]},
+        {"q": "Écroui ou recuit ?", "r": "Écroui : barre droite et rigide. Recuit : couronne souple. Une forte chauffe rend l'écroui plus mou.", "sources": ["s10", "s11"]},
+        {"q": "Ma soudure goutte, je remets de l'étain ?", "r": "Non : vider, chauffer, démonter, nettoyer, remettre du décapant et recommencer. La propreté est essentielle.", "sources": ["s1"], "aVerifier": true},
+        {"q": "L'étain est-il interdit pour le gaz ?", "r": "Pas dans tous les cas, mais il est limité et le produit doit être agréé. Orienter vers un professionnel du gaz.", "sources": ["s8", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Le brasage : définitions, préparation et choix de l'alliage", "editeur": "Catalogue Richardson", "url": "https://www.richardson.fr/files/richardson/technical_document/87a/684000_t90478.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Le brasage tendre (ED 122)", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:2226a534-6b30-4fc7-87d6-380a192327d2/ed122.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Brasures étain-cuivre et cuivre-phosphore", "editeur": "REMS", "url": "https://www.rems.de/dl/10_cat/fra-FRA/sections/REMS-Lot-P6-fra-FRA.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Raccords à compression Jevco pour cuivre", "editeur": "Comap", "url": "https://sanitaire-distribution.fr/bibl/fiches_techniques_ensemble/ds080328.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Raccords instantanés Tectite Classic : applications", "editeur": "Comap", "url": "https://res.cloudinary.com/afdb/raw/upload/s--LC5e-bl7--/v1/documents/1250618_te_egal_et_reduit_tr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Mémo chantier : canalisations en cuivre (décembre 2021)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Memo-Chantier-Canalisation-Cuivre-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Arrêté du 10 juin 1996, brasures au plomb (résumé mis à jour en 2022)", "editeur": "OPPBTP", "url": "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/arrete-du-10-juin-1996-relatif-a-l-interdiction-d-emploi-des-brasures-contenant-des-additions-de-plomb-dans-les-installations-fixes-de-production-de-traitement-et-de-distribution-d-eaux-destinees-a-la-consommation-humaine.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Arrêté du 23 février 2018 modifié en 2021, installations de gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230218-relatif-regles-techniques-securite-applicables-installations-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Le permis de feu (ED 6030)", "editeur": "INRS", "url": "https://www.inrs.fr/dms/inrs/CataloguePapier/ED/TI-ED-6030-2/ed6030.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Réseaux hydrauliques privatifs intérieurs : points de vigilance (2022)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Etude-Reseaux-Hydrauliques-Privatifs-Interieurs-Vigilance-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Reconnaître un tube écroui (discussion)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-463418-savoir-reconnaitre-tube-ecroui.php", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "evacuation-diametres-pentes",
+      "titre": "Évacuation : diamètres, pente et collage du PVC",
+      "sousCategorie": "evacuation",
+      "motsCles": ["évacuation", "PVC", "diamètre 32", "diamètre 40", "diamètre 50", "diamètre 100", "pente", "colle PVC", "collier", "coude", "chute"],
+      "synonymes": ["tuyau gris", "tuyau d'évacuation", "quel diamètre pour la douche", "tuyau WC", "coller du PVC", "pente écoulement"],
+      "reponse": "Repères : 40 mm pour évier, lavabo, douche et machines ; 50 mm pour une baignoire à plus d'un mètre ; 100 mm pour le WC. Pente : au moins 1 cm par mètre.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Quel appareil, ou combien d'appareils sur le même tuyau ?",
+        "Quelle longueur jusqu'à la chute ?",
+        "Quel diamètre existe déjà ? Mesurer l'extérieur du tube.",
+        "Quelle hauteur disponible pour la pente ?",
+        "Tuyau apparent, en gaine ou encastré ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Tube et raccords PVC gris marqués NF E, collés, avec colliers et pente régulière.", "sources": ["s2", "s1"]},
+        "alternatives": [
+          {"cas": "Baignoire", "texte": "40 mm si la longueur est inférieure à 1 m, 50 mm au-delà.", "sources": ["s1"]},
+          {"cas": "Lavabo avec siphon en sortie 32", "texte": "Le siphon sort souvent en 32 mm. Le guide Nicoll conseille 40 mm pour le tuyau : prévoir une réduction 40/32.", "sources": ["s3", "s1"]},
+          {"cas": "Plusieurs appareils sur le même tuyau", "texte": "De 40 à 63 mm selon les appareils : à calculer.", "sources": ["s1"]},
+          {"cas": "Colonne de chute", "texte": "Avec WC : 100 ou 110 mm. Sans WC : à partir de 50 mm, selon les appareils raccordés.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Règlement sanitaire : ne jamais envoyer les eaux des WC dans les eaux de pluie, ni l'inverse.", "sources": ["s4"]},
+          {"texte": "Règlement sanitaire : la chute est prolongée hors combles par un évent de section au moins égale.", "sources": ["s4"]}
+        ],
+        "norme": [
+          {"texte": "Diamètre du tuyau au moins égal à celui du siphon ; diamètres prévus pour une pente de 1 à 3 cm par mètre.", "sources": ["s5"]},
+          {"texte": "Colliers en pose horizontale : tous les 0,50 m du 32 au 63 mm, tous les 0,80 m du 75 au 140 mm. En vertical : 2,70 m.", "sources": ["s6"]},
+          {"texte": "Colliers non serrés à fond : le tube doit pouvoir glisser un peu.", "sources": ["s2"]},
+          {"texte": "Collage : couper, ébavurer, chanfreiner, repérer la profondeur, dépolir, dégraisser, encoller les deux pièces, emboîter sans tourner.", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Préférer deux coudes à 45° à un seul coude à 87°30 : l'eau passe mieux.", "sources": ["s2"]},
+          {"texte": "Éviter toute contre-pente : la graisse s'y dépose.", "sources": ["s7"]},
+          {"texte": "Temps avant mise en eau : 1 heure avec la colle Tangit. Pour une autre colle, lire l'emballage.", "sources": ["s8"]},
+          {"texte": "Prévoir un bouchon de visite accessible.", "sources": ["s2"]}
+        ]
+      },
+      "complements": [
+        "Colle PVC et décapant",
+        "Toile émeri fine et chiffon propre",
+        "Colliers au bon diamètre",
+        "Coudes à 45°, culottes et réductions",
+        "Scie ou coupe-tube et outil à chanfreiner",
+        "Tampon de visite"
+      ],
+      "erreurs": [
+        {"texte": "Poser le tuyau à plat ou en contre-pente : l'eau stagne.", "sources": ["s7"]},
+        {"texte": "Tourner les pièces en les emboîtant : à éviter avec la colle PVC.", "sources": ["s2", "s8"]},
+        {"texte": "Réduire le diamètre après l'appareil : risque de bouchon."},
+        {"texte": "Chauffer le tube pour le tordre : interdit sur chantier.", "sources": ["s2"]},
+        {"texte": "Coller sans aérer ou près d'une flamme : respecter les pictogrammes de l'emballage.", "danger": true}
+      ],
+      "professionnel": [
+        "Création ou déplacement d'un WC",
+        "Percement d'un plancher ou d'un mur porteur",
+        "Raccordement sur une colonne d'immeuble : accord du syndic",
+        "Réseau enterré ou encastré dans une dalle"
+      ],
+      "faq": [
+        {"q": "On m'a toujours dit 3 cm par mètre, c'est faux ?", "r": "Non. 1 cm par mètre est le minimum, et les calculs vont de 1 à 3 cm par mètre.", "sources": ["s1", "s5"]},
+        {"q": "32 ou 40 pour un lavabo ?", "r": "Le siphon sort souvent en 32. Pour le tuyau, un guide Nicoll qui cite le DTU 60.11 recommande 40. Texte de la norme non lu.", "sources": ["s3", "s1"], "aVerifier": true},
+        {"q": "La douche en 40, ça suffit ?", "r": "Oui, c'est le minimum conseillé. Vérifier aussi le débit de la bonde et la pente.", "sources": ["s1"]},
+        {"q": "Combien de temps avant de faire couler l'eau ?", "r": "Dépend de la colle : 1 heure pour Tangit en évacuation.", "sources": ["s8"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide des diamètres d'évacuation, d'après le DTU 60.11 (2012)", "editeur": "Nicoll", "url": "https://www.anjou-connectique.com/media/files/20690/an0732-manuel-d-utilisation.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Mise en œuvre des raccords d'évacuation, d'après le DTU 60.33 (2012)", "editeur": "Nicoll", "url": "https://anjou-connectique.com/media/wysiwyg/PDF/Mise_en_oeuvre_raccords_evacuation_nicoll.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fiche technique d'un siphon de lavabo (2015)", "editeur": "Nicoll", "url": "https://www.nicoll.fr/sites/default/files/products/FT_0292035_BMT2Y.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Règlement sanitaire départemental, articles 42 à 44 (exemple d'un département)", "editeur": "Préfecture des Pyrénées-Orientales", "url": "https://www.pyrenees-orientales.gouv.fr/content/download/31352/223886/file/reglement_sanitaire_departemental-1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Calcul des évacuations (2014, source secondaire)", "editeur": "ThermExcel", "url": "https://www.thermexcel.com/french/divers/Thermexcel%20-%20Programme%20SanitEvac%20-Calcul%20evacuation%202014.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche technique du tube PVC Sotrabat+", "editeur": "DYKA", "url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_857556.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Pente idéale d'une évacuation (discussion)", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/939225-evacuation-eaux-usees-pourcentage-de-pente-ideal.html", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche technique de la colle PVC-U (novembre 2022)", "editeur": "Tangit / Henkel", "url": "https://dm.henkel-dam.com/is/content/henkel/tangit-colle-pvc-u-rigide-non-potable-tds", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "siphons-odeurs",
+      "titre": "Siphon et mauvaises odeurs",
+      "sousCategorie": "evacuation",
+      "motsCles": ["siphon", "garde d'eau", "odeur", "désiphonnage", "ventilation primaire", "clapet aérateur", "membrane", "évent"],
+      "synonymes": ["ça sent l'égout", "odeur dans la salle de bain", "glouglou", "siphon qui se vide", "clapet anti-odeur", "aérateur"],
+      "reponse": "L'eau qui reste dans le siphon bloque les odeurs, sur 50 mm de haut en général. Si ça sent, le siphon est vide, sale, absent, ou le réseau manque d'air.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel appareil sent, et depuis quand ?",
+        "L'odeur vient-elle après une absence ?",
+        "Entend-on un glouglou quand on tire la chasse ?",
+        "Y a-t-il bien un siphon sous l'appareil ?",
+        "Y a-t-il une sortie de ventilation sur le toit ?",
+        "Tout-à-l'égout ou fosse ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Remettre de l'eau, nettoyer le siphon et changer ses joints. Si le siphon se vide à nouveau, contrôler la ventilation.", "sources": ["s2", "s3"]},
+        "alternatives": [
+          {"cas": "Appareil peu utilisé", "texte": "L'eau du siphon s'évapore : faire couler de l'eau de temps en temps.", "sources": ["s8", "s9"]},
+          {"cas": "Glouglou, siphon aspiré par un autre appareil", "texte": "Vérifier la ventilation primaire, puis envisager un clapet aérateur à membrane.", "sources": ["s2", "s4"]},
+          {"cas": "Bonde plate sans vrai siphon", "texte": "Ajouter un siphon classique dessous.", "sources": ["s2"]},
+          {"cas": "Peu de place sous le lavabo", "texte": "Siphon gain de place, en vérifiant sur l'emballage qu'il garde bien 50 mm d'eau, comme un siphon classique.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Règlement sanitaire, article 43 : évier, lavabo et baignoire ont un siphon qui garde de l'eau en permanence.", "sources": ["s5"]},
+          {"texte": "Article 42 : la descente est ventilée par un évent hors combles. En maison, au moins une descente garde un évent à l'air libre.", "sources": ["s5", "s4"]},
+          {"texte": "Un clapet aérateur doit être sous avis technique, accessible, dans un comble ou une pièce ventilée, jamais en cuisine.", "sources": ["s4"]},
+          {"texte": "Un clapet ne remplace pas la ventilation d'une fosse.", "sources": ["s4"]}
+        ],
+        "norme": [
+          {"texte": "Clapet aérateur : pose verticale obligatoire.", "sources": ["s4"]},
+          {"texte": "Siphon de lavabo ou de bidet selon NF EN 274 : garde d'eau de 50 mm sur les modèles Nicoll lus.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Le règlement sanitaire peut varier d'un département à l'autre : vérifier le texte local.", "sources": ["s4"]},
+          {"texte": "Chercher d'abord quel siphon se vide, puis quel appareil est sur le même tuyau.", "sources": ["s3"]},
+          {"texte": "Dévisser le culot du siphon pour le nettoyer.", "sources": ["s1"]}
+        ]
+      },
+      "complements": ["Siphon au bon diamètre de sortie", "Joints de rechange", "Clapet aérateur à membrane", "Réduction ou manchon", "Brosse et seau"],
+      "erreurs": [
+        {"texte": "Masquer l'odeur avec un parfum sans chercher la cause."},
+        {"texte": "Enlever le siphon parce qu'il se bouche : les odeurs entrent directement."},
+        {"texte": "Fermer la sortie de ventilation du toit.", "sources": ["s5"]},
+        {"texte": "Mettre un clapet dans un meuble de cuisine : la cuisine est exclue par le règlement type.", "sources": ["s4"]},
+        {"texte": "Verser plusieurs produits à la suite contre l'odeur : risque de gaz toxique.", "danger": true, "sources": ["s6"]}
+      ],
+      "professionnel": [
+        "Siphon qui se vide encore après nettoyage",
+        "Ventilation primaire absente ou bouchée sur le toit",
+        "Odeur dans plusieurs pièces ou plusieurs logements",
+        "Doute sur une fosse"
+      ],
+      "faq": [
+        {"q": "Pourquoi ça sent quand on tire la chasse ?", "r": "L'eau de la chasse aspire celle du siphon voisin. C'est souvent un manque d'air dans le réseau.", "sources": ["s7", "s2"]},
+        {"q": "Le clapet remplace-t-il la sortie de toit ?", "r": "Pas partout : en maison, il faut garder au moins un évent à l'air libre.", "sources": ["s4"]},
+        {"q": "L'odeur vient par intermittence, pourquoi ?", "r": "Le siphon se vide peut-être quand un autre appareil s'écoule. Regarder s'il reste de l'eau dedans.", "sources": ["s2"]},
+        {"q": "L'odeur vient de la grille de VMC ?", "r": "Contrôler d'abord les siphons : un siphon sec laisse passer l'odeur quand l'air est aspiré.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique d'un siphon de lavabo (2015)", "editeur": "Nicoll", "url": "https://www.nicoll.fr/sites/default/files/products/FT_0292035_BMT2Y.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Odeurs d'égout par le lavabo (discussion)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-500044-odeurs-egouts-remontent-lavabo.php", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Odeur d'égout dans la salle de bains (discussion, 2025)", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/958518-remontee-odeur-egout-aeration-salle-de-bain.html", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Clapets équilibreurs de pression, avec l'article 42 du règlement sanitaire type (2017)", "editeur": "Nicoll", "url": "https://www.anjou-connectique.com/media/wysiwyg/Blog/Nicoll/FT__CEP_3240-4050-100.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Règlement sanitaire départemental, articles 42 à 44 (exemple d'un département)", "editeur": "Préfecture des Pyrénées-Orientales", "url": "https://www.pyrenees-orientales.gouv.fr/content/download/31352/223886/file/reglement_sanitaire_departemental-1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche toxicologique 157 : eaux et extraits de Javel", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:47beb177-c961-48b3-a74c-2bb0fbd8eaf5/FicheTox_157.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Mise en œuvre des raccords d'évacuation, d'après le DTU 60.33 (2012)", "editeur": "Nicoll", "url": "https://anjou-connectique.com/media/wysiwyg/PDF/Mise_en_oeuvre_raccords_evacuation_nicoll.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Canalisations et mauvaises odeurs : que faire ?", "editeur": "La Maison Saint-Gobain", "url": "https://www.lamaisonsaintgobain.fr/guides-travaux/questions-travaux/canalisations-et-mauvaises-odeurs-que-faire", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Pourquoi ma salle de bains sent mauvais ?", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/salle-de-bains/pourquoi-ma-salle-de-bains-sent-mauvais-causes-et-solutions-courantes.html", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "deboucher",
+      "titre": "Déboucher un évier, une douche ou un WC",
+      "sousCategorie": "evacuation",
+      "motsCles": ["débouchage", "bouchon", "ventouse", "furet", "siphon", "soude", "acide", "canalisation", "lingettes"],
+      "synonymes": ["évier bouché", "douche qui ne coule plus", "toilettes bouchées", "Destop", "tuyau bouché", "WC qui déborde"],
+      "reponse": "Commencer par la ventouse, puis nettoyer le siphon, puis passer le furet. Le déboucheur chimique vient en dernier, jamais mélangé à un autre produit.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quel appareil est bouché ?",
+        "Un seul appareil, ou plusieurs en même temps ?",
+        "Un produit a-t-il déjà été versé, et lequel ?",
+        "Qu'est-ce qui a pu boucher : cheveux, graisse, lingettes, objet ?",
+        "Maison ou immeuble ?",
+        "Le siphon est-il accessible ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Ventouse, trop-plein bouché avec un ruban adhésif. Ensuite siphon démonté au-dessus d'un seau.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Bouchon plus loin dans le tuyau", "texte": "Furet, poussé en tournant et sans forcer.", "sources": ["s1", "s3"]},
+          {"cas": "WC bouché", "texte": "Ventouse, puis canne WC à manivelle avec protection de cuvette : le furet peut rayer l'émail.", "sources": ["s1", "s3"]},
+          {"cas": "Cheveux dans la douche", "texte": "Retirer la partie amovible de la bonde et enlever le bouchon à la main, avec des gants."},
+          {"cas": "Objet, lingette, protection hygiénique", "texte": "Le produit chimique est inefficace : retirer à la main ou au furet.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Locataire : le dégorgement des canalisations d'eau est à sa charge.", "sources": ["s4"]}],
+        "norme": [
+          {"texte": "Tube PVC d'évacuation : 45 °C au plus en usage selon un fabricant. L'eau bouillante dépasse largement cette limite.", "sources": ["s5"]},
+          {"texte": "Furet : gants en cuir et lunettes. Pas de gants en tissu ni en caoutchouc : ils peuvent s'enrouler autour du câble.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Pour un évier : eau chaude et ventouse.", "sources": ["s6"]},
+          {"texte": "Projection de produit : rincer à grande eau tout de suite, au moins 15 minutes pour la Javel, et appeler le 15. Centre antipoison : 01 45 42 59 59.", "sources": ["s7", "s8"]},
+          {"texte": "Prévenir : une grille sur la bonde, la graisse froide à la poubelle, l'huile de friture en déchèterie.", "sources": ["s1", "s6"]}
+        ]
+      },
+      "complements": ["Ventouse", "Furet adapté au diamètre du tuyau", "Gants, lunettes et seau", "Joints de siphon", "Grille de bonde"],
+      "erreurs": [
+        {"texte": "Mélanger un déboucheur acide avec de l'eau de Javel : dégagement de chlore, gaz très toxique.", "danger": true, "sources": ["s7"]},
+        {"texte": "Mélanger ou enchaîner un déboucheur acide et un déboucheur à la soude.", "danger": true, "sources": ["s2"]},
+        {"texte": "Utiliser la ventouse, le furet ou démonter le siphon après un produit chimique : brûlures graves possibles. Prévenir le plombier.", "danger": true, "sources": ["s3"]},
+        {"texte": "Verser de l'eau bouillante dans du PVC.", "sources": ["s5"]},
+        {"texte": "Jeter des lingettes dans les WC, même « biodégradables ».", "sources": ["s6"]}
+      ],
+      "professionnel": [
+        "Plusieurs appareils bouchés en même temps",
+        "L'eau remonte dans la douche ou au rez-de-chaussée",
+        "Ventouse et furet sans effet",
+        "Colonne d'immeuble : prévenir le syndic"
+      ],
+      "faq": [
+        {"q": "Quel produit est le plus efficace ?", "r": "Il agit sur les cheveux, la graisse ou le calcaire, pas sur un objet. Essayer d'abord la ventouse et le furet.", "sources": ["s1"]},
+        {"q": "Le produit n'a rien fait, je peux en mettre un autre ?", "r": "Non, jamais deux produits différents. Aérer, ne rien ajouter et appeler un plombier.", "sources": ["s2"]},
+        {"q": "Bicarbonate et vinaigre, ça marche ?", "r": "À essayer sur un petit bouchon, sans garantie : aucun essai sérieux trouvé. Le plus efficace reste de démonter et de nettoyer le siphon. Jamais de vinaigre avec de la Javel : le mélange dégage du chlore.", "sources": ["s9", "s8"]},
+        {"q": "Qui paie, le locataire ou le propriétaire ?", "r": "Le locataire pour le dégorgement courant. Une canalisation vétuste revient au propriétaire.", "sources": ["s4"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Déboucher une canalisation sans produit chimique (2021)", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-produits-menagers-les-alternatives-aux-produits-chimiers-pour-deboucher-une-canalisation-n91006/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Bulletin du 27 avril 1999 : acide, soude et eau de Javel (lu en extrait)", "editeur": "DGCCRF", "url": "https://www.economie.gouv.fr/files/files/directions_services/dgccrf/boccrf/99_07/a0070013.htm", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice des déboucheurs canne WC", "editeur": "Virax", "url": "https://www.distriartisan.fr///media/wysiwyg/documents/VIRAX_Fiches_Produit/Notice_deboucheur_canne_WC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Réparations locatives à la charge du locataire", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche technique du tube PVC Sotrabat+", "editeur": "DYKA", "url": "https://medias.groupe-samse.fr/Fiche_technique/Fiche_technique_857556.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Tout-à-l'égout : non, pas tout ! (2025)", "editeur": "Métropole Toulon Provence Méditerranée", "url": "https://metropoletpm.fr/sites/default/files/2026-02/depliant-tout-a-l-egout-pas-tout2025.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Fiche toxicologique 157 : eaux et extraits de Javel", "editeur": "INRS", "url": "https://inrs.fr/dam/jcr:47beb177-c961-48b3-a74c-2bb0fbd8eaf5/FicheTox_157.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Produits maison : mélanges à éviter et centre antipoison (mai 2025)", "editeur": "Santé.fr", "url": "https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Trucs maison pour déboucher les canalisations", "editeur": "Test-Achats (Belgique)", "url": "https://www.test-achats.be/maison-energie/bricolage/dossier/trucs-maison-pour-deboucher-les-canalisations", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "raccorder-lave-linge-vaisselle",
+      "titre": "Raccorder un lave-linge ou un lave-vaisselle",
+      "sousCategorie": "evacuation",
+      "motsCles": ["lave-linge", "lave-vaisselle", "robinet machine", "vidange", "crosse", "siphon", "clapet anti-retour", "Aquastop", "20/27"],
+      "synonymes": ["machine à laver", "brancher une machine", "tuyau de vidange", "robinet de machine", "brancher sous l'évier", "rallonge de vidange"],
+      "reponse": "Arrivée : robinet d'eau froide et tuyau neuf. Vidange du lave-linge : entre 60 et 100 cm du sol en général, dans un siphon ; la notice prime.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Lave-linge, lave-vaisselle, ou les deux ?",
+        "Y a-t-il déjà un robinet de machine ?",
+        "Évacuation murale ou siphon d'évier ?",
+        "À quelle distance sont l'arrivée d'eau et l'évacuation ?",
+        "Le tuyau d'arrivée a-t-il un gros boîtier (Aquastop) ?",
+        "Y a-t-il une prise avec terre à côté ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Robinet de machine, tuyau d'arrivée neuf, tuyau d'évacuation de 40 mm et siphon de machine.", "sources": ["s3", "s4", "s5"]},
+        "alternatives": [
+          {"cas": "Machine sous l'évier", "texte": "Siphon d'évier avec prise machine ; ouvrir l'embout obturé et serrer un collier.", "sources": ["s6", "s2"]},
+          {"cas": "Deux machines", "texte": "Un siphon pour chaque machine, ou un entonnoir double prévu pour cela.", "sources": ["s4"]},
+          {"cas": "Pas de robinet", "texte": "Robinet autoperceur, eau coupée : il évite de couper et de souder le tuyau. Sinon, un té avec robinet. Le robinet doit rester facile à atteindre.", "sources": ["s1"]},
+          {"cas": "L'eau de l'évier revient dans la machine", "texte": "Le bout du tuyau de vidange ne doit jamais tremper dans l'eau. Remonter la crosse à la hauteur de la notice, souvent 60 à 100 cm, et déboucher le siphon.", "sources": ["s11", "s12", "s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Règlement sanitaire : aucun retour d'eau sale ni d'odeur dans le logement. L'évacuation passe par un siphon.", "sources": ["s7"]}],
+        "norme": [
+          {"texte": "Hauteur de vidange : 60 à 100 cm sur des lave-linge Bosch, 40 à 100 cm sur un Beko. Lire la notice du modèle.", "sources": ["s2", "s8"]},
+          {"texte": "Ne pas enfoncer le tuyau de plus de 15 cm, et ne pas laisser le bout tremper dans l'eau.", "sources": ["s8", "s9"]},
+          {"texte": "Pression d'eau : 1 à 10 bars pour un lave-linge Bosch, 0,5 à 10 bars pour un lave-vaisselle.", "sources": ["s2", "s6"]},
+          {"texte": "Tuyau d'arrivée neuf à chaque changement de lave-vaisselle.", "sources": ["s6"]},
+          {"texte": "Prise avec terre, sans rallonge ni multiprise.", "sources": ["s2", "s6"]}
+        ],
+        "conseil": [
+          {"texte": "Serrer les raccords en plastique à la main seulement.", "sources": ["s9"]},
+          {"texte": "Fermer le robinet quand la machine ne sert pas.", "sources": ["s1"]},
+          {"texte": "Filetage du robinet de machine : le plus souvent 3/4 pouce (20/27). Vérifier l'ancienne pièce.", "sources": ["s12", "s13", "s14"]}
+        ]
+      },
+      "complements": [
+        "Robinet de machine et joints",
+        "Tuyau d'arrivée neuf à la bonne longueur",
+        "Siphon de machine ou siphon d'évier avec prise",
+        "Collier de serrage",
+        "Crosse et rallonge de vidange",
+        "Clapet anti-retour"
+      ],
+      "erreurs": [
+        {"texte": "Couper ou plonger dans l'eau un tuyau Aquastop : il contient une vanne et des fils électriques.", "danger": true, "sources": ["s6", "s2"]},
+        {"texte": "Laisser le tuyau de vidange au sol : la machine se vide toute seule.", "sources": ["s10"]},
+        {"texte": "Pincer ou plier le tuyau derrière la machine.", "sources": ["s2", "s8"]},
+        {"texte": "Oublier d'ouvrir l'embout du siphon neuf : la machine ne vidange pas.", "sources": ["s6"]},
+        {"texte": "Brancher la machine sur une multiprise.", "danger": true, "sources": ["s6", "s1"]}
+      ],
+      "professionnel": [
+        "Création d'une arrivée d'eau ou d'une évacuation",
+        "Création du circuit électrique : voir le rayon électricité",
+        "Pression trop forte : réducteur à prévoir",
+        "Évacuation trop loin ou trop haute : pompe de relevage"
+      ],
+      "faq": [
+        {"q": "Pourquoi ma machine se vide pendant le remplissage ?", "r": "Le tuyau est trop bas : l'eau part toute seule. Remonter la crosse à la hauteur de la notice, souvent 60 cm au moins.", "sources": ["s10", "s2"]},
+        {"q": "Je peux rallonger la vidange ?", "r": "Oui, dans la limite de la notice : 3,2 m au total sur un Beko, par exemple.", "sources": ["s8"]},
+        {"q": "Je peux rallonger l'Aquastop ?", "r": "Oui, avec la rallonge du fabricant. Ne jamais couper le tuyau.", "sources": ["s2", "s6"]},
+        {"q": "Je peux brancher sur l'eau chaude ?", "r": "Lave-linge Bosch lu : eau froide seulement. Lave-vaisselle Bosch : 60 °C au plus.", "sources": ["s2", "s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Installer un lave-linge", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-lave-linge-installer-un-lave-linge-n68235/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Notice d'installation d'un lave-linge", "editeur": "Bosch", "url": "https://media3.bsh-group.com/Documents/9000853218_D.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Connexion de votre lave-vaisselle", "editeur": "Bosch", "url": "https://www.bosch-home.com/ch/fr/service/auto-assistance/connexion-de-votre-lave-vaisselle", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Siphon de machine à laver, diamètre 40 (2025)", "editeur": "Ayor", "url": "https://www.anjou-connectique.com/media/files/12712/a17v-fiche-technique.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Guide des diamètres d'évacuation, d'après le DTU 60.11 (2012)", "editeur": "Nicoll", "url": "https://www.anjou-connectique.com/media/files/20690/an0732-manuel-d-utilisation.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice d'un lave-vaisselle (SKS2ITI00E)", "editeur": "Bosch", "url": "https://media3.bosch-home.com/Documents/9001941094_B.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Règlement sanitaire départemental, articles 42 à 44 (exemple d'un département)", "editeur": "Préfecture des Pyrénées-Orientales", "url": "https://www.pyrenees-orientales.gouv.fr/content/download/31352/223886/file/reglement_sanitaire_departemental-1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Raccordement de la vidange d'un lave-linge", "editeur": "Beko", "url": "https://documents.beko.com/WM/7178544700/fr-FR/8733927591749515.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Notice d'installation d'un lave-linge (2012)", "editeur": "Bosch", "url": "https://media3.bosch-home.com/Documents/9000705716_B.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Lave-linge qui se vide tout seul (discussion)", "editeur": "CommentRéparer", "url": "https://www.commentreparer.com/32428/Lave-linge/Lave-linge-se-vide-si-le-tuyau-est-au-sol-meme-en-cours-de-cycle-lavage", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice de lave-linge : écoulement dans un siphon ou une vasque", "editeur": "Bosch", "url": "https://media3.bosch-home.com/Documents/9000739461_B.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Notice de lave-linge : raccordement à l'eau et vidange", "editeur": "Bosch", "url": "https://media3.bosch-home.com/Documents/9001737737_A.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Anti-bélier à ressort série 525", "editeur": "Caleffi", "url": "https://www.caleffi.com/sites/default/files/media/external-file/01020_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Microfiltre antitartre pour machine à laver", "editeur": "Apic", "url": "https://www.hellopro.fr//documentation/pdf_prod/8/8/4/440216_7cea360c5c2e3f7d530f59c3c169d5df_6708488.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "trouver-fuite",
+      "titre": "Trouver une fuite et réagir",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["fuite", "compteur", "raccord", "joint", "bande de réparation", "collier", "dégrèvement", "assurance", "IRSI", "recherche de fuite"],
+      "synonymes": ["ça goutte", "dégât des eaux", "facture d'eau énorme", "tuyau percé", "compteur qui tourne", "tache d'humidité"],
+      "reponse": "Fermer l'eau d'abord. Pour vérifier : noter le compteur le soir, ne rien utiliser, relire le matin ; si le chiffre a bougé, il y a sans doute une fuite.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "L'eau est-elle coupée ?",
+        "La fuite est-elle visible, ou seulement sur la facture ?",
+        "Sur un raccord, un tuyau, un robinet ou un WC ?",
+        "Tuyau en cuivre, PER, multicouche ou PVC, et quel diamètre ?",
+        "Maison ou immeuble, locataire ou propriétaire ?",
+        "Y a-t-il de l'eau près de l'électricité ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Raccord qui goutte : couper l'eau, resserrer avec deux clés, puis changer le joint si ça continue.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Tuyau percé, en urgence", "texte": "Eau coupée, tuyau sec : bande autosoudante ou caoutchouc serré par un collier. C'est provisoire.", "sources": ["s3", "s2"]},
+          {"cas": "Petit trou sur du cuivre", "texte": "Mastic époxy à deux composants sur tube poncé et dégraissé.", "sources": ["s3"]},
+          {"cas": "Le compteur tourne, rien de visible", "texte": "Tester d'abord les WC : une chasse qui fuit peut perdre jusqu'à 25 litres par heure.", "sources": ["s1"]},
+          {"cas": "Fuite dans un mur ou sous une dalle", "texte": "Recherche de fuite par un professionnel.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Facture : consommation anormale à partir du double de la moyenne des 3 dernières années. Le service des eaux doit prévenir l'abonné.", "sources": ["s5"]},
+          {"texte": "Plafonnement au double de la moyenne : attestation d'une entreprise de plomberie à envoyer dans le mois qui suit l'information.", "sources": ["s5", "s6"]},
+          {"texte": "Exclus du plafonnement : fuites d'appareils ménagers, de sanitaires et de chauffage.", "sources": ["s6"]},
+          {"texte": "L'eau perdue par la fuite n'est pas comptée dans la redevance d'assainissement.", "sources": ["s6"]},
+          {"texte": "Assurance : déclarer dans le délai du contrat, qui est d'au moins 5 jours ouvrés.", "sources": ["s4"]}
+        ],
+        "norme": [{"texte": "Bande, mastic ou collier : respecter la pression maximale et le temps de prise indiqués par le fabricant.", "sources": ["s2"]}],
+        "conseil": [
+          {"texte": "Garder la facture du plombier, avec la date et l'endroit de la fuite.", "sources": ["s5"]},
+          {"texte": "Prendre des photos avant, pendant et après."},
+          {"texte": "En immeuble, la convention IRSI fait payer la recherche de fuite par un assureur. La réparation du tuyau, elle, n'est pas comprise.", "sources": ["s4", "s7"]},
+          {"texte": "Montrer à toute la famille où se trouve le robinet d'arrêt."}
+        ]
+      },
+      "complements": [
+        "Joints assortis",
+        "Bande autosoudante ou collier de réparation",
+        "Mastic époxy",
+        "Deux clés à molette",
+        "Ruban PTFE ou filasse",
+        "Seau et serpillière"
+      ],
+      "erreurs": [
+        {"texte": "Toucher un appareil ou une prise mouillés : couper le courant au tableau, si le tableau est au sec.", "danger": true},
+        {"texte": "Laisser une réparation provisoire en place pendant des mois.", "sources": ["s2"]},
+        {"texte": "Serrer très fort un raccord qui fuit : le joint s'écrase ou la pièce casse."},
+        {"texte": "Réparer soi-même et demander ensuite le plafonnement : l'attestation d'une entreprise est exigée.", "sources": ["s6"]},
+        {"texte": "Attendre la facture suivante : le délai pour agir est d'un mois.", "sources": ["s5"]}
+      ],
+      "professionnel": [
+        "Fuite encastrée, enterrée ou introuvable",
+        "Fuite avant le compteur : appeler le service des eaux",
+        "Colonne commune d'immeuble : prévenir le syndic",
+        "Plafond qui gonfle ou eau près du tableau électrique"
+      ],
+      "faq": [
+        {"q": "Comment savoir si c'est le WC ou un tuyau ?", "r": "Fermer le robinet du WC et refaire le test du compteur. S'il ne bouge plus, c'est le WC."},
+        {"q": "Ma chasse d'eau a fui, la facture sera-t-elle réduite ?", "r": "Pas par ce dispositif : les équipements sanitaires sont exclus.", "sources": ["s6"]},
+        {"q": "L'assurance paie quoi ?", "r": "En général, les dégâts causés par l'eau. La recherche de fuite dépend du contrat et peut être une option. La réparation du tuyau est le plus souvent exclue. Lire son contrat.", "sources": ["s8", "s9"]},
+        {"q": "Je peux réparer sans couper l'eau ?", "r": "Non conseillé : le tuyau doit être sec pour que la bande ou le mastic tienne.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Identifier une fuite d'eau et éviter de trop payer", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-comment-identifier-une-fuite-d-eau-et-eviter-de-trop-payer-n178514/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Réparer une fuite sur un raccord", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/reparer-une-fuite-d-eau-sur-un-raccord", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Réparer une fuite sur une canalisation", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-bricolage-comment-reparer-une-fuite-sur-une-canalisation-n100724", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Assurance et dégât des eaux", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/assurance-degats-eaux", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Augmentation anormale de la facture d'eau", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F389?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Facturation de l'eau en cas de consommation anormale (décret du 24 septembre 2012)", "editeur": "ANIL", "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2012/eau-potable/facturation-en-cas-de-consommation-anormale/", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Convention IRSI et recherches de fuites", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/plomberie-sanitaire/dossier/convention-irsi-entre-assureurs-et-recherches-de-fuites", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "L'assurance dégâts des eaux (2018)", "editeur": "Institut national de la consommation", "url": "https://www.inc-conso.fr/content/lassurance-degats-des-eaux", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Recherche de fuite : quelle prise en charge ?", "editeur": "Groupama", "url": "https://www.groupama.fr/assurance-habitation/conseils/recherche-fuite-assurance/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chasse-eau",
+      "titre": "Chasse d'eau de WC qui coule ou se remplit mal",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["chasse d'eau", "joint de cloche", "clapet", "flotteur", "robinet flotteur", "mécanisme", "double débit", "bâti-support", "réservoir"],
+      "synonymes": [
+        "wc qui coule",
+        "toilettes qui fuient",
+        "l'eau coule dans la cuvette",
+        "chasse qui siffle",
+        "réservoir qui ne se remplit plus",
+        "bouton de chasse bloqué"
+      ],
+      "reponse": "L'eau arrive au trop-plein : le flotteur ou son robinet est en cause. L'eau reste plus bas mais coule dans la cuvette : c'est le joint de cloche, au fond du réservoir.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "L'eau coule-t-elle dans la cuvette, ou par terre ?",
+        "Le réservoir se remplit-il trop, trop lentement ou plus du tout ?",
+        "Réservoir visible ou caché dans le mur ?",
+        "Quelle marque, et quelle plaque ou quel bouton ?",
+        "Simple ou double touche ?",
+        "Une photo de l'intérieur du réservoir ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Fermer le robinet d'arrêt, nettoyer le joint de cloche au vinaigre blanc, puis le changer s'il est marqué.", "sources": ["s3", "s1"]},
+        "alternatives": [
+          {"cas": "L'eau passe par le trop-plein", "texte": "Baisser le flotteur, eau environ 2 cm sous le trop-plein. S'il ne ferme toujours pas, changer le robinet flotteur.", "sources": ["s4", "s1"]},
+          {"cas": "Remplissage lent", "texte": "Ouvrir à fond le robinet d'arrêt, puis chercher du calcaire dans le robinet flotteur.", "sources": ["s5"]},
+          {"cas": "Mécanisme ancien ou cassé", "texte": "Mécanisme complet double touche avec robinet flotteur neuf.", "sources": ["s6"]},
+          {"cas": "Réservoir encastré", "texte": "Accès par la plaque de commande, avec les pièces de la marque : le montage change selon le modèle.", "sources": ["s7", "s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Location : joints, flotteur et joint de cloche sont à la charge du locataire.", "sources": ["s9"]}],
+        "norme": [
+          {"texte": "Exemple d'un bâti-support Geberit : réglé en usine sur 6 et 3 litres, grande chasse réglable à 4,5, 6 ou 7,5 litres.", "sources": ["s7"]},
+          {"texte": "Même modèle : pression d'eau de 0,1 à 10 bars.", "sources": ["s7"]}
+        ],
+        "conseil": [
+          {"texte": "Test simple : quelques gouttes de colorant alimentaire dans le réservoir, sans tirer la chasse. De la couleur dans la cuvette : il y a une fuite.", "sources": ["s3", "s6"]},
+          {"texte": "Une chasse qui fuit peut perdre 600 litres par jour.", "sources": ["s3", "s6"]},
+          {"texte": "Ancienne chasse : 9 à 10 litres en général. Une double touche 3/6 litres économise jusqu'à 50 % de cette eau.", "sources": ["s6"]},
+          {"texte": "Photographier chaque étape du démontage.", "sources": ["s8"]}
+        ]
+      },
+      "complements": [
+        "Joint de cloche de la bonne marque",
+        "Robinet flotteur",
+        "Mécanisme double touche",
+        "Joint entre réservoir et cuvette",
+        "Robinet d'arrêt et flexible",
+        "Vinaigre blanc et éponge"
+      ],
+      "erreurs": [
+        {"texte": "Acheter un joint « universel » sans l'ancien en main."},
+        {"texte": "Changer le joint alors que l'eau passe par le trop-plein : c'est le flotteur.", "sources": ["s1"]},
+        {"texte": "Mettre des pastilles chlorées dans le réservoir : elles abîment les joints.", "sources": ["s10"]},
+        {"texte": "Trop serrer les écrous du réservoir : la céramique se fend.", "sources": ["s10"]},
+        {"texte": "Démonter sans avoir fermé l'arrivée d'eau.", "sources": ["s4"]}
+      ],
+      "professionnel": [
+        "Eau qui sort du mur ou sous la plaque d'un réservoir encastré",
+        "Robinet d'arrêt bloqué ou qui fuit",
+        "Pièces introuvables pour un vieux réservoir encastré",
+        "Cuvette ou réservoir fendu"
+      ],
+      "faq": [
+        {"q": "Comment savoir si c'est le joint ou le flotteur ?", "r": "Fermer l'arrivée d'eau. Si le réservoir se vide quand même, c'est le joint du fond ; sinon, regarder le flotteur.", "sources": ["s6", "s2"]},
+        {"q": "Ma chasse encastrée a 25 ans, faut-il casser le mur ?", "r": "En général non : on passe par la plaque. Geberit annonce des pièces encastrées disponibles au moins 25 ans après la fin de fabrication.", "sources": ["s11"]},
+        {"q": "Pourquoi elle se remplit si lentement ?", "r": "Robinet d'arrêt mal ouvert ou calcaire. Souvent, un robinet flotteur neuf est plus simple qu'un détartrage.", "sources": ["s5"]},
+        {"q": "Puis-je mettre une bouteille dans le réservoir ?", "r": "Oui, couchée au fond et sans gêner le mécanisme : la chasse utilise moins d'eau.", "sources": ["s6"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fuite dans la cuvette des WC", "editeur": "Selectra", "url": "https://eau.selectra.info/consommation/fuite-cuvette-wc", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Discussion : chasse encastrée qui coule, joint ou flotteur", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-234664.php", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fuites d'eau : comment remédier au gaspillage", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Régler un flotteur de chasse d'eau (source secondaire)", "editeur": "Mes Dépanneurs", "url": "https://www.mesdepanneurs.fr/blog/regler-flotteur-chasse-eau", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Discussion : réservoir de WC qui se remplit lentement", "editeur": "Futura", "url": "https://forums.futura-sciences.com/depannage/739273-flotteur-wc-remplit-reservoir-lentement.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Fiche éco-eau n° 4 : les toilettes", "editeur": "Parc naturel régional du Luberon", "url": "https://www.parcduluberon.fr/wp-content/uploads/2017/07/04_Toilettes.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Bâti-support Duofix avec réservoir Sigma 12 cm, fiche technique", "editeur": "Geberit", "url": "https://res.cloudinary.com/afdb/raw/upload/s--oACM7HOc--/v1/documents/202607_bati-support_geberit_.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Discussion : fuite d'une chasse encastrée de 25 ans (2021)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-423548-fuite-chasse-geberit-25-ans.php", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Réparations à la charge du locataire (vérifié le 21 mai 2025)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Notice d'installation d'un WC à poser", "editeur": "Stano", "url": "https://cdn.shopify.com/s/files/1/0240/0257/files/Notice_d_installation_WC_a_poser_STANO_R_M.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Système Duofix, brochure 2023", "editeur": "Geberit", "url": "https://www.geberit.fr/_assets/local-media/catalogues/fichiers-pdf/2023-brochure-systeme-duofix-bd-vf.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "robinet-goutte",
+      "titre": "Robinet qui goutte",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["robinet", "fuite", "joint", "clapet", "cartouche", "tête céramique", "mélangeur", "mitigeur", "siège", "rodoir", "calcaire"],
+      "synonymes": ["robinet qui fuit", "goutte à goutte", "robinet qui ne ferme plus", "changer un joint de robinet", "fuite au pied du robinet"],
+      "reponse": "Deux poignées : changer le joint de clapet ou la tête, côté chaud ou froid. Un seul levier : changer la cartouche, par un modèle identique.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Une seule manette, ou deux poignées ?",
+        "La fuite est-elle au bec, au pied ou sous la poignée ?",
+        "La poignée fait-elle plusieurs tours ou un quart de tour ?",
+        "Goutte-t-il à l'eau chaude, à l'eau froide ou les deux ?",
+        "Quelle marque ? Avez-vous l'ancienne pièce ?",
+        "L'eau est-elle calcaire ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Couper l'eau, démonter, et venir avec l'ancienne pièce pour trouver la même.", "sources": ["s3", "s2"]},
+        "alternatives": [
+          {"cas": "Mélangeur à clapet, fuite au bec", "texte": "Joint de clapet neuf. Si la fuite revient, le siège est usé ou entartré : le roder.", "sources": ["s1", "s4"]},
+          {"cas": "Poignée quart de tour", "texte": "Tête à disques céramique : remplacer la tête complète. Relever le filetage (souvent 1/2 pouce, 15/21), l'angle (quart ou demi-tour) et le côté de la butée, droite ou gauche. Le plus sûr : apporter l'ancienne.", "sources": ["s11", "s12"]},
+          {"cas": "Fuite au pied du bec", "texte": "Joints toriques usés ou entartrés : les changer et les graisser au silicone.", "sources": ["s5", "s6"]},
+          {"cas": "Robinet très usé ou pièce introuvable", "texte": "Remplacer le robinet : voir la fiche « Remplacer un mitigeur »."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Location : joints, clapets et presse-étoupe des robinets sont à la charge du locataire.", "sources": ["s7"]}],
+        "norme": [{"texte": "Robinet thermostatique : après un travail sur la cartouche, refaire le réglage de température.", "sources": ["s8"]}],
+        "conseil": [
+          {"texte": "Une goutte régulière peut perdre environ 120 litres par jour selon Que Choisir ; une micro-fuite, environ 4 litres par jour selon une autre fiche.", "sources": ["s5", "s9"]},
+          {"texte": "Calcaire : faire tremper les pièces démontées dans du vinaigre blanc.", "sources": ["s2"]},
+          {"texte": "Rodage du siège : fraise au diamètre du joint, deux ou trois tours sans forcer, puis rinçage des limailles.", "sources": ["s4", "s10"]},
+          {"texte": "Boucher la bonde avant de démonter : une vis tombe vite."}
+        ]
+      },
+      "complements": [
+        "Assortiment de joints de clapet et toriques",
+        "Cartouche ou tête identique à l'ancienne",
+        "Rodoir de siège",
+        "Graisse silicone",
+        "Clé à molette et chiffon",
+        "Mousseur neuf"
+      ],
+      "erreurs": [
+        {"texte": "Démonter la tête sans avoir coupé l'eau : elle jaillit.", "danger": true, "sources": ["s4"]},
+        {"texte": "Serrer la poignée de plus en plus fort : le joint s'écrase plus vite.", "sources": ["s2"]},
+        {"texte": "Acheter une cartouche « à peu près pareille » : elles ne sont pas toutes compatibles.", "sources": ["s2"]},
+        {"texte": "Forcer sur la tête pour l'extraire : le corps est fragile.", "sources": ["s1"]},
+        {"texte": "Jeter l'ancienne pièce avant d'avoir la nouvelle.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Robinet d'arrêt bloqué, ou pas de coupure d'eau",
+        "Robinet encastré dans le mur",
+        "Tête grippée qui risque de tordre le tuyau",
+        "Fuite qui continue après changement du joint et rodage"
+      ],
+      "faq": [
+        {"q": "J'ai changé le joint et ça goutte encore, pourquoi ?", "r": "Le siège, là où le joint appuie, est sans doute abîmé ou entartré. Il faut le roder.", "sources": ["s1", "s4"]},
+        {"q": "Comment choisir ma cartouche ?", "r": "Marque, modèle, diamètre et ergots doivent être les mêmes. Apporter l'ancienne.", "sources": ["s2", "s3"]},
+        {"q": "Quel côté fuit sur un mélangeur ?", "r": "Fermer le robinet d'arrêt chaud, puis le froid : la goutte s'arrête du côté usé."},
+        {"q": "Un détartrage peut suffire ?", "r": "Parfois, si la pièce est seulement entartrée. Si le joint ou la céramique est marqué, il faut remplacer.", "sources": ["s2", "s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Réparer un robinet qui fuit", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-reparer-robinet-fuit-4408/", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Réparer un robinet qui goutte", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-reparer-robinet-goutte-16919/", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Changer la cartouche d'un mitigeur (source secondaire)", "editeur": "Mes Dépanneurs", "url": "https://www.mesdepanneurs.fr/blog/changer-cartouche-mitigeur", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Détartrer et roder les sièges de robinet", "editeur": "PagesJaunes Plomberie", "url": "https://plomberie.pagesjaunes.fr/fiche/voir/106343/detartrer-les-sieges-des-tetes-de-robinet", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fuites d'eau : comment remédier au gaspillage", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/conseils-fuites-d-eau-comment-remedier-au-gaspillage-d-eau-dans-son-logement-n2045/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Cartouche de robinet thermostatique", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/salle-de-bains/cartouche-pour-robinet-thermostatique-role-remplacement-entretien.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Réparations à la charge du locataire (vérifié le 21 mai 2025)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31697?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Notice d'une douche thermostatique", "editeur": "Grohe", "url": "https://cdn.cloud.grohe.com/tpi/2000/2200/2270/2273/2273287/original/2273287.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche éco-eau n° 2 : la chasse aux fuites", "editeur": "Parc naturel régional du Luberon", "url": "https://www.parcduluberon.fr/wp-content/uploads/2017/07/02_Chasse_aux_fuites.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Roder le siège d'un robinet mélangeur (source secondaire)", "editeur": "Urgence Plombier Toulouse", "url": "https://urgence-plombier-toulouse.fr/plomberie/fuite-eau/robinet-qui-fuit/reparer-robinet-melangeur/roder-siege-robinet-melangeur/", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Fiche d'une tête à disques céramique 1/2 pouce", "editeur": "Legallais", "url": "https://www.legallais.com/product-page-pdf//17861.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Fiche d'une tête céramique 15/21, demi-tour", "editeur": "Legallais", "url": "https://www.legallais.com/product-page-pdf//71087.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "remplacer-mitigeur",
+      "titre": "Remplacer un mitigeur",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["mitigeur", "évier", "lavabo", "douche", "baignoire", "thermostatique", "35 mm", "150 mm", "entraxe", "flexible", "ECAU", "NF", "mousseur"],
+      "synonymes": ["changer un robinet", "robinet de cuisine", "robinet de douche", "robinet sous fenêtre", "robinet rabattable", "mitigeur thermostatique"],
+      "reponse": "Évier ou lavabo : un trou, percé en général à 35 mm. Douche ou baignoire au mur : mesurer l'écart entre les deux arrivées, le plus souvent 150 mm.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Évier, lavabo, douche ou baignoire ?",
+        "Un trou, deux trous ou une sortie murale ? Quelle mesure ?",
+        "Y a-t-il une fenêtre qui s'ouvre au-dessus ?",
+        "Quel chauffe-eau : ballon, chaudière, petit appareil sous évier ?",
+        "Y a-t-il des enfants ou des personnes âgées ?",
+        "Les robinets d'arrêt fonctionnent-ils ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Évier : mitigeur monotrou de 35 mm, flexibles en 3/8 pouce, eau chaude à gauche.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Fenêtre au-dessus de l'évier", "texte": "Modèle rabattable ou à bec démontable : comparer sa hauteur une fois couché avec le bas de la fenêtre."},
+          {"cas": "Douche ou baignoire", "texte": "Mitigeur mural de 150 mm ; certaines douches sont en 120 mm. Les raccords excentrés rattrapent un petit écart.", "sources": ["s2"]},
+          {"cas": "Enfants, personnes âgées", "texte": "Thermostatique avec butée à 38 °C.", "sources": ["s4", "s5"]},
+          {"cas": "Petit chauffe-eau à écoulement libre", "texte": "Robinetterie spéciale demandée par le fabricant : pas de mitigeur ordinaire.", "sources": ["s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Eau chaude au robinet : 50 °C au plus dans les pièces de toilette, 60 °C au plus dans les autres pièces, dans les installations nouvelles.", "sources": ["s7"]}
+        ],
+        "norme": [
+          {"texte": "Thermostatique Grohe : réducteur de pression au-delà de 5 bars.", "sources": ["s4"]},
+          {"texte": "Un thermostatique ne va pas avec un chauffe-eau sans pression.", "sources": ["s4"]},
+          {"texte": "Marque NF et classement ECAU : Écoulement, Confort, Acoustique, Usure.", "sources": ["s8", "s9"]},
+          {"texte": "Flexibles ni pliés ni tordus, avec un joint à chaque raccord.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Lire l'ECAU : un E plus grand veut dire plus de débit, donc pas plus économe. Un A plus grand veut dire moins de bruit.", "sources": ["s9", "s14"]},
+          {"texte": "Un mousseur réduit le débit de 30 à 50 %.", "sources": ["s10"]},
+          {"texte": "Limiter aussi la température sur la butée du mitigeur, s'il en a une.", "sources": ["s1"]},
+          {"texte": "Laisser couler l'eau avant de remettre le mousseur, pour chasser les saletés."}
+        ]
+      },
+      "complements": [
+        "Deux robinets d'arrêt",
+        "Flexibles et joints neufs",
+        "Raccords excentrés et rosaces",
+        "Clé pour écrou sous évier",
+        "Réducteur de pression",
+        "Mousseur économe"
+      ],
+      "erreurs": [
+        {"texte": "Mesurer l'entraxe à l'œil : 120 et 150 mm se confondent.", "sources": ["s2"]},
+        {"texte": "Oublier l'épaisseur du plan ou la hauteur sous la fenêtre."},
+        {"texte": "Inverser chaud et froid sur un thermostatique : il faut une cartouche spéciale.", "sources": ["s4"]},
+        {"texte": "Mettre un robinet ordinaire sur un chauffe-eau à écoulement libre.", "danger": true, "sources": ["s6"]},
+        {"texte": "Remettre l'eau et partir : contrôler chaque raccord.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Robinet encastré ou tuyaux à déplacer dans le mur",
+        "Pas de robinet d'arrêt, ou tuyaux très anciens",
+        "Pression trop forte dans toute la maison",
+        "Raccords muraux qui tournent dans le mur"
+      ],
+      "faq": [
+        {"q": "Faut-il changer les raccords excentrés du mur ?", "r": "Non s'ils sont en bon état et à 150 mm. Le mitigeur neuf est en général livré avec les siens.", "sources": ["s11"]},
+        {"q": "Mon thermostatique neuf fuit aux écrous, pourquoi ?", "r": "Le joint n'est peut-être pas écrasé, car le filetage est trop court. Un joint plus épais peut régler le problème.", "sources": ["s12"]},
+        {"q": "L'eau du thermostatique reste tiède ?", "r": "Souvent une cartouche entartrée : la nettoyer au vinaigre ou la remplacer. Vérifier aussi que l'eau chaude arrive assez chaude.", "sources": ["s13", "s4"]},
+        {"q": "Un thermostatique marche avec ma chaudière ?", "r": "Oui avec un ballon sous pression. En eau chaude instantanée, Grohe demande au moins 18 kW.", "sources": ["s4"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Fiche technique du mitigeur d'évier Brive", "editeur": "Jacob Delafon", "url": "https://resources.kohler.com/plumbing/JACOBDELAFON/pdf/E75770-4.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Entraxe d'un mitigeur de douche", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/douche/entraxe-mitigeur-douche-comment-le-mesurer.html", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Installer un mitigeur d'évier (2015)", "editeur": "Grohe", "url": "https://cdn.cloud.grohe.com/Literature/Brochures/fr_FR/installer_mitigeur_evier/original/installer_mitigeur_evier.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Notice d'une douche thermostatique", "editeur": "Grohe", "url": "https://cdn.cloud.grohe.com/tpi/2000/2200/2270/2273/2273287/original/2273287.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Robinetterie thermostatique ou mitigeur classique", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/salle-de-bains/robinetterie-thermostatique-vs-mitigeur-economie-securite.html", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Installer un mini chauffe-eau électrique", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/utiliser/comment-installer-un-mini-chauffe-eau-electrique-ristretto-thermor-10-15-ou-30l", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Arrêté du 23 juin 1978, article 36 modifié par l'arrêté du 30 novembre 2005", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/node/29102", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Certifications de robinetterie : classement ECAU", "editeur": "Delabie", "url": "https://delabie.com/ftp/documents/fre-FR/nos-services/normes/certifications-hopitaux.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Certificat NF Robinetterie sanitaire, exemple d'un fabricant (2022)", "editeur": "CSTB", "url": "https://www.anjou-connectique.com/media/files/40794/kpe22151-certificat-nf.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Mousseur et économies d'eau", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-economies-energie/conseils-eco-gestes-au-quotidien/economie-eau-mousseur.html", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Discussion : changer un mitigeur de douche", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/952504-changer-mitigeur-douche.html", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Discussion : mitigeur thermostatique sur colonnettes", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/879421-installation-mitigeur-thermostatique-existant-resolu.html", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Cartouche de robinet thermostatique", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/salle-de-bains/cartouche-pour-robinet-thermostatique-role-remplacement-entretien.html", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Brochure Habitat 2025, classements ECAU", "editeur": "Grohe", "url": "https://cdn.cloud.grohe.com/Literature/Brochures/fr_FR/FR_Brochure_Habitat_2025_A4_Digital/original/FR_Brochure_Habitat_2025_A4_Digital.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "wc-poser-suspendu",
+      "titre": "WC à poser, WC suspendu et broyeur",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["wc", "toilettes", "cuvette", "sortie horizontale", "sortie verticale", "pipe", "bâti-support", "entraxe", "180 mm", "broyeur", "suspendu"],
+      "synonymes": ["changer un wc", "toilettes suspendues", "pipe de wc", "sanibroyeur", "wc sans évacuation", "wc au sol", "hauteur wc"],
+      "reponse": "Regarder d'abord l'évacuation : dans le mur, sortie horizontale ; dans le sol, sortie verticale. Un WC suspendu se fixe toujours sur un bâti-support, jamais sur la cloison seule.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "L'évacuation sort-elle du mur ou du sol ?",
+        "À quelle hauteur et à quelle distance du mur est son centre ?",
+        "Remplacement ou création ?",
+        "Quel mur : porteur, brique, plaques de plâtre ?",
+        "Quelle place devant et sur les côtés ?",
+        "Y a-t-il déjà un WC dans le logement ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Remplacement : même type de sortie, pipe et joint neufs, essai à blanc avant de coller.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Sortie de cuvette mal alignée", "texte": "Pipe orientable, souple ou excentrée, en diamètre 100 mm le plus courant.", "sources": ["s1"]},
+          {"cas": "WC suspendu", "texte": "Bâti-support, avec un entraxe de fixation de 180 ou 230 mm à accorder avec la cuvette.", "sources": ["s4"]},
+          {"cas": "Cloison en plaques de plâtre", "texte": "Bâti autoportant fixé au sol, ou renforts en bois dans la cloison.", "sources": ["s2"]},
+          {"cas": "Aucune évacuation possible", "texte": "Broyeur, seulement si les conditions légales sont remplies.", "sources": ["s5"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Broyeur : admis seulement si le logement n'a aucun WC et si un raccordement normal est techniquement impossible.", "sources": ["s5", "s6"]},
+          {"texte": "Broyeur : raccordé à une canalisation d'eaux-vannes assez large et ventilée, jamais aux eaux pluviales, et isolé du bruit.", "sources": ["s7", "s6"]},
+          {"texte": "Copropriété à Paris : la Ville demande l'accord de l'assemblée générale avant de poser un broyeur.", "sources": ["s6"]},
+          {"texte": "À Paris, la Ville exclut toute portion montante sur l'évacuation du broyeur, ainsi que la pompe de relevage. Elle s'appuie sur un arrêté ministériel du 10 juillet 2024. Demander à la mairie avant d'acheter.", "sources": ["s6"]}
+        ],
+        "norme": [
+          {"texte": "Bâti-support : résistance selon la norme NF D12-208. Geberit annonce 400 kg pour son système Duofix.", "sources": ["s4", "s8"]},
+          {"texte": "Broyeur : prise de terre et différentiel 30 mA, circuit réservé à l'appareil, volumes de la salle de bains respectés (notice SFA de 2010).", "sources": ["s13", "s14"]},
+          {"texte": "Broyeur : partie horizontale en pente de 1 % vers la chute. Chaque coude enlève environ 50 cm de hauteur de relevage (notice SFA de 2010).", "sources": ["s13"]}
+        ],
+        "conseil": [
+          {"texte": "Hauteur de cuvette : 40 à 45 cm en général, 45 à 50 cm pour une personne âgée ou peu mobile.", "sources": ["s1", "s9"]},
+          {"texte": "WC à poser à sortie horizontale : centre de sortie vers 18 cm du sol fini. WC suspendu : prendre la cote dans la notice du bâti-support. Mesurer sur place.", "sources": ["s15", "s16"]},
+          {"texte": "Sortie horizontale : la plus courante et la plus facile à raccorder.", "sources": ["s1"]},
+          {"texte": "Pour les tuyaux, voir la fiche « Diamètres et pentes d'évacuation »."}
+        ]
+      },
+      "complements": [
+        "Pipe ou manchon adapté",
+        "Joint de pipe et colle PVC",
+        "Kit de fixation au sol ou tiges du bâti",
+        "Robinet d'arrêt et flexible",
+        "Plaque de commande et abattant",
+        "Isolant phonique pour cuvette suspendue"
+      ],
+      "erreurs": [
+        {"texte": "Acheter une sortie horizontale pour une évacuation au sol, sans vérifier l'adaptation.", "sources": ["s1"]},
+        {"texte": "Trop serrer les vis : la céramique se fend.", "sources": ["s3"]},
+        {"texte": "Fixer un WC suspendu sur la plaque de plâtre sans renfort ni bâti adapté.", "danger": true, "sources": ["s2"]},
+        {"texte": "Jeter des lingettes dans un broyeur : la garantie ne joue plus.", "sources": ["s10"]},
+        {"texte": "Coller la pipe sans essai à blanc.", "sources": ["s3"]}
+      ],
+      "professionnel": [
+        "Évacuation à déplacer ou à créer",
+        "Pose d'un broyeur : règles, plomberie et électricité",
+        "Fuite sous la cuvette ou plancher abîmé",
+        "Bâti-support sur une cloison dont on ne connaît pas la structure"
+      ],
+      "faq": [
+        {"q": "Je peux mettre un broyeur pour un deuxième WC ?", "r": "Non : la règle ne l'admet que dans un logement sans aucun WC, quand un raccordement normal est impossible.", "sources": ["s5"]},
+        {"q": "Quelle distance pour un broyeur ?", "r": "Selon le modèle. Exemple Saniaccess 1 : 5 m en hauteur ou 100 m à l'horizontale, sans cumuler les deux maximums.", "sources": ["s11", "s12"]},
+        {"q": "Un WC suspendu tient sur une cloison en plaques de plâtre ?", "r": "Oui, si la charge passe par un bâti-support bien fixé au sol et à des renforts.", "sources": ["s2"]},
+        {"q": "Quel tuyau après le broyeur ?", "r": "Diamètre conseillé de 22, 28 ou 32 mm sur le Saniaccess 1. Suivre la notice du modèle vendu.", "sources": ["s11", "s12"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Pourquoi choisir le WC à poser ?", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/wc/pourquoi-choisir-le-wc-a-poser.html", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Discussion : WC suspendu sur cloison en plaques de plâtre", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-500645-wc-suspendu-cloison-placo.php", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice d'installation d'un WC à poser", "editeur": "Stano", "url": "https://cdn.shopify.com/s/files/1/0240/0257/files/Notice_d_installation_WC_a_poser_STANO_R_M.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Bâti-support W795, fiche technique (2016)", "editeur": "Nicoll", "url": "https://www.materielelectrique.com/content/fichiers_produits/Nicoll/36552-e9b352b8.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Règles sanitaires des logements, article R. 1331-30 et arrêté du 10 juillet 2024", "editeur": "ANIL", "url": "https://www.anil.org/aj-rsd-habitat-indigne/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Installer un WC broyeur (mis à jour le 20 avril 2026)", "editeur": "Ville de Paris", "url": "https://www.paris.fr/pages/installer-un-wc-broyeur-dans-votre-logement-27225", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Arrêté du 10 juillet 2024 sur les WC broyeurs (résumé)", "editeur": "Qualiconsult", "url": "https://www.groupe-qualiconsult.fr/newsreglementaires/systemes-devacuation-des-toilettes-reprise-des-dispositions-du-rsd/", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Système Duofix, brochure 2023", "editeur": "Geberit", "url": "https://www.geberit.fr/_assets/local-media/catalogues/fichiers-pdf/2023-brochure-systeme-duofix-bd-vf.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Bien choisir la hauteur de son WC suspendu", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/wc/pourquoi-est-il-important-de-bien-choisir-la-hauteur-de-son-wc-suspendu.html", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Manuel d'utilisation Saniaccess 2", "editeur": "SFA", "url": "https://www.anjou-connectique.com/media/files/14204/saniaccess2-manuel-d-utilisation.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Fiche technique Saniaccess 1", "editeur": "SFA / Motralec", "url": "https://www.motralec.com/public/fichiers/docs/Sfa_SANIACCESS_1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Notice d'installation Saniaccess 1 et 2", "editeur": "SFA", "url": "https://sfa.backend.sfagroup.com/sites/default/files/2025-07/notice-saniaccess-1-2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Notice d'installation des broyeurs Sanibroyeur (2010)", "editeur": "SFA", "url": "https://media.adeo.com/media/1347014/media.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Notice du broyeur Sanipack", "editeur": "SFA", "url": "https://www.motralec.com/public/fichiers/docs/Sfa_SANIPACK.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Fiche du WC à poser Formilia, avec cotes", "editeur": "Jacob Delafon", "url": "https://resources.kohler.com/plumbing/JACOBDELAFON/pdf/E0526-JDspec_fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Fiche du WC à poser Vox, avec cotes", "editeur": "Jacob Delafon", "url": "https://resources.kohler.com/plumbing/JACOBDELAFON/pdf/E24475-JDspec_fr.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-chauffe-eau",
+      "titre": "Choisir un chauffe-eau",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["chauffe-eau", "ballon", "cumulus", "thermodynamique", "blindé", "stéatite", "ACI", "trépied", "litres"],
+      "synonymes": ["quel cumulus", "ballon d'eau chaude", "quelle taille de ballon", "chauffe-eau 200 litres", "chauffe-eau pour 4 personnes", "petit chauffe-eau"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Électrique vertical : 100 à 150 L pour 2 à 3 personnes, 150 à 200 L pour 3 à 4, 200 à 250 L pour 4 à 5. Eau calcaire : préférer une résistance stéatite.",
+      "reponseSources": ["s1"],
+      "questionsClient": [
+        "Combien de personnes, et baignoire ou douche ?",
+        "Quelle énergie aujourd'hui : électricité ou gaz ?",
+        "Où le poser, et le local est-il à l'abri du gel ?",
+        "Mur porteur ou cloison ?",
+        "Eau calcaire, ou adoucisseur déjà posé ?",
+        "Quelles dimensions pour l'ancien appareil ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Ballon électrique vertical, résistance stéatite et anode ACI hybride, au volume du foyer.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Réduire la facture", "texte": "Thermodynamique : jusqu'à trois fois moins d'énergie qu'un électrique selon le fabricant. Il lui faut un local d'au moins 20 m³ non chauffé, ou des gaines.", "sources": ["s1", "s2"]},
+          {"cas": "Peu de hauteur ou combles", "texte": "Modèle horizontal : prendre 50 L de plus qu'en vertical, 200 L au plus.", "sources": ["s1"]},
+          {"cas": "Gaz déjà présent", "texte": "Appareil à gaz : évacuation des fumées, ventilation et contrôle annuel par un professionnel.", "sources": ["s3"]},
+          {"cas": "Un seul petit point d'eau", "texte": "Instantané : pas de réserve, mais forte puissance. Repères : 3 à 6,5 kW pour un lavabo, 9 à 27 kW pour une douche, selon le débit voulu. Câble et disjoncteur dédiés, à faire vérifier par un électricien.", "sources": ["s11"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Installation nouvelle, au robinet : 50 °C au plus dans les pièces de toilette, 60 °C au plus dans les autres pièces.", "sources": ["s4"]},
+          {"texte": "Stockage total de 400 L ou plus : eau à 55 °C au moins en sortie, ou montée en température chaque jour.", "sources": ["s4"]}
+        ],
+        "norme": [
+          {"texte": "Circuit dédié : 2,5 mm² et 20 A pour un chauffe-eau électrique non instantané.", "sources": ["s5"]},
+          {"texte": "Mur capable de porter l'appareil plein. Mur non porteur : trépied obligatoire selon la notice au-dessus de 100 L.", "sources": ["s6"]},
+          {"texte": "Au-dessus d'une pièce habitée ou en combles : bac de rétention relié à une évacuation.", "sources": ["s7"]},
+          {"texte": "Sortie d'eau chaude : raccord diélectrique, jamais de cuivre en direct.", "sources": ["s7"]}
+        ],
+        "conseil": [
+          {"texte": "Blindée : elle trempe dans l'eau, chauffe vite, mais s'entartre. Stéatite : dans un fourreau, elle se change sans vidange.", "sources": ["s1"]},
+          {"texte": "Anode au magnésium : elle s'use et se contrôle tous les 2 à 3 ans. ACI hybride : adaptée à tous les types d'eau.", "sources": ["s1"]},
+          {"texte": "Un litre d'eau pèse un kilo. Thermor compte environ 250 kg pour un ballon de 200 L plein. Mur non porteur : trépied obligatoire au-dessus de 100 L, selon cette notice.", "sources": ["s12"]},
+          {"texte": "Aides fin 2026 : plus de MaPrimeRénov' par geste pour le thermodynamique depuis le 1er septembre 2026.", "sources": ["s8"]},
+          {"texte": "Prime énergie renforcée pour un thermodynamique engagé avant le 1er janvier 2027, en métropole, si aucun chauffe-eau à énergie fossile n'est posé ou gardé. Accepter l'offre avant de signer le devis, et choisir un professionnel RGE. À revérifier en janvier 2027.", "sources": ["s9", "s10"]}
+        ]
+      },
+      "complements": [
+        "Groupe de sécurité neuf et siphon",
+        "Raccord diélectrique, si non fourni",
+        "Trépied ou fixations adaptées au mur",
+        "Réducteur de pression",
+        "Flexibles ou tubes de raccordement",
+        "Bac de rétention"
+      ],
+      "erreurs": [
+        {"texte": "Accrocher un ballon à une cloison sans trépied.", "danger": true, "sources": ["s6"]},
+        {"texte": "Le poser dans un local qui gèle : la surpression peut détruire l'appareil.", "danger": true, "sources": ["s7"]},
+        {"texte": "Choisir trop petit pour gagner de la place."},
+        {"texte": "Brancher un chauffe-eau sur une prise ou une multiprise.", "danger": true, "sources": ["s7"]},
+        {"texte": "Mettre un thermodynamique dans un petit placard fermé, sans gaines.", "sources": ["s2"]}
+      ],
+      "professionnel": ["Appareil à gaz", "Thermodynamique : pose et mise en service", "Création du circuit électrique", "Mur douteux ou pose en combles"],
+      "faq": [
+        {"q": "Quel volume pour 4 personnes ?", "r": "Environ 200 L. Thermor conseille 150 à 200 L pour 3 à 4 personnes, et 200 à 250 L pour 4 à 5. Prévoir plus avec une baignoire, et 50 L de plus pour un modèle horizontal.", "sources": ["s1"]},
+        {"q": "Blindé ou stéatite ?", "r": "Eau peu calcaire et petit budget : blindé. Eau calcaire : stéatite.", "sources": ["s1"]},
+        {"q": "Il y a encore une aide pour le thermodynamique ?", "r": "Oui, la prime énergie. MaPrimeRénov' par geste ne le finance plus depuis le 1er septembre 2026.", "sources": ["s8", "s9"]},
+        {"q": "Je peux mettre un ballon horizontal à la verticale ?", "r": "Non, sauf si la notice prévoit les deux poses. Une position non conforme à la notice fait perdre la garantie.", "sources": ["s12", "s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment choisir son chauffe-eau ?", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/comment-choisir-son-chauffe-eau", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Notice du chauffe-eau thermodynamique Égéo", "editeur": "Atlantic", "url": "https://izi-by-edf.fr/api/media/file/notice-utilisation-chauffe-eau-thermodynamique-egeo-atlantic.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Chauffe-eau gaz ou électrique (fabricant d'électrique)", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/chauffe-eau-gaz-ou-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Arrêté du 23 juin 1978, article 36 modifié le 30 novembre 2005", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230678-relatif-installations-fixes-destinees-chauffage-a-lalimentation-eau", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Tableau des sections et calibres, NF C 15-100 (2022)", "editeur": "Nexans", "url": "https://home.nexans.fr/app/uploads/2022/03/Tableau-section-et-calibres.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Notice du chauffe-eau Chaufféo (extrait en ligne)", "editeur": "Atlantic / ManualsLib", "url": "https://www.manualslib.fr/manual/141803/Atlantic-Chauff%C3%A9o.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Notice d'installation du chauffe-eau Riveo (2018)", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--s-Hxa9_Y--/v1/documents/1760/notice-installation-riveo.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "MaPrimeRénov' : ce qui change au 1er septembre 2026", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18332?lang=fr", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Arrêté du 17 août 2026, bonifications CEE pour l'eau chaude", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-170826-creant-nouvelles-bonifications-cee-fiches-bar-th-101-bar-th-148-bar-th", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Prime énergie CEE (vérifié le 26 juin 2026)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35584", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Aide à la vente : puissances, câbles et protections", "editeur": "CLAGE", "url": "https://www.clage.com/fr/Mediacenter/0e55666a4ad822e0e34299df3591d979/CLAGE-Aide-a-la-vente-fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Notice des chauffe-eau Blindés et Stéatis", "editeur": "Thermor", "url": "https://selectra.info/common/fr-reno-assets/notices/notice-thermor-blinde.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "chauffe-eau-panne",
+      "titre": "Chauffe-eau en panne",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["plus d'eau chaude", "disjoncteur", "contacteur", "heures creuses", "thermostat", "résistance", "fuite", "vidange"],
+      "synonymes": ["cumulus en panne", "eau froide", "eau tiède", "ballon qui fuit", "chauffe-eau qui saute", "bouton rouge", "vider un cumulus"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Plus d'eau chaude : vérifier d'abord le disjoncteur, puis le contacteur heures creuses, puis le thermostat et la résistance. Courant coupé au tableau avant d'ouvrir le capot.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Eau froide, tiède, ou pas assez d'eau chaude ?",
+        "Le disjoncteur a-t-il sauté ?",
+        "Abonnement heures creuses ?",
+        "Y a-t-il une fuite, et où exactement ?",
+        "Marque, modèle et âge de l'appareil ?",
+        "Résistance blindée ou stéatite ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Mettre le contacteur en marche forcée pendant une heure : si l'eau chauffe, chercher du côté du contacteur ou du signal.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Ça disjoncte", "texte": "Protection du chauffe-eau baissée, remettre le général. Si tout tient, le chauffe-eau, son thermostat, sa résistance ou sa ligne est en cause.", "sources": ["s3"]},
+          {"cas": "Thermostat en sécurité", "texte": "Courant coupé, appuyer sur la languette. S'il recommence : tartre, fils desserrés ou thermostat usé.", "sources": ["s2", "s4"]},
+          {"cas": "Fuite par le groupe de sécurité", "texte": "Normal pendant la chauffe. En dehors, voir la fiche « Groupe de sécurité ».", "sources": ["s5"]},
+          {"cas": "Eau tiède ou vite épuisée", "texte": "Tartre, thermostat, résistance, ou mitigeur qui laisse passer l'eau froide.", "sources": ["s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Installation nouvelle, au robinet : 50 °C au plus dans les pièces de toilette, 60 °C au plus dans les autres pièces.", "sources": ["s7"]}],
+        "norme": [
+          {"texte": "Circuit dédié : 2,5 mm² et 20 A pour un chauffe-eau électrique non instantané.", "sources": ["s8"]},
+          {"texte": "Vidange : couper le courant, fermer l'eau froide, ouvrir un robinet d'eau chaude, puis la vidange du groupe de sécurité.", "sources": ["s9"]},
+          {"texte": "Remise en eau : robinets d'eau chaude ouverts jusqu'à ce que l'eau coule, et seulement ensuite le courant.", "sources": ["s11", "s9", "s12"]}
+        ],
+        "conseil": [
+          {"texte": "Réglage habituel du thermostat : environ 60 °C.", "sources": ["s4"]},
+          {"texte": "Ne pas descendre sous 50 °C : des bactéries peuvent se développer.", "sources": ["s10"]},
+          {"texte": "Détartrer tous les 2 à 3 ans, selon la dureté de l'eau.", "sources": ["s10"]},
+          {"texte": "Rouille sous l'habillage : la cuve est percée, il faut changer l'appareil.", "sources": ["s5"]}
+        ]
+      },
+      "complements": [
+        "Résistance et joint du bon modèle",
+        "Thermostat du bon modèle",
+        "Anode",
+        "Contacteur heures creuses",
+        "Groupe de sécurité",
+        "Tuyau de vidange et bac"
+      ],
+      "erreurs": [
+        {"texte": "Ouvrir le capot sans couper le courant au tableau.", "danger": true, "sources": ["s2"]},
+        {"texte": "Croire que le thermostat en sécurité n'est plus sous tension.", "danger": true, "sources": ["s11"]},
+        {"texte": "Remettre le courant avec une cuve vide : l'appareil peut être endommagé, et la garantie ne joue pas.", "danger": true, "sources": ["s11", "s9"]},
+        {"texte": "Réarmer encore et encore sans chercher la cause.", "sources": ["s4"]},
+        {"texte": "Changer la résistance d'une cuve percée.", "sources": ["s5"]}
+      ],
+      "professionnel": [
+        "Mesures sous tension ou manque de matériel de mesure",
+        "Disjoncteur qui saute même chauffe-eau débranché",
+        "Thermodynamique ou appareil à gaz",
+        "Cuve percée"
+      ],
+      "faq": [
+        {"q": "Comment savoir si c'est la résistance ?", "r": "Thermostat alimenté, tension en sortie, mais pas de chauffe : résistance probablement morte. Mesure à faire par une personne compétente.", "sources": ["s2"]},
+        {"q": "Pourquoi je n'ai plus d'eau chaude le matin ?", "r": "Souvent le contacteur : pas de signal d'heures creuses ou contacteur en panne.", "sources": ["s1"]},
+        {"q": "Ça fuit par-dessous, c'est réparable ?", "r": "Joint ou raccord : souvent oui. Cuve percée : non.", "sources": ["s5"]},
+        {"q": "Il faut vidanger pour changer la résistance ?", "r": "Blindée : oui. Stéatite : non, elle est dans un fourreau.", "sources": ["s12", "s13", "s14"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Je n'ai plus d'eau chaude, comment résoudre le problème ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/je-n-ai-plus-d-eau-chaude-comment-resoudre-le-probleme", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Contrôler un thermostat mécanique en sécurité", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/controler-un-thermostat-mecanique-en-securite-sur-chauffe-eau", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Mon chauffe-eau électrique fait disjoncter mon compteur", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/mon-chauffe-eau-electrique-fait-disjoncter-mon-compteur", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Pourquoi le chauffe-eau se met en sécurité (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/pourquoi-chauffe-eau-se-met-en-securite", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fuite d'eau sur un chauffe-eau électrique", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/comment-resoudre-un-probleme-de-fuite-d-eau-sur-mon-chauffe-eau-electrique-thermor", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Mon chauffe-eau ne produit pas assez d'eau chaude", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/mon-chauffe-eau-electrique-ne-produit-pas-assez-d-eau-chaude-que-faire", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Arrêté du 23 juin 1978, article 36 modifié le 30 novembre 2005", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230678-relatif-installations-fixes-destinees-chauffage-a-lalimentation-eau", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Tableau des sections et calibres, NF C 15-100 (2022)", "editeur": "Nexans", "url": "https://home.nexans.fr/app/uploads/2022/03/Tableau-section-et-calibres.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Notice du chauffe-eau thermodynamique Égéo", "editeur": "Atlantic", "url": "https://izi-by-edf.fr/api/media/file/notice-utilisation-chauffe-eau-thermodynamique-egeo-atlantic.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Pourquoi le groupe de sécurité fuit-il ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/pourquoi-le-groupe-de-securite-de-mon-chauffe-eau-electrique-thermor-fuit-il", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice des chauffe-eau Blindés et Stéatis", "editeur": "Thermor", "url": "https://selectra.info/common/fr-reno-assets/notices/notice-thermor-blinde.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Remplacer la résistance blindée d'un chauffe-eau", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/comment-remplacer-la-resistance-blindee-de-mon-chauffe-eau-electrique-thermor", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Résistance de chauffe-eau : types, choix et entretien", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/chauffe-eau-resistance", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Notice du chauffe-eau Inox Expert", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--6Mx5BnQP--/v1/documents/16/inox-expert-notice-installation-utilisation-atlantic.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "groupe-securite",
+      "titre": "Groupe de sécurité du chauffe-eau",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["groupe de sécurité", "soupape", "7 bars", "siphon", "raccord diélectrique", "vase d'expansion", "réducteur"],
+      "synonymes": ["robinet du cumulus", "le ballon goutte", "soupape chauffe-eau", "groupe qui coule", "robinet rouge ou bleu sous le ballon"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Le groupe de sécurité protège la cuve : sa soupape s'ouvre à 7 bars. Quelques gouttes pendant la chauffe sont normales ; s'il coule en permanence, il y a un problème.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Ça goutte tout le temps, ou seulement pendant la chauffe ?",
+        "Quel âge a le groupe ?",
+        "Quelle pression d'eau, et y a-t-il un réducteur ?",
+        "Filetage 3/4 ou 1/2 pouce ?",
+        "Eau calcaire ?",
+        "Le siphon est-il raccordé à une évacuation ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Groupe neuf 3/4 pouce (20/27), 7 bars, marqué NF, vissé directement sur l'arrivée d'eau froide.", "sources": ["s3", "s1"]},
+        "alternatives": [
+          {"cas": "Eau calcaire ou agressive", "texte": "Modèle à siège inox ou PTFE.", "sources": ["s1"]},
+          {"cas": "Petit chauffe-eau sous évier", "texte": "Modèle 1/2 pouce, jusqu'à 4 kW.", "sources": ["s1"]},
+          {"cas": "Pression du réseau trop forte", "texte": "Réducteur de pression en amont, réglé à 3 bars.", "sources": ["s1"]},
+          {"cas": "Éviter les gouttes", "texte": "Vase d'expansion sanitaire, facultatif, placé entre le groupe de sécurité et l'entrée d'eau froide du chauffe-eau. Le groupe reste obligatoire. Suivre le schéma du fabricant.", "sources": ["s7", "s8"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [{"texte": "Installation nouvelle, au robinet : 50 °C au plus dans les pièces de toilette, 60 °C au plus dans les autres pièces.", "sources": ["s4"]}],
+        "norme": [
+          {"texte": "Aucune vanne, aucun réducteur et aucun flexible entre le groupe et le chauffe-eau.", "sources": ["s3"]},
+          {"texte": "Évacuation à l'air libre par un siphon, en pente et hors gel.", "sources": ["s3"]},
+          {"texte": "Tuyau de vidange : 25 mm de diamètre au moins.", "sources": ["s1"]},
+          {"texte": "Réducteur nécessaire au-dessus de 5 bars selon Atlantic, dès 3 bars selon Watts.", "sources": ["s3", "s1"]},
+          {"texte": "Raccord diélectrique sur l'eau chaude. Watts le conseille aussi entre le groupe et la cuve.", "sources": ["s3", "s1"]}
+        ],
+        "conseil": [
+          {"texte": "Manœuvrer la vanne et la vidange une fois par mois, contre le tartre.", "sources": ["s1", "s5"]},
+          {"texte": "Volume perdu à chaque chauffe complète : environ 3 % du ballon, soit 6 L pour 200 L.", "sources": ["s1"]},
+          {"texte": "Mettre un groupe neuf avec un chauffe-eau neuf.", "sources": ["s3"]}
+        ]
+      },
+      "complements": [
+        "Siphon avec garde d'air",
+        "Raccord diélectrique",
+        "Réducteur de pression et manomètre",
+        "Joints et étanchéité pour filetage",
+        "Tuyau d'évacuation",
+        "Vase d'expansion sanitaire"
+      ],
+      "erreurs": [
+        {"texte": "Boucher la sortie du groupe pour arrêter les gouttes : la cuve n'est plus protégée.", "danger": true},
+        {"texte": "Poser une vanne entre le groupe et le ballon.", "danger": true, "sources": ["s3"]},
+        {"texte": "Ne jamais le manœuvrer : le tartre le bloque.", "sources": ["s5"]},
+        {"texte": "Laisser entrer de la filasse ou de la pâte dans la soupape.", "sources": ["s1"]},
+        {"texte": "Le démonter sans couper le courant ni vider le ballon.", "danger": true}
+      ],
+      "professionnel": ["Soupape qui ne s'ouvre plus", "Fuite qui continue après remplacement", "Filetage de la cuve rouillé", "Vase d'expansion à dimensionner"],
+      "faq": [
+        {"q": "Il goutte la nuit, c'est grave ?", "r": "Non, si la chauffe est la nuit : l'eau se dilate. Il s'arrête environ 30 minutes après la chauffe.", "sources": ["s1"]},
+        {"q": "Il coule en permanence, je fais quoi ?", "r": "Le manœuvrer pour chasser une saleté. Sinon, vérifier la pression, puis le remplacer.", "sources": ["s1", "s2"]},
+        {"q": "J'en mets un neuf et il fuit encore ?", "r": "Pression trop forte ou réducteur usé le plus souvent. Mesurer avec un manomètre.", "sources": ["s1", "s6"]},
+        {"q": "Le vase d'expansion remplace le groupe ?", "r": "Non, il limite seulement les ouvertures de la soupape.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Gamme de groupes de sécurité SFR : pose et questions fréquentes", "editeur": "Watts", "url": "https://watts.eu/dfsmedia/0533DBBA-1771-4B1A-B581-AB07A4CBB521/640955-source/Gamme%20groupe%20de%20s%C3%A9curit%C3%A9%20SFR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Pourquoi le groupe de sécurité fuit-il ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/depanner/pourquoi-le-groupe-de-securite-de-mon-chauffe-eau-electrique-thermor-fuit-il", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice d'installation du chauffe-eau Riveo (2018)", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--s-Hxa9_Y--/v1/documents/1760/notice-installation-riveo.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Arrêté du 23 juin 1978, article 36 modifié le 30 novembre 2005", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230678-relatif-installations-fixes-destinees-chauffage-a-lalimentation-eau", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Notice du chauffe-eau thermodynamique Égéo", "editeur": "Atlantic", "url": "https://izi-by-edf.fr/api/media/file/notice-utilisation-chauffe-eau-thermodynamique-egeo-atlantic.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Groupe de sécurité qui coule (forum)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-460686-groupe-securite-coule.php", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Qu'est-ce qu'un vase d'expansion sanitaire ? (2025)", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/utiliser/qu-est-ce-qu-un-vase-d-expansion-sanitaire", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Notice des chauffe-eau Blindés et Stéatis", "editeur": "Thermor", "url": "https://selectra.info/common/fr-reno-assets/notices/notice-thermor-blinde.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "pression-coups-belier",
+      "titre": "Pression d'eau et coups de bélier",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["pression", "bar", "manomètre", "réducteur", "coup de bélier", "anti-bélier", "débit", "mousseur"],
+      "synonymes": ["tuyaux qui cognent", "bruit quand je ferme le robinet", "trop de pression", "pas assez de pression", "filet d'eau", "claquement machine à laver"],
+      "reponse": "Viser environ 3 bars dans le logement, à mesurer au manomètre. Trop de pression : réducteur ; tuyaux qui claquent à la fermeture : réducteur, puis anti-bélier près de l'appareil.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Trop de pression, ou pas assez ?",
+        "Sur un seul robinet ou partout ?",
+        "Eau froide, eau chaude ou les deux ?",
+        "Y a-t-il déjà un réducteur après le compteur ?",
+        "Quel appareil fait claquer les tuyaux ?",
+        "Appartement ou maison ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Réducteur de pression avec manomètre, juste après le compteur, réglé à 3 bars.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Claquement avec le lave-linge ou un mitigeur", "texte": "Anti-bélier vissé au plus près de l'appareil.", "sources": ["s2"]},
+          {"cas": "Peu de débit à un seul robinet", "texte": "Nettoyer le mousseur ou le pommeau, contrôler le robinet d'arrêt.", "sources": ["s3"]},
+          {"cas": "Peu de débit partout", "texte": "Vanne mal ouverte, réducteur bloqué, fuite ou tuyaux entartrés.", "sources": ["s3"]},
+          {"cas": "Seul le chauffe-eau est à protéger", "texte": "Petit réducteur en amont du groupe de sécurité, jamais entre le groupe et la cuve.", "sources": ["s1", "s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "L'eau doit arriver avec au moins 3 m de hauteur d'eau, environ 0,3 bar, à chaque point d'eau et même à l'heure de pointe (article R. 1321-58 du code de la santé publique). La règle ne vaut pas pour les réseaux d'avant le 7 avril 1995.", "sources": ["s8", "s9"]}
+        ],
+        "norme": [
+          {"texte": "Réglage du réducteur sans débit, tous les robinets fermés.", "sources": ["s1"]},
+          {"texte": "Réducteur préréglé à 3 bars, réglable de 1,5 à 5,5 bars selon le modèle.", "sources": ["s1"]},
+          {"texte": "Viser environ 3 bars : au-delà, les robinets font plus de bruit. Pour un chauffe-eau, réducteur de pression nécessaire au-dessus de 5 bars.", "sources": ["s10", "s1", "s11"]}
+        ],
+        "conseil": [
+          {"texte": "Pression moyenne au robinet : 2 à 3 bars.", "sources": ["s5"]},
+          {"texte": "Visser la vis augmente la pression, la dévisser la diminue.", "sources": ["s1"]},
+          {"texte": "La pression monte souvent la nuit : mesurer aussi le soir.", "sources": ["s1"]},
+          {"texte": "Un anti-bélier marche mieux vers 3 bars, 5 bars au plus pour ce modèle.", "sources": ["s2"]},
+          {"texte": "Fixer les tuyaux qui bougent avec des colliers."}
+        ]
+      },
+      "complements": ["Manomètre et son raccord", "Réducteur au bon filetage", "Anti-bélier 3/4 pouce (20/27)", "Mousseurs neufs", "Colliers de fixation", "Joints"],
+      "erreurs": [
+        {"texte": "Poser un anti-bélier loin de l'appareil qui claque.", "sources": ["s2"]},
+        {"texte": "Régler le réducteur avec un robinet ouvert.", "sources": ["s1"]},
+        {"texte": "Confondre pression et débit : un tuyau bouché donne peu d'eau malgré 3 bars."},
+        {"texte": "Laisser une pression trop forte : robinets, électroménager et chauffe-eau s'abîment.", "danger": true, "sources": ["s1", "s6"]},
+        {"texte": "Monter le réducteur à l'envers de la flèche.", "sources": ["s6"]}
+      ],
+      "professionnel": [
+        "Immeuble collectif : colonne ou surpresseur",
+        "Coups de bélier malgré réducteur et anti-bélier",
+        "Compteur ou partie du distributeur",
+        "Baisse soudaine sans cause visible : fuite possible"
+      ],
+      "faq": [
+        {"q": "Comment mesurer la pression ?", "r": "Visser un manomètre sur le robinet du lave-linge ou du jardin, eau ouverte et appareils à l'arrêt.", "sources": ["s3"]},
+        {"q": "Le réducteur va me faire perdre du débit ?", "r": "Peu, si son diamètre est adapté : une petite baisse à l'ouverture du robinet est normale.", "sources": ["s1"]},
+        {"q": "Anti-bélier à ressort ou à membrane ?", "r": "Les deux types existent pour la maison. L'emplacement compte beaucoup : le plus près possible du robinet ou de l'appareil qui provoque le choc.", "sources": ["s12", "s13"]},
+        {"q": "Je mets un réducteur ou un anti-bélier ?", "r": "Mesurer d'abord. Au-dessus de 3 bars, commencer par le réducteur.", "sources": ["s7", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Réducteurs de pression d'eau : guide des applications", "editeur": "Watts", "url": "https://watts.eu/dfsmedia/0533DBBA-1771-4B1A-B581-AB07A4CBB521/640926-source/d_guide_rdp_fr.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Antibélier domestique 21, fiche technique (2020)", "editeur": "Desbordes / Socla", "url": "https://www.anjou-connectique.com/media/wysiwyg/Socla/FT-fr21.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Plus de pression d'eau : causes et mesure (source secondaire)", "editeur": "Selectra", "url": "https://eau.selectra.info/probleme/plus-de-pression-d-eau", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Notice d'installation du chauffe-eau Riveo (2018)", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--s-Hxa9_Y--/v1/documents/1760/notice-installation-riveo.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "La pression de l'eau : réglementation (analyse de 2002)", "editeur": "ANIL", "url": "https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/analyses-juridiques/analyses-juridiques-2002/eau-/-la-pression-de-leau-destinee-a-la-consommation-humaine-fait-elle-lobjet-dune-reglementation/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Réducteur de pression et chauffe-eau", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/utiliser/chauffe-eau-reducteur-de-pression-regulation-et-securite", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Quel anti-coup de bélier choisir ? (forum)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-466815-anti-coup-belier-choisir.php", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Article R. 1321-58 du code de la santé publique, traduction anglaise d'après Légifrance", "editeur": "French Business Law", "url": "https://french-business-law.com/rench-legislation-art/article-r1321-58-of-the-french-public-health-code", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Règlement sanitaire départemental de la Drôme", "editeur": "ARS Auvergne-Rhône-Alpes", "url": "https://www.auvergne-rhone-alpes.ars.sante.fr/media/94020/download", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Le bruit de la plomberie : robinets, pression, coups de bélier", "editeur": "CIDB (bruit.fr)", "url": "https://www.bruit.fr/images/stories/pdf/8_plombier.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Notice des chauffe-eau Blindés et Stéatis", "editeur": "Thermor", "url": "https://selectra.info/common/fr-reno-assets/notices/notice-thermor-blinde.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Anti-bélier à ressort série 525", "editeur": "Caleffi", "url": "https://www.caleffi.com/sites/default/files/media/external-file/01020_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Anti-béliers à membrane (2021)", "editeur": "Thermador", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--q2lSomSS--/v1/documents/928/fiche_technique_anti_belier_a_membrane.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "calcaire-adoucisseur",
+      "titre": "Calcaire et adoucisseur",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["calcaire", "dureté", "TH", "adoucisseur", "sel", "CO2", "résine", "by-pass", "disconnecteur", "filtre"],
+      "synonymes": ["eau dure", "traces blanches", "tartre", "anti-calcaire", "pastilles de sel", "eau calcaire", "boire l'eau adoucie"],
+      "reponse": "Mesurer d'abord la dureté : l'adoucisseur s'amortit surtout au-dessus de 25 °f. Garder un peu de dureté et un robinet d'eau non adoucie pour boire.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quelle est la dureté de l'eau, en °f ?",
+        "Maison ou immeuble collectif ?",
+        "Combien de personnes ?",
+        "Y a-t-il une évacuation et une prise près de l'arrivée d'eau ?",
+        "Tout-à-l'égout ou fosse ?",
+        "Quelqu'un suit-il un régime sans sel ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Adoucisseur à sel avec filtre en amont, by-pass, protection contre les retours d'eau et évacuation à l'égout.", "sources": ["s3", "s2"]},
+        "alternatives": [
+          {"cas": "Sans sel ni résine", "texte": "CO2 : le calcaire reste dans l'eau et la dureté ne change pas, mais il se dépose moins. Il faut recharger le CO2 et entretenir l'appareil.", "sources": ["s8", "s9"]},
+          {"cas": "Protéger un seul appareil", "texte": "Petit filtre à cristaux de polyphosphate, posé entre le robinet et la machine. À recharger régulièrement, en respectant la pression et la température de la notice. Aucun essai indépendant trouvé.", "sources": ["s10"]},
+          {"cas": "Goût de l'eau", "texte": "Carafe filtrante au réfrigérateur, eau bue dans les 24 heures. L'Anses juge son efficacité discutable.", "sources": ["s5"]},
+          {"cas": "Eau peu calcaire", "texte": "Pas d'adoucisseur : sous 25 °f, l'achat est difficile à rentabiliser.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Si l'eau est traitée après le compteur, il doit rester un robinet d'eau froide non traitée, notamment pour boire (article R. 1321-53 du code de la santé publique). Cela vaut pour l'adoucisseur et le CO2.", "sources": ["s11", "s12"]},
+          {"texte": "Protection contre les retours d'eau : arrêté du 10 septembre 2021, en vigueur depuis le 1er janvier 2023, maisons comprises.", "sources": ["s6"]},
+          {"texte": "Contrôle au moins annuel des dispositifs contre les retours d'eau. Selon la FFB, en maison individuelle la règle ne vise que le branchement, et en immeuble elle ne vise pas l'intérieur des logements. L'entretien demandé par la notice reste à faire.", "sources": ["s13", "s14", "s6"]}
+        ],
+        "norme": [
+          {"texte": "Protection contre les retours placée en amont. Certaines notices disent que l'appareil l'intègre déjà : vérifier la marque NF.", "sources": ["s2", "s3"]},
+          {"texte": "Eau de rinçage vers une évacuation avec siphon, sans contact direct avec l'eau usée.", "sources": ["s15", "s16"]},
+          {"texte": "Dureté minimale fixée par la notice du chauffe-eau : 8 °f sur certains modèles Atlantic et Thermor, 15 °f sur d'autres.", "sources": ["s17", "s18", "s19", "s7"]},
+          {"texte": "Filtre avant l'adoucisseur, local à l'abri du gel.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Dureté inscrite sur la facture d'eau ou connue en mairie.", "sources": ["s1"]},
+          {"texte": "L'eau adoucie contient plus de sodium : déconseillée en cas de régime sans sel.", "sources": ["s2"]},
+          {"texte": "Inspection tous les 2 mois et entretien complet chaque année, selon une notice.", "sources": ["s3"]},
+          {"texte": "Sans entretien, des bactéries peuvent se développer.", "sources": ["s2"]},
+          {"texte": "By-pass : il permet d'isoler l'appareil sans couper l'eau de la maison."}
+        ]
+      },
+      "complements": [
+        "Sel en pastilles pour adoucisseur",
+        "Filtre et cartouches",
+        "By-pass, si non fourni",
+        "Dispositif anti-retour marqué NF",
+        "Kit de mesure de dureté",
+        "Siphon et tuyau d'évacuation"
+      ],
+      "erreurs": [
+        {"texte": "Régler à 0 °f : l'eau trop douce attaque les tuyaux.", "sources": ["s2", "s7"]},
+        {"texte": "Brancher l'évacuation sans siphon ni garde d'air : retour d'eau usée possible.", "danger": true, "sources": ["s16", "s15"]},
+        {"texte": "Oublier le sel et l'entretien.", "sources": ["s2"]},
+        {"texte": "Arroser le jardin avec l'eau adoucie.", "sources": ["s1"]},
+        {"texte": "Vendre un appareil au CO2 en promettant une dureté plus basse.", "sources": ["s4"]}
+      ],
+      "professionnel": [
+        "Pose sur l'arrivée générale",
+        "Rejet vers une fosse : demander au service d'assainissement (SPANC)",
+        "Immeuble collectif",
+        "Choix et contrôle du disconnecteur"
+      ],
+      "faq": [
+        {"q": "On peut boire l'eau adoucie ?", "r": "Mieux vaut garder un robinet non adouci pour boire et cuisiner, surtout en cas de régime sans sel.", "sources": ["s2"]},
+        {"q": "Sur quelle dureté le régler ?", "r": "Entre 8 et 15 °f en général. Lire d'abord la notice du chauffe-eau : le minimum est de 8 °f sur certains modèles Atlantic et Thermor, mais de 15 °f sur d'autres. En dessous, la garantie peut sauter.", "sources": ["s17", "s18", "s19", "s7"]},
+        {"q": "Le CO2, ça marche ?", "r": "Un essai belge en laboratoire (2017) donne au CO2 un résultat assez proche d'un adoucisseur réglé à 15 °f. Un seul modèle a été testé. Le calcaire reste dans l'eau.", "sources": ["s8"]},
+        {"q": "Je peux rejeter le sel dans ma fosse ?", "r": "Pas sans vérifier. Des fabricants de micro-stations et de filtres l'interdisent dans leur guide. Aucune règle nationale trouvée : lire le guide de son installation et demander au SPANC.", "sources": ["s20", "s21", "s22"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Tout savoir sur l'adoucisseur d'eau (2021)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/economies-energie/conseils-equipements-chauffage/conseils-installation-adoucisseur-eau/tout-savoir-adoucisseur-eau.html", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Réponse ministérielle n° 121870 sur les adoucisseurs (8 mai 2012)", "editeur": "Assemblée nationale", "url": "https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE121870.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Notice de l'adoucisseur softliQ:SD", "editeur": "Grünbeck", "url": "https://www.gruenbeck.de/fileadmin/product_documents/BA/BA_TD3-BS001fr_144_softliQ-SD.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "L'adoucisseur au CO2 (2024, source secondaire)", "editeur": "Prix-Pose", "url": "https://www.prix-pose.com/magazine/adoucisseur-co2", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Carafes filtrantes : avis de l'Anses", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/actualite-carafes-filtrantes-inutiles-voire-pire-n25672/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Présentation de l'arrêté du 10 septembre 2021, protection des réseaux", "editeur": "Watts", "url": "https://watts.eu/dfsmedia/0533DBBA-1771-4B1A-B581-AB07A4CBB521/642203-source/Arr%C3%AAt%C3%A9%20du%2010/09/2021.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Notice du chauffe-eau thermodynamique Égéo", "editeur": "Atlantic", "url": "https://izi-by-edf.fr/api/media/file/notice-utilisation-chauffe-eau-thermodynamique-egeo-atlantic.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Les traitements antitartre : évaluation de leurs performances (2017)", "editeur": "CSTC / Buildwise (Belgique)", "url": "https://www.buildwise.be/umbraco/surface/publicationitem/DownloadFile?file=31850%2Ffr%2Funprotected%2Fcstc_artonline_2017_4_no12_les_traitements_antitartre_evaluation_de_leurs_performances_NP.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Adoucir ou améliorer l'eau de distribution (2025)", "editeur": "Homegrade Brussels", "url": "https://homegrade.brussels/wp-content/uploads/2025/08/Homegrade_ficheinfo_energies_traitement-eau-distribution-adoucir-ameliorer_FR-1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Microfiltre antitartre pour machine à laver", "editeur": "Apic", "url": "https://www.hellopro.fr//documentation/pdf_prod/8/8/4/440216_7cea360c5c2e3f7d530f59c3c169d5df_6708488.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Réponse à la question orale n° 150 sur le CO2 dans l'eau (février 2025)", "editeur": "Assemblée nationale", "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QOSD150.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Article R. 1321-53 du code de la santé publique, traduction anglaise d'après Légifrance", "editeur": "French Business Law", "url": "https://french-business-law.com/french-legislation-art/article-r1321-53-of-the-french-public-health-code", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Guide d'application de la protection sanitaire des réseaux d'eau (Astee, 2025)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/actualites-batiment/actualite-bam/guide-application-reglementation-protection-sanitaire-reseaux-eau", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Article R. 1321-61 du code de la santé publique, traduction anglaise d'après Légifrance", "editeur": "French Business Law", "url": "https://french-business-law.com/french-legislation-art/article-r1321-61-of-the-french-public-health-code", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Notice de montage d'adoucisseurs Simplex (2018)", "editeur": "Comap", "url": "https://www.domomat.com/notice-de-montage-adoucisseur-simplex-comap.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s16", "titre": "Guide d'installation d'adoucisseurs résidentiels NSC", "editeur": "Fabricant des modèles NSC", "url": "https://qerysstockage.blob.core.windows.net/qerysblobstorage/pdf/353800_m_1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s17", "titre": "Quel réglage pour l'adoucisseur d'eau de mon chauffe-eau ?", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/quel-reglage-pour-l-adoucisseur-d-eau-de-mon-chauffe-eau", "consulteLe": "2026-12-23"},
+        {"id": "s18", "titre": "Notice du chauffe-eau Linéo", "editeur": "Atlantic", "url": "https://selectra.info/common/fr-reno-assets/notices/notice-atlantic-lineo.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s19", "titre": "Notice des chauffe-eau Blindés et Stéatis", "editeur": "Thermor", "url": "https://selectra.info/common/fr-reno-assets/notices/notice-thermor-blinde.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s20", "titre": "Guide d'utilisation de la filière Bionut 2 (2019)", "editeur": "Simop, sur le portail du ministère", "url": "https://www.assainissement-non-collectif.developpement-durable.gouv.fr/IMG/pdf/guide_utilisation_-_bionut_2_fs_-_4_a_20_eh_-_novembre_19.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s21", "titre": "Guide de l'usager de la micro-station Bioxymop 6027 (2020)", "editeur": "Simop, sur le portail du ministère", "url": "https://www.assainissement-non-collectif.developpement-durable.gouv.fr/IMG/pdf/guide_utilisation_gamme_bioxymop_6027_5_6eh_oct_2020.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s22", "titre": "Règlement du SPANC 2026", "editeur": "Mauges Communauté", "url": "https://www.maugescommunaute.fr/wp-content/uploads/2026-Reglement-service-SPANC.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "cuisson-gaz",
+      "titre": "Raccorder une cuisson au gaz",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["gaz", "flexible", "NF Gaz", "détendeur", "butane", "propane", "robinet ROAI", "ventilation", "plaque", "cuisinière"],
+      "synonymes": ["tuyau de gaz", "tuyau de gazinière", "changer le tuyau de gaz", "bouteille de gaz", "tuyau périmé", "gaz de ville", "brancher une gazinière"],
+      "avertissement": "gaz",
+      "reponse": "Flexible NF Gaz à embouts vissés, 2 m au plus, visible et adapté au gaz utilisé. Le remplacer avant la date imprimée, ou choisir un inox sans date limite.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Gaz de ville, butane ou propane ?",
+        "Quelle date est imprimée sur le tuyau actuel ?",
+        "Robinet fileté, ou ancien bout cannelé ?",
+        "Appareil posé ou encastré ?",
+        "Quelle longueur faut-il ?",
+        "Quelle ventilation dans la cuisine ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Gaz de ville : flexible métallique inox NF Gaz « pas de date limite », entre un robinet de sécurité et l'appareil.", "sources": ["s2", "s3"]},
+        "alternatives": [
+          {"cas": "Bouteille de butane, appareil non encastré", "texte": "Détendeur butane 28 mbar et tuyau prévu pour cela. Le tube souple de 6 mm reste admis ici, bien fixé aux deux bouts.", "sources": ["s1", "s4"]},
+          {"cas": "Bouteille de propane", "texte": "Bouteille dehors, détendeur propane 37 mbar et flexible à embouts vissés.", "sources": ["s1", "s4"]},
+          {"cas": "Flexible en caoutchouc", "texte": "Admis pour une cuisson. Suivre la date imprimée : 5 ans sans armature, 10 ans avec armature selon l'Ineris.", "sources": ["s1", "s3"]},
+          {"cas": "Changement de gaz", "texte": "Il faut des injecteurs et un réglage adaptés au nouveau gaz. À confier à un professionnel : Bosch, par exemple, réserve ce changement à un spécialiste agréé.", "sources": ["s9"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Flexible : 2 m au plus dans le logement, jamais deux bout à bout, visitable et loin des parties chaudes.", "sources": ["s1"]},
+          {"texte": "Remplacer le flexible avant la date limite imprimée, ou dès qu'il est abîmé.", "sources": ["s1"]},
+          {"texte": "Tube souple en caoutchouc interdit depuis le 1er juillet 2019, sauf 6 mm sur bouteille.", "sources": ["s1", "s2"]},
+          {"texte": "Robinet à bout cannelé soudé interdit sur le gaz de réseau depuis le 1er juillet 2015.", "sources": ["s2"]},
+          {"texte": "Robinet qui coupe seul le gaz si le flexible s'arrache.", "sources": ["s1"]},
+          {"texte": "Filasse et ruban d'étanchéité interdits.", "sources": ["s1"]},
+          {"texte": "Propane au-dessus de 3 kg : bouteille dehors. Butane : bouteille de moins de 16 kg admise dedans.", "sources": ["s1"]},
+          {"texte": "Certificat de conformité pour une installation neuve ou modifiée. Pas pour le simple remplacement de l'appareil de cuisson ou du flexible.", "sources": ["s1", "s5"]}
+        ],
+        "norme": [
+          {"texte": "Cuisine de 8 m³ au moins. Robinet accessible, à 60 cm au plus de la façade du meuble.", "sources": ["s2"]},
+          {"texte": "Sans VMC : une entrée d'air basse et une sortie d'air haute, de 100 cm² libres chacune.", "sources": ["s6"]},
+          {"texte": "Avec VMC simple flux : bouche en cuisine et entrées d'air dans les autres pièces.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Contrôler les raccords à l'eau savonneuse, jamais avec une flamme.", "sources": ["s4", "s7"]},
+          {"texte": "Détendeur de bouteille : à changer 10 ans après la date de fabrication marquée dessus, ou dès qu'il est abîmé. C'est un conseil de fabricant.", "sources": ["s10"]},
+          {"texte": "Règle suivie : l'arrêté du 23 février 2018, modifié le 4 mars 2021. Fin décembre 2026, aucune modification plus récente n'a été trouvée.", "sources": ["s1", "s11"]}
+        ]
+      },
+      "complements": [
+        "Flexible NF Gaz du bon type de gaz",
+        "Joints pour gaz de la bonne taille",
+        "Robinet de sécurité (ROAI)",
+        "Détendeur butane ou propane",
+        "Produit détecteur de fuite",
+        "Grilles de ventilation"
+      ],
+      "erreurs": [
+        {"texte": "Garder un flexible périmé ou craquelé.", "danger": true, "sources": ["s1"]},
+        {"texte": "Mettre du ruban PTFE ou de la filasse à la place du joint.", "danger": true, "sources": ["s1"]},
+        {"texte": "Boucher les grilles d'aération : risque de monoxyde de carbone.", "danger": true, "sources": ["s6"]},
+        {"texte": "Monter un détendeur butane sur une bouteille de propane.", "danger": true, "sources": ["s7"]},
+        {"texte": "Relier deux flexibles pour gagner en longueur.", "danger": true, "sources": ["s1"]}
+      ],
+      "professionnel": [
+        "Création, déplacement ou modification de la tuyauterie fixe",
+        "Remplacement d'un ancien robinet sur le gaz de ville",
+        "Odeur de gaz ou doute après montage",
+        "Cuisine sans ventilation ni fenêtre"
+      ],
+      "faq": [
+        {"q": "Mon tuyau n'a pas de date, il est bon ?", "r": "S'il est marqué « NF Gaz, pas de date limite », oui tant qu'il est en bon état. Sans marquage lisible, on ne peut pas savoir : par prudence, le remplacer.", "sources": ["s2", "s1"]},
+        {"q": "Il faut un joint neuf ?", "r": "Oui, un joint neuf à chaque démontage. C'est le joint qui fait l'étanchéité : le ruban et la filasse sont interdits sur le gaz. Vérifier ensuite avec un produit moussant, jamais avec une flamme.", "sources": ["s12", "s13", "s1"]},
+        {"q": "Je peux raccorder ma plaque moi-même ?", "r": "Remplacer un appareil ou un flexible ne demande pas de certificat. Toute modification de tuyauterie fixe est à confier à un professionnel.", "sources": ["s5"]},
+        {"q": "Ça sent le gaz, je fais quoi ?", "r": "Aérer, fermer le gaz, ne toucher à aucun interrupteur, sortir, puis appeler dehors le 0 800 47 33 33, ou le 18 ou 112.", "sources": ["s8"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Arrêté du 23 février 2018 modifié en 2021, installations de gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-230218-relatif-regles-techniques-securite-applicables-installations-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Installer une plaque, un piano ou un four au gaz naturel (2020)", "editeur": "Cegibat / GRDF", "url": "https://cegibat.grdf.fr/sites/default/files/assets/librairie/fiches/Fiche%205_LI_APG_Installer%20une%20plaque%20un%20piano%20de%20cuisson%20ou%20un%20four%20au%20gaz%20naturel.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Sécurisation des installations intérieures de gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/node/174", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Brancher une bouteille de gaz (2018)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/gaz-naturel/conseils-gaz-naturel/conseils-normes-securite-gaz-naturel/brancher-bouteille-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Installations intérieures de gaz (mise à jour de juillet 2025)", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/politiques-publiques/appareils-materiels-gaz-installations-interieures-gaz", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Ventilation et cuisson au gaz (2023)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/gaz-naturel/conseils-gaz-naturel/conseils-normes-securite-gaz-naturel/normes-ventilation-cuisson-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Tuyau de gaz et détendeur : dates (source secondaire)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/tuyau-gaz-detendeur-date-peremption", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Que faire en cas de fuite de gaz ? (novembre 2026)", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/gaz-naturel/conseils-gaz-naturel/conseils-normes-securite-gaz-naturel/que-faire-fuite-gaz.html", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Notice de table de cuisson gaz", "editeur": "Bosch", "url": "https://media3.bosch-home.com/Documents/9001302593_B.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Notice d'un détendeur propane 904H", "editeur": "Cavagna", "url": "https://www.anjou-connectique.com/media/files/35729/gaz9040041-manuel-d-utilisation.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Arrêté du 3 décembre 2026, habilitation pour les contrôles gaz", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/node/46928", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Notice du flexible Armugaz", "editeur": "Banides", "url": "https://res.cloudinary.com/afdb/raw/upload/s--TcHk4IiC--/v1/documents/341248_flexible_banides_armu.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Notice de l'ensemble robinet et flexible Robiflex", "editeur": "Fabricant du Robiflex", "url": "https://res.cloudinary.com/afdb/raw/upload/s--p9HEsylA--/v1/documents/254468_notice_ensemble_robif.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "poser-douche",
+      "titre": "Poser une douche ou remplacer une baignoire",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["douche", "receveur", "bac", "italienne", "bonde", "siphon", "paroi", "étanchéité", "SPEC", "baignoire", "accessibilité", "MaPrimeAdapt'"],
+      "synonymes": [
+        "bac à douche",
+        "douche à l'italienne",
+        "remplacer baignoire par douche",
+        "receveur extra-plat",
+        "douche plain-pied",
+        "douche senior",
+        "évacuation trop haute"
+      ],
+      "reponse": "Tout part de l'évacuation : mesurer la hauteur du tuyau avant de choisir le receveur. Trop haut, il faut surélever le bac, creuser le sol ou mettre une pompe.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Quelle hauteur entre le sol et le tuyau d'évacuation ?",
+        "Quelles dimensions entre les murs ?",
+        "Sol en béton ou plancher bois ?",
+        "Plain-pied voulu, ou une marche est-elle acceptée ?",
+        "Maison ou appartement ?",
+        "Qui va s'en servir : enfants, personne âgée, fauteuil ?"
+      ],
+      "solution": {
+        "courante": {"texte": "À la place d'une baignoire : receveur extra-plat, posé ou un peu surélevé, avec une bonde extra-plate de 90 mm.", "sources": ["s3", "s4"]},
+        "alternatives": [
+          {"cas": "Tuyau trop haut", "texte": "Rehausser le receveur. Exemple Kinedo : 9,5 à 14 cm avec les pieds en option.", "sources": ["s3"]},
+          {"cas": "Pas de hauteur ni de pente", "texte": "Pompe de relevage pour douche. Exemple SFA : pompe de 8 cm, qui refoule jusqu'à 3 m de haut.", "sources": ["s2"]},
+          {"cas": "Douche à carreler", "texte": "Receveur prêt à carreler. Exemple wedi : 40 mm de plaque, plus 55 à 84 mm de siphon horizontal.", "sources": ["s5"]},
+          {"cas": "Plain-pied avec receveur fini", "texte": "Geberit demande jusqu'à 118 mm de réservation dans le sol, avec une garde d'eau de 50 mm.", "sources": ["s6"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Logement neuf en rez-de-chaussée ou desservi par ascenseur : douche accessible sans marche, ou baignoire. Minimum 120 × 90 cm.", "sources": ["s7"]}
+        ],
+        "norme": [
+          {"texte": "Le carrelage et ses joints ne sont pas étanches : il faut une étanchéité dessous.", "sources": ["s8"]},
+          {"texte": "Au mur : protection sous carrelage (SPEC). Au sol sans receveur : vraie étanchéité (SEL ou SEPI), remontée d'au moins 10 cm sur les murs.", "sources": ["s8"]},
+          {"texte": "Pente d'au moins 1 % vers le siphon dans l'espace douche.", "sources": ["s8"]},
+          {"texte": "Receveur Jacob Delafon lu : appui sous le fond et sur tout le tour, et 5 mm libres au moins contre le mur.", "sources": ["s4"]},
+          {"texte": "Deux joints autour du receveur : un avant le carrelage, un de finition après.", "sources": ["s9"]},
+          {"texte": "Débit d'évacuation : 24 L/min pour une bonde extra-plate Kinedo, 27 à 39 L/min pour les siphons Geberit. Comparer avec la douche choisie.", "sources": ["s3", "s6"]}
+        ],
+        "conseil": [
+          {"texte": "Essayer l'évacuation avec un seau d'eau avant de fixer le receveur.", "sources": ["s1"]},
+          {"texte": "Garder un accès à la bonde et au siphon."},
+          {"texte": "Choisir une surface antidérapante et prévoir la place d'une barre d'appui."}
+        ]
+      },
+      "complements": [
+        "Bonde de 90 mm extra-plate et siphon",
+        "Tuyau PVC de 40 mm, coudes et colle",
+        "Kit d'étanchéité sous carrelage et bandes d'angle",
+        "Mastic sanitaire fongicide",
+        "Paroi de douche",
+        "Mitigeur thermostatique ou colonne"
+      ],
+      "erreurs": [
+        {"texte": "Acheter le receveur avant d'avoir mesuré l'évacuation.", "sources": ["s1"]},
+        {"texte": "Carreler directement sur du plâtre ordinaire, sans protection.", "sources": ["s9"]},
+        {"texte": "Remplir au ciment le joint entre receveur et carrelage : il faut un mastic souple.", "sources": ["s4"]},
+        {"texte": "Poser le receveur sur quelques plots sans soutenir le tour : il bouge et le joint lâche.", "sources": ["s4", "s9"]},
+        {"texte": "Créer un sol de douche carrelé sans étanchéité : l'eau passe dessous.", "danger": true, "sources": ["s8"]}
+      ],
+      "professionnel": [
+        "Douche à l'italienne maçonnée",
+        "Plancher bois, ou dalle à creuser",
+        "Appartement : bruit, fuite chez le voisin, accord de la copropriété",
+        "Prises ou éclairage à déplacer : voir la fiche « Salle de bains : les volumes »"
+      ],
+      "faq": [
+        {"q": "Mon évacuation de baignoire est à 10 cm du sol, ça marche ?", "r": "Pas avec un receveur posé au sol. Il faut le surélever, reprendre le tuyau, ou ajouter une pompe.", "sources": ["s1", "s2"]},
+        {"q": "Le tuyau de 40 suffit ?", "r": "Oui en général, si la pente est régulière : voir la fiche « Évacuation : diamètres, pente et collage du PVC »."},
+        {"q": "Il y a une aide ?", "r": "MaPrimeAdapt' finance 50 ou 70 % des travaux, selon les revenus. Pour qui ? À partir de 70 ans, de 60 à 69 ans avec un GIR, ou handicap d'au moins 50 %.", "sources": ["s10"]},
+        {"q": "Quand puis-je prendre ma douche ?", "r": "Quand le mastic est sec à cœur : environ 48 h pour un joint de 5 mm avec un silicone classique. Une notice de receveur donne 24 h. Suivre la cartouche.", "sources": ["s11", "s4"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Poser un receveur de douche : étapes et étanchéité", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/douche/pose-receveur-douche-etapes-etancheite-conseils.html", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Fiche technique de la pompe Sanidouche Flat", "editeur": "SFA", "url": "https://res.cloudinary.com/afdb/raw/upload/s--iTwt5aYa--/v1/documents/1685498_pompe_de_relevage_sf.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Fiche technique du receveur extra-plat Kinerock Evo", "editeur": "Kinedo", "url": "https://res.cloudinary.com/afdb/raw/upload/s--VkSIoQ9f--/v1/documents/632217_receveur_de_douche_ki.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Notice d'installation du receveur Ipso", "editeur": "Jacob Delafon", "url": "https://resources.kohler.com/plumbing/JACOBDELAFON/pdf/1561716287_E62300_E62301_E62302_E62303_E62304_E62305_E62306_IPSO_Notice-installation_v1.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche technique des receveurs à carreler Fundo (décembre 2026)", "editeur": "wedi", "url": "https://assets.wedi.net/DB_w_01_0_fr_ARG_073735576.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Brochure douches zéro ressaut", "editeur": "Geberit", "url": "https://www.geberit.fr/_assets/local-media/catalogues/fichiers-pdf/brochure-zero-ressaut-bd.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Les douches zéro ressaut en travaux neufs (décembre 2025)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/01/Fiche-Maitrise-Ouvrage-Professionnelle-Douches-Zero-Ressaut-Neufs-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Fiche F.03 : dégradations par l'eau des douches carrelées à l'italienne (2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-F03-Degradations-Eau-Douches-Carreles-Italienne-AQC.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Fiche F.02 : reprises d'humidité dans les coins douche (2026)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2026/Fiche-Pathologie-Batiment-F02-Reprises-Humidite-Coins-Douche.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "MaPrimeAdapt' : adaptation du logement à la perte d'autonomie", "editeur": "Justice.fr", "url": "https://www.justice.fr/fiche/maprimeadapt-travaux-adaptation-logement-perte-autonomie", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "SA Sanitaire, silicone acétique, fiche technique (novembre 2022)", "editeur": "Rubson / Henkel", "url": "https://datasheets.tdx.henkel.com/RUBSON-SA-Sanitaire-fr_FR.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "robinet-exterieur-gel",
+      "titre": "Robinet extérieur et protection contre le gel",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["robinet", "extérieur", "jardin", "gel", "antigel", "purge", "compteur", "isolation", "retour d'eau", "clapet"],
+      "synonymes": ["robinet de jardin", "tuyau gelé", "plus d'eau ce matin", "robinet incongelable", "mettre hors gel", "compteur gelé", "vider pour l'hiver"],
+      "reponse": "Avant l'hiver : fermer la vanne intérieure, débrancher le tuyau d'arrosage, ouvrir le robinet et le laisser ouvert. Un tuyau gelé se réchauffe au sèche-cheveux, jamais à la flamme.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Y a-t-il une vanne à l'intérieur pour couper ce robinet ?",
+        "Le tuyau traverse quelle épaisseur de mur ?",
+        "Maison occupée tout l'hiver ou résidence secondaire ?",
+        "Où est le compteur : dehors, cave, garage ?",
+        "Est-ce déjà gelé, ou est-ce pour prévenir ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Robinet de jardin avec une vanne d'arrêt et une purge à l'intérieur, dans une pièce hors gel, et un clapet anti-retour au bout.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Ne plus y penser chaque automne", "texte": "Robinet mural antigel : il se ferme côté chaud du mur et se vide tout seul.", "sources": ["s4"]},
+          {"cas": "Mur épais", "texte": "Mesurer avant. Kemper XL : 150 à 530 mm ; kit Schell : 200 à 500 mm.", "sources": ["s5", "s4"]},
+          {"cas": "Tuyaux en cave ou garage froid", "texte": "Manchons isolants en mousse. Pas de laine de verre ni de papier.", "sources": ["s6"]},
+          {"cas": "Absence l'hiver", "texte": "Couper l'eau et vidanger toute l'installation.", "sources": ["s2", "s7"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Eau potable à protéger contre les retours d'eau, y compris en maison individuelle : arrêté du 10 septembre 2021.", "sources": ["s8"]},
+          {"texte": "Compteur : le règlement du service des eaux peut rendre l'abonné responsable de le protéger du gel. C'est le cas à Sophia Antipolis : lire celui de sa commune.", "sources": ["s1", "s2"]}
+        ],
+        "norme": [
+          {"texte": "Clapet de type HA entre le robinet et le tuyau souple : il évite d'aspirer l'eau sale du seau ou du bassin.", "sources": ["s3"]},
+          {"texte": "Robinet antigel : pente vers l'extérieur, 1 à 2 % environ, pour que l'eau s'écoule. Suivre la notice.", "sources": ["s11", "s12"]},
+          {"texte": "Compteur : polystyrène ou housse prévue pour. Pas de paille, de tissu, de papier ni de laine.", "sources": ["s2", "s7"]}
+        ],
+        "conseil": [
+          {"texte": "Garder le regard du compteur fermé en hiver.", "sources": ["s2"]},
+          {"texte": "Poser le robinet à 30 cm du sol au moins, pour glisser un seau dessous.", "sources": ["s9"]},
+          {"texte": "Repérer la vanne générale avant les premiers froids."}
+        ]
+      },
+      "complements": [
+        "Vanne d'arrêt avec purge",
+        "Manchons isolants",
+        "Housse ou plaques de polystyrène pour le compteur",
+        "Clapet anti-retour type HA en 20/27",
+        "Raccord de tuyau d'arrosage",
+        "Téflon ou filasse"
+      ],
+      "erreurs": [
+        {"texte": "Dégeler au chalumeau, au décapeur thermique ou au briquet.", "danger": true, "sources": ["s1"]},
+        {"texte": "Laisser le tuyau d'arrosage branché l'hiver, même sur un robinet antigel.", "sources": ["s1"], "aVerifier": true},
+        {"texte": "Isoler avec de la laine de verre : elle prend l'humidité et favorise le gel.", "sources": ["s2", "s7"]},
+        {"texte": "Dégeler sans avoir coupé l'eau : la fuite apparaît au dégel.", "sources": ["s2"]},
+        {"texte": "Laisser un sèche-cheveux branché sans surveillance ou dans l'eau.", "danger": true}
+      ],
+      "professionnel": [
+        "Tuyau éclaté ou encastré",
+        "Compteur gelé ou cassé : service des eaux",
+        "Percement d'un mur porteur ou très épais",
+        "Remplissage d'un bassin ou d'une piscine : protection à choisir"
+      ],
+      "faq": [
+        {"q": "Plus d'eau ce matin, je fais quoi ?", "r": "Demander aux voisins, puis couper l'eau. Ouvrir le robinet et chauffer doucement, du robinet vers la partie gelée.", "sources": ["s10", "s2", "s1"]},
+        {"q": "Je n'ai pas de vanne à l'intérieur", "r": "En poser une dans une pièce hors gel, ou choisir un robinet antigel. Une housse seule ne vide pas le tuyau."},
+        {"q": "Le robinet antigel peut geler quand même ?", "r": "Oui, si l'eau ne peut pas sortir ou si la pente est mauvaise. Il faut aussi que l'arrivée d'eau soit dans une partie chauffée de la maison.", "sources": ["s11", "s12", "s1", "s9"]},
+        {"q": "Laisser couler un filet d'eau ?", "r": "En dernier recours pendant un grand froid : la ville de Montréal le conseille pour les tuyaux exposés. Cela gaspille l'eau : isoler et vidanger d'abord.", "sources": ["s13"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Compteur d'eau et canalisations qui gèlent (2026, source secondaire)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/compteur-d-eau-et-canalisations-qui-gelent", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Protection des compteurs d'eau contre le gel, règlement de service (décembre 2025)", "editeur": "Agglomération Sophia Antipolis", "url": "https://www.agglo-sophiaantipolis.fr/fileadmin/medias/vivre_et_habiter/preserver_et_acheminer_leau/reglementation2026/Reglement_Service_A4_protection_compteurs_eau_contre_gel.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Disconnecteur d'extrémité HA pour robinet de puisage (2024)", "editeur": "Watts", "url": "https://www.watts.eu/dfsmedia/0533DBBA-1771-4B1A-B581-AB07A4CBB521/642214-source/Documentation%20technique%20%7C%20Disconnecteur%20d'extr%C3%A9mit%C3%A9%20HA.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Robinet mural extérieur antigel Polar II (2019)", "editeur": "Schell", "url": "https://www.schell.eu/fileadmin/tx_dmmediacockpit/SCHE_Faltblatt_Polar_II_2019_FR_Auflage2_Screen-ES.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Fiche technique du robinet extérieur antigel Frosti-XL", "editeur": "Kemper", "url": "https://www.kemper-group.com/datasheet/fr-ch/FG-57805", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Froid : protégeons nos compteurs (2021)", "editeur": "SUEZ / ville de Morteau", "url": "https://www.morteau.org/wp-content/uploads/2021/01/GEL-Article-protection-compteur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Protégez vos canalisations et votre compteur contre le gel", "editeur": "Agglomération de Haguenau", "url": "https://agglo-haguenau.fr/files_upload/Eau-assainissement/Fichiers/Protection%20du%20compteur%20contre%20le%20gel.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Présentation de l'arrêté du 10 septembre 2021 sur les retours d'eau (texte officiel non lu)", "editeur": "Watts", "url": "https://www.watts.eu/dfsmedia/0533DBBA-1771-4B1A-B581-AB07A4CBB521/642203-source/Arr%C3%AAt%C3%A9%20du%2010/09/2021.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Robinet extérieur : lequel choisir et comment l'installer (source secondaire)", "editeur": "MesDépanneurs", "url": "https://www.mesdepanneurs.fr/blog/robinet-exterieur", "consulteLe": "2026-12-23"},
+        {"id": "s10", "titre": "Canalisations gelées : que faire ?", "editeur": "Matmut", "url": "https://www.matmut.fr/assurance/habitation/conseils/canalisations-gelees-astuces", "consulteLe": "2026-12-23"},
+        {"id": "s11", "titre": "Installer un robinet extérieur antigel (novembre 2026)", "editeur": "Instinct Maison", "url": "https://instinctmaison.fr/comment-installer-un-robinet-exterieur-antigel-au-jardin-sans-stress", "consulteLe": "2026-12-23"},
+        {"id": "s12", "titre": "Choisir un robinet extérieur antigel", "editeur": "Plombier Paris 8", "url": "https://plombier-paris8.com/robinet-exterieur-antigel-comment-bien-le-choisir/", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Éviter le gel de la tuyauterie", "editeur": "Ville de Montréal", "url": "https://montreal.ca/articles/conseils-pour-eviter-le-gel-de-la-tuyauterie-19650", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "recuperateur-eau-pluie",
+      "titre": "Récupérateur d'eau de pluie",
+      "sousCategorie": "evacuation",
+      "motsCles": ["eau de pluie", "récupérateur", "cuve", "collecteur", "gouttière", "trop-plein", "WC", "lave-linge", "mairie", "moustique"],
+      "synonymes": ["cuve à eau", "bidon de pluie", "raccorder une gouttière", "arrosage gratuit", "citerne", "tonneau", "eau de pluie pour les toilettes"],
+      "reponse": "Pour le jardin et le nettoyage dehors, une cuve sans lien avec la maison ne se déclare pas. Pour les WC, il faut une déclaration en mairie et une séparation totale avec l'eau potable.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Pour arroser, ou aussi pour la maison ?",
+        "Quelle surface de toit et quelle descente : diamètre, zinc ou PVC ?",
+        "Toit en amiante ou avec du plomb ?",
+        "Le sol est-il dur et plat ?",
+        "Y a-t-il de jeunes enfants ?",
+        "Quel volume, et quelle place ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Cuve aérienne opaque avec couvercle, socle, robinet, et collecteur filtrant posé sur la descente de gouttière.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Gros besoin d'arrosage", "texte": "Relier plusieurs cuves, ou cuve enterrée de 1 500 à 10 000 L.", "sources": ["s3"]},
+          {"cas": "WC et lavage des sols", "texte": "Réseau séparé, déclaration en mairie. Pas de démarche au préfet.", "sources": ["s2", "s1"]},
+          {"cas": "Lave-linge", "texte": "Autorisé, mais déclaration au préfet et analyse de l'eau à la mise en service. À confier à un spécialiste.", "sources": ["s2", "s4"]},
+          {"cas": "Peu de place", "texte": "Cuve murale étroite, fixée au mur si la notice le demande."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Texte en vigueur : arrêté du 12 juillet 2024, modifié le 29 juillet 2026. Il remplace celui du 21 août 2008.", "sources": ["s2", "s4"]},
+          {"texte": "Eau de pluie interdite pour boire, cuisiner, faire la vaisselle et se laver.", "sources": ["s1", "s4"]},
+          {"texte": "Seulement l'eau d'un toit inaccessible, sans amiante ni plomb.", "sources": ["s2"]},
+          {"texte": "Aucun raccord avec l'eau potable. L'appoint se fait par « surverse totale » : l'eau tombe dans la cuve à travers un vide d'air visible.", "sources": ["s2"]},
+          {"texte": "Cuve opaque, couverte, avec accès sécurisé contre la noyade et grilles anti-moustiques de 1 mm au plus. Filtre de 1 mm au plus avant la cuve, et pas d'antigel dedans.", "sources": ["s2"]},
+          {"texte": "Usage dans la maison avec rejet à l'égout : déclaration en mairie, avec une estimation des volumes.", "sources": ["s1"]},
+          {"texte": "Robinet verrouillable et plaque « Eau non potable » : demandés par Service-Public. L'arrêté en dispense la maison d'une seule famille. Les poser quand même.", "sources": ["s1", "s2"]}
+        ],
+        "norme": [
+          {"texte": "Grande cuve aérienne, notice lue : dalle plane et horizontale, qui dépasse de 30 cm tout autour.", "sources": ["s5"]},
+          {"texte": "Trop-plein qui évacue l'eau loin du mur.", "sources": ["s3"]},
+          {"texte": "Collecteur : vérifier le diamètre et la matière acceptés. Exemple : le Capt'Eau se pose sur une descente ronde de 80 à 100 mm.", "sources": ["s6"]}
+        ],
+        "conseil": [
+          {"texte": "Un litre pèse un kilo : une cuve de 300 L pleine dépasse 300 kg. Sol dur et socle prévu par le fabricant."},
+          {"texte": "Rehausser la cuve pour glisser l'arrosoir sous le robinet.", "sources": ["s3"]},
+          {"texte": "Vider une petite cuve avant l'hiver dans les régions froides.", "sources": ["s3"]},
+          {"texte": "Demander à la mairie s'il existe une aide locale.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Collecteur de gouttière au bon diamètre",
+        "Socle ou rehausse",
+        "Crapaudine et filtre",
+        "Grille anti-moustiques",
+        "Robinet et raccord de tuyau",
+        "Plaque « Eau non potable »"
+      ],
+      "erreurs": [
+        {"texte": "Relier la cuve au réseau d'eau potable, même avec une vanne ou un clapet.", "danger": true, "sources": ["s2", "s1"]},
+        {"texte": "Laisser une cuve ouverte à la portée d'un enfant.", "danger": true, "sources": ["s2"]},
+        {"texte": "Poser une cuve pleine sur des parpaings empilés ou sur de la terre meuble.", "danger": true},
+        {"texte": "Oublier le trop-plein : l'eau déborde au pied du mur.", "sources": ["s3"]},
+        {"texte": "Laisser l'eau sans grille : les moustiques y pondent.", "sources": ["s3", "s1"]}
+      ],
+      "professionnel": ["Alimentation des WC ou du lave-linge", "Cuve enterrée et terrassement", "Pompe et raccordement électrique dehors", "Toit en amiante"],
+      "faq": [
+        {"q": "Je dois déclarer ma cuve de jardin ?", "r": "Non, si elle n'est pas reliée à la maison. Oui en mairie, si l'eau sert à l'intérieur.", "sources": ["s1"]},
+        {"q": "Je peux arroser mon potager ?", "r": "Oui, c'est un usage autorisé, sans démarche particulière.", "sources": ["s2", "s1"]},
+        {"q": "Et laver ma voiture ?", "r": "L'arrêté l'autorise, seulement à son domicile. L'eau sale ne doit pas partir dans la rue ni dans un cours d'eau : demander la règle locale à la mairie.", "sources": ["s2", "s3", "s7", "s8"]},
+        {"q": "Il faut vider la cuve l'hiver ?", "r": "Oui pour une petite cuve en région froide. Une notice de grande cuve demande au contraire de la garder aux trois quarts pleine : lire la sienne.", "sources": ["s3", "s5"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Récupération de l'eau de pluie (décembre 2025)", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31481", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Arrêté du 12 juillet 2024, eaux impropres à la consommation humaine, modifié le 29 juillet 2026", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/reglementation/arrete-120724-relatif-conditions-sanitaires-dutilisation-deaux-impropres-a", "consulteLe": "2026-12-23"},
+        {"id": "s3", "titre": "Comment choisir son récupérateur d'eau de pluie ? (2026)", "editeur": "Que Choisir", "url": "https://www.quechoisir.org/guide-d-achat-recuperateur-d-eau-de-pluie-n179106/", "consulteLe": "2026-12-23"},
+        {"id": "s4", "titre": "Guide de lecture réglementaire des eaux non potables (novembre 2026)", "editeur": "Ministère de la Santé", "url": "https://sante.gouv.fr/sites/sante-gouv/files/2026-12/2026_11_guide_de_lecture_reglementaire_eich___faq_.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Notice de pose de cuves aériennes d'eau de pluie (octobre 2023)", "editeur": "RL Distribution", "url": "https://www.rldistrib.com/application/fichiers/articles/pdf/305050-fiche2.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Kit collecteur d'eau de pluie Capt'Eau, fiche produit", "editeur": "Multicuves", "url": "https://www.multicuves.com/110-kit-collecteur-eau-de-pluie-capt-eau.html", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Règlement sanitaire départemental du Lot, article 90", "editeur": "Préfecture du Lot", "url": "https://lot.gouv.fr/index.php/contenu/telechargement/16858/128206/file/05_RSDtitreIV46.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s8", "titre": "Règlement sanitaire départemental de la Vendée, article 99.3", "editeur": "Préfecture de la Vendée", "url": "https://www.vendee.gouv.fr/contenu/telechargement/4977/51746/file/RSD85-TITRE4-Dechets_et_salubrite_generale.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-23"
+    }
+  ]
+}

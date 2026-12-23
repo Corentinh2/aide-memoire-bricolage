@@ -1,0 +1,189 @@
+{
+  "situations": [
+    { "id": "urgence", "titre": "Urgence", "detail": "Gaz, câble touché, CO, feu, inondation",
+      "alerte": "Personne en danger : se mettre à l'abri, puis appeler le 18, le 15 ou le 112. Odeur de gaz : sortir sans toucher à l'électricité, puis 0 800 47 33 33 depuis dehors.",
+      "q": "Que se passe-t-il ?", "choix": [
+        { "t": "Odeur de gaz", "fiche": "gestes-urgence" },
+        { "t": "Personne électrisée ou câble touché", "fiche": "gestes-urgence" },
+        { "t": "Alarme CO, maux de tête", "fiche": "gestes-urgence" },
+        { "t": "Feu de cheminée", "fiche": "gestes-urgence" },
+        { "t": "Grosse fuite d'eau", "fiche": "gestes-urgence" },
+        { "t": "Quelqu'un a cambriolé ou forcé la porte", "fiche": "securite-maison" } ] },
+
+    { "id": "fuite", "titre": "Ça fuit", "detail": "Eau, robinet, WC, ballon",
+      "alerte": "Fermer l'eau d'abord. Eau près d'une prise ou du tableau : couper aussi le courant, si le tableau est au sec.",
+      "q": "D'où vient l'eau ?", "choix": [
+        { "t": "D'un robinet", "q": "Où goutte-t-il ?", "choix": [
+          { "t": "Au bec ou au pied", "fiche": "robinet-goutte" },
+          { "t": "Sous l'évier, sur le flexible ou l'écrou", "fiche": "etancheite-filetages" },
+          { "t": "Il est trop vieux, à changer", "fiche": "remplacer-mitigeur" } ] },
+        { "t": "Des WC", "q": "Où va l'eau ?", "choix": [
+          { "t": "Dans la cuvette, sans arrêt", "fiche": "chasse-eau" },
+          { "t": "Par terre, au pied ou derrière", "fiche": "wc-poser-suspendu" } ] },
+        { "t": "Du chauffe-eau", "q": "À quel endroit ?", "choix": [
+          { "t": "Au groupe de sécurité, dessous", "fiche": "groupe-securite" },
+          { "t": "De la cuve ou du capot", "fiche": "chauffe-eau-panne" } ] },
+        { "t": "D'un tuyau ou d'un raccord", "q": "Est-il visible ?", "choix": [
+          { "t": "Oui", "q": "Que veut faire le client ?", "choix": [
+            { "t": "Arrêter la fuite tout de suite", "fiche": "trouver-fuite" },
+            { "t": "Remplacer le raccord", "fiche": "raccords-compatibilites" },
+            { "t": "Refaire l'étanchéité d'un filetage", "fiche": "etancheite-filetages" } ] },
+          { "t": "Non : mur, sol ou facture élevée", "fiche": "trouver-fuite" } ] },
+        { "t": "De la douche ou de la baignoire", "q": "Que voit-on ?", "choix": [
+          { "t": "Joint noir ou décollé", "fiche": "refaire-joint-douche" },
+          { "t": "L'eau s'écoule mal", "fiche": "deboucher" },
+          { "t": "Tout est à refaire", "fiche": "poser-douche" } ] },
+        { "t": "D'un radiateur", "fiche": "remplacer-radiateur-eau" } ] },
+
+    { "id": "disjoncte", "titre": "Ça disjoncte", "detail": "Plus de courant, prise, tableau",
+      "alerte": "Odeur de brûlé, trace noire ou étincelles : ne pas réarmer, couper le général et appeler un électricien.",
+      "q": "Qu'est-ce qui est tombé au tableau ?", "choix": [
+        { "t": "Un petit disjoncteur", "fiche": "disjoncteur-saute" },
+        { "t": "Le différentiel (bouton test)", "q": "Que cherche le client ?", "choix": [
+          { "t": "Trouver l'appareil en cause", "fiche": "disjoncteur-saute" },
+          { "t": "Remplacer le différentiel", "fiche": "differentiels-types" } ] },
+        { "t": "Le disjoncteur général", "fiche": "disjoncteur-saute" },
+        { "t": "Rien n'est tombé", "q": "Qu'est-ce qui ne marche pas ?", "choix": [
+          { "t": "Une lampe LED clignote ou reste allumée", "fiche": "variateur-led" },
+          { "t": "Un interrupteur", "fiche": "va-et-vient" },
+          { "t": "Une prise", "fiche": "circuit-prises" },
+          { "t": "Tout le logement", "fiche": "gestes-urgence" } ] },
+        { "t": "Seulement avec un appareil", "q": "Lequel ?", "choix": [
+          { "t": "Chauffe-eau", "fiche": "chauffe-eau-panne" },
+          { "t": "Plaque de cuisson", "fiche": "brancher-plaque-cuisson" },
+          { "t": "Four, lave-linge, lave-vaisselle", "fiche": "circuits-specialises" },
+          { "t": "Appareil qui picote, prise sans terre", "fiche": "prises-sans-terre" } ] } ] },
+
+    { "id": "froid", "titre": "Il fait froid", "detail": "Radiateur, poêle, thermostat",
+      "alerte": "Maux de tête ou nausées avec un poêle ou une chaudière : aérer, sortir et appeler le 18, le 15 ou le 112.",
+      "q": "Quel chauffage ?", "choix": [
+        { "t": "Radiateurs à eau", "q": "Où est-ce froid ?", "choix": [
+          { "t": "En haut du radiateur", "fiche": "purger-radiateur" },
+          { "t": "En bas du radiateur", "fiche": "desembouer-chauffage" },
+          { "t": "Un radiateur entier", "fiche": "radiateur-chauffe-mal" },
+          { "t": "Le sol chauffant", "fiche": "plancher-chauffant" } ] },
+        { "t": "Radiateurs électriques", "q": "Que veut le client ?", "choix": [
+          { "t": "En acheter un", "fiche": "choisir-radiateur-electrique" },
+          { "t": "Connaître la puissance", "fiche": "puissance-radiateur-electrique" },
+          { "t": "Le brancher, fil noir", "fiche": "fil-pilote-raccordement" },
+          { "t": "Pour la salle de bains", "fiche": "chauffage-salle-de-bains" } ] },
+        { "t": "Poêle", "q": "Quel est le besoin ?", "choix": [
+          { "t": "Il s'éteint, fume ou s'encrasse", "fiche": "poele-encrasse-eteint" },
+          { "t": "Installer un poêle à granulés", "fiche": "installer-poele-granules" },
+          { "t": "Installer un poêle à bûches", "fiche": "poele-buches" },
+          { "t": "Conduit, distances, plafond", "q": "Quel sujet ?", "choix": [
+            { "t": "Distance du mur", "fiche": "distances-securite-poele" },
+            { "t": "Relier rigide et souple", "fiche": "liaison-emaille-flexible" },
+            { "t": "Plafond et laine de verre", "fiche": "traversee-plafond-isolant" },
+            { "t": "Choisir le conduit ou tuber", "fiche": "conduit-tubage" } ] } ] },
+        { "t": "Chauffage d'appoint", "fiche": "chauffage-appoint" },
+        { "t": "Climatisation réversible", "fiche": "clim-reversible-kit" },
+        { "t": "Régler ou programmer", "fiche": "thermostat-programmation" } ] },
+
+    { "id": "accrocher", "titre": "Je veux accrocher", "detail": "Mur, cheville, poids",
+      "alerte": "Avant de percer : chercher les câbles et les tuyaux. Logement d'avant 1997 : penser à l'amiante.",
+      "q": "Quel est le mur ?", "choix": [
+        { "t": "Je ne sais pas", "fiche": "identifier-mur" },
+        { "t": "Plaque de plâtre", "q": "Quel poids par point ?", "choix": [
+          { "t": "Moins de 30 kg", "fiche": "chevilles-plaque-platre" },
+          { "t": "Plus, télé ou meuble haut", "fiche": "fixer-charge-lourde" } ] },
+        { "t": "Brique creuse ou parpaing", "q": "Quel poids ?", "choix": [
+          { "t": "Léger ou moyen", "fiche": "chevilles-brique-creuse-parpaing" },
+          { "t": "Lourd", "fiche": "scellement-chimique" } ] },
+        { "t": "Béton, brique pleine, pierre", "q": "Quel est le problème ?", "choix": [
+          { "t": "Choisir la cheville", "fiche": "chevilles-mur-plein" },
+          { "t": "La perceuse n'avance pas", "fiche": "foret-bloque-perce-pas" } ] },
+        { "t": "Béton cellulaire", "fiche": "chevilles-beton-cellulaire" },
+        { "t": "Carrelage", "fiche": "percer-carrelage" },
+        { "t": "Dehors ou façade isolée", "fiche": "fixation-exterieure" },
+        { "t": "Le trou est raté ou trop grand", "fiche": "trou-trop-grand" },
+        { "t": "Une tringle ou un store", "fiche": "tringle-store" } ] },
+
+    { "id": "bouche", "titre": "Ça s'écoule mal ou ça sent", "detail": "Évier, WC, odeurs",
+      "alerte": "Jamais deux déboucheurs différents, jamais d'acide avec de la Javel : gaz toxique.",
+      "q": "Quel est le problème ?", "choix": [
+        { "t": "C'est bouché", "q": "Combien d'appareils ?", "choix": [
+          { "t": "Un seul", "fiche": "deboucher" },
+          { "t": "Plusieurs en même temps", "fiche": "deboucher" } ] },
+        { "t": "Mauvaise odeur", "fiche": "siphons-odeurs" },
+        { "t": "Humidité ou moisissures", "q": "Où ?", "choix": [
+          { "t": "Dans la pièce, sur les murs", "fiche": "vmc-humidite" },
+          { "t": "Sur le joint de douche", "fiche": "refaire-joint-douche" } ] },
+        { "t": "Créer une évacuation", "q": "Pour quoi ?", "choix": [
+          { "t": "Douche, évier, lavabo, WC", "fiche": "evacuation-diametres-pentes" },
+          { "t": "Lave-linge ou lave-vaisselle", "fiche": "raccorder-lave-linge-vaisselle" } ] } ] },
+
+    { "id": "eau-chaude", "titre": "Problème d'eau", "detail": "Eau chaude, pression, calcaire",
+      "q": "Que se passe-t-il ?", "choix": [
+        { "t": "Plus d'eau chaude", "fiche": "chauffe-eau-panne" },
+        { "t": "Changer le chauffe-eau", "fiche": "choisir-chauffe-eau" },
+        { "t": "Pas assez de débit", "q": "Où ?", "choix": [
+          { "t": "À un seul robinet", "fiche": "pression-coups-belier" },
+          { "t": "Partout", "fiche": "pression-coups-belier" },
+          { "t": "Depuis des travaux", "fiche": "diametres-alimentation" } ] },
+        { "t": "Les tuyaux claquent", "fiche": "pression-coups-belier" },
+        { "t": "Calcaire", "fiche": "calcaire-adoucisseur" },
+        { "t": "Gel ou robinet de jardin", "fiche": "robinet-exterieur-gel" } ] },
+
+    { "id": "porte", "titre": "Porte et serrure", "detail": "Clé, cylindre, charnière",
+      "q": "Quel est le problème ?", "choix": [
+        { "t": "Clé cassée, bloquée ou porte claquée", "fiche": "cle-tourne-vide" },
+        { "t": "Changer le cylindre", "fiche": "cylindre-serrure" },
+        { "t": "Changer toute la serrure", "fiche": "choisir-serrure" },
+        { "t": "La porte frotte, grince ou penche", "fiche": "charnieres-paumelles" },
+        { "t": "Mieux protéger la maison", "fiche": "securite-maison" } ] },
+
+    { "id": "outil", "titre": "Quel outil ou consommable ?", "detail": "Percer, couper, poncer, coller",
+      "alerte": "Lunettes et protection auditive pour tout outil qui coupe, meule ou perce.",
+      "q": "Pour faire quoi ?", "choix": [
+        { "t": "Percer ou visser", "q": "Que cherche le client ?", "choix": [
+          { "t": "La machine", "fiche": "perceuse-visseuse-perforateur" },
+          { "t": "Le foret", "fiche": "forets-materiau" },
+          { "t": "Un grand trou", "fiche": "meches-scies-cloches" },
+          { "t": "Les vis", "fiche": "choisir-vis" } ] },
+        { "t": "Couper", "q": "Que cherche le client ?", "choix": [
+          { "t": "La scie", "fiche": "choisir-scie" },
+          { "t": "La lame", "fiche": "choisir-lame" },
+          { "t": "Un disque de meuleuse", "fiche": "disques-meuleuse" },
+          { "t": "Un outil multifonction", "fiche": "outil-multifonction" } ] },
+        { "t": "Poncer", "q": "Que cherche le client ?", "choix": [
+          { "t": "La ponceuse", "fiche": "choisir-ponceuse" },
+          { "t": "Le grain", "fiche": "grains-abrasifs" } ] },
+        { "t": "Coller ou faire un joint", "q": "Coller ou étancher ?", "choix": [
+          { "t": "Coller", "fiche": "choisir-colle" },
+          { "t": "Joint, étanchéité", "fiche": "choisir-mastic" },
+          { "t": "Reboucher un mur", "fiche": "reparer-mur" } ] },
+        { "t": "Batterie d'outil", "fiche": "batteries-outils" },
+        { "t": "Se protéger", "fiche": "equipements-protection" },
+        { "t": "Louer ou acheter ?", "fiche": "louer-acheter" } ] },
+
+    { "id": "travaux", "titre": "Travaux d'électricité", "detail": "Prise, câble, tableau, dehors",
+      "alerte": "Couper le disjoncteur général avant toute intervention. Tableau : renvoyer vers un électricien.",
+      "q": "Quel projet ?", "choix": [
+        { "t": "Ajouter ou créer une prise", "q": "Depuis où ?", "choix": [
+          { "t": "Une prise existante", "fiche": "ajouter-prise" },
+          { "t": "Le tableau, circuit neuf", "fiche": "circuit-prises" },
+          { "t": "Pour un gros appareil", "fiche": "circuits-specialises" },
+          { "t": "Prise réseau", "fiche": "prise-rj45" } ] },
+        { "t": "Éclairage", "q": "Quel besoin ?", "choix": [
+          { "t": "Créer le circuit", "fiche": "circuit-eclairage" },
+          { "t": "Interrupteur, va-et-vient", "fiche": "va-et-vient" },
+          { "t": "Détecteur, télérupteur", "fiche": "telerupteur-detecteur" },
+          { "t": "Choisir l'ampoule", "fiche": "ampoules-led" } ] },
+        { "t": "Fil, câble ou gaine", "q": "Que cherche le client ?", "choix": [
+          { "t": "La section et le disjoncteur", "fiche": "sections-disjoncteurs" },
+          { "t": "Le type de fil, la couleur, la gaine", "fiche": "cables-gaines-couleurs" } ] },
+        { "t": "Tableau ou terre", "q": "Quel sujet ?", "choix": [
+          { "t": "Refaire le tableau", "fiche": "composer-tableau" },
+          { "t": "Différentiel", "fiche": "differentiels-types" },
+          { "t": "Prise de terre", "fiche": "terre-liaison-equipotentielle" },
+          { "t": "Consuel", "fiche": "consuel" } ] },
+        { "t": "Salle de bains", "fiche": "volumes-salle-bains" },
+        { "t": "Dehors", "q": "Quel projet ?", "choix": [
+          { "t": "Prise ou lumière au jardin", "fiche": "installation-exterieure" },
+          { "t": "Portail ou volets", "fiche": "motorisation-portail-volets" },
+          { "t": "Voiture électrique", "fiche": "borne-recharge" },
+          { "t": "Panneau solaire", "fiche": "solaire-prise" } ] },
+        { "t": "Sonnette, interphone", "fiche": "sonnette-interphone" } ] }
+  ]
+}
