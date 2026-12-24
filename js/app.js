@@ -365,7 +365,7 @@ function naviguer() {
     client: pageClient, urgence: pageUrgence, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes,
     pannes: pagePannes, panne: pagePanne, etiquette: pageEtiquette, langues: pageLangues, regle: m => pageRegle(vue, esc, reperes.tableaux.find(x => x.id === 'filetages').lignes, m), acces: () => { quitter = pageCoffre(vue, esc); } }[page] || introuvable)(id, suite);
   document.body.classList.toggle('neutre', NEUTRES.includes(page));
-  document.querySelectorAll('.barre a,.tete .urgence').forEach(a => a.dataset.nav === (ONGLETS[page] || page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  document.querySelectorAll('.barre a,.tete .urgence,.tete .acces-rapide').forEach(a => [page, ONGLETS[page] || page || 'accueil'].includes(a.dataset.nav) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (!id || !['calculs', 'urgence'].includes(page)) window.scrollTo(0, 0);
   if (!premier && !calme()) vue.animate([{ opacity: 0, transform: `translateX(${retour ? -18 : 18}px)` }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'cubic-bezier(.2,.7,.3,1)' });
 }
