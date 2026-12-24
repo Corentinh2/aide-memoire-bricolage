@@ -140,3 +140,64 @@ tbody th{font-weight:700}
 .question-notee small{display:block;color:var(--doux)}
 .question-notee input{flex:none;width:24px;height:24px;accent-color:var(--electrique)}
 .question-notee .bouton{min-width:48px;padding:8px 12px}
+/* ---------- ambiance et mouvements ---------- */
+main{position:relative;isolation:isolate}
+#ouverture{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:linear-gradient(135deg,var(--nuit),var(--electrique));transition:opacity .22s;animation:secours 0s 5s forwards}
+#ouverture img{border-radius:22px;animation:monte .22s ease-out}
+#ouverture.fini{opacity:0;pointer-events:none}
+@keyframes secours{to{visibility:hidden}}
+@keyframes monte{from{transform:scale(.86)}}
+.hero{position:relative;overflow:hidden}
+.hero>*:not(.maison){position:relative}
+.maison{position:absolute;right:-14px;bottom:-6px;width:250px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;opacity:.34}
+.maison .fil{stroke:var(--jaune);stroke-width:2.4}
+.maison path{stroke-dasharray:1;animation:trace 1.1s ease-out}
+.hero{padding-bottom:58px}
+.acces.seul{grid-template-columns:1fr}
+.double{grid-template-columns:1fr 1fr}
+.double a{min-height:64px;padding:8px 12px;font-size:.96rem;line-height:1.25}
+.tuile,.liste a,.bouton,.acces a{transition:transform .12s,background-color .15s,border-color .15s}
+.liste a:active,.bouton:active,.acces a:active{transform:scale(.975)}
+/* bandeau de rayon : le dessin du rayon, en grand */
+.bandeau{position:relative;overflow:hidden;color:#fff;padding:26px 18px 30px;margin-bottom:6px;min-height:138px;display:flex;flex-direction:column;justify-content:flex-end;
+  background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(135deg,var(--nuit),var(--electrique));
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%)}
+.bandeau h1{margin:0 0 4px;font-size:2rem;position:relative}
+.bandeau p{margin:0;font-size:.95rem;position:relative;max-width:64%}
+.bandeau svg{position:absolute;right:-8px;top:-10px;width:168px;height:168px;fill:none;stroke:var(--jaune);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.bandeau path{stroke-dasharray:1;animation:trace .8s ease-out}
+.filigrane{position:relative;overflow:hidden;margin:0 0 10px}
+.filigrane p{position:relative;margin:0}
+.filigrane svg{position:absolute;right:-26px;bottom:-30px;width:176px;height:176px;fill:none;stroke:#fff;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round;opacity:.17}
+/* la réponse : les angles jaunes se tracent */
+.reponse{animation:coins .24s ease-out}
+@keyframes coins{from{background-size:0 4px,4px 0,0 4px,4px 0,auto}}
+/* blocs qui se déplient (navigateurs récents ; ailleurs, ouverture directe) */
+@supports (interpolate-size:allow-keywords){
+  :root{interpolate-size:allow-keywords}
+  details::details-content{height:0;overflow:clip;transition:height .2s ease-out,content-visibility .2s allow-discrete}
+  details[open]::details-content{height:auto}
+}
+summary::after{transition:transform .2s}
+#fav svg{width:22px;height:22px;margin-right:7px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round}
+#fav[aria-pressed=true] svg{fill:currentColor}
+#fav.saute svg{animation:saute .24s ease-out}
+@keyframes saute{45%{transform:scale(1.5) rotate(-14deg)}}
+.coches input:checked,.question-notee input:checked{animation:coche .2s ease-out}
+@keyframes coche{40%{transform:scale(1.32)}}
+.barre a[aria-current] svg{animation:monte .2s ease-out}
+/* schémas animés : le mouvement s'arrête seul, un appui le relance */
+.schema .flux{stroke:var(--jaune);stroke-width:4;stroke-dasharray:3 13;stroke-linecap:round;visibility:hidden}
+.schema .eau{stroke:#38a3f5;stroke-width:5;stroke-dasharray:6 12;stroke-linecap:round;visibility:hidden}
+.schema .anime{visibility:visible;animation:flux .7s linear 14}
+@keyframes flux{from{stroke-dashoffset:32}to{stroke-dashoffset:0}}
+.schema .eau.anime{animation-name:couler}
+@keyframes couler{from{stroke-dashoffset:36}to{stroke-dashoffset:0}}
+.schema .contact{stroke:var(--encre);stroke-width:3.5;stroke-linecap:round;transition:transform .18s}
+.schema .allumee .lampe{fill:var(--jaune);filter:drop-shadow(0 0 9px var(--jaune))}
+.schema .allumee .croix{stroke:#06122b}
+.schema .tube{fill:var(--bleu-fond);stroke:var(--encre);stroke-width:2}
+.schema .tuyau-bord{stroke:var(--encre);stroke-width:19}.schema .tuyau{stroke:var(--bleu-fond);stroke-width:15}
+.commandes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.etat-schema{margin:10px 0 0;font-weight:700;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}#ouverture{animation-delay:5s!important}.schema .anime{animation:none!important}}

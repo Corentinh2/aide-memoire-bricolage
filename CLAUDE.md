@@ -33,6 +33,7 @@ Pas de logo ni de nom d'enseigne de bricolage, pas de prix, pas d'information in
 - Question mal comprise par la recherche : l'ajouter à `outils/recherches.json`, puis corriger `data/synonymes.json`.
 - Contenu dans `data/`, code ailleurs. Format des fiches : voir `README.md`.
 - Écran de 375 px sans débordement, thèmes clair et sombre, boutons d'au moins 48 px.
+- Animations : un quart de seconde au plus, sauf les schémas, qui s'arrêtent seuls. Toujours coupées avec « réduire les animations ».
 
 ## Style des textes
 

@@ -1,7 +1,7 @@
 import { creerIndex } from './recherche.js';
 import * as S from './stockage.js';
 import { afficherCalculs } from './calculateurs.js';
-import { SCHEMAS } from './schemas.js';
+import { SCHEMAS, animerSchema } from './schemas.js';
 
 const vue = document.getElementById('vue');
 // Espace insécable avant ? ! : ; » et entre un nombre et son unité.
@@ -16,6 +16,15 @@ const DESSINS = {
   pratique: 'M12 3l9 16H3zM12 9v5M12 16.500v.5',
   outillage: 'M3 6h11v6H3zM14 8h3v2h-3M17 9h4M5 12l-1 8h5l1-8'
 };
+const DESSINS_OUTILS = {
+  calculs: 'M5 3h14v18H5zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2', reperes: 'M4 5h16v14H4zM4 10h16M10 5v14', paniers: 'M3 5h3l2 10h10l2-7H7M10 19v.5M17 19v.5',
+  dictionnaire: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h4', questions: 'M8 9a4 4 0 1 1 6 3.500c-1.500 1-2 1.500-2 3M12 19v.5', situations: 'M4 5h16v11H11l-4 4v-4H4zM8 9h8M8 12h5'
+};
+// Maison en coupe : conduit, câble et tuyau. Tracée une fois à l'accueil.
+const MAISON = '<svg class="maison" viewBox="0 0 200 130" aria-hidden="true"><path pathLength="1" d="M20 62L100 14l80 48M34 54v66h132V54M34 88h132M100 88v32"/><path pathLength="1" d="M136 35V10h12v32M142 42v46"/><path class="fil" pathLength="1" d="M34 72h30v16M64 100v-6h20M84 94v8"/><path class="fil" pathLength="1" d="M166 104h-24v-6h-14v6"/></svg>';
+const dessin = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="${d || ''}"/></svg>`;
+const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vibrer = () => { if (!calme()) navigator.vibrate?.(12); };
 let situations = [], paniers = [], rayons = [], avertissements = {}, fiches = [], chercher = () => [], calculs = null, requete = '', invite = null;
 let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], chercherOutils = () => [];
 const CALCULS = { radiateur: 'Puissance de radiateur', cable: 'Câble et disjoncteur', cheville: 'Choix de cheville', filetage: 'Convertir un filetage', 'chauffe-eau': 'Taille de chauffe-eau', pente: "Pente d'évacuation", mastic: 'Cartouches de mastic', enduit: "Quantité d'enduit", vis: 'Chevilles et vis' };
@@ -37,13 +46,12 @@ async function partager(titre, texte, chemin, etat) {
   catch { etat.textContent = 'Partage impossible sur cet appareil.'; }
 }
 function accueil() {
-  const fav = parId(S.favoris()).slice(0, 4), rec = parId(S.recents()).filter(f => !fav.includes(f)).slice(0, 4), ouvertes = S.questions().filter(q => !q.faite).length;
-  vue.innerHTML = `<section class="hero"><h1>Que cherche le client ?</h1>${champ()}</section><div id="res" aria-live="polite"></div><div id="hors">
-    <div class="acces"><a href="#/situations">Quoi demander au client<small>3 questions, la bonne fiche</small></a><a href="#/paniers">Panier complet<small>Ne rien oublier</small></a>
-      <a href="#/reperes">Repères<small>Tableaux, schémas, vrais noms</small></a><a href="#/questions">Question sans réponse<small>${ouvertes ? `${ouvertes} à chercher` : 'La noter en 5 secondes'}</small></a></div>
+  const fav = parId(S.favoris()).slice(0, 4), rec = parId(S.recents()).filter(f => !fav.includes(f)).slice(0, 4);
+  vue.innerHTML = `<section class="hero">${MAISON}<h1>Que cherche le client ?</h1>${champ()}</section><div id="res" aria-live="polite"></div><div id="hors">
+    <div class="acces seul"><a href="#/situations">Quoi demander au client<small>3 questions, la bonne fiche</small></a></div>
     ${nouveautes[0] && nouveautes[0].id !== S.nouveauteVue() ? `<ul class="liste neuf"><li><a href="#/nouveautes">Quoi de neuf<small>${esc(nouveautes[0].titre)}</small></a></li></ul>` : ''}
     ${fav.length ? `<h2>Mes favoris</h2>${liste(fav)}` : ''}
-    <div class="tuiles">${rayons.map(r => `<a class="tuile" href="#/rayon/${r.id}"><span class="compte">${compte(r.id)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="${DESSINS[r.id] || ''}"/></svg><div><b>${esc(r.nom)}</b><span>${esc(r.detail)}</span></div></a>`).join('')}</div>
+    <div class="tuiles">${rayons.map(r => `<a class="tuile" href="#/rayon/${r.id}"><span class="compte">${compte(r.id)}</span>${dessin(DESSINS[r.id])}<div><b>${esc(r.nom)}</b><span>${esc(r.detail)}</span></div></a>`).join('')}</div>
     ${rec.length ? `<h2>Vues récemment</h2>${liste(rec)}` : ''}</div>`;
   brancherRecherche();
 }
@@ -71,7 +79,7 @@ function brancherRecherche() {
 function pageRayon(id) {
   const r = rayons.find(x => x.id === id); if (!r) return introuvable();
   const siennes = fiches.filter(f => f.rayon === id);
-  vue.innerHTML = `<h1>${esc(r.nom)}</h1>` + (siennes.length ? r.sousCategories.map(s => {
+  vue.innerHTML = `<header class="bandeau">${dessin(DESSINS[r.id])}<h1>${esc(r.nom)}</h1><p>${compte(r.id)} · ${esc(r.detail)}</p></header>` + (siennes.length ? r.sousCategories.map(s => {
     const l = siennes.filter(f => f.sousCategorie === s.id); return l.length ? `<h2>${esc(s.nom)}</h2>${liste(l)}` : '';
   }).join('') : '<p class="vide">Les fiches de ce rayon ne sont pas encore écrites.</p>');
 }
@@ -96,9 +104,9 @@ function pageFiche(id) {
   const aider = visent(reperes.tableaux, 'repere', 'Tableau') + visent(reperes.schemas, 'repere', 'Schéma') + visent(reperes.comparatifs, 'repere', 'Comparatif')
     + Object.entries(liens.calculs).filter(([, l]) => l.includes(id)).map(([c]) => entree(`#/calculs/${c}`, CALCULS[c], 'Calcul')).join('') + visent(paniers, 'panier', 'Panier complet');
   vue.innerHTML = `<article class="fiche"><div class="entete"><a class="bouton" href="#/rayon/${f.rayon}">‹ ${esc(rayonDe(f).nom)}</a>
-    <button type="button" class="bouton" id="fav" aria-pressed="${S.estFavori(id)}">Favori</button></div>
+    <button type="button" class="bouton" id="fav" aria-pressed="${S.estFavori(id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.8-4.1 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.8z"/></svg>Favori</button></div>
     <h1>${esc(f.titre)}</h1>
-    <p class="reponse">${esc(f.reponse)} ${f.reponseAVerifier ? verif : ''}${refs(f.reponseSources)}</p>
+    <div class="reponse filigrane">${dessin(DESSINS[f.rayon])}<p>${esc(f.reponse)} ${f.reponseAVerifier ? verif : ''}${refs(f.reponseSources)}</p></div>
     ${f.avertissement ? `<p class="alerte" role="note">${esc(avertissements[f.avertissement])}</p>` : ''}
     ${total ? `<p class="verif-total"><span class="verif">${total} point${total > 1 ? 's' : ''} à vérifier dans cette fiche</span></p>` : ''}
     <div class="rangee"><a class="bouton" href="#/client/${id}">Montrer au client</a><button type="button" class="bouton" id="partager">Partager</button></div><p class="doux" id="partage" aria-live="polite"></p>
@@ -114,7 +122,7 @@ function pageFiche(id) {
     ${liens.voirAussi[id]?.length ? `<h2>Voir aussi</h2>${liste(parId(liens.voirAussi[id]))}` : ''}
     <h2><label for="note">Ma note</label></h2><textarea id="note" placeholder="Enregistrée sur ce téléphone uniquement">${esc(S.note(id))}</textarea><p class="doux" id="etat" aria-live="polite"></p>
     <p class="doux">Fiche vérifiée le ${date(f.verifieLe)}. Informations indicatives : la notice du fabricant et les textes en vigueur priment.</p></article>`;
-  vue.querySelector('#fav').onclick = e => e.currentTarget.setAttribute('aria-pressed', S.basculerFavori(id));
+  vue.querySelector('#fav').onclick = e => { const b = e.currentTarget, oui = S.basculerFavori(id); b.setAttribute('aria-pressed', oui); b.classList.toggle('saute', oui); vibrer(); };
   vue.querySelector('#partager').onclick = () => partager(f.titre, texteFiche(f), `#/fiche/${id}`, vue.querySelector('#partage'));
   vue.querySelector('#note').oninput = e => { vue.querySelector('#etat').textContent = S.enregistrerNote(id, e.target.value) ? 'Note enregistrée' : 'Enregistrement impossible : stockage plein ou bloqué'; };
   vue.querySelectorAll('.ref').forEach(b => b.onclick = () => {
@@ -126,7 +134,7 @@ const texteFiche = f => [f.titre, f.reponse + (f.reponseAVerifier ? ' (À VÉRIF
 // Mode client : la réponse seule, en grand, sans les notes personnelles.
 function pageClient(id) {
   const f = fiches.find(x => x.id === id); if (!f) return introuvable();
-  vue.innerHTML = `<div class="entete"><a class="bouton" href="#/fiche/${id}">‹ Fermer</a></div><h1>${esc(f.titre)}</h1><p class="reponse geant">${esc(f.reponse)} ${f.reponseAVerifier ? verif : ''}</p>
+  vue.innerHTML = `<div class="entete"><a class="bouton" href="#/fiche/${id}">‹ Fermer</a></div><h1>${esc(f.titre)}</h1><div class="reponse geant filigrane">${dessin(DESSINS[f.rayon])}<p>${esc(f.reponse)} ${f.reponseAVerifier ? verif : ''}</p></div>
     ${f.avertissement ? `<p class="alerte" role="note">${esc(avertissements[f.avertissement])}</p>` : ''}
     <h2>À ne pas oublier</h2><ul class="grand">${f.complements.map(x => `<li>${esc(x.texte || x)}</li>`).join('')}</ul>
     <p class="doux">Information indicative : la notice du produit passe avant.</p>`;
@@ -145,6 +153,7 @@ function pageRepere(id) {
     ${x.choix ? `<p class="reponse">${esc(x.choix)}</p>` : ''}${x.alerte ? `<p class="alerte" role="note">${esc(x.alerte)}</p>` : ''}
     ${SCHEMAS[x.id] ? `<div class="schema">${SCHEMAS[x.id]}</div>` : ''}${x.points ? `<ul class="grand">${x.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
     ${tableau}${x.note ? `<p class="note">${esc(x.note)}</p>` : ''}<h2>Détails et sources</h2>${liste(parId(x.fiches))}`;
+  if (SCHEMAS[x.id]) animerSchema(vue.querySelector('.schema'), vibrer);
 }
 function pageDictionnaire() {
   vue.innerHTML = `<div class="entete"><a class="bouton" href="#/reperes">‹ Repères</a></div><h1>Dictionnaire client</h1><p class="doux">Ce que dit le client, puis le vrai nom du produit. La recherche de l'accueil le connaît aussi.</p>
@@ -196,7 +205,7 @@ function pagePanier(id) {
     <h2>Fiches utiles</h2>${liste(parId(p.fiches))}`;
   const cases = [...vue.querySelectorAll('.coches input')];
   const garder = () => S.enregistrerCoches(id, p.groupes.flatMap(g => g.articles).filter((a, i) => cases[i].checked));
-  cases.forEach(c => c.onchange = garder);
+  cases.forEach(c => c.onchange = () => { garder(); vibrer(); });
   // Rien de coché : toute la liste. Sinon, seulement ce qui reste à prendre.
   vue.querySelector('#partager').onclick = () => {
     const pris = new Set(S.coches(id)), g = p.groupes.map(x => ({ nom: x.nom, articles: x.articles.filter(a => !pris.has(a)) })).filter(x => x.articles.length);
@@ -204,6 +213,13 @@ function pagePanier(id) {
     partager(p.titre, [p.titre + (pris.size ? ' : reste à prendre' : ''), ...g.map(x => x.nom + '\n' + x.articles.map(a => '- ' + a).join('\n'))].join('\n\n'), '', etat);
   };
   vue.querySelector('#vider').onclick = () => { cases.forEach(c => c.checked = false); garder(); };
+}
+function pageOutils() {
+  const ouvertes = S.questions().filter(q => !q.faite).length;
+  const t = (page, nom, detail) => `<a class="tuile" href="#/${page}">${dessin(DESSINS_OUTILS[page])}<div><b>${nom}</b><span>${detail}</span></div></a>`;
+  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
+    ${t('questions', 'Questions', ouvertes ? `${ouvertes} à chercher` : 'Sans réponse, et carnet')}${t('dictionnaire', 'Dictionnaire', 'Le vrai nom des produits')}${t('situations', 'Quoi demander', 'Les bonnes questions')}</div>
+    <h2>Aller droit au calcul</h2><ul class="liste double">${Object.entries(CALCULS).map(([c, n]) => entree('#/calculs/' + c, n)).join('')}</ul>`;
 }
 async function pageCalculs(id) {
   try { calculs ||= await json('data/calculateurs.json'); } catch { return erreurChargement(); }
@@ -237,15 +253,23 @@ function pagePlus() {
 }
 
 /* ---------- navigation ---------- */
+const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', nouveautes: 'plus' };
+const chemins = [], positions = new Map(); let ici = null;
 function naviguer() {
+  // Retour en arrière : la page glisse dans l'autre sens et reprend sa position.
+  const cible = location.hash || '#/', premier = ici === null; if (!premier) positions.set(ici, scrollY);
+  const retour = chemins.length > 1 && chemins[chemins.length - 2] === cible;
+  if (retour) chemins.pop(); else if (cible !== ici) chemins.push(cible); if (chemins.length > 60) chemins.shift(); ici = cible;
   const [page = '', id, suite] = location.hash.replace(/^#\/?/, '').split('/');
   ({ '': accueil, recherche: pageRecherche, rayon: pageRayon, fiche: pageFiche, favoris: pageFavoris, calculs: pageCalculs, plus: pagePlus,
-    situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier,
+    situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier, outils: pageOutils,
     client: pageClient, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes }[page] || introuvable)(id, suite);
-  document.querySelectorAll('.barre a').forEach(a => a.dataset.nav === (page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  if (page !== 'calculs' || !id) window.scrollTo(0, 0);
+  document.querySelectorAll('.barre a').forEach(a => a.dataset.nav === (ONGLETS[page] || page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (page !== 'calculs' || !id) window.scrollTo(0, 0);
+  if (!premier && !calme()) vue.animate([{ opacity: 0, transform: `translateX(${retour ? -18 : 18}px)` }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'cubic-bezier(.2,.7,.3,1)' });
 }
-function erreurChargement() { vue.innerHTML = '<h1>Chargement impossible</h1><p>Vérifier la connexion, puis réessayer.</p><button type="button" class="bouton plein" onclick="location.reload()">Réessayer</button>'; }
+const finOuverture = () => { const o = document.getElementById('ouverture'); if (o) { o.classList.add('fini'); setTimeout(() => o.remove(), 260); } };
+function erreurChargement() { finOuverture(); vue.innerHTML = '<h1>Chargement impossible</h1><p>Vérifier la connexion, puis réessayer.</p><button type="button" class="bouton plein" onclick="location.reload()">Réessayer</button>'; }
 
 /* ---------- hors ligne et mises à jour ---------- */
 function serviceWorker() {
@@ -278,6 +302,7 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
       ...paniers.map(x => outil('#/panier/' + x.id, x.titre, 'Panier complet', []))];
     chercherOutils = creerIndex(outils, s.groupes, () => '', Object.fromEntries(outils.filter(o => o.synonymes.length).map(o => [o.id, o.synonymes])));
   } catch { return erreurChargement(); }
-  addEventListener('hashchange', naviguer); naviguer();
+  history.scrollRestoration = 'manual';
+  addEventListener('hashchange', naviguer); naviguer(); finOuverture();
   navigator.storage?.persist?.().catch(() => {});
 })();

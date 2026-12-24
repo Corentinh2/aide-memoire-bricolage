@@ -1,6 +1,27 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-graphismes",
+   "date": "2026-12-24",
+   "titre": "Nouvel onglet Outils et nouveaux dessins",
+   "points": [
+    "Onglet Outils : calculs, repères, paniers, dictionnaire et questions au même endroit.",
+    "Un dessin par rayon, et des pages qui glissent.",
+    "Schéma du va-et-vient à manipuler, et nouveau schéma d'évacuation.",
+    "Le retour en arrière reprend la page là où elle était."
+   ],
+   "liens": [
+    [
+     "#/outils",
+     "Ouvrir les outils"
+    ],
+    [
+     "#/repere/va-et-vient",
+     "Essayer le va-et-vient"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-24-suite",
    "date": "2026-12-24",
    "titre": "Treize nouvelles fiches",

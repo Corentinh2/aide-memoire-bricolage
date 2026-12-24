@@ -732,6 +732,25 @@
    "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
   },
   {
+   "id": "evacuation-pente",
+   "titre": "Schéma d'une évacuation",
+   "motsCles": [
+    "pente",
+    "siphon",
+    "évacuation",
+    "écoulement"
+   ],
+   "fiches": [
+    "evacuation-diametres-pentes",
+    "siphons-odeurs"
+   ],
+   "points": [
+    "Le siphon garde de l'eau : elle bloque les odeurs.",
+    "Pente : au moins 1 cm par mètre, sans creux ni bosse.",
+    "Des colliers tiennent le tuyau pour garder la pente."
+   ]
+  },
+  {
    "id": "volumes",
    "titre": "Schéma des volumes de salle de bains",
    "motsCles": [
