@@ -1,0 +1,231 @@
+{
+ "guides": [
+  {
+   "id": "molly",
+   "titre": "Poser une cheville Molly",
+   "outils": [
+    "Molly à l'épaisseur de la plaque",
+    "Pince à expansion",
+    "Foret au diamètre écrit sur la boîte",
+    "Tournevis"
+   ],
+   "etapes": [
+    {
+     "titre": "Percer",
+     "texte": "Sans percussion, au diamètre écrit sur la boîte. Vérifier avant qu'aucun câble ni tuyau ne passe là."
+    },
+    {
+     "titre": "Enfoncer",
+     "texte": "Pousser jusqu'à ce que la collerette touche la plaque. Les griffes l'empêchent de tourner."
+    },
+    {
+     "titre": "Serrer à la pince",
+     "texte": "Accrocher la tête de la vis et presser, deux ou trois fois, jusqu'à sentir une résistance. Les jambes se plient derrière."
+    },
+    {
+     "titre": "Retirer la vis",
+     "texte": "La dévisser. La cheville reste dans le mur."
+    },
+    {
+     "titre": "Fixer l'objet",
+     "texte": "Passer la vis dans l'objet et revisser, sans forcer. 30 kg au plus par point."
+    }
+   ],
+   "fiche": "chevilles-plaque-platre",
+   "alerte": "Chercher les câbles et les tuyaux avant de percer.",
+   "note": "Sans pince : visser lentement au tournevis en bloquant la collerette. C'est moins sûr.",
+   "sources": [
+    {
+     "titre": "Questions sur les chevilles Molly",
+     "editeur": "Distriartisan",
+     "url": "https://www.distriartisan.fr/blog/post/questions-chevilles-molly"
+    }
+   ]
+  },
+  {
+   "id": "siphon",
+   "titre": "Changer un siphon",
+   "outils": [
+    "Siphon neuf au bon diamètre",
+    "Joints neufs",
+    "Seau et chiffons",
+    "Papier absorbant"
+   ],
+   "etapes": [
+    {
+     "titre": "Placer un seau",
+     "texte": "Fermer le robinet et prendre une photo du montage. Il y a toujours de l'eau dans le coude."
+    },
+    {
+     "titre": "Dévisser",
+     "texte": "Tourner les écrous à la main, en tenant le siphon. S'ils résistent : un chiffon pour mieux tenir."
+    },
+    {
+     "titre": "Nettoyer et préparer",
+     "texte": "Nettoyer le tuyau et les surfaces des joints. Enfiler l'écrou, puis le joint, dans le sens montré par la notice."
+    },
+    {
+     "titre": "Remonter",
+     "texte": "Présenter sans serrer, bien droit. Serrer ensuite à la main : trop serré, le plastique se fend."
+    },
+    {
+     "titre": "Tester",
+     "texte": "Remplir la vasque et la vider d'un coup. Passer du papier sec sous chaque écrou."
+    }
+   ],
+   "fiche": "siphons-odeurs",
+   "note": "Sens du joint conique : les guides lus ne disent pas tous pareil. Suivre le dessin de la notice.",
+   "sources": [
+    {
+     "titre": "Remplacer un siphon en 6 étapes",
+     "editeur": "Le Monde du Bricolage",
+     "url": "https://www.lemondedubricolage.com/remplacer-un-siphon/"
+    },
+    {
+     "titre": "Remplacer un siphon : le guide pratique",
+     "editeur": "Westfalia",
+     "url": "https://www.westfalia-shop.fr/blog/blog-13/remplacer-siphon-evier-guide-20731"
+    }
+   ]
+  },
+  {
+   "id": "joint",
+   "titre": "Refaire un joint de douche",
+   "outils": [
+    "Silicone sanitaire",
+    "Cutter et enlève-joint",
+    "Alcool ménager et chiffons",
+    "Ruban de masquage",
+    "Pistolet et lisseur"
+   ],
+   "etapes": [
+    {
+     "titre": "Retirer l'ancien",
+     "texte": "Couper au cutter, puis finir à l'enlève-joint. Il ne doit rien rester."
+    },
+    {
+     "titre": "Dégraisser",
+     "texte": "Nettoyer à l'alcool et laisser bien sécher. Baignoire : la remplir d'eau avant de poser le joint."
+    },
+    {
+     "titre": "Masquer",
+     "texte": "Coller du ruban au-dessus et au-dessous, bien droit."
+    },
+    {
+     "titre": "Poser",
+     "texte": "Un seul cordon, régulier, sans s'arrêter."
+    },
+    {
+     "titre": "Lisser",
+     "texte": "Tout de suite, dans les 7 minutes. Retirer le ruban aussitôt."
+    },
+    {
+     "titre": "Attendre",
+     "texte": "Environ 48 h sans eau pour un joint de 5 mm. Silicone express : lire la cartouche."
+    }
+   ],
+   "fiche": "refaire-joint-douche",
+   "alerte": "Ne jamais mélanger de javel avec du vinaigre ou un détartrant : gaz toxique."
+  },
+  {
+   "id": "purge",
+   "titre": "Purger un radiateur",
+   "outils": [
+    "Clé de purge ou tournevis plat",
+    "Récipient",
+    "Chiffon"
+   ],
+   "etapes": [
+    {
+     "titre": "Arrêter et attendre",
+     "texte": "Couper le chauffage. Le radiateur doit être froid : risque de brûlure."
+    },
+    {
+     "titre": "Se préparer",
+     "texte": "Mettre la clé sur la vis, et un récipient dessous. Commencer par le rez-de-chaussée."
+    },
+    {
+     "titre": "Ouvrir",
+     "texte": "Un quart de tour. L'air sort en sifflant. Ne pas dévisser complètement."
+    },
+    {
+     "titre": "Refermer",
+     "texte": "Dès que l'eau coule sans bulles."
+    },
+    {
+     "titre": "Vérifier la pression",
+     "texte": "Sur la chaudière : 1 à 1,5 bar à froid en général, jusqu'à 2 avec des étages. La notice prime."
+    }
+   ],
+   "fiche": "purger-radiateur"
+  },
+  {
+   "id": "cylindre",
+   "titre": "Changer un cylindre de serrure",
+   "outils": [
+    "Cylindre aux mêmes cotes",
+    "Tournevis",
+    "Réglet",
+    "Vis neuve"
+   ],
+   "etapes": [
+    {
+     "titre": "Retirer la vis",
+     "texte": "Ouvrir la porte. La vis est sur la tranche, à hauteur du cylindre."
+    },
+    {
+     "titre": "Sortir le cylindre",
+     "texte": "Mettre la clé, la tourner de 20 à 30 degrés, puis tirer sans forcer."
+    },
+    {
+     "titre": "Mesurer",
+     "texte": "Du centre du trou de vis à chaque bout. Noter le côté qui est dehors."
+    },
+    {
+     "titre": "Mettre le neuf",
+     "texte": "Clé un peu tournée, glisser le cylindre dans le même sens. Remettre la vis."
+    },
+    {
+     "titre": "Essayer",
+     "texte": "Porte ouverte, des deux côtés. Dehors, il ne doit pas dépasser de plus de 3 mm."
+    }
+   ],
+   "fiche": "cylindre-serrure"
+  },
+  {
+   "id": "carrelage",
+   "titre": "Percer du carrelage",
+   "outils": [
+    "Foret à carrelage, ou diamanté pour le grès cérame",
+    "Foret du mur",
+    "Ruban de masquage",
+    "Cheville adaptée au mur",
+    "Lunettes"
+   ],
+   "etapes": [
+    {
+     "titre": "Chercher les tuyaux",
+     "texte": "Passer un détecteur. Taper sur le carreau : un son creux annonce un risque de casse."
+    },
+    {
+     "titre": "Marquer",
+     "texte": "Coller du ruban en croix. Rester loin des bords et des angles."
+    },
+    {
+     "titre": "Percer le carreau",
+     "texte": "Percussion coupée, vitesse lente, sans appuyer fort."
+    },
+    {
+     "titre": "Percer le mur",
+     "texte": "Carreau traversé : changer pour le foret du mur. Percussion seulement si le mur est plein."
+    },
+    {
+     "titre": "Fixer",
+     "texte": "Enfoncer la cheville jusque dans le mur, puis visser l'objet sans trop serrer."
+    }
+   ],
+   "fiche": "percer-carrelage",
+   "alerte": "Chercher les tuyaux et les câbles, surtout en salle de bains. Ne jamais mouiller la perceuse."
+  }
+ ]
+}

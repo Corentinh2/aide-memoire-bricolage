@@ -1,7 +1,7 @@
 {
-  "name": "Aide-mémoire bricolage",
-  "short_name": "Aide-mémoire",
-  "description": "Fiches pratiques de bricolage, utilisables hors ligne.",
+  "name": "Coco-Brico",
+  "short_name": "Coco-Brico",
+  "description": "Coco-Brico, l'aide-mémoire bricolage : fiches, schémas et calculs, utilisables hors ligne.",
   "lang": "fr",
   "id": "./",
   "start_url": "./",
@@ -55,9 +55,9 @@
       ]
     },
     {
-      "name": "Panier complet",
-      "short_name": "Paniers",
-      "url": "./#/paniers",
+      "name": "Reconnaître une pièce",
+      "short_name": "Pièces",
+      "url": "./#/reconnaitre",
       "icons": [
         {
           "src": "icones/icone-192.png",

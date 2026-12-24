@@ -1,6 +1,26 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-coco",
+   "date": "2026-12-24",
+   "titre": "Coco-Brico, le nouveau nom",
+   "points": [
+    "Nouveau nom et nouvelle icône.",
+    "Reconnaître une pièce : 37 dessins de culots, vis, raccords, tubes et chevilles.",
+    "Pas à pas : 6 guides dessinés, une étape par écran."
+   ],
+   "liens": [
+    [
+     "#/reconnaitre",
+     "Reconnaître une pièce"
+    ],
+    [
+     "#/pas",
+     "Voir les pas à pas"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-24-urgence",
    "date": "2026-12-24",
    "titre": "Bouton Urgence",

@@ -1,4 +1,4 @@
-# Aide-mémoire bricolage
+# Coco-Brico, l'aide-mémoire bricolage
 
 Fiches pratiques pour répondre vite à une question de bricolage : chauffage, électricité, plomberie, quincaillerie, outillage. Le site s'installe sur le téléphone et marche sans réseau.
 
@@ -49,6 +49,8 @@ Deux marques importantes :
 | `data/reperes.json` | Tableaux, comparatifs, schémas et dictionnaire client |
 | `data/liens.json` | « Voir aussi » et calculs proposés dans les fiches |
 | `data/urgence.json` | Page « Urgence » : numéros et gestes, repris de la fiche « Gestes d'urgence » |
+| `data/pieces.json` | « Reconnaître une pièce » (dessins dans `js/pieces.js`) |
+| `data/etapes.json` | « Pas à pas » (dessins dans `js/etapes.js`) |
 | `data/nouveautes.json` | Page « Quoi de neuf » |
 | `outils/recherches.json` | Phrases de clients du test de recherche |
 | `data/situations.json` | « Quoi demander au client » : questions, choix, puis fiche |

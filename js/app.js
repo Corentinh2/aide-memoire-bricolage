@@ -2,6 +2,8 @@ import { creerIndex } from './recherche.js';
 import * as S from './stockage.js';
 import { afficherCalculs } from './calculateurs.js';
 import { SCHEMAS, animerSchema } from './schemas.js';
+import { PIECES, MATIERES } from './pieces.js';
+import { SCENES, apercu } from './etapes.js';
 
 const vue = document.getElementById('vue');
 // Espace insécable avant ? ! : ; » et entre un nombre et son unité.
@@ -17,6 +19,7 @@ const DESSINS = {
   outillage: 'M3 6h11v6H3zM14 8h3v2h-3M17 9h4M5 12l-1 8h5l1-8'
 };
 const DESSINS_OUTILS = {
+  reconnaitre: 'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.500 14.500L21 21M7.500 10h5M10 7.500v5', pas: 'M3 20h6v-5h6v-5h6V5M3 20v-1M12 6l2-2 2 2M14 4v4',
   calculs: 'M5 3h14v18H5zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2', reperes: 'M4 5h16v14H4zM4 10h16M10 5v14', paniers: 'M3 5h3l2 10h10l2-7H7M10 19v.5M17 19v.5',
   dictionnaire: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h4', questions: 'M8 9a4 4 0 1 1 6 3.500c-1.500 1-2 1.500-2 3M12 19v.5', situations: 'M4 5h16v11H11l-4 4v-4H4zM8 9h8M8 12h5'
 };
@@ -26,7 +29,7 @@ const dessin = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path pathLengt
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const vibrer = () => { if (!calme()) navigator.vibrate?.(12); };
 let situations = [], paniers = [], rayons = [], avertissements = {}, fiches = [], chercher = () => [], calculs = null, requete = '', invite = null;
-let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, chercherOutils = () => [], chercherUrgence = () => [];
+let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, familles = [], guides = [], chercherOutils = () => [], chercherUrgence = () => [];
 const CALCULS = { radiateur: 'Puissance de radiateur', cable: 'Câble et disjoncteur', cheville: 'Choix de cheville', filetage: 'Convertir un filetage', 'chauffe-eau': 'Taille de chauffe-eau', pente: "Pente d'évacuation", mastic: 'Cartouches de mastic', enduit: "Quantité d'enduit", vis: 'Chevilles et vis' };
 const jour = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
 
@@ -103,7 +106,7 @@ function pageFiche(id) {
   const total = (JSON.stringify(f).match(/"(?:reponseA|a)Verifier":true/g) || []).length;
   const date = d => d.split('-').reverse().join('/');
   const visent = (l, chemin, nom) => l.filter(x => x.fiches.includes(id)).map(x => entree(`#/${chemin}/${x.id}`, x.titre, nom)).join('');
-  const aider = visent(reperes.tableaux, 'repere', 'Tableau') + visent(reperes.schemas, 'repere', 'Schéma') + visent(reperes.comparatifs, 'repere', 'Comparatif')
+  const aider = guides.filter(g => g.fiche === id).map(g => entree('#/pas/' + g.id, g.titre, 'Pas à pas dessiné')).join('') + familles.filter(x => x.pieces.some(y => y.fiche === id)).map(x => entree('#/reconnaitre/' + x.id, x.titre, 'Reconnaître la pièce')).join('') + visent(reperes.tableaux, 'repere', 'Tableau') + visent(reperes.schemas, 'repere', 'Schéma') + visent(reperes.comparatifs, 'repere', 'Comparatif')
     + Object.entries(liens.calculs).filter(([, l]) => l.includes(id)).map(([c]) => entree(`#/calculs/${c}`, CALCULS[c], 'Calcul')).join('') + visent(paniers, 'panier', 'Panier complet');
   vue.innerHTML = `<article class="fiche"><div class="entete"><a class="bouton" href="#/rayon/${f.rayon}">‹ ${esc(rayonDe(f).nom)}</a>
     <button type="button" class="bouton" id="fav" aria-pressed="${S.estFavori(id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.8-4.1 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.8z"/></svg>Favori</button></div>
@@ -156,6 +159,34 @@ function pageRepere(id) {
     ${SCHEMAS[x.id] ? `<div class="schema">${SCHEMAS[x.id]}</div>` : ''}${x.points ? `<ul class="grand">${x.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
     ${tableau}${x.note ? `<p class="note">${esc(x.note)}</p>` : ''}<h2>Détails et sources</h2>${liste(parId(x.fiches))}`;
   if (SCHEMAS[x.id]) animerSchema(vue.querySelector('.schema'), vibrer);
+}
+// Reconnaître une pièce : familles, puis pièces, puis détail. Contenu dans data/pieces.json, dessins dans js/pieces.js.
+const carte = (lien, dessin, titre, detail) => `<a class="carte" href="${lien}"><div class="vignette">${dessin}</div><b>${esc(titre)}</b>${detail ? `<span>${esc(detail)}</span>` : ''}</a>`;
+function pageReconnaitre(id) {
+  const f = familles.find(x => x.id === id); if (id && !f) return introuvable();
+  vue.innerHTML = MATIERES + (f ? `<div class="entete"><a class="bouton" href="#/reconnaitre">‹ Pièces</a></div><h1>${esc(f.titre)}</h1><p class="reponse">${esc(f.question)}</p><div class="cartes">${f.pieces.map(x => carte('#/piece/' + x.id, PIECES[x.id], x.nom, x.signe)).join('')}</div>`
+    : `<h1>Reconnaître une pièce</h1><p class="doux">Le client a la pièce en main ? Choisir la famille, puis comparer.</p><div class="cartes">${familles.map(x => carte('#/reconnaitre/' + x.id, PIECES[x.image], x.titre, `${x.pieces.length} modèles`)).join('')}</div>`);
+}
+function pagePiece(id) {
+  const f = familles.find(x => x.pieces.some(y => y.id === id)), x = f?.pieces.find(y => y.id === id); if (!x) return introuvable();
+  const autres = f.pieces.filter(y => y !== x);
+  vue.innerHTML = `${MATIERES}<div class="entete"><a class="bouton" href="#/reconnaitre/${f.id}">‹ ${esc(f.titre)}</a></div><h1>${esc(x.nom)}</h1><div class="schema grande-piece">${PIECES[id]}</div>
+    <h2>Le reconnaître</h2><p class="grand-texte">${esc(x.signe)}</p>${x.confusion ? `<p class="note"><b>À ne pas confondre.</b> ${esc(x.confusion)}</p>` : ''}
+    <h2>Ça sert à quoi ?</h2><p class="grand-texte">${esc(x.pour)}</p><h2>Détails et sources</h2>${liste(parId([x.fiche]))}
+    <h2>Dans la même famille</h2><div class="cartes">${autres.map(y => carte('#/piece/' + y.id, PIECES[y.id], y.nom)).join('')}</div>`;
+}
+// Pas à pas : une étape par écran. Contenu dans data/etapes.json, dessins dans js/etapes.js.
+function pagePas(id, etape) {
+  const g = guides.find(x => x.id === id); if (id && !g) return introuvable();
+  if (!g) { vue.innerHTML = `<h1>Pas à pas</h1><p class="doux">Une étape par écran, à montrer au client.</p><div class="cartes larges">${guides.map(x => carte('#/pas/' + x.id, apercu(x.id), x.titre, `${x.etapes.length} étapes`)).join('')}</div>`; return; }
+  const k = etape === undefined ? 1 : +etape, e = g.etapes[k - 1], total = g.etapes.length; if (!e) return introuvable();
+  const lienEtape = q => `#/pas/${id}${q > 1 ? '/' + q : ''}`;
+  vue.innerHTML = `<div class="entete"><a class="bouton" href="#/pas">‹ Guides</a><a class="bouton" href="#/fiche/${g.fiche}">Voir la fiche</a></div><p class="fil">${esc(g.titre)}</p>
+    <div class="progression" role="img" aria-label="Étape ${k} sur ${total}">${g.etapes.map((_, i) => `<i${i < k ? ' class="fait"' : ''}></i>`).join('')}</div><h1><span class="numero">${k}</span>${esc(e.titre)}</h1>
+    ${k === 1 && g.alerte ? `<p class="alerte" role="note">${esc(g.alerte)}</p>` : ''}<div class="schema scene">${SCENES[id][k - 1]}</div><p class="grand-texte">${esc(e.texte)}</p>
+    <div class="suivant">${k > 1 ? `<a class="bouton" href="${lienEtape(k - 1)}">‹ Avant</a>` : '<span></span>'}${k < total ? `<a class="bouton plein" href="${lienEtape(k + 1)}">Étape suivante ›</a>` : `<a class="bouton plein" href="#/fiche/${g.fiche}">Terminé : voir la fiche</a>`}</div>
+    ${k === 1 ? `<h2>À préparer</h2><ul class="grand">${g.outils.map(o => `<li>${esc(o)}</li>`).join('')}</ul>` : ''}
+    ${k === total ? `${g.note ? `<p class="note">${esc(g.note)}</p>` : ''}${g.sources ? `<h2>Sources du guide</h2><ul class="sources">${g.sources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.editeur)} : ${esc(x.titre)}</a></li>`).join('')}</ul>` : ''}` : ''}`;
 }
 function pageDictionnaire() {
   vue.innerHTML = `<div class="entete"><a class="bouton" href="#/reperes">‹ Repères</a></div><h1>Dictionnaire client</h1><p class="doux">Ce que dit le client, puis le vrai nom du produit. La recherche de l'accueil le connaît aussi.</p>
@@ -234,7 +265,7 @@ function pagePanier(id) {
 function pageOutils() {
   const ouvertes = S.questions().filter(q => !q.faite).length;
   const t = (page, nom, detail) => `<a class="tuile" href="#/${page}">${dessin(DESSINS_OUTILS[page])}<div><b>${nom}</b><span>${detail}</span></div></a>`;
-  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
+  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('reconnaitre', 'Reconnaître', 'Une pièce, une vis, un culot')}${t('pas', 'Pas à pas', `${guides.length} guides dessinés`)}${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
     ${t('questions', 'Questions', ouvertes ? `${ouvertes} à chercher` : 'Sans réponse, et carnet')}${t('dictionnaire', 'Dictionnaire', 'Le vrai nom des produits')}${t('situations', 'Quoi demander', 'Les bonnes questions')}</div>
     <h2>Aller droit au calcul</h2><ul class="liste double">${Object.entries(CALCULS).map(([c, n]) => entree('#/calculs/' + c, n)).join('')}</ul>`;
 }
@@ -249,11 +280,11 @@ function pagePlus() {
     <h2>Mes notes et favoris</h2><p>Notes, questions, carnet et favoris restent sur cet appareil. Les exporter de temps en temps sert de sauvegarde.</p>
     <div class="rangee"><button type="button" class="bouton plein" id="exp">Exporter</button><button type="button" class="bouton" id="imp">Importer</button><input type="file" id="fic" accept=".json,application/json" hidden></div><p id="etat" aria-live="polite"></p>
     <h2>Installer sur le téléphone</h2>${installe ? '<p>L\'application est installée.</p>' : `${invite ? '<p><button type="button" class="bouton plein" id="inst">Installer</button></p>' : ''}<p><b>Android (Chrome) :</b> menu ⋮, puis « Ajouter à l'écran d'accueil ».</p><p><b>iPhone (Safari) :</b> bouton Partager, puis « Sur l'écran d'accueil ».</p>`}
-    <h2>À propos</h2><p>Aide-mémoire personnel et indépendant. ${fiches.length} fiche${fiches.length > 1 ? 's' : ''}. Les points marqués ${verif} ne sont pas confirmés par une source suffisante.</p>`;
+    <h2>À propos</h2><p><b>Coco-Brico</b> : aide-mémoire personnel et indépendant, sans lien avec une enseigne. ${fiches.length} fiche${fiches.length > 1 ? 's' : ''}. Les points marqués ${verif} ne sont pas confirmés par une source suffisante.</p>`;
   const etat = vue.querySelector('#etat');
   vue.querySelectorAll('[data-theme-choix]').forEach(b => b.onclick = () => { S.changerTheme(b.dataset.themeChoix); pagePlus(); });
   vue.querySelector('#exp').onclick = async () => {
-    const fichier = new File([S.exporter()], `aide-memoire-notes-${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
+    const fichier = new File([S.exporter()], `coco-brico-notes-${new Date().toISOString().slice(0, 10)}.json`, { type: 'application/json' });
     if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [fichier] })) {
       try { await navigator.share({ files: [fichier] }); return; } catch (e) { if (e.name === 'AbortError') return; }
     }
@@ -270,7 +301,7 @@ function pagePlus() {
 }
 
 /* ---------- navigation ---------- */
-const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', nouveautes: 'plus' };
+const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', reconnaitre: 'outils', piece: 'outils', pas: 'outils', nouveautes: 'plus' };
 const chemins = [], positions = new Map(); let ici = null;
 function naviguer() {
   // Retour en arrière : la page glisse dans l'autre sens et reprend sa position.
@@ -279,7 +310,7 @@ function naviguer() {
   if (retour) chemins.pop(); else if (cible !== ici) chemins.push(cible); if (chemins.length > 60) chemins.shift(); ici = cible;
   const [page = '', id, suite] = location.hash.replace(/^#\/?/, '').split('/');
   ({ '': accueil, recherche: pageRecherche, rayon: pageRayon, fiche: pageFiche, favoris: pageFavoris, calculs: pageCalculs, plus: pagePlus,
-    situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier, outils: pageOutils,
+    situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier, outils: pageOutils, reconnaitre: pageReconnaitre, piece: pagePiece, pas: pagePas,
     client: pageClient, urgence: pageUrgence, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes }[page] || introuvable)(id, suite);
   document.querySelectorAll('.barre a,.tete .urgence').forEach(a => a.dataset.nav === (ONGLETS[page] || page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (!id || !['calculs', 'urgence'].includes(page)) window.scrollTo(0, 0);
@@ -320,8 +351,8 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
 (async () => {
   serviceWorker();
   try {
-    const [r, s, q, p, rep, li, nv, ur] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence'].map(x => json(`data/${x}.json`)));
-    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur;
+    const [r, s, q, p, rep, li, nv, ur, pi, et] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence', 'pieces', 'etapes'].map(x => json(`data/${x}.json`)));
+    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur; familles = pi.familles; guides = et.guides;
     rayons = r.rayons; avertissements = r.avertissements;
     fiches = (await Promise.all(rayons.map(async x => (await json(`data/${x.id}.json`)).fiches.map(f => ({ ...f, rayon: x.id }))))).flat();
     chercher = creerIndex(fiches, s.groupes, sousCat, s.expressions);
@@ -329,7 +360,7 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
     chercherUrgence = creerIndex(urgence.cas.map(k => ({ id: k.id, titre: '', nom: k.titre })), [], () => '', Object.fromEntries(urgence.cas.map(k => [k.id, k.mots])));
     // Mêmes règles de recherche pour les tableaux, schémas, calculs, paniers et le dictionnaire.
     const outil = (lien, titre, detail, motsCles, synonymes = []) => ({ id: lien + titre, lien, titre, detail, motsCles, synonymes });
-    const outils = [...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),
+    const outils = [...guides.map(g => outil('#/pas/' + g.id, g.titre, 'Pas à pas dessiné', [])), ...familles.flatMap(f => [outil('#/reconnaitre/' + f.id, f.titre, 'Reconnaître la pièce', []), ...f.pieces.map(x => ({ ...outil('#/piece/' + x.id, x.nom, 'Pièce · ' + x.signe, [f.titre]), reponse: x.pour }))]), ...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),
       ...reperes.tableaux.map(x => outil('#/repere/' + x.id, x.titre, 'Tableau', x.motsCles)), ...reperes.comparatifs.map(x => outil('#/repere/' + x.id, x.titre, 'Comparatif', x.motsCles)),
       ...reperes.schemas.map(x => outil('#/repere/' + x.id, x.titre, 'Schéma', x.motsCles)), ...Object.entries(CALCULS).map(([c, t]) => outil('#/calculs/' + c, t, 'Calcul', [])),
       ...paniers.map(x => outil('#/panier/' + x.id, x.titre, 'Panier complet', []))];

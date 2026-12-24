@@ -66,6 +66,12 @@ const source = rayons.flatMap(r => JSON.parse(lire(`data/${r.id}.json`)).fiches)
 for (const a of [...ur.numeros, ...ur.cas.flatMap(k => k.appels)]) if (!/^[\d ]+$/.test(a.numero) || !new RegExp(`(^|\\D)${a.numero}(\\D|$)`).test(texteSource)) erreurs.push(`urgence : numéro « ${a.numero} » absent de la fiche ${ur.fiche}`);
 for (const k of ur.cas) if (!k.gestes?.length || !k.jamais) erreurs.push(`urgence / ${k.titre} : gestes ou « jamais » manquant`);
 
+// Pièces à reconnaître et pas à pas : un dessin par pièce et par étape, une fiche pour chacun.
+const { PIECES } = await import('../js/pieces.js'), { SCENES } = await import('../js/etapes.js'), vues = new Set();
+for (const f of JSON.parse(lire('data/pieces.json')).familles) { if (!PIECES[f.image]) erreurs.push(`pièces / ${f.titre} : image inconnue`);
+  for (const x of f.pieces) { lien(x.fiche, `pièces / ${x.nom}`); if (!PIECES[x.id]) erreurs.push(`pièces / ${x.nom} : dessin manquant`); if (vues.has(x.id)) erreurs.push(`pièces / ${x.id} : id déjà utilisé`); vues.add(x.id); if (!x.signe || !x.pour) erreurs.push(`pièces / ${x.nom} : texte manquant`); } }
+for (const g of JSON.parse(lire('data/etapes.json')).guides) { lien(g.fiche, `pas à pas / ${g.titre}`); if (SCENES[g.id]?.length !== g.etapes.length) erreurs.push(`pas à pas / ${g.titre} : ${g.etapes.length} étapes pour ${SCENES[g.id]?.length || 0} dessins`); }
+
 const sw = lire('sw.js');
 for (const d of ['css', 'js', 'data', 'icones']) for (const n of readdirSync(new URL(d + '/', base))) if (!sw.includes(`'${d}/${n}'`)) erreurs.push(`sw.js : ${d}/${n} absent de la liste FICHIERS`);
 

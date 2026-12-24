@@ -1,17 +1,17 @@
 // Schémas dessinés en SVG, sans image extérieure. Textes et cotes suivent le thème (css/style.css) ; les matières ont leurs propres couleurs.
 const O = '#2b3950';
-const t = (x, y, s, c = '', a = 'middle') => `<text x="${x}" y="${y}" text-anchor="${a}" class="${c}">${s}</text>`;
-const p = (d, fond = 'none', trait = O, e = 1.4, plus = '') => `<path d="${d}" fill="${fond}" stroke="${trait}" stroke-width="${e}" stroke-linejoin="round" ${plus}/>`;
-const r = (x, y, w, h, rx = 0, fond = 'none', trait = O, e = 1.4) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fond}" stroke="${trait}" stroke-width="${e}"/>`;
-const c = (x, y, ray, fond, trait = O, e = 1.4) => `<circle cx="${x}" cy="${y}" r="${ray}" fill="${fond}" stroke="${trait}" stroke-width="${e}"/>`;
-const n = x => Math.round(x * 10) / 10;
-const cote = (x1, y1, x2, y2) => x1 === x2 ? `<path class="cote" d="M${x1} ${y1}V${y2}M${x1 - 5} ${y1}H${x1 + 5}M${x1 - 5} ${y2}H${x1 + 5}"/>` : `<path class="cote" d="M${x1} ${y1}H${x2}M${x1} ${y1 - 5}V${y1 + 5}M${x2} ${y1 - 5}V${y1 + 5}"/>`;
+export const t = (x, y, s, c = '', a = 'middle') => `<text x="${x}" y="${y}" text-anchor="${a}" class="${c}">${s}</text>`;
+export const p = (d, fond = 'none', trait = O, e = 1.4, plus = '') => `<path d="${d}" fill="${fond}" stroke="${trait}" stroke-width="${e}" stroke-linejoin="round" ${plus}/>`;
+export const r = (x, y, w, h, rx = 0, fond = 'none', trait = O, e = 1.4) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fond}" stroke="${trait}" stroke-width="${e}"/>`;
+export const c = (x, y, ray, fond, trait = O, e = 1.4) => `<circle cx="${x}" cy="${y}" r="${ray}" fill="${fond}" stroke="${trait}" stroke-width="${e}"/>`;
+export const n = x => Math.round(x * 10) / 10;
+export const cote = (x1, y1, x2, y2) => x1 === x2 ? `<path class="cote" d="M${x1} ${y1}V${y2}M${x1 - 5} ${y1}H${x1 + 5}M${x1 - 5} ${y2}H${x1 + 5}"/>` : `<path class="cote" d="M${x1} ${y1}H${x2}M${x1} ${y1 - 5}V${y1 + 5}M${x2} ${y1 - 5}V${y1 + 5}"/>`;
 const renvoi = (x1, y1, x2, y2) => `<path class="renvoi" d="M${x1} ${y1}L${x2} ${y2}"/><circle cx="${x2}" cy="${y2}" r="2.6" class="point"/>`;
 
 // Matières : dégradés pour le relief, motifs pour les coupes de mur.
 const deg = (id, sens, l) => `<linearGradient id="${id}" ${sens ? 'x2="0" y2="1"' : ''}>${l.map(([o, k]) => `<stop offset="${o}" stop-color="${k}"/>`).join('')}</linearGradient>`;
 const ACIER = [[0, '#59677c'], [.28, '#f4f7fb'], [.55, '#a9b7c9'], [1, '#4a586d']], LAITON = [[0, '#8a6413'], [.28, '#ffe9a6'], [.6, '#d9a62e'], [1, '#7c590f']];
-const MAT = `<defs>${deg('acier', 0, ACIER)}${deg('acierV', 1, ACIER)}${deg('laiton', 0, LAITON)}${deg('laitonV', 1, LAITON)}
+export const MAT = `<defs>${deg('acier', 0, ACIER)}${deg('acierV', 1, ACIER)}${deg('laiton', 0, LAITON)}${deg('laitonV', 1, LAITON)}
   ${deg('creux', 0, [[0, '#1f2937'], [.45, '#5a697f'], [1, '#1a2331']])}${deg('or', 0, [[0, '#b9821a'], [.35, '#fff0b8'], [.7, '#e0ab35'], [1, '#97690f']])}
   ${deg('rougeV', 1, [[0, '#ff8d80'], [.35, '#e0362b'], [1, '#8f140e']])}${deg('bleuV', 1, [[0, '#8fc4ff'], [.4, '#1f6fd1'], [1, '#0c3f86']])}${deg('email', 0, [[0, '#c4cfdd'], [.3, '#ffffff'], [.75, '#e6ecf4'], [1, '#aebccd']])}
   ${deg('nylonV', 1, [[0, '#5d6b7f'], [.35, '#d6dee8'], [1, '#66758a']])}${deg('fonte', 0, [[0, '#1d2430'], [.3, '#5b6678'], [1, '#171d27']])}
@@ -49,16 +49,16 @@ const foret = (k, notes) => `<g data-v="${k}">${corps[k](52, 216, 13, 74)}${queu
   <g clip-path="url(#loupe)"><circle cx="206" cy="112" r="92" class="fond-loupe"/>${corps[k](206, 146, 30, -200)}${pointes[k](206, 146, 30)}</g><circle cx="206" cy="112" r="92" class="bord-loupe"/><circle cx="52" cy="216" r="25" class="bord-loupe mince"/><path class="renvoi" d="M74 204L122 150"/>${notes}</g>`;
 
 /* ---------- vis et chevilles : tête à gauche ---------- */
-const filets = (x1, x2, y, R, pas) => { let s = ''; for (let x = x1; x < x2 - pas * .5; x += pas) s += p(`M${n(x)} ${y - R}L${n(x + pas * .5)} ${y - R - 2.6}L${n(x + pas)} ${y - R}L${n(x + pas * .55)} ${y + R}L${n(x + pas * .05)} ${y + R + 2.6}L${n(x - pas * .45)} ${y + R}z`, 'url(#acierV)', '#3b4960', .9); return s; };
-const visBois = (x1, x2, y) => p(`M${x1} ${y - 11}L${x1 + 13} ${y - 4.5}H${x2 - 14}L${x2} ${y}L${x2 - 14} ${y + 4.5}H${x1 + 13}L${x1} ${y + 11}z`, 'url(#acierV)') + filets(x1 + 30, x2 - 14, y, 4.2, 7);
-const boulon = (x1, x2, y) => p(`M${x1} ${y - 10}q-7 10 0 20h7v-20z`, 'url(#acierV)') + r(x1 + 7, y - 4.2, x2 - x1 - 7, 8.4, 1, 'url(#acierV)') + filets(x1 + 12, x2, y, 4, 5);
+export const filets = (x1, x2, y, R, pas) => { let s = ''; for (let x = x1; x < x2 - pas * .5; x += pas) s += p(`M${n(x)} ${y - R}L${n(x + pas * .5)} ${y - R - 2.6}L${n(x + pas)} ${y - R}L${n(x + pas * .55)} ${y + R}L${n(x + pas * .05)} ${y + R + 2.6}L${n(x - pas * .45)} ${y + R}z`, 'url(#acierV)', '#3b4960', .9); return s; };
+export const visBois = (x1, x2, y) => p(`M${x1} ${y - 11}L${x1 + 13} ${y - 4.5}H${x2 - 14}L${x2} ${y}L${x2 - 14} ${y + 4.5}H${x1 + 13}L${x1} ${y + 11}z`, 'url(#acierV)') + filets(x1 + 30, x2 - 14, y, 4.2, 7);
+export const boulon = (x1, x2, y) => p(`M${x1} ${y - 10}q-7 10 0 20h7v-20z`, 'url(#acierV)') + r(x1 + 7, y - 4.2, x2 - x1 - 7, 8.4, 1, 'url(#acierV)') + filets(x1 + 12, x2, y, 4, 5);
 const objet = r(48, 36, 34, 152, 0, 'url(#bois)') + t(65, 26, 'objet', 'petit');
 
 /* ---------- plomberie ---------- */
-const tuyau = (d, e) => `<path d="${d}" fill="none" stroke="${O}" stroke-width="${e + 12}"/><path d="${d}" fill="none" stroke="#d3dce7" stroke-width="${e + 9}"/><path d="${d}" fill="none" stroke="${O}" stroke-width="${e + 2.5}"/><path d="${d}" fill="none" class="interieur" stroke-width="${e}"/>`;
-const ecrou = (x, y, w, h) => r(x, y, w, h, 3, 'url(#email)') + p(Array.from({ length: 5 }, (_, i) => `M${n(x + w * (i + 1) / 6)} ${y + 2}V${y + h - 2}`).join(''), 'none', '#8797ab', 1.3);
-const SIPHON = 'M88 78V190a50 50 0 0 0 100 0V160Q188 132 216 132H338';
-const evier = (x, y, k) => p(`M${x} ${y}h${150 * k}v${7 * k}h-${8 * k}q-${2 * k} ${36 * k}-${34 * k} ${38 * k}h-${66 * k}q-${32 * k}-${2 * k}-${34 * k}-${38 * k}h-${8 * k}z`, 'url(#email)');
+export const tuyau = (d, e) => `<path d="${d}" fill="none" stroke="${O}" stroke-width="${e + 12}"/><path d="${d}" fill="none" stroke="#d3dce7" stroke-width="${e + 9}"/><path d="${d}" fill="none" stroke="${O}" stroke-width="${e + 2.5}"/><path d="${d}" fill="none" class="interieur" stroke-width="${e}"/>`;
+export const ecrou = (x, y, w, h) => r(x, y, w, h, 3, 'url(#email)') + p(Array.from({ length: 5 }, (_, i) => `M${n(x + w * (i + 1) / 6)} ${y + 2}V${y + h - 2}`).join(''), 'none', '#8797ab', 1.3);
+export const SIPHON = 'M88 78V190a50 50 0 0 0 100 0V160Q188 132 216 132H338';
+export const evier = (x, y, k) => p(`M${x} ${y}h${150 * k}v${7 * k}h-${8 * k}q-${2 * k} ${36 * k}-${34 * k} ${38 * k}h-${66 * k}q-${32 * k}-${2 * k}-${34 * k}-${38 * k}h-${8 * k}z`, 'url(#email)');
 const pousse = `<path d="M296 58V34M296 44q-14-1-16-15 15 0 16 15M296 38q11-2 13-13-13 0-13 13" fill="none" stroke="#3f9a34" stroke-width="3" stroke-linecap="round"/>`;
 const enterre = (haut, prof) => { const y = haut + prof; return p(`M124 ${haut}H244L236 ${y + 34}H132z`, 'url(#terre)', '#4f361f') + p(`M124 ${haut}H244L236 ${y + 34}H132z`, '#c79b6b', 'none', 0, 'fill-opacity=".34"') + `<path d="M134 ${y - 32}q8-5 16 0t16 0 16 0 16 0 16 0 18 0" fill="none" stroke="#e63a2c" stroke-width="5.500"/><path d="M134 ${y - 32}q8-5 16 0t16 0 16 0 16 0 16 0 18 0" fill="none" stroke="#ffd0c9" stroke-width="1.200" stroke-dasharray="4 5"/>` + c(184, y + 13, 13, '#d3302f', '#5c1111', 2) + c(184, y + 13, 9, '#3a0d0d', 'none') + c(184, y + 13, 7, '#2b2f38', '#0d0f13') + c(181, y + 11, 2.1, '#2f86e0', 'none') + c(187, y + 11, 2.1, '#d08a3f', 'none') + c(184, y + 16, 2.1, '#5fb546', 'none') + cote(102, haut, 102, y) + cote(262, y - 32, 262, y); };
 

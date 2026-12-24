@@ -1,0 +1,331 @@
+{
+ "familles": [
+  {
+   "id": "culots",
+   "titre": "Culots d'ampoule",
+   "image": "e27",
+   "question": "Regarder le bout de l'ampoule.",
+   "pieces": [
+    {
+     "id": "e27",
+     "nom": "E27, grosse vis",
+     "signe": "Culot à visser, 27 mm de large.",
+     "pour": "Lampes et plafonniers courants.",
+     "fiche": "ampoules-led",
+     "confusion": "E14 : la même forme, en petit."
+    },
+    {
+     "id": "e14",
+     "nom": "E14, petite vis",
+     "signe": "Culot à visser, 14 mm de large.",
+     "pour": "Petites lampes, lustres, hottes.",
+     "fiche": "ampoules-led",
+     "confusion": "E27 : la même forme, en gros."
+    },
+    {
+     "id": "b22",
+     "nom": "B22, baïonnette",
+     "signe": "Pas de filetage : deux ergots sur les côtés. On pousse et on tourne.",
+     "pour": "Anciennes lampes et plafonniers.",
+     "fiche": "ampoules-led"
+    },
+    {
+     "id": "gu10",
+     "nom": "GU10",
+     "signe": "Deux plots épais, à bout large, écartés de 10 mm.",
+     "pour": "Spots branchés en 230 V.",
+     "fiche": "ampoules-led",
+     "confusion": "GU5.3 : deux broches fines, en 12 V."
+    },
+    {
+     "id": "gu53",
+     "nom": "GU5.3",
+     "signe": "Deux broches fines, écartées de 5,3 mm.",
+     "pour": "Spots en 12 V, avec un transformateur.",
+     "fiche": "ampoules-led",
+     "confusion": "GU10 : deux gros plots, en 230 V. Ne jamais les échanger."
+    },
+    {
+     "id": "g9",
+     "nom": "G9",
+     "signe": "Petite capsule, deux boucles de fil écartées de 9 mm.",
+     "pour": "Petits luminaires.",
+     "fiche": "ampoules-led"
+    },
+    {
+     "id": "g13",
+     "nom": "Tube T8, culot G13",
+     "signe": "Gros tube de 26 mm, deux broches au bout.",
+     "pour": "Réglettes et néons courants.",
+     "fiche": "ampoules-led",
+     "confusion": "Tube T5 : plus fin, 16 mm."
+    },
+    {
+     "id": "g5",
+     "nom": "Tube T5, culot G5",
+     "signe": "Tube fin de 16 mm, deux broches rapprochées.",
+     "pour": "Réglettes fines.",
+     "fiche": "ampoules-led",
+     "confusion": "Tube T8 : plus gros, 26 mm."
+    }
+   ]
+  },
+  {
+   "id": "empreintes",
+   "titre": "Têtes de vis",
+   "image": "torx",
+   "question": "Regarder le creux dans la tête de la vis.",
+   "pieces": [
+    {
+     "id": "torx",
+     "nom": "Torx (étoile)",
+     "signe": "Une étoile à six branches arrondies.",
+     "pour": "Vis à bois récentes : elle tient mieux et glisse moins.",
+     "fiche": "choisir-vis"
+    },
+    {
+     "id": "pozidriv",
+     "nom": "Pozidriv (PZ)",
+     "signe": "Une croix, avec quatre petits traits fins entre les branches.",
+     "pour": "Vis à bois et meubles.",
+     "fiche": "choisir-vis",
+     "confusion": "Phillips : la croix seule. Le mauvais embout abîme la vis."
+    },
+    {
+     "id": "phillips",
+     "nom": "Phillips (PH)",
+     "signe": "Une croix simple, sans petits traits.",
+     "pour": "Vis de plaque de plâtre, petits appareils.",
+     "fiche": "choisir-vis",
+     "confusion": "Pozidriv : quatre traits fins en plus."
+    },
+    {
+     "id": "allen",
+     "nom": "Six pans creux (Allen)",
+     "signe": "Un trou à six côtés droits.",
+     "pour": "Meubles en kit, vélos, boulons.",
+     "fiche": "choisir-vis",
+     "confusion": "Torx : six branches arrondies."
+    },
+    {
+     "id": "fente",
+     "nom": "Fente",
+     "signe": "Un seul trait droit.",
+     "pour": "Anciennes vis, bornes électriques.",
+     "fiche": "choisir-vis"
+    }
+   ]
+  },
+  {
+   "id": "vis",
+   "titre": "Vis et boulons",
+   "image": "bois",
+   "question": "Regarder la tête, le filet et la pointe.",
+   "pieces": [
+    {
+     "id": "bois",
+     "nom": "Vis à bois",
+     "signe": "Tête en cône, filet large, souvent un bout lisse sous la tête.",
+     "pour": "Bois et aggloméré.",
+     "fiche": "choisir-vis"
+    },
+    {
+     "id": "placo",
+     "nom": "Vis à plaque de plâtre (TTPC)",
+     "signe": "Noire, fine, tête en trompette.",
+     "pour": "Fixer une plaque sur un rail ou du bois.",
+     "fiche": "choisir-vis",
+     "confusion": "Vis à bois : ne pas assembler deux bois avec une vis à placo."
+    },
+    {
+     "id": "autoforeuse",
+     "nom": "Vis autoforeuse",
+     "signe": "Un petit foret au bout.",
+     "pour": "Tôle et profilé : elle perce toute seule.",
+     "fiche": "choisir-vis",
+     "confusion": "Vis à tôle : pointue, il faut percer avant."
+    },
+    {
+     "id": "tole",
+     "nom": "Vis à tôle",
+     "signe": "Filet jusqu'à la tête, bout pointu.",
+     "pour": "Tôle fine, après un avant-trou.",
+     "fiche": "choisir-vis",
+     "confusion": "Vis autoforeuse : un petit foret au bout."
+    },
+    {
+     "id": "tirefond",
+     "nom": "Tirefond",
+     "signe": "Très grosse vis à bois, tête à six pans pour une clé.",
+     "pour": "Grosses pièces de bois.",
+     "fiche": "choisir-vis"
+    },
+    {
+     "id": "boulon",
+     "nom": "Boulon et écrou",
+     "signe": "Tige droite, bout plat, avec un écrou.",
+     "pour": "Serrer deux pièces percées, démontable.",
+     "fiche": "boulons-inox"
+    }
+   ]
+  },
+  {
+   "id": "raccords",
+   "titre": "Raccords de plomberie",
+   "image": "bicone",
+   "question": "Regarder comment le tube est tenu.",
+   "pieces": [
+    {
+     "id": "bicone",
+     "nom": "Raccord bicône (à compression)",
+     "signe": "En laiton, un gros écrou de chaque côté.",
+     "pour": "Cuivre. Il se serre avec deux clés et se démonte.",
+     "fiche": "raccords-compatibilites"
+    },
+    {
+     "id": "sertir",
+     "nom": "Raccord à sertir",
+     "signe": "Bagues en métal écrasées sur le tube, avec un petit trou de contrôle.",
+     "pour": "Multicouche, avec une pince au bon profil.",
+     "fiche": "raccords-compatibilites",
+     "confusion": "À glissement : une bague en laiton lisse, pas écrasée."
+    },
+    {
+     "id": "glissement",
+     "nom": "Raccord à glissement",
+     "signe": "Une bague lisse glissée sur le bout du tube.",
+     "pour": "PER, avec une pince à glissement.",
+     "fiche": "raccords-compatibilites",
+     "confusion": "À sertir : la bague est écrasée."
+    },
+    {
+     "id": "instantane",
+     "nom": "Raccord instantané",
+     "signe": "Le tube s'enfonce à la main, avec une collerette au bout.",
+     "pour": "Dépannage. À laisser accessible.",
+     "fiche": "raccords-compatibilites"
+    },
+    {
+     "id": "souder",
+     "nom": "Raccord cuivre à souder",
+     "signe": "Tout en cuivre, sans écrou, un liseré de soudure au bord.",
+     "pour": "Cuivre.",
+     "fiche": "souder-cuivre"
+    },
+    {
+     "id": "pvc",
+     "nom": "Raccord PVC à coller",
+     "signe": "Gris, emboîté, sans écrou.",
+     "pour": "Évacuation.",
+     "fiche": "evacuation-diametres-pentes"
+    },
+    {
+     "id": "mamelon",
+     "nom": "Mamelon",
+     "signe": "Filetage à l'extérieur des deux côtés.",
+     "pour": "Relier deux raccords femelles.",
+     "fiche": "filetages",
+     "confusion": "Manchon : filetage à l'intérieur."
+    },
+    {
+     "id": "manchon",
+     "nom": "Manchon",
+     "signe": "Filetage à l'intérieur des deux côtés.",
+     "pour": "Relier deux raccords mâles.",
+     "fiche": "filetages",
+     "confusion": "Mamelon : filetage à l'extérieur."
+    }
+   ]
+  },
+  {
+   "id": "tubes",
+   "titre": "Tubes et tuyaux",
+   "image": "cuivre",
+   "question": "Regarder la couleur et le bout coupé.",
+   "pieces": [
+    {
+     "id": "cuivre",
+     "nom": "Cuivre",
+     "signe": "Métal orangé, brun ou vert-de-gris avec le temps. Rigide en barre, souple en couronne.",
+     "pour": "Eau, chauffage.",
+     "fiche": "choisir-tube"
+    },
+    {
+     "id": "per",
+     "nom": "PER",
+     "signe": "Plastique souple, souvent rouge ou bleu, dans une gaine.",
+     "pour": "Eau, caché dans le mur ou le sol.",
+     "fiche": "choisir-tube",
+     "confusion": "Multicouche : une couche de métal visible au bout."
+    },
+    {
+     "id": "multicouche",
+     "nom": "Multicouche",
+     "signe": "Blanc, et un fin anneau de métal visible au bout coupé. Il garde sa forme quand on le plie.",
+     "pour": "Eau et chauffage, apparent ou caché.",
+     "fiche": "choisir-tube",
+     "confusion": "PER : tout en plastique."
+    },
+    {
+     "id": "pvcgris",
+     "nom": "PVC gris",
+     "signe": "Gros tube gris, rigide et léger.",
+     "pour": "Évacuation des eaux usées.",
+     "fiche": "evacuation-diametres-pentes",
+     "confusion": "PVC pression : plus épais, prévu pour l'eau froide. Lire le marquage."
+    }
+   ]
+  },
+  {
+   "id": "chevilles",
+   "titre": "Chevilles",
+   "image": "molly",
+   "question": "Regarder la matière et la forme.",
+   "pieces": [
+    {
+     "id": "nylon",
+     "nom": "Cheville nylon",
+     "signe": "Plastique, avec des crans.",
+     "pour": "Mur plein. Certaines vont aussi dans le creux.",
+     "fiche": "chevilles-mur-plein"
+    },
+    {
+     "id": "autoforeplac",
+     "nom": "Cheville autoforeuse",
+     "signe": "Un très gros filet, en métal ou en plastique.",
+     "pour": "Petit objet dans une plaque de plâtre, 10 kg au plus.",
+     "fiche": "chevilles-plaque-platre"
+    },
+    {
+     "id": "molly",
+     "nom": "Molly (métallique à expansion)",
+     "signe": "Tube de métal fendu, avec une collerette à griffes.",
+     "pour": "Plaque de plâtre, charge moyenne.",
+     "fiche": "chevilles-plaque-platre",
+     "confusion": "Goujon : massif et sans fentes, pour le béton."
+    },
+    {
+     "id": "bascule",
+     "nom": "Cheville à bascule",
+     "signe": "Deux ailes ou une barre, qui s'ouvrent derrière la plaque.",
+     "pour": "Plaque de plâtre avec du vide derrière.",
+     "fiche": "chevilles-plaque-platre"
+    },
+    {
+     "id": "goujon",
+     "nom": "Goujon d'ancrage",
+     "signe": "Tige d'acier massive, avec un écrou et une bague au bout.",
+     "pour": "Charge lourde dans le béton.",
+     "fiche": "chevilles-mur-plein"
+    },
+    {
+     "id": "tamis",
+     "nom": "Tamis et tige filetée",
+     "signe": "Manchon grillagé, rempli de résine.",
+     "pour": "Charge lourde dans un mur creux.",
+     "fiche": "scellement-chimique"
+    }
+   ]
+  }
+ ]
+}
