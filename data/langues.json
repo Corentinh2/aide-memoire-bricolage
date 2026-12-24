@@ -1,0 +1,389 @@
+{
+ "langues": [
+  {
+   "id": "en",
+   "nom": "English",
+   "fr": "Anglais",
+   "oui": "Yes",
+   "non": "No"
+  },
+  {
+   "id": "es",
+   "nom": "Español",
+   "fr": "Espagnol",
+   "oui": "Sí",
+   "non": "No"
+  },
+  {
+   "id": "pt",
+   "nom": "Português",
+   "fr": "Portugais",
+   "oui": "Sim",
+   "non": "Não"
+  },
+  {
+   "id": "it",
+   "nom": "Italiano",
+   "fr": "Italien",
+   "oui": "Sì",
+   "non": "No"
+  },
+  {
+   "id": "ar",
+   "nom": "العربية",
+   "fr": "Arabe",
+   "oui": "نعم",
+   "non": "لا",
+   "rtl": true
+  },
+  {
+   "id": "tr",
+   "nom": "Türkçe",
+   "fr": "Turc",
+   "oui": "Evet",
+   "non": "Hayır"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "bonjour",
+   "groupe": "Accueil",
+   "fr": "Bonjour, que cherchez-vous ?",
+   "t": {
+    "en": "Hello, what are you looking for?",
+    "es": "Hola, ¿qué está buscando?",
+    "pt": "Olá, o que procura?",
+    "it": "Buongiorno, che cosa cerca?",
+    "ar": "مرحبًا، عمّا تبحث؟",
+    "tr": "Merhaba, ne arıyorsunuz?"
+   }
+  },
+  {
+   "id": "photo",
+   "groupe": "Accueil",
+   "fr": "Avez-vous une photo ou l'ancienne pièce ?",
+   "t": {
+    "en": "Do you have a photo or the old part?",
+    "es": "¿Tiene una foto o la pieza vieja?",
+    "pt": "Tem uma fotografia ou a peça antiga?",
+    "it": "Ha una foto o il pezzo vecchio?",
+    "ar": "هل لديك صورة أو القطعة القديمة؟",
+    "tr": "Fotoğrafı ya da eski parçası var mı?"
+   },
+   "oui": true
+  },
+  {
+   "id": "modele",
+   "groupe": "Accueil",
+   "fr": "Est-ce ce modèle ?",
+   "t": {
+    "en": "Is it this model?",
+    "es": "¿Es este modelo?",
+    "pt": "É este modelo?",
+    "it": "È questo modello?",
+    "ar": "هل هو هذا النوع؟",
+    "tr": "Bu model mi?"
+   },
+   "oui": true,
+   "dessins": true
+  },
+  {
+   "id": "taille",
+   "groupe": "Accueil",
+   "fr": "Quelle taille ? Vous pouvez écrire le chiffre.",
+   "t": {
+    "en": "What size? You can write the number down.",
+    "es": "¿Qué tamaño? Puede escribir el número.",
+    "pt": "Que tamanho? Pode escrever o número.",
+    "it": "Che misura? Può scrivere il numero.",
+    "ar": "ما المقاس؟ يمكنك كتابة الرقم.",
+    "tr": "Hangi ölçü? Rakamı yazabilirsiniz."
+   }
+  },
+  {
+   "id": "combien",
+   "groupe": "Accueil",
+   "fr": "Combien en voulez-vous ?",
+   "t": {
+    "en": "How many do you want?",
+    "es": "¿Cuántos quiere?",
+    "pt": "Quantos quer?",
+    "it": "Quanti ne vuole?",
+    "ar": "كم تريد؟",
+    "tr": "Kaç tane istiyorsunuz?"
+   }
+  },
+  {
+   "id": "usage",
+   "groupe": "Le projet",
+   "fr": "C'est pour quoi ?",
+   "t": {
+    "en": "What is it for?",
+    "es": "¿Para qué es?",
+    "pt": "Para que é?",
+    "it": "Per che cosa è?",
+    "ar": "لأي استخدام؟",
+    "tr": "Ne için?"
+   },
+   "choix": [
+    {
+     "fr": "Eau",
+     "t": {
+      "en": "Water",
+      "es": "Agua",
+      "pt": "Água",
+      "it": "Acqua",
+      "ar": "ماء",
+      "tr": "Su"
+     }
+    },
+    {
+     "fr": "Électricité",
+     "t": {
+      "en": "Electricity",
+      "es": "Electricidad",
+      "pt": "Eletricidade",
+      "it": "Elettricità",
+      "ar": "كهرباء",
+      "tr": "Elektrik"
+     }
+    },
+    {
+     "fr": "Chauffage",
+     "t": {
+      "en": "Heating",
+      "es": "Calefacción",
+      "pt": "Aquecimento",
+      "it": "Riscaldamento",
+      "ar": "تدفئة",
+      "tr": "Isıtma"
+     }
+    },
+    {
+     "fr": "Fixer au mur",
+     "t": {
+      "en": "Fixing to a wall",
+      "es": "Fijar a la pared",
+      "pt": "Fixar na parede",
+      "it": "Fissare al muro",
+      "ar": "التثبيت على الحائط",
+      "tr": "Duvara sabitlemek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lieu",
+   "groupe": "Le projet",
+   "fr": "C'est pour dedans ou dehors ?",
+   "t": {
+    "en": "Is it for indoors or outdoors?",
+    "es": "¿Es para interior o exterior?",
+    "pt": "É para interior ou exterior?",
+    "it": "È per interno o esterno?",
+    "ar": "هل هو للداخل أم للخارج؟",
+    "tr": "İç mekân için mi, dış mekân için mi?"
+   },
+   "choix": [
+    {
+     "fr": "Dedans",
+     "t": {
+      "en": "Indoors",
+      "es": "Interior",
+      "pt": "Interior",
+      "it": "Interno",
+      "ar": "في الداخل",
+      "tr": "İç mekân"
+     }
+    },
+    {
+     "fr": "Dehors",
+     "t": {
+      "en": "Outdoors",
+      "es": "Exterior",
+      "pt": "Exterior",
+      "it": "Esterno",
+      "ar": "في الخارج",
+      "tr": "Dış mekân"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mur",
+   "groupe": "Le projet",
+   "fr": "Quel type de mur ?",
+   "t": {
+    "en": "What type of wall?",
+    "es": "¿Qué tipo de pared?",
+    "pt": "Que tipo de parede?",
+    "it": "Che tipo di muro?",
+    "ar": "ما نوع الجدار؟",
+    "tr": "Duvar ne tür?"
+   },
+   "choix": [
+    {
+     "fr": "Plaque de plâtre",
+     "t": {
+      "en": "Plasterboard",
+      "es": "Placa de yeso",
+      "pt": "Placa de gesso",
+      "it": "Cartongesso",
+      "ar": "ألواح جبس",
+      "tr": "Alçıpan"
+     }
+    },
+    {
+     "fr": "Brique",
+     "t": {
+      "en": "Brick",
+      "es": "Ladrillo",
+      "pt": "Tijolo",
+      "it": "Mattone",
+      "ar": "طوب",
+      "tr": "Tuğla"
+     }
+    },
+    {
+     "fr": "Béton",
+     "t": {
+      "en": "Concrete",
+      "es": "Hormigón",
+      "pt": "Betão",
+      "it": "Calcestruzzo",
+      "ar": "خرسانة",
+      "tr": "Beton"
+     }
+    },
+    {
+     "fr": "Je ne sais pas",
+     "t": {
+      "en": "I don't know",
+      "es": "No lo sé",
+      "pt": "Não sei",
+      "it": "Non lo so",
+      "ar": "لا أعرف",
+      "tr": "Bilmiyorum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poids",
+   "groupe": "Le projet",
+   "fr": "Quel poids faut-il accrocher, en kilos ?",
+   "t": {
+    "en": "How heavy is it, in kilos?",
+    "es": "¿Cuánto pesa, en kilos?",
+    "pt": "Quanto pesa, em quilos?",
+    "it": "Quanto pesa, in chili?",
+    "ar": "كم يزن بالكيلوغرام؟",
+    "tr": "Kaç kilo?"
+   }
+  },
+  {
+   "id": "suivre",
+   "groupe": "En rayon",
+   "fr": "Suivez-moi, je vous montre.",
+   "t": {
+    "en": "Follow me, I will show you.",
+    "es": "Sígame, se lo enseño.",
+    "pt": "Siga-me, eu mostro-lhe.",
+    "it": "Mi segua, le faccio vedere.",
+    "ar": "اتبعني، سأريك.",
+    "tr": "Beni takip edin, göstereyim."
+   }
+  },
+  {
+   "id": "instant",
+   "groupe": "En rayon",
+   "fr": "Un instant, j'appelle un collègue.",
+   "t": {
+    "en": "One moment, I am calling a colleague.",
+    "es": "Un momento, llamo a un compañero.",
+    "pt": "Um momento, vou chamar um colega.",
+    "it": "Un attimo, chiamo un collega.",
+    "ar": "لحظة من فضلك، سأنادي زميلًا.",
+    "tr": "Bir dakika, bir iş arkadaşımı çağırıyorum."
+   }
+  },
+  {
+   "id": "absent",
+   "groupe": "En rayon",
+   "fr": "Désolé, nous n'avons pas ce produit.",
+   "t": {
+    "en": "Sorry, we do not have this product.",
+    "es": "Lo siento, no tenemos este producto.",
+    "pt": "Lamento, não temos este produto.",
+    "it": "Mi dispiace, non abbiamo questo prodotto.",
+    "ar": "عذرًا، هذا المنتج غير متوفر لدينا.",
+    "tr": "Üzgünüm, bu ürün bizde yok."
+   }
+  },
+  {
+   "id": "ensemble",
+   "groupe": "En rayon",
+   "fr": "Il faut aussi ceci pour la pose.",
+   "t": {
+    "en": "You also need this to install it.",
+    "es": "También necesita esto para la instalación.",
+    "pt": "Também precisa disto para a instalação.",
+    "it": "Serve anche questo per il montaggio.",
+    "ar": "تحتاج أيضًا إلى هذا للتركيب.",
+    "tr": "Montaj için buna da ihtiyacınız var."
+   }
+  },
+  {
+   "id": "courant",
+   "groupe": "Sécurité",
+   "fr": "Coupez l'électricité au tableau avant de commencer.",
+   "t": {
+    "en": "Turn off the electricity at the main panel before you start.",
+    "es": "Corte la electricidad en el cuadro antes de empezar.",
+    "pt": "Desligue a eletricidade no quadro antes de começar.",
+    "it": "Stacchi la corrente dal quadro elettrico prima di iniziare.",
+    "ar": "اقطع الكهرباء من اللوحة الرئيسية قبل البدء.",
+    "tr": "Başlamadan önce elektriği ana panodan kesin."
+   }
+  },
+  {
+   "id": "eau",
+   "groupe": "Sécurité",
+   "fr": "Coupez l'eau avant de commencer.",
+   "t": {
+    "en": "Turn off the water before you start.",
+    "es": "Corte el agua antes de empezar.",
+    "pt": "Feche a água antes de começar.",
+    "it": "Chiuda l'acqua prima di iniziare.",
+    "ar": "أغلق الماء قبل البدء.",
+    "tr": "Başlamadan önce suyu kapatın."
+   }
+  },
+  {
+   "id": "pro",
+   "groupe": "Sécurité",
+   "fr": "C'est dangereux. Il faut appeler un professionnel.",
+   "t": {
+    "en": "This is dangerous. You need to call a professional.",
+    "es": "Es peligroso. Hay que llamar a un profesional.",
+    "pt": "É perigoso. É preciso chamar um profissional.",
+    "it": "È pericoloso. Bisogna chiamare un professionista.",
+    "ar": "هذا خطير. يجب الاتصال بمختص.",
+    "tr": "Bu tehlikeli. Bir uzman çağırmanız gerekir."
+   }
+  },
+  {
+   "id": "fin",
+   "groupe": "Accueil",
+   "fr": "Bonne journée !",
+   "t": {
+    "en": "Have a nice day!",
+    "es": "¡Que tenga un buen día!",
+    "pt": "Tenha um bom dia!",
+    "it": "Buona giornata!",
+    "ar": "يومًا سعيدًا!",
+    "tr": "İyi günler!"
+   }
+  }
+ ]
+}

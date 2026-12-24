@@ -38,6 +38,10 @@ export const marquerNouveaute = id => ecrire('nouveaute', id);
 export const departement = () => { const d = lire('departement', ''); return /^\d\d$/.test(d) ? d : ''; };
 export const enregistrerDepartement = d => ecrire('departement', d);
 
+// Échelle de la règle : pixels par millimètre, propre à cet écran.
+export const echelle = () => { const e = lire('echelle', null); return e?.px > 2 && e.px < 20 ? e : null; };
+export const enregistrerEchelle = e => ecrire('echelle', e);
+
 export const theme = () => { try { return localStorage.getItem(P + 'theme') || ''; } catch { return ''; } };
 export function changerTheme(t) {
   try { t ? localStorage.setItem(P + 'theme', t) : localStorage.removeItem(P + 'theme'); } catch { /* stockage bloqué */ }

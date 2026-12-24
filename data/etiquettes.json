@@ -1,0 +1,675 @@
+{
+ "ip": {
+  "solides": {
+   "0": "Aucune protection contre les objets.",
+   "1": "Protégé contre les gros objets, plus de 50 mm.",
+   "2": "On ne peut pas y mettre le doigt.",
+   "3": "Protégé contre les outils et fils de plus de 2,5 mm.",
+   "4": "Protégé contre les petits fils de plus de 1 mm.",
+   "5": "Protégé contre la poussière.",
+   "6": "Totalement étanche à la poussière."
+  },
+  "liquides": {
+   "0": "Aucune protection contre l'eau : seulement au sec.",
+   "1": "Supporte des gouttes qui tombent tout droit.",
+   "2": "Supporte des gouttes, même un peu penché.",
+   "3": "Supporte la pluie.",
+   "4": "Supporte les éclaboussures de tous les côtés.",
+   "5": "Supporte un jet d'eau.",
+   "6": "Supporte de très forts paquets d'eau.",
+   "7": "Supporte d'être plongé dans l'eau un moment.",
+   "8": "Supporte de rester sous l'eau, dans les limites de la notice."
+  },
+  "detail": "Premier chiffre : objets et poussière, de 0 à 6. Deuxième : eau, de 0 à 8. Un X veut dire « non précisé ». Prise dehors : IP44 ou IP55.",
+  "fiche": "installation-exterieure",
+  "sources": [
+   {
+    "titre": "Indices de protection IP et IK",
+    "editeur": "Hager",
+    "url": "https://assets1.sc.hager.com/belgique/pdf/Indices_de_protection_IP_IK.pdf"
+   }
+  ]
+ },
+ "ik": {
+  "joules": [
+   "0",
+   "0,15 joule",
+   "0,2 joule",
+   "0,35 joule",
+   "0,5 joule",
+   "0,7 joule",
+   "1 joule",
+   "2 joules",
+   "5 joules",
+   "10 joules",
+   "20 joules"
+  ],
+  "fiche": "installation-exterieure",
+  "sources": [
+   {
+    "titre": "Indices de protection IP et IK",
+    "editeur": "Hager",
+    "url": "https://assets1.sc.hager.com/belgique/pdf/Indices_de_protection_IP_IK.pdf"
+   }
+  ]
+ },
+ "entrees": [
+  {
+   "id": "classe-1",
+   "sigle": "Classe I",
+   "groupe": "Électricité",
+   "motif": "\\bCLASSE (I|1)\\b",
+   "titre": "Appareil à relier à la terre",
+   "dire": "Il faut une prise avec terre : la partie métallique est reliée à la terre.",
+   "fiche": "prises-sans-terre",
+   "sources": [
+    {
+     "titre": "Indices de protection et classes de matériel",
+     "editeur": "Éduscol STI",
+     "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/9930/9930-indices-de-protection-2018-05-15.pdf"
+    },
+    {
+     "titre": "Classe de matériel électrique",
+     "editeur": "IZI by EDF",
+     "url": "https://izi-by-edf.fr/blog/classe-materiel-electrique"
+    }
+   ]
+  },
+  {
+   "id": "classe-2",
+   "sigle": "Classe II",
+   "groupe": "Électricité",
+   "motif": "\\bCLASSE (II|2)\\b|DOUBLE CARRE|DOUBLE ISOLATION",
+   "titre": "Double isolation, le symbole est un double carré",
+   "dire": "Pas besoin de terre : l'appareil a une double isolation.",
+   "fiche": "prises-sans-terre",
+   "sources": [
+    {
+     "titre": "Indices de protection et classes de matériel",
+     "editeur": "Éduscol STI",
+     "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/9930/9930-indices-de-protection-2018-05-15.pdf"
+    },
+    {
+     "titre": "Classe de matériel électrique",
+     "editeur": "IZI by EDF",
+     "url": "https://izi-by-edf.fr/blog/classe-materiel-electrique"
+    }
+   ]
+  },
+  {
+   "id": "classe-3",
+   "sigle": "Classe III",
+   "groupe": "Électricité",
+   "motif": "\\bCLASSE (III|3)\\b",
+   "titre": "Très basse tension",
+   "dire": "Il marche en très basse tension : il faut l'alimentation prévue par la notice.",
+   "fiche": "volumes-salle-bains",
+   "sources": [
+    {
+     "titre": "Indices de protection et classes de matériel",
+     "editeur": "Éduscol STI",
+     "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/9930/9930-indices-de-protection-2018-05-15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "30ma",
+   "sigle": "30 mA",
+   "groupe": "Électricité",
+   "motif": "\\b30 ?MA\\b",
+   "titre": "Sensibilité du différentiel",
+   "dire": "Il coupe le courant dès une petite fuite, pour protéger les personnes.",
+   "detail": "Ne pas confondre avec 40 A ou 63 A, le courant supporté.",
+   "fiche": "differentiels-types"
+  },
+  {
+   "id": "type-ac",
+   "sigle": "Type AC",
+   "groupe": "Électricité",
+   "motif": "\\bTYPE AC\\b",
+   "titre": "Différentiel ordinaire",
+   "dire": "Pour les prises ordinaires et l'éclairage, pas pour la plaque ni le lave-linge.",
+   "fiche": "differentiels-types"
+  },
+  {
+   "id": "type-a",
+   "sigle": "Type A",
+   "groupe": "Électricité",
+   "motif": "\\bTYPE A\\b",
+   "titre": "Différentiel pour plaque et lave-linge",
+   "dire": "Obligatoire pour la plaque, le lave-linge et la recharge de voiture. Il peut remplacer un type AC.",
+   "detail": "Sur un masque de protection, le type A est un filtre à gaz.",
+   "fiche": "differentiels-types"
+  },
+  {
+   "id": "courbe-c",
+   "sigle": "Courbe C",
+   "groupe": "Électricité",
+   "motif": "\\bCOURBE C\\b",
+   "titre": "Réaction du disjoncteur",
+   "dire": "C'est la courbe la plus courante à la maison.",
+   "fiche": "sections-disjoncteurs",
+   "sources": [
+    {
+     "titre": "Quelle courbe choisir pour un disjoncteur ?",
+     "editeur": "Legrand",
+     "url": "https://www.legrand.fr/questions-frequentes/quelle-courbe-choisir-pour-un-disjoncteur"
+    }
+   ]
+  },
+  {
+   "id": "courbe-b",
+   "sigle": "Courbe B",
+   "groupe": "Électricité",
+   "motif": "\\bCOURBE B\\b",
+   "titre": "Réaction du disjoncteur",
+   "dire": "Il déclenche plus vite : surtout pour des câbles très longs. À la maison, on prend d'habitude la courbe C.",
+   "fiche": "sections-disjoncteurs",
+   "sources": [
+    {
+     "titre": "Quelle courbe choisir pour un disjoncteur ?",
+     "editeur": "Legrand",
+     "url": "https://www.legrand.fr/questions-frequentes/quelle-courbe-choisir-pour-un-disjoncteur"
+    }
+   ]
+  },
+  {
+   "id": "courbe-d",
+   "sigle": "Courbe D",
+   "groupe": "Électricité",
+   "motif": "\\bCOURBE D\\b",
+   "titre": "Réaction du disjoncteur",
+   "dire": "Il laisse passer un gros appel de courant au démarrage : pour certains moteurs.",
+   "fiche": "sections-disjoncteurs",
+   "sources": [
+    {
+     "titre": "Quelle courbe choisir pour un disjoncteur ?",
+     "editeur": "Legrand",
+     "url": "https://www.legrand.fr/questions-frequentes/quelle-courbe-choisir-pour-un-disjoncteur"
+    }
+   ]
+  },
+  {
+   "id": "cable-g",
+   "sigle": "3G2,5",
+   "groupe": "Électricité",
+   "motif": "\\b([2-9]) ?G ?(\\d+(?:\\.\\d+)?)(?![\\d.])",
+   "titre": "Câble avec fil de terre",
+   "dire": "$1 fils de $2 mm², dont un fil de terre vert-jaune.",
+   "detail": "G : avec terre. X à la place du G : sans terre.",
+   "fiche": "cables-gaines-couleurs",
+   "sources": [
+    {
+     "titre": "Fiche de câble : G avec vert-jaune, x sans (lu en extrait)",
+     "editeur": "Nexans",
+     "url": "https://www.nexans.fr/.rest/eservice/dam/v1/file/262145/Distingo-NX-TAG_Version-Nexans_1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "r2v",
+   "sigle": "R2V",
+   "groupe": "Électricité",
+   "motif": "\\bR ?2 ?V\\b|\\bRO2V\\b",
+   "titre": "Câble rigide",
+   "dire": "Un câble avec sa propre enveloppe : il peut se fixer au mur. Enterré, il va sous une gaine rouge.",
+   "fiche": "cables-gaines-couleurs"
+  },
+  {
+   "id": "h07v",
+   "sigle": "H07V",
+   "groupe": "Électricité",
+   "motif": "\\bH ?07 ?V\\b",
+   "titre": "Fil seul, isolé",
+   "dire": "Des fils à passer dans une gaine, jamais directement dans le mur.",
+   "detail": "U : un seul brin, rigide. R : plusieurs brins, un peu plus facile à plier.",
+   "fiche": "cables-gaines-couleurs"
+  },
+  {
+   "id": "icta",
+   "sigle": "ICTA",
+   "groupe": "Électricité",
+   "motif": "\\bICTA\\b",
+   "titre": "Gaine souple pour les fils",
+   "dire": "La gaine courante dans les murs. Ne pas la laisser apparente dehors.",
+   "fiche": "cables-gaines-couleurs"
+  },
+  {
+   "id": "kelvin",
+   "sigle": "2700 K",
+   "groupe": "Électricité",
+   "motif": "\\b([2-6]) ?(\\d)00 ?K\\b",
+   "titre": "Couleur de la lumière",
+   "dire": "Plus le chiffre est petit, plus la lumière est chaude. 2 700 K : chaude. 4 000 K : blanc neutre.",
+   "fiche": "ampoules-led"
+  },
+  {
+   "id": "lumens",
+   "sigle": "806 lm",
+   "groupe": "Électricité",
+   "motif": "\\b\\d ?\\d{2,3} ?(LM|LUMENS?)\\b",
+   "titre": "Quantité de lumière",
+   "dire": "Plus il y a de lumens, plus ça éclaire. 806 lm remplacent une ancienne ampoule de 60 W.",
+   "detail": "470 lm pour 40 W, 1 055 pour 75 W, 1 521 pour 100 W.",
+   "fiche": "ampoules-led"
+  },
+  {
+   "id": "irc",
+   "sigle": "IRC 80",
+   "groupe": "Électricité",
+   "motif": "\\b(IRC|CRI|RA) ?>?=? ?\\d{2}\\b",
+   "titre": "Fidélité des couleurs",
+   "dire": "Plus il est proche de 100, plus les couleurs sont fidèles. À la maison : 80 au moins.",
+   "fiche": "ampoules-led"
+  },
+  {
+   "id": "inox-a2",
+   "sigle": "A2",
+   "groupe": "Quincaillerie",
+   "motif": "\\bA2\\b(?!P|-S)",
+   "titre": "Inox courant",
+   "dire": "Résiste à la rouille dehors, mais pas au bord de mer ni près d'une piscine.",
+   "detail": "A2-70 : le 70 indique la résistance, 700 MPa.",
+   "fiche": "boulons-inox"
+  },
+  {
+   "id": "inox-a4",
+   "sigle": "A4",
+   "groupe": "Quincaillerie",
+   "motif": "\\bA4\\b",
+   "titre": "Inox renforcé",
+   "dire": "Pour le bord de mer et les piscines.",
+   "detail": "A4-80 : le 80 indique la résistance, 800 MPa.",
+   "fiche": "boulons-inox"
+  },
+  {
+   "id": "acier-88",
+   "sigle": "8.8",
+   "groupe": "Quincaillerie",
+   "motif": "\\b8\\.8\\b(?! ?J)",
+   "titre": "Solidité du boulon",
+   "dire": "Un boulon en acier solide, environ 800 MPa. L'écrou doit être de classe 8.",
+   "detail": "Ne pas le remplacer par de l'inox A2-70, moins résistant.",
+   "fiche": "boulons-inox"
+  },
+  {
+   "id": "acier-109",
+   "sigle": "10.9",
+   "groupe": "Quincaillerie",
+   "motif": "\\b10\\.9\\b",
+   "titre": "Solidité du boulon",
+   "dire": "Plus solide qu'un 8.8, mais moins souple. L'écrou doit être de classe 10.",
+   "fiche": "boulons-inox"
+  },
+  {
+   "id": "pz",
+   "sigle": "PZ2",
+   "groupe": "Quincaillerie",
+   "motif": "\\bPZ ?([1-4])?\\b",
+   "titre": "Empreinte Pozidriv",
+   "dire": "Une croix avec quatre petits traits : prendre l'embout PZ de la même taille.",
+   "detail": "Un embout Phillips (PH) glisse et abîme la tête.",
+   "fiche": "choisir-vis"
+  },
+  {
+   "id": "ph",
+   "sigle": "PH2",
+   "groupe": "Quincaillerie",
+   "motif": "\\bPH ?([0-4])\\b",
+   "titre": "Empreinte Phillips",
+   "dire": "Une croix simple : prendre l'embout PH de la même taille.",
+   "fiche": "choisir-vis"
+  },
+  {
+   "id": "torx",
+   "sigle": "T20 (Torx)",
+   "groupe": "Quincaillerie",
+   "motif": "\\bT(?:X|ORX)? ?(10|15|20|25|27|30|40)\\b",
+   "titre": "Empreinte Torx",
+   "dire": "Une étoile à six branches : prendre l'embout T$1.",
+   "fiche": "choisir-vis"
+  },
+  {
+   "id": "taille-vis",
+   "sigle": "4 x 40",
+   "groupe": "Quincaillerie",
+   "motif": "(?<![\\d.X] ?)\\b([2-9](?:\\.\\d)?|1[0-2]) ?X ?(\\d{2,3})\\b(?! ?X)",
+   "titre": "Taille de la vis",
+   "dire": "$1 mm de diamètre et $2 mm de long.",
+   "fiche": "choisir-vis",
+   "sources": [
+    {
+     "titre": "Catalogue menuiserie bois : désignation diamètre x longueur (lu en extrait)",
+     "editeur": "SFS",
+     "url": "https://fr.sfs.com/content/files/7042%20-%20FR/Catalogues/Chapitre%203-Menuiserie%20Bois_2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "a2p",
+   "sigle": "A2P",
+   "groupe": "Quincaillerie",
+   "motif": "\\bA2P\\b",
+   "titre": "Résistance à l'effraction",
+   "dire": "Plus il y a d'étoiles, plus la serrure résiste : 5, 10 ou 15 minutes au moins.",
+   "fiche": "cylindre-serrure"
+  },
+  {
+   "id": "d3",
+   "sigle": "D3",
+   "groupe": "Quincaillerie",
+   "motif": "\\bD3\\b",
+   "titre": "Colle à bois et humidité",
+   "dire": "Convient aux pièces humides et à l'extérieur abrité.",
+   "fiche": "choisir-colle"
+  },
+  {
+   "id": "d4",
+   "sigle": "D4",
+   "groupe": "Quincaillerie",
+   "motif": "\\bD4\\b",
+   "titre": "Colle à bois et eau",
+   "dire": "Résiste mieux à l'eau, pour le bois dehors. Protéger quand même le bois.",
+   "fiche": "choisir-colle"
+  },
+  {
+   "id": "ba13",
+   "sigle": "BA13",
+   "groupe": "Quincaillerie",
+   "motif": "\\bBA ?13\\b",
+   "titre": "Plaque de plâtre courante",
+   "dire": "Une plaque à bords amincis, d'environ 13 mm d'épaisseur.",
+   "detail": "Épaisseur exacte : 12,5 mm.",
+   "fiche": "chevilles-plaque-platre",
+   "sources": [
+    {
+     "titre": "Plaque hydrofuge BA13, classe H1 (lu en extrait)",
+     "editeur": "Knauf",
+     "url": "https://knauf.com/fr-FR/p/produit/knauf-hydro-kh-13-10004_4091"
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "sigle": "H1",
+   "groupe": "Quincaillerie",
+   "motif": "\\bH1\\b",
+   "titre": "Plaque de plâtre hydrofuge",
+   "dire": "Une plaque qui absorbe peu l'eau, pour les pièces humides. Elle est souvent verte.",
+   "fiche": "chevilles-plaque-platre",
+   "sources": [
+    {
+     "titre": "Plaque hydrofuge BA13, classe H1 (lu en extrait)",
+     "editeur": "Knauf",
+     "url": "https://knauf.com/fr-FR/p/produit/knauf-hydro-kh-13-10004_4091"
+    }
+   ]
+  },
+  {
+   "id": "bois-3",
+   "sigle": "Bois classe 3",
+   "groupe": "Quincaillerie",
+   "motif": "\\b(?:BOIS (?:TRAITE )?CLASSE|CLASSE D'?EMPLOI|EMPLOI) 3\\b",
+   "titre": "Bois pour dehors, sans toucher le sol",
+   "dire": "Pour un bois exposé à la pluie, mais qui ne touche pas le sol.",
+   "sources": [
+    {
+     "titre": "Produits de préservation : classes d'emploi (lu en extrait)",
+     "editeur": "FCBA, Irabois",
+     "url": "https://www.biblio-bois.info/document/fiche-pob-produits-de-preservation-fcba-irabois/"
+    },
+    {
+     "titre": "Dégradation des ossatures bois (lu en extrait)",
+     "editeur": "AQC",
+     "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Pathologie-Batiment-B12-Degradation-Eau-Humidite-Enveloppes-Ossatures-Bois-AQC.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bois-4",
+   "sigle": "Bois classe 4",
+   "groupe": "Quincaillerie",
+   "motif": "\\b(?:BOIS (?:TRAITE )?CLASSE|CLASSE D'?EMPLOI|EMPLOI) 4\\b",
+   "titre": "Bois en contact avec le sol",
+   "dire": "Pour un bois qui touche le sol ou reste mouillé longtemps, comme un piquet.",
+   "sources": [
+    {
+     "titre": "Produits de préservation : classes d'emploi (lu en extrait)",
+     "editeur": "FCBA, Irabois",
+     "url": "https://www.biblio-bois.info/document/fiche-pob-produits-de-preservation-fcba-irabois/"
+    },
+    {
+     "titre": "Dégradation des ossatures bois (lu en extrait)",
+     "editeur": "AQC",
+     "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Pathologie-Batiment-B12-Degradation-Eau-Humidite-Enveloppes-Ossatures-Bois-AQC.pdf"
+    }
+   ]
+  },
+  {
+   "id": "acs",
+   "sigle": "ACS",
+   "groupe": "Plomberie",
+   "motif": "\\bACS\\b",
+   "titre": "Attestation pour l'eau potable",
+   "dire": "La pièce est prévue pour toucher l'eau que l'on boit.",
+   "fiche": "choisir-tube"
+  },
+  {
+   "id": "pn",
+   "sigle": "PN16",
+   "groupe": "Plomberie",
+   "motif": "\\bPN ?(\\d{1,2})\\b",
+   "titre": "Pression supportée",
+   "dire": "Prévu pour $1 bars au maximum. Une maison est autour de 3 bars.",
+   "fiche": "pression-coups-belier",
+   "sources": [
+    {
+     "titre": "Fiche technique de robinet PN16 (lu en extrait)",
+     "editeur": "Sonepar",
+     "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--67TTpM5V--/v1/documents/3969/fiche_technique_robinet_papillon_performance_lug_fonte_inox_nbr.pdf"
+    }
+   ]
+  },
+  {
+   "id": "filet-12-17",
+   "sigle": "12/17",
+   "groupe": "Plomberie",
+   "motif": "\\b12 ?[/X-] ?17\\b|(?<![\\d ] ?)\\b3/8\\b",
+   "titre": "Taille de filetage",
+   "dire": "C'est le 3/8 pouce. Le filetage mâle mesure environ 17 mm dehors.",
+   "fiche": "filetages"
+  },
+  {
+   "id": "filet-15-21",
+   "sigle": "15/21",
+   "groupe": "Plomberie",
+   "motif": "\\b15 ?[/X-] ?21\\b|(?<![\\d ] ?)\\b1/2\\b",
+   "titre": "Taille de filetage",
+   "dire": "C'est le 1/2 pouce. Le filetage mâle mesure environ 21 mm dehors.",
+   "fiche": "filetages"
+  },
+  {
+   "id": "filet-20-27",
+   "sigle": "20/27",
+   "groupe": "Plomberie",
+   "motif": "\\b20 ?[/X-] ?27\\b|(?<![\\d ] ?)\\b3/4\\b",
+   "titre": "Taille de filetage",
+   "dire": "C'est le 3/4 pouce. Le filetage mâle mesure environ 26 mm dehors.",
+   "fiche": "filetages"
+  },
+  {
+   "id": "filet-26-34",
+   "sigle": "26/34",
+   "groupe": "Plomberie",
+   "motif": "\\b26 ?[/X-] ?34\\b",
+   "titre": "Taille de filetage",
+   "dire": "C'est le 1 pouce. Le filetage mâle mesure environ 33 mm dehors.",
+   "fiche": "filetages"
+  },
+  {
+   "id": "m30",
+   "sigle": "M30 x 1,5",
+   "groupe": "Chauffage",
+   "motif": "\\bM ?30 ?X ?1\\.5\\b",
+   "titre": "Fixation de tête thermostatique",
+   "dire": "La bague fait 30 mm de diamètre : le montage le plus courant.",
+   "fiche": "robinet-thermostatique"
+  },
+  {
+   "id": "enplus",
+   "sigle": "ENplus, DINplus",
+   "groupe": "Chauffage",
+   "motif": "\\b(EN|DIN) ?PLUS\\b",
+   "titre": "Granulés certifiés",
+   "dire": "Des granulés de bois contrôlés. Les garder au sec.",
+   "fiche": "installer-poele-granules"
+  },
+  {
+   "id": "en14604",
+   "sigle": "EN 14604",
+   "groupe": "Chauffage",
+   "motif": "\\b14604\\b",
+   "titre": "Détecteur de fumée",
+   "dire": "La norme à chercher sur un détecteur de fumée, avec le marquage CE.",
+   "fiche": "detecteurs-co-fumee"
+  },
+  {
+   "id": "en50291",
+   "sigle": "EN 50291",
+   "groupe": "Chauffage",
+   "motif": "\\b50291\\b",
+   "titre": "Détecteur de monoxyde (CO)",
+   "dire": "La norme à chercher sur un détecteur de monoxyde. Il ne remplace pas le détecteur de fumée.",
+   "fiche": "detecteurs-co-fumee"
+  },
+  {
+   "id": "sds-plus",
+   "sigle": "SDS-plus",
+   "groupe": "Outillage",
+   "motif": "\\bSDS[ -]?(PLUS|\\+)",
+   "titre": "Queue de foret pour perforateur",
+   "dire": "Pour un perforateur SDS-plus seulement. Pas compatible avec le SDS-max.",
+   "fiche": "perceuse-visseuse-perforateur"
+  },
+  {
+   "id": "sds-max",
+   "sigle": "SDS-max",
+   "groupe": "Outillage",
+   "motif": "\\bSDS[ -]?MAX\\b",
+   "titre": "Queue de foret pour gros perforateur",
+   "dire": "Pour les gros perforateurs. Pas compatible avec le SDS-plus.",
+   "fiche": "perceuse-visseuse-perforateur"
+  },
+  {
+   "id": "hss",
+   "sigle": "HSS",
+   "groupe": "Outillage",
+   "motif": "\\bHSS\\b(?!-? ?CO)",
+   "titre": "Foret à métaux",
+   "dire": "Pour percer le métal. Pas pour le mur.",
+   "fiche": "forets-materiau"
+  },
+  {
+   "id": "hss-co",
+   "sigle": "HSS-Co",
+   "groupe": "Outillage",
+   "motif": "\\bHSS-? ?CO\\b",
+   "titre": "Foret au cobalt",
+   "dire": "Pour l'inox et les métaux durs : il supporte mieux la chaleur.",
+   "fiche": "forets-materiau"
+  },
+  {
+   "id": "grain",
+   "sigle": "P120",
+   "groupe": "Outillage",
+   "motif": "\\bP ?(\\d{2,3})\\b|\\bGRAIN ?(\\d{2,3})\\b",
+   "titre": "Grain du papier abrasif",
+   "dire": "Petit chiffre : ça arrache. Grand chiffre : ça lisse. 40 à 80 pour décaper, 120 pour lisser, 180 et plus pour finir.",
+   "fiche": "grains-abrasifs"
+  },
+  {
+   "id": "ffp1",
+   "sigle": "FFP1",
+   "groupe": "Outillage",
+   "motif": "\\bFFP ?1\\b",
+   "titre": "Masque à poussière",
+   "dire": "Il arrête au moins 80 % des poussières d'essai. Pour des poussières de bois ou de béton, prendre plus : FFP2 ou FFP3.",
+   "detail": "Il n'arrête ni les gaz ni les vapeurs.",
+   "fiche": "equipements-protection"
+  },
+  {
+   "id": "ffp2",
+   "sigle": "FFP2",
+   "groupe": "Outillage",
+   "motif": "\\bFFP ?2\\b",
+   "titre": "Masque à poussière",
+   "dire": "Il arrête au moins 94 % des poussières d'essai. Le minimum pour le bois. Pour le béton, le chêne ou le plomb : FFP3.",
+   "detail": "Il n'arrête ni les gaz ni les vapeurs.",
+   "fiche": "equipements-protection"
+  },
+  {
+   "id": "ffp3",
+   "sigle": "FFP3",
+   "groupe": "Outillage",
+   "motif": "\\bFFP ?3\\b",
+   "titre": "Masque à poussière",
+   "dire": "Il arrête au moins 99 % des poussières d'essai. Pour le béton, le plomb et le chêne.",
+   "detail": "Il n'arrête ni les gaz ni les vapeurs.",
+   "fiche": "equipements-protection"
+  },
+  {
+   "id": "ah",
+   "sigle": "4 Ah",
+   "groupe": "Outillage",
+   "motif": "\\b\\d+(\\.\\d)? ?AH\\b",
+   "titre": "Réserve de la batterie",
+   "dire": "Plus il y a d'ampères-heures, plus l'outil tient longtemps. 2 à 2,5 Ah pour les petits travaux, 4 Ah et plus pour scier ou poncer.",
+   "fiche": "batteries-outils"
+  },
+  {
+   "id": "ce",
+   "sigle": "CE",
+   "groupe": "Partout",
+   "motif": "\\bCE\\b",
+   "titre": "Marquage du fabricant",
+   "dire": "Le fabricant s'engage à respecter les règles européennes. Ce n'est pas une note de qualité.",
+   "sources": [
+    {
+     "titre": "Le marquage CE",
+     "editeur": "DGCCRF",
+     "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/marquage-ce-pour-des-achats-en-toute-tranquillite"
+    }
+   ]
+  },
+  {
+   "id": "nf",
+   "sigle": "NF",
+   "groupe": "Partout",
+   "motif": "\\bNF\\b(?! ?(EN|C|DTU|P)\\b)",
+   "titre": "Produit certifié",
+   "dire": "Un organisme indépendant a contrôlé le produit. C'est un choix du fabricant, pas une obligation.",
+   "sources": [
+    {
+     "titre": "Marquage CE et marque NF (lu en extrait)",
+     "editeur": "Legrand",
+     "url": "https://www.legrand.fr/pro/normes-et-reglementations/marquage-ce-certification-nf/marquage-ce-et-marque-de-conformite-nf-des-garanties-pour-vos-clients"
+    }
+   ]
+  },
+  {
+   "id": "cov",
+   "sigle": "A+",
+   "groupe": "Partout",
+   "motif": "(?<![A-Z0-9])A ?\\+(?!\\+)",
+   "titre": "Émissions dans l'air intérieur",
+   "dire": "Sur une colle, un mastic ou une peinture : très peu de polluants dans l'air de la pièce. L'échelle va de A+ à C.",
+   "sources": [
+    {
+     "titre": "Étiquetage des produits de construction",
+     "editeur": "Ministère de la Transition écologique",
+     "url": "https://www.ecologie.gouv.fr/politiques-publiques/etiquetage-produits-construction"
+    }
+   ]
+  }
+ ]
+}

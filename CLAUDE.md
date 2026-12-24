@@ -20,6 +20,8 @@ PWA statique en français pour un conseiller de vente : trouver une réponse fia
 
 Pas de logo ni de nom d'enseigne de bricolage, pas de prix, pas d'information interne ou personnelle.
 
+Outil à usage personnel : ne rien ajouter qui le fasse connaître à un client (QR code du site, lien, nom). Les pages montrées au client sont dans `NEUTRES` (`js/app.js`), et le partage envoie le texte seul.
+
 ## Publication
 
 - **Demander l'accord avant chaque push.**
@@ -28,10 +30,12 @@ Pas de logo ni de nom d'enseigne de bricolage, pas de prix, pas d'information in
 ## Technique
 
 - HTML, CSS et JavaScript sans framework ni dépendance, sans étape de construction. Hébergé sur GitHub Pages, donc **chemins relatifs partout**.
-- `js/app.js` : pages et navigation par `#/…`. `js/recherche.js` : recherche. `js/stockage.js` : données du téléphone (clés `amb:`). `js/calculateurs.js` : calculs. `js/schemas.js` : schémas SVG. `js/pieces.js` : pièces à reconnaître. `js/etapes.js` : scènes des pas à pas.
+- `js/app.js` : pages et navigation par `#/…`. `js/recherche.js` : recherche. `js/stockage.js` : données du téléphone (clés `amb:`). `js/calculateurs.js` : calculs. `js/schemas.js` : schémas SVG. `js/pieces.js` : pièces à reconnaître. `js/etapes.js` : scènes des pas à pas. `js/regle.js` : règle à l'écran. `js/etiquettes.js` : lecture des marquages. `js/qr.js` : dessin des QR codes.
+- `js/coffre.js` : « Mes accès », chiffré sur le téléphone. Ne jamais mettre son contenu dans l'export, la recherche, une adresse ou un message d'erreur.
 - `sw.js` : tout est servi depuis le cache, puis comparé au site à l'ouverture. Pas de numéro de version à changer. Nouveau fichier : l'ajouter à `FICHIERS`. Ne jamais supprimer d'autres caches que le sien : l'adresse peut être partagée avec d'autres sites.
 - Tout texte venant de `data/` ou des notes passe par `esc()`.
 - `data/reperes.json` reprend des chiffres des fiches : si une fiche change, corriger aussi les tableaux et `data/calculateurs.json`.
+- `data/pannes.json` et `data/etiquettes.json` reprennent aussi des chiffres des fiches : les corriger ensemble.
 - `data/urgence.json` reprend la fiche `gestes-urgence` : changer les deux ensemble. Le bouton Urgence reste visible sur toutes les pages.
 - Question mal comprise par la recherche : l'ajouter à `outils/recherches.json`, puis corriger `data/synonymes.json`.
 - Contenu dans `data/`, code ailleurs. Format des fiches : voir `README.md`.

@@ -1,6 +1,37 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-terrain",
+   "date": "2026-12-24",
+   "titre": "Règle, pannes, étiquettes et langues",
+   "points": [
+    "Règle à l'écran, à régler une fois avec une carte bancaire.",
+    "Trouver la panne : 14 pannes, en oui ou non.",
+    "Lire une étiquette : IP44, A2, SDS-plus, classe II…",
+    "Phrases utiles en 6 langues.",
+    "Mes accès, dans Plus : deux QR codes chiffrés, seulement sur ce téléphone.",
+    "Le nom de l'application n'apparaît plus sur les pages montrées au client."
+   ],
+   "liens": [
+    [
+     "#/pannes",
+     "Trouver la panne"
+    ],
+    [
+     "#/etiquette",
+     "Lire une étiquette"
+    ],
+    [
+     "#/regle",
+     "Ouvrir la règle"
+    ],
+    [
+     "#/langues",
+     "Voir les langues"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-24-coco",
    "date": "2026-12-24",
    "titre": "Coco-Brico, le nouveau nom",

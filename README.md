@@ -83,3 +83,10 @@ Les favoris, les notes, les questions sans réponse, le carnet et les paniers co
 ## Ajouter un fichier
 
 Un nouveau fichier dans `css`, `js`, `data` ou `icones` doit être ajouté à la liste `FICHIERS` de `sw.js`, sinon il manquera hors ligne. Le contrôle le signale.
+
+## Outils de terrain
+
+- `data/pannes.json` : `arbre` est une question (`q`, `aide`, `oui`, `non`) ou une cause (`cause`, `faire`, `fiche`, `pro`).
+- `data/etiquettes.json` : `motif` reconnaît le texte tapé (majuscules, sans accent, virgule changée en point). `$1` reprend ce qui a été lu. Il faut une `fiche` ou des `sources`.
+- `data/langues.json` : chaque phrase et chaque choix sont traduits dans toutes les langues. Traductions non relues par des personnes dont c'est la langue.
+- « Mes accès » : le texte des deux QR codes est chiffré (PBKDF2 puis AES-GCM) avec un code choisi sur le téléphone. Il n'est jamais envoyé ni exporté. Code oublié : tout effacer.

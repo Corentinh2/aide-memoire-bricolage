@@ -4,6 +4,9 @@ import { afficherCalculs } from './calculateurs.js';
 import { SCHEMAS, animerSchema } from './schemas.js';
 import { PIECES, MATIERES } from './pieces.js';
 import { SCENES, apercu } from './etapes.js';
+import { pageRegle } from './regle.js';
+import { pageCoffre } from './coffre.js';
+import { lireEtiquette } from './etiquettes.js';
 
 const vue = document.getElementById('vue');
 // Espace insécable avant ? ! : ; » et entre un nombre et son unité.
@@ -19,6 +22,7 @@ const DESSINS = {
   outillage: 'M3 6h11v6H3zM14 8h3v2h-3M17 9h4M5 12l-1 8h5l1-8'
 };
 const DESSINS_OUTILS = {
+  pannes: 'M12 3v4M12 7l-6 5v3M12 7l6 5v3M3.500 18h5M15.500 18h5M6 15.500v5M18 15.500v5', etiquette: 'M3 12V4h8l10 10-8 8zM7.500 8v.5', regle: 'M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4', langues: 'M3 4h11v8H8l-3 3v-3H3zM11 15v2h5l3 3v-3h2V9h-4M6 8h5',
   reconnaitre: 'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.500 14.500L21 21M7.500 10h5M10 7.500v5', pas: 'M3 20h6v-5h6v-5h6V5M3 20v-1M12 6l2-2 2 2M14 4v4',
   calculs: 'M5 3h14v18H5zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2', reperes: 'M4 5h16v14H4zM4 10h16M10 5v14', paniers: 'M3 5h3l2 10h10l2-7H7M10 19v.5M17 19v.5',
   dictionnaire: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h4', questions: 'M8 9a4 4 0 1 1 6 3.500c-1.500 1-2 1.500-2 3M12 19v.5', situations: 'M4 5h16v11H11l-4 4v-4H4zM8 9h8M8 12h5'
@@ -29,7 +33,7 @@ const dessin = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path pathLengt
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const vibrer = () => { if (!calme()) navigator.vibrate?.(12); };
 let situations = [], paniers = [], rayons = [], avertissements = {}, fiches = [], chercher = () => [], calculs = null, requete = '', invite = null;
-let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, familles = [], guides = [], chercherOutils = () => [], chercherUrgence = () => [];
+let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, familles = [], guides = [], pannes = [], etiquettes = { entrees: [] }, langues = { langues: [], phrases: [] }, quitter = null, chercherOutils = () => [], chercherUrgence = () => [];
 const CALCULS = { radiateur: 'Puissance de radiateur', cable: 'Câble et disjoncteur', cheville: 'Choix de cheville', filetage: 'Convertir un filetage', 'chauffe-eau': 'Taille de chauffe-eau', pente: "Pente d'évacuation", mastic: 'Cartouches de mastic', enduit: "Quantité d'enduit", vis: 'Chevilles et vis' };
 const jour = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
 
@@ -41,11 +45,10 @@ const champ = () => `<div class="recherche"><input id="q" type="search" enterkey
 
 /* ---------- pages ---------- */
 const compte = id => { const n = fiches.filter(f => f.rayon === id).length; return n ? `${n} fiche${n > 1 ? 's' : ''}` : 'bientôt'; };
-// Partage par le téléphone, sinon copie dans le presse-papiers.
-async function partager(titre, texte, chemin, etat) {
-  const url = chemin ? location.href.split('#')[0].split('?')[0] + chemin : '';
-  if (navigator.share) { try { await navigator.share({ title: titre, text: texte, ...(url && { url }) }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-  try { await navigator.clipboard.writeText(texte + (url ? '\n' + url : '')); etat.textContent = 'Texte copié : il suffit de le coller dans un message.'; }
+// Partage par le téléphone, sinon copie. Le texte seul : ni le nom ni l'adresse de l'application (usage personnel).
+async function partager(titre, texte, etat) {
+  if (navigator.share) { try { await navigator.share({ title: titre, text: texte }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(texte); etat.textContent = 'Texte copié : il suffit de le coller dans un message.'; }
   catch { etat.textContent = 'Partage impossible sur cet appareil.'; }
 }
 function accueil() {
@@ -106,7 +109,7 @@ function pageFiche(id) {
   const total = (JSON.stringify(f).match(/"(?:reponseA|a)Verifier":true/g) || []).length;
   const date = d => d.split('-').reverse().join('/');
   const visent = (l, chemin, nom) => l.filter(x => x.fiches.includes(id)).map(x => entree(`#/${chemin}/${x.id}`, x.titre, nom)).join('');
-  const aider = guides.filter(g => g.fiche === id).map(g => entree('#/pas/' + g.id, g.titre, 'Pas à pas dessiné')).join('') + familles.filter(x => x.pieces.some(y => y.fiche === id)).map(x => entree('#/reconnaitre/' + x.id, x.titre, 'Reconnaître la pièce')).join('') + visent(reperes.tableaux, 'repere', 'Tableau') + visent(reperes.schemas, 'repere', 'Schéma') + visent(reperes.comparatifs, 'repere', 'Comparatif')
+  const aider = pannes.filter(p => JSON.stringify(p.arbre).includes(`"fiche":"${id}"`)).slice(0, 2).map(p => entree('#/panne/' + p.id, p.titre, 'Trouver la panne')).join('') + guides.filter(g => g.fiche === id).map(g => entree('#/pas/' + g.id, g.titre, 'Pas à pas dessiné')).join('') + familles.filter(x => x.pieces.some(y => y.fiche === id)).map(x => entree('#/reconnaitre/' + x.id, x.titre, 'Reconnaître la pièce')).join('') + visent(reperes.tableaux, 'repere', 'Tableau') + visent(reperes.schemas, 'repere', 'Schéma') + visent(reperes.comparatifs, 'repere', 'Comparatif')
     + Object.entries(liens.calculs).filter(([, l]) => l.includes(id)).map(([c]) => entree(`#/calculs/${c}`, CALCULS[c], 'Calcul')).join('') + visent(paniers, 'panier', 'Panier complet');
   vue.innerHTML = `<article class="fiche"><div class="entete"><a class="bouton" href="#/rayon/${f.rayon}">‹ ${esc(rayonDe(f).nom)}</a>
     <button type="button" class="bouton" id="fav" aria-pressed="${S.estFavori(id)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.5 5.2 5.7.8-4.1 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.8z"/></svg>Favori</button></div>
@@ -128,7 +131,7 @@ function pageFiche(id) {
     <h2><label for="note">Ma note</label></h2><textarea id="note" placeholder="Enregistrée sur cet appareil uniquement">${esc(S.note(id))}</textarea><p class="doux" id="etat" aria-live="polite"></p>
     <p class="doux">Fiche vérifiée le ${date(f.verifieLe)}. Informations indicatives : la notice du fabricant et les textes en vigueur priment.</p></div></div></article>`;
   vue.querySelector('#fav').onclick = e => { const b = e.currentTarget, oui = S.basculerFavori(id); b.setAttribute('aria-pressed', oui); b.classList.toggle('saute', oui); vibrer(); };
-  vue.querySelector('#partager').onclick = () => partager(f.titre, texteFiche(f), `#/fiche/${id}`, vue.querySelector('#partage'));
+  vue.querySelector('#partager').onclick = () => partager(f.titre, texteFiche(f), vue.querySelector('#partage'));
   vue.querySelector('#note').oninput = e => { vue.querySelector('#etat').textContent = S.enregistrerNote(id, e.target.value) ? 'Note enregistrée' : 'Enregistrement impossible : stockage plein ou bloqué'; };
   vue.querySelectorAll('.ref').forEach(b => b.onclick = () => {
     const li = vue.querySelectorAll('#sources li')[b.dataset.source - 1]; li.closest('details').open = true;
@@ -205,7 +208,7 @@ function pageQuestions() {
   vue.querySelectorAll('[data-id]').forEach(c => c.onchange = () => { S.basculerQuestion(c.dataset.id); pageQuestions(); });
   // Deux appuis pour supprimer : le premier demande confirmation.
   vue.querySelectorAll('[data-suppr]').forEach(b => b.onclick = () => { if (b.dataset.sur) { S.supprimerQuestion(b.dataset.suppr); pageQuestions(); } else { b.dataset.sur = '1'; b.textContent = 'Supprimer ?'; } });
-  const env = vue.querySelector('#envoyer'); if (env) env.onclick = () => partager('Questions sans réponse', ouvertes.map(q => '- ' + q.texte).join('\n'), '', etat);
+  const env = vue.querySelector('#envoyer'); if (env) env.onclick = () => partager('Questions sans réponse', ouvertes.map(q => '- ' + q.texte).join('\n'), etat);
   vue.querySelector('#carnet').oninput = e => { vue.querySelector('#etat-carnet').textContent = S.enregistrerCarnet(e.target.value) ? 'Carnet enregistré' : 'Enregistrement impossible : stockage plein ou bloqué'; };
 }
 // Urgence : gestes repris de la fiche « Gestes d'urgence ». Contenu dans data/urgence.json.
@@ -258,15 +261,60 @@ function pagePanier(id) {
   vue.querySelector('#partager').onclick = () => {
     const pris = new Set(S.coches(id)), g = p.groupes.map(x => ({ nom: x.nom, articles: x.articles.filter(a => !pris.has(a)) })).filter(x => x.articles.length);
     const etat = vue.querySelector('#partage'); if (!g.length) { etat.textContent = 'Tout est coché : rien à partager.'; return; }
-    partager(p.titre, [p.titre + (pris.size ? ' : reste à prendre' : ''), ...g.map(x => x.nom + '\n' + x.articles.map(a => '- ' + a).join('\n'))].join('\n\n'), '', etat);
+    partager(p.titre, [p.titre + (pris.size ? ' : reste à prendre' : ''), ...g.map(x => x.nom + '\n' + x.articles.map(a => '- ' + a).join('\n'))].join('\n\n'), etat);
   };
   vue.querySelector('#vider').onclick = () => { cases.forEach(c => c.checked = false); garder(); };
+}
+// Trouver la panne : une question en oui ou non par écran. Contenu dans data/pannes.json.
+function pagePannes() {
+  vue.innerHTML = `<h1>Trouver la panne</h1><p class="doux">Répondre par oui ou non, jusqu'à la cause probable.</p><ul class="liste">${pannes.map(p => entree('#/panne/' + p.id, p.titre, p.detail)).join('')}</ul>`;
+}
+function pagePanne(id, chemin = '') {
+  const p = pannes.find(x => x.id === id); if (!p || !/^[on]*$/.test(chemin)) return introuvable();
+  let n = p.arbre; const dits = []; for (const r of chemin) { dits.push([n.q, r === 'o' ? 'Oui' : 'Non']); n = r === 'o' ? n.oui : n.non; if (!n) return introuvable(); }
+  const base = '#/panne/' + id, haut = `<div class="entete"><a class="bouton" href="${chemin ? base + (chemin.length > 1 ? '/' + chemin.slice(0, -1) : '') : '#/pannes'}">‹ Retour</a>${chemin ? `<a class="bouton" href="${base}">Recommencer</a>` : ''}</div><p class="fil">${esc(p.titre)}</p>`;
+  if (n.q) { vue.innerHTML = `${haut}<h1 class="question">${esc(n.q)}</h1>${n.aide ? `<p class="grand-texte">${esc(n.aide)}</p>` : ''}${p.alerte && !chemin ? `<p class="alerte" role="note">${esc(p.alerte)}</p>` : ''}
+    <div class="ouinon"><a class="bouton plein" href="${base}/${chemin}o">Oui</a><a class="bouton plein" href="${base}/${chemin}n">Non</a></div>`; return; }
+  const f = fiches.find(x => x.id === n.fiche);
+  vue.innerHTML = `${haut}<p class="doux">Cause probable</p><h1>${esc(n.cause)}</h1>${f.avertissement ? `<p class="alerte" role="note">${esc(avertissements[f.avertissement])}</p>` : ''}${n.pro ? '<p class="note"><b>Faire venir un professionnel</b> si ces gestes ne suffisent pas.</p>' : ''}
+    <h2>Que faire</h2><ol class="grand">${n.faire.map(x => `<li>${esc(x)}</li>`).join('')}</ol><h2>Détails et sources</h2>${liste([f])}
+    <h2>Réponses données</h2><ul class="doux">${dits.map(([q, r]) => `<li>${esc(q)} <b>${r}</b></li>`).join('')}</ul>`;
+}
+// Lire une étiquette : le texte tapé est comparé à data/etiquettes.json.
+let etiquette = '';
+function pageEtiquette(id) {
+  const e = etiquettes.entrees.find(x => x.id === id); if (id && !e) return introuvable(); if (e) etiquette = e.sigle;
+  const groupes = [...new Set(etiquettes.entrees.map(x => x.groupe))];
+  vue.innerHTML = `<h1>Lire une étiquette</h1><div class="recherche"><input id="et" type="search" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Ce qui est écrit sur l'emballage" placeholder="IP44, A2, SDS-plus…" value="${esc(etiquette)}"></div><div id="res" aria-live="polite"></div>
+    ${groupes.map(g => `<h2>${esc(g)}</h2><div class="puces">${g === 'Électricité' ? '<button type="button" class="bouton" data-et="IP44">IP44</button><button type="button" class="bouton" data-et="IK08">IK08</button>' : ''}${etiquettes.entrees.filter(x => x.groupe === g).map(x => `<button type="button" class="bouton" data-et="${esc(x.sigle)}">${esc(x.sigle)}</button>`).join('')}</div>`).join('')}`;
+  const c = vue.querySelector('#et'), res = vue.querySelector('#res');
+  const maj = () => {
+    etiquette = c.value; const l = lireEtiquette(etiquette, etiquettes);
+    res.innerHTML = l.map(x => `<section class="lue"><h2>${esc(x.sigle)} : ${esc(x.titre)}</h2><p class="grand-texte">${esc(x.dire)}</p>${x.detail ? `<p class="doux">${esc(x.detail)}</p>` : ''}${x.fiche ? liste(parId([x.fiche])) : ''}${x.sources ? `<p class="sources">${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.editeur)} : ${esc(s.titre)}</a>`).join('<br>')}</p>` : ''}</section>`).join('')
+      || (etiquette.trim().length > 1 ? '<p class="vide">Marquage inconnu. Vérifier la saisie, ou regarder la notice.</p>' : '');
+  };
+  c.oninput = maj; vue.querySelectorAll('[data-et]').forEach(b => b.onclick = () => { c.value = b.dataset.et; maj(); scrollTo(0, 0); }); maj();
+}
+// Phrases en plusieurs langues, à montrer en grand. Contenu dans data/langues.json.
+function pageLangues(id, ph) {
+  const l = langues.langues.find(x => x.id === id), p = langues.phrases.find(x => x.id === ph); if ((id && !l) || (ph && !p)) return introuvable();
+  if (!l) { vue.innerHTML = `<h1>Autres langues</h1><p class="doux">Choisir la langue du client.</p><ul class="liste choix">${langues.langues.map(x => entree('#/langues/' + x.id, x.nom, x.fr)).join('')}</ul>`; return; }
+  const att = `lang="${l.id}" dir="${l.rtl ? 'rtl' : 'ltr'}"`;
+  if (!p) { vue.innerHTML = `<div class="entete"><a class="bouton" href="#/langues">‹ Langues</a></div><h1>${esc(l.fr)}</h1>${[...new Set(langues.phrases.map(x => x.groupe))].map(g => `<h2>${esc(g)}</h2><ul class="liste">${langues.phrases.filter(x => x.groupe === g).map(x => entree(`#/langues/${id}/${x.id}`, x.fr)).join('')}</ul>`).join('')}`; return; }
+  const bouton = (t, fr) => `<button type="button" class="bouton" aria-pressed="false"><b ${att}>${esc(t)}</b><small>${esc(fr)}</small></button>`;
+  vue.innerHTML = `${p.dessins ? MATIERES : ''}<div class="entete"><a class="bouton" href="#/langues/${id}">‹ Phrases</a><button type="button" class="bouton" id="dire" hidden>Écouter</button></div><p class="traduit" ${att}>${esc(p.t[id])}</p><p class="doux">${esc(p.fr)}</p>
+    ${p.oui || p.choix ? `<div class="reponses">${p.oui ? bouton(l.oui, 'Oui') + bouton(l.non, 'Non') : p.choix.map(c => bouton(c.t[id], c.fr)).join('')}</div>` : ''}${p.dessins ? `<div class="cartes">${familles.map(f => carte('#/reconnaitre/' + f.id, PIECES[f.image], f.titre)).join('')}</div>` : ''}`;
+  const br = [...vue.querySelectorAll('.reponses button')]; br.forEach(b => b.onclick = () => br.forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')));
+  // Lecture à voix haute seulement si le téléphone a une voix installée pour cette langue.
+  const dire = vue.querySelector('#dire'), voix = () => speechSynthesis.getVoices().find(v => v.localService && v.lang.toLowerCase().startsWith(id));
+  if ('speechSynthesis' in window) { const maj = () => { dire.hidden = !voix(); }; maj(); speechSynthesis.onvoiceschanged = maj; quitter = () => { speechSynthesis.onvoiceschanged = null; speechSynthesis.cancel(); };
+    dire.onclick = () => { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(p.t[id]); u.voice = voix(); u.lang = u.voice.lang; u.rate = .9; speechSynthesis.speak(u); }; }
 }
 function pageOutils() {
   const ouvertes = S.questions().filter(q => !q.faite).length;
   const t = (page, nom, detail) => `<a class="tuile" href="#/${page}">${dessin(DESSINS_OUTILS[page])}<div><b>${nom}</b><span>${detail}</span></div></a>`;
-  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('reconnaitre', 'Reconnaître', 'Une pièce, une vis, un culot')}${t('pas', 'Pas à pas', `${guides.length} guides dessinés`)}${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
-    ${t('questions', 'Questions', ouvertes ? `${ouvertes} à chercher` : 'Sans réponse, et carnet')}${t('dictionnaire', 'Dictionnaire', 'Le vrai nom des produits')}${t('situations', 'Quoi demander', 'Les bonnes questions')}</div>
+  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('reconnaitre', 'Reconnaître', 'Une pièce, une vis, un culot')}${t('pas', 'Pas à pas', `${guides.length} guides dessinés`)}${t('pannes', 'Trouver la panne', `${pannes.length} pannes, en oui ou non`)}${t('etiquette', 'Lire une étiquette', 'IP44, A2, classe II…')}${t('regle', 'Règle', 'Mesurer sur l\'écran')}${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
+    ${t('questions', 'Questions', ouvertes ? `${ouvertes} à chercher` : 'Sans réponse, et carnet')}${t('dictionnaire', 'Dictionnaire', 'Le vrai nom des produits')}${t('situations', 'Quoi demander', 'Les bonnes questions')}${t('langues', 'Autres langues', `${langues.langues.length} langues, phrases utiles`)}</div>
     <h2>Aller droit au calcul</h2><ul class="liste double">${Object.entries(CALCULS).map(([c, n]) => entree('#/calculs/' + c, n)).join('')}</ul>`;
 }
 async function pageCalculs(id) {
@@ -276,8 +324,8 @@ async function pageCalculs(id) {
 function pagePlus() {
   const installe = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   vue.innerHTML = `<h1>Plus</h1><h2>Affichage</h2><div class="rangee">${[['', 'Automatique'], ['clair', 'Clair'], ['sombre', 'Sombre']].map(([v, t]) => `<button type="button" class="bouton" data-theme-choix="${v}" aria-pressed="${S.theme() === v}">${t}</button>`).join('')}</div>
-    <div class="rangee"><a class="bouton" href="#/questions">Questions et carnet</a><a class="bouton" href="#/nouveautes">Quoi de neuf</a></div>
-    <h2>Mes notes et favoris</h2><p>Notes, questions, carnet et favoris restent sur cet appareil. Les exporter de temps en temps sert de sauvegarde.</p>
+    <div class="rangee"><a class="bouton" href="#/questions">Questions et carnet</a><a class="bouton" href="#/nouveautes">Quoi de neuf</a><a class="bouton" href="#/acces">Mes accès</a></div>
+    <h2>Mes notes et favoris</h2><p>Notes, questions, carnet et favoris restent sur cet appareil. Les exporter de temps en temps sert de sauvegarde. « Mes accès » n'est jamais exporté.</p>
     <div class="rangee"><button type="button" class="bouton plein" id="exp">Exporter</button><button type="button" class="bouton" id="imp">Importer</button><input type="file" id="fic" accept=".json,application/json" hidden></div><p id="etat" aria-live="polite"></p>
     <h2>Installer sur le téléphone</h2>${installe ? '<p>L\'application est installée.</p>' : `${invite ? '<p><button type="button" class="bouton plein" id="inst">Installer</button></p>' : ''}<p><b>Android (Chrome) :</b> menu ⋮, puis « Ajouter à l'écran d'accueil ».</p><p><b>iPhone (Safari) :</b> bouton Partager, puis « Sur l'écran d'accueil ».</p>`}
     <h2>À propos</h2><p><b>Coco-Brico</b> : aide-mémoire personnel et indépendant, sans lien avec une enseigne. ${fiches.length} fiche${fiches.length > 1 ? 's' : ''}. Les points marqués ${verif} ne sont pas confirmés par une source suffisante.</p>`;
@@ -301,17 +349,22 @@ function pagePlus() {
 }
 
 /* ---------- navigation ---------- */
-const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', reconnaitre: 'outils', piece: 'outils', pas: 'outils', nouveautes: 'plus' };
+const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', reconnaitre: 'outils', piece: 'outils', pas: 'outils', pannes: 'outils', panne: 'outils', etiquette: 'outils', regle: 'outils', langues: 'outils', nouveautes: 'plus', acces: 'plus' };
+// Pages qu'un client peut voir : le nom de l'application n'y apparaît pas.
+const NEUTRES = ['client', 'pas', 'piece', 'reconnaitre', 'repere', 'langues', 'regle', 'pannes', 'panne', 'etiquette', 'acces'];
 const chemins = [], positions = new Map(); let ici = null;
 function naviguer() {
   // Retour en arrière : la page glisse dans l'autre sens et reprend sa position.
   const cible = location.hash || '#/', premier = ici === null; if (!premier) positions.set(ici, scrollY);
   const retour = chemins.length > 1 && chemins[chemins.length - 2] === cible;
   if (retour) chemins.pop(); else if (cible !== ici) chemins.push(cible); if (chemins.length > 60) chemins.shift(); ici = cible;
+  quitter?.(); quitter = null;
   const [page = '', id, suite] = location.hash.replace(/^#\/?/, '').split('/');
   ({ '': accueil, recherche: pageRecherche, rayon: pageRayon, fiche: pageFiche, favoris: pageFavoris, calculs: pageCalculs, plus: pagePlus,
     situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier, outils: pageOutils, reconnaitre: pageReconnaitre, piece: pagePiece, pas: pagePas,
-    client: pageClient, urgence: pageUrgence, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes }[page] || introuvable)(id, suite);
+    client: pageClient, urgence: pageUrgence, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes,
+    pannes: pagePannes, panne: pagePanne, etiquette: pageEtiquette, langues: pageLangues, regle: m => pageRegle(vue, esc, reperes.tableaux.find(x => x.id === 'filetages').lignes, m), acces: () => { quitter = pageCoffre(vue, esc); } }[page] || introuvable)(id, suite);
+  document.body.classList.toggle('neutre', NEUTRES.includes(page));
   document.querySelectorAll('.barre a,.tete .urgence').forEach(a => a.dataset.nav === (ONGLETS[page] || page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (!id || !['calculs', 'urgence'].includes(page)) window.scrollTo(0, 0);
   if (!premier && !calme()) vue.animate([{ opacity: 0, transform: `translateX(${retour ? -18 : 18}px)` }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'cubic-bezier(.2,.7,.3,1)' });
@@ -351,8 +404,8 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
 (async () => {
   serviceWorker();
   try {
-    const [r, s, q, p, rep, li, nv, ur, pi, et] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence', 'pieces', 'etapes'].map(x => json(`data/${x}.json`)));
-    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur; familles = pi.familles; guides = et.guides;
+    const [r, s, q, p, rep, li, nv, ur, pi, et, pa, eq, la] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence', 'pieces', 'etapes', 'pannes', 'etiquettes', 'langues'].map(x => json(`data/${x}.json`)));
+    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur; familles = pi.familles; guides = et.guides; pannes = pa.pannes; etiquettes = eq; langues = la;
     rayons = r.rayons; avertissements = r.avertissements;
     fiches = (await Promise.all(rayons.map(async x => (await json(`data/${x.id}.json`)).fiches.map(f => ({ ...f, rayon: x.id }))))).flat();
     chercher = creerIndex(fiches, s.groupes, sousCat, s.expressions);
@@ -360,7 +413,7 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
     chercherUrgence = creerIndex(urgence.cas.map(k => ({ id: k.id, titre: '', nom: k.titre })), [], () => '', Object.fromEntries(urgence.cas.map(k => [k.id, k.mots])));
     // Mêmes règles de recherche pour les tableaux, schémas, calculs, paniers et le dictionnaire.
     const outil = (lien, titre, detail, motsCles, synonymes = []) => ({ id: lien + titre, lien, titre, detail, motsCles, synonymes });
-    const outils = [...guides.map(g => outil('#/pas/' + g.id, g.titre, 'Pas à pas dessiné', [])), ...familles.flatMap(f => [outil('#/reconnaitre/' + f.id, f.titre, 'Reconnaître la pièce', []), ...f.pieces.map(x => ({ ...outil('#/piece/' + x.id, x.nom, 'Pièce · ' + x.signe, [f.titre]), reponse: x.pour }))]), ...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),
+    const outils = [...pannes.map(p => outil('#/panne/' + p.id, p.titre, 'Trouver la panne', p.motsCles)), ...etiquettes.entrees.map(x => outil('#/etiquette/' + x.id, x.sigle, 'Étiquette · ' + x.titre, [])), ...guides.map(g => outil('#/pas/' + g.id, g.titre, 'Pas à pas dessiné', [])), ...familles.flatMap(f => [outil('#/reconnaitre/' + f.id, f.titre, 'Reconnaître la pièce', []), ...f.pieces.map(x => ({ ...outil('#/piece/' + x.id, x.nom, 'Pièce · ' + x.signe, [f.titre]), reponse: x.pour }))]), ...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),
       ...reperes.tableaux.map(x => outil('#/repere/' + x.id, x.titre, 'Tableau', x.motsCles)), ...reperes.comparatifs.map(x => outil('#/repere/' + x.id, x.titre, 'Comparatif', x.motsCles)),
       ...reperes.schemas.map(x => outil('#/repere/' + x.id, x.titre, 'Schéma', x.motsCles)), ...Object.entries(CALCULS).map(([c, t]) => outil('#/calculs/' + c, t, 'Calcul', [])),
       ...paniers.map(x => outil('#/panier/' + x.id, x.titre, 'Panier complet', []))];

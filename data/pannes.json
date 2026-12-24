@@ -1,0 +1,791 @@
+{
+ "pannes": [
+  {
+   "id": "radiateur",
+   "titre": "Radiateur à eau froid",
+   "detail": "Un seul, en haut, en bas",
+   "motsCles": [
+    "radiateur froid",
+    "chauffe mal",
+    "radiateur chauffe pas"
+   ],
+   "arbre": {
+    "q": "Tous les radiateurs sont-ils froids ?",
+    "aide": "Commencer par en toucher plusieurs.",
+    "oui": {
+     "q": "La pression est-elle sous 1 bar au manomètre ?",
+     "aide": "La lire à froid, sur la chaudière.",
+     "oui": {
+      "cause": "Il manque de l'eau dans le circuit",
+      "faire": [
+       "Chaudière arrêtée et froide, ouvrir très doucement le robinet de remplissage.",
+       "Refermer à fond vers 1,5 bar, en suivant la notice.",
+       "Si la pression retombe souvent, faire venir un chauffagiste."
+      ],
+      "fiche": "chaudiere-pression"
+     },
+     "non": {
+      "cause": "Thermostat, circulateur ou chaudière",
+      "faire": [
+       "Vérifier le réglage du thermostat.",
+       "Sinon, appeler un chauffagiste."
+      ],
+      "fiche": "radiateur-chauffe-mal",
+      "pro": true
+     }
+    },
+    "non": {
+     "q": "Est-il froid en haut et chaud en bas ?",
+     "oui": {
+      "cause": "Il y a de l'air",
+      "faire": [
+       "Chauffage arrêté et radiateurs froids, purger jusqu'à ce que l'eau coule.",
+       "Vérifier ensuite la pression de la chaudière."
+      ],
+      "fiche": "purger-radiateur"
+     },
+     "non": {
+      "q": "Est-il froid en bas et chaud en haut ?",
+      "oui": {
+       "cause": "Il y a des boues dans le radiateur",
+       "faire": [
+        "Purger ne suffira pas.",
+        "Prévoir un désembouage."
+       ],
+       "fiche": "desembouer-chauffage"
+      },
+      "non": {
+       "q": "Est-il froid partout ?",
+       "oui": {
+        "cause": "La tige du robinet est sans doute coincée",
+        "faire": [
+         "Retirer la tête du robinet.",
+         "Appuyer doucement sur la tige, sans la tirer avec une pince.",
+         "Si elle ne revient pas, le corps du robinet est à remplacer."
+        ],
+        "fiche": "radiateur-chauffe-mal"
+       },
+       "non": {
+        "cause": "Les premiers radiateurs prennent tout le débit",
+        "faire": [
+         "Équilibrer : réduire le débit des radiateurs les plus proches de la chaudière."
+        ],
+        "fiche": "radiateur-chauffe-mal"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "chaudiere",
+   "titre": "Chaudière qui perd sa pression",
+   "detail": "Remise en eau trop souvent",
+   "motsCles": [
+    "pression chaudiere",
+    "chaudiere baisse",
+    "manometre"
+   ],
+   "alerte": "Odeur de gaz : ne pas chercher la panne. Sortir, puis appeler le 0 800 47 33 33 depuis dehors.",
+   "arbre": {
+    "q": "Faut-il remettre de l'eau plus de deux fois par an ?",
+    "oui": {
+     "q": "Voit-on une fuite sur un radiateur ou un tuyau ?",
+     "oui": {
+      "cause": "Une fuite sur le circuit",
+      "faire": [
+       "Raccord qui goutte : couper, resserrer avec deux clés, puis changer le joint.",
+       "Remettre ensuite la pression à froid, vers 1,5 bar."
+      ],
+      "fiche": "trouver-fuite"
+     },
+     "non": {
+      "q": "La pression monte-t-elle beaucoup quand ça chauffe ?",
+      "aide": "Vers 2 bars en chauffe, c'est normal.",
+      "oui": {
+       "cause": "Vase d'expansion sans doute dégonflé",
+       "faire": [
+        "C'est la cause la plus fréquente.",
+        "À faire contrôler par un chauffagiste."
+       ],
+       "fiche": "chaudiere-pression",
+       "pro": true
+      },
+      "non": {
+       "cause": "Soupape, robinet de remplissage ou défaut interne",
+       "faire": [
+        "Vérifier que le robinet de remplissage est bien fermé.",
+        "Ne jamais boucher une soupape qui goutte.",
+        "Faire contrôler par un chauffagiste."
+       ],
+       "fiche": "chaudiere-pression",
+       "pro": true
+      }
+     }
+    },
+    "non": {
+     "cause": "C'est normal",
+     "faire": [
+      "Un ou deux appoints par an suffisent.",
+      "À froid, viser 1 à 1,5 bar."
+     ],
+     "fiche": "chaudiere-pression"
+    }
+   }
+  },
+  {
+   "id": "courant",
+   "titre": "Le courant saute",
+   "detail": "Disjoncteur ou différentiel",
+   "motsCles": [
+    "disjoncteur saute",
+    "plus de courant",
+    "ca disjoncte"
+   ],
+   "alerte": "Odeur de brûlé, prise noircie ou qui chauffe : couper le courant et appeler un électricien.",
+   "arbre": {
+    "q": "Est-ce un petit disjoncteur, celui d'un seul circuit ?",
+    "oui": {
+     "q": "Appareils tous débranchés sur ce circuit, tient-il ?",
+     "aide": "Débrancher, puis réarmer une seule fois.",
+     "oui": {
+      "cause": "Un appareil est en cause",
+      "faire": [
+       "Rebrancher les appareils un par un.",
+       "Celui qui fait sauter le courant est en défaut : ne plus l'utiliser.",
+       "S'ils marchent tous séparément, il y en a trop en même temps."
+      ],
+      "fiche": "disjoncteur-saute"
+     },
+     "non": {
+      "cause": "Le défaut est dans les fils ou dans une prise",
+      "faire": [
+       "Laisser le disjoncteur baissé.",
+       "Appeler un électricien."
+      ],
+      "fiche": "disjoncteur-saute",
+      "pro": true
+     }
+    },
+    "non": {
+     "q": "Est-ce un interrupteur différentiel ?",
+     "aide": "La mention 30 mA est écrite dessus.",
+     "oui": {
+      "q": "Tous les disjoncteurs de sa rangée baissés, tient-il ?",
+      "oui": {
+       "cause": "Une fuite de courant sur un circuit",
+       "faire": [
+        "Relever les disjoncteurs un par un.",
+        "Celui qui fait retomber le différentiel est le circuit en cause.",
+        "Débrancher ses appareils, puis les tester un par un."
+       ],
+       "fiche": "disjoncteur-saute"
+      },
+      "non": {
+       "cause": "Le différentiel lui-même est suspect",
+       "faire": [
+        "Le faire contrôler par un électricien.",
+        "Ne jamais le supprimer ni le bloquer."
+       ],
+       "fiche": "disjoncteur-saute",
+       "pro": true
+      }
+     },
+     "non": {
+      "q": "Les voisins sont-ils aussi privés de courant ?",
+      "oui": {
+       "cause": "La panne vient du réseau",
+       "faire": [
+        "Contacter Enedis."
+       ],
+       "fiche": "disjoncteur-saute"
+      },
+      "non": {
+       "cause": "Trop de puissance, ou un défaut",
+       "faire": [
+        "Débrancher les gros appareils et remonter le général.",
+        "S'il retombe, vérifier la puissance de l'abonnement, puis appeler un électricien."
+       ],
+       "fiche": "disjoncteur-saute"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "prise",
+   "titre": "Prise ou lampe qui ne marche plus",
+   "detail": "Une seule, ou toute une pièce",
+   "motsCles": [
+    "prise marche plus",
+    "lampe marche plus",
+    "plus de lumiere"
+   ],
+   "alerte": "Prise qui chauffe, noircit ou sent le brûlé : ne plus s'en servir et appeler un électricien.",
+   "arbre": {
+    "q": "Un autre appareil, ou une autre ampoule, marche-t-il à cet endroit ?",
+    "oui": {
+     "cause": "L'appareil ou l'ampoule est en panne",
+     "faire": [
+      "Remplacer l'ampoule par le même culot, ou faire vérifier l'appareil."
+     ],
+     "fiche": "prise-lampe-panne"
+    },
+    "non": {
+     "q": "Un disjoncteur est-il tombé au tableau ?",
+     "oui": {
+      "q": "Appareils débranchés, tient-il si on le remonte une fois ?",
+      "oui": {
+       "cause": "Un appareil fait sauter le circuit",
+       "faire": [
+        "Rebrancher un par un pour trouver lequel."
+       ],
+       "fiche": "disjoncteur-saute"
+      },
+      "non": {
+       "cause": "Le défaut est dans les fils ou dans la prise",
+       "faire": [
+        "Ne pas réarmer encore.",
+        "Appeler un électricien."
+       ],
+       "fiche": "prise-lampe-panne",
+       "pro": true
+      }
+     },
+     "non": {
+      "q": "Plusieurs prises ou lampes sont-elles en panne ?",
+      "oui": {
+       "cause": "Le défaut est sur le circuit",
+       "faire": [
+        "Boîte de dérivation, neutre ou connexion : appeler un électricien."
+       ],
+       "fiche": "prise-lampe-panne",
+       "pro": true
+      },
+      "non": {
+       "cause": "Contact usé, borne desserrée ou fil abîmé",
+       "faire": [
+        "Vérifier d'abord les interrupteurs et les multiprises de la pièce.",
+        "Courant coupé au général et absence de tension vérifiée, contrôler la prise ou la douille.",
+        "Au moindre doute, électricien."
+       ],
+       "fiche": "prise-lampe-panne"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "chauffe-eau",
+   "titre": "Plus d'eau chaude",
+   "detail": "Chauffe-eau électrique",
+   "motsCles": [
+    "plus d'eau chaude",
+    "chauffe eau panne",
+    "ballon froid"
+   ],
+   "arbre": {
+    "q": "Le disjoncteur du chauffe-eau est-il tombé ?",
+    "oui": {
+     "cause": "Le chauffe-eau, sa résistance ou sa ligne est en défaut",
+     "faire": [
+      "Laisser son disjoncteur baissé s'il retombe.",
+      "Faire contrôler le thermostat, la résistance et les fils."
+     ],
+     "fiche": "chauffe-eau-panne",
+     "pro": true
+    },
+    "non": {
+     "q": "En marche forcée pendant une heure, l'eau chauffe-t-elle ?",
+     "aide": "Le contacteur est au tableau électrique.",
+     "oui": {
+      "cause": "Le contacteur heures creuses, ou son signal",
+      "faire": [
+       "Faire vérifier le contacteur.",
+       "En attendant, la marche forcée dépanne."
+      ],
+      "fiche": "chauffe-eau-panne"
+     },
+     "non": {
+      "q": "L'eau est-elle tiède, ou vite épuisée ?",
+      "oui": {
+       "cause": "Tartre, thermostat, résistance, ou mitigeur qui laisse passer l'eau froide",
+       "faire": [
+        "Vérifier d'abord le mitigeur.",
+        "Sinon, prévoir un détartrage et un contrôle de la résistance."
+       ],
+       "fiche": "chauffe-eau-panne"
+      },
+      "non": {
+       "cause": "Thermostat en sécurité ou résistance morte",
+       "faire": [
+        "Courant coupé au tableau avant d'ouvrir le capot.",
+        "Appuyer sur la languette du thermostat.",
+        "S'il recommence : tartre, fils desserrés ou thermostat usé."
+       ],
+       "fiche": "chauffe-eau-panne"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "groupe",
+   "titre": "Le groupe de sécurité coule",
+   "detail": "Sous le chauffe-eau",
+   "motsCles": [
+    "groupe de securite coule",
+    "soupape goutte",
+    "ballon goutte"
+   ],
+   "arbre": {
+    "q": "Coule-t-il seulement pendant la chauffe ?",
+    "oui": {
+     "cause": "C'est normal",
+     "faire": [
+      "L'eau se dilate en chauffant.",
+      "Il s'arrête environ 30 minutes après la chauffe.",
+      "Ne jamais boucher la sortie."
+     ],
+     "fiche": "groupe-securite"
+    },
+    "non": {
+     "q": "Après l'avoir manœuvré, s'arrête-t-il ?",
+     "oui": {
+      "cause": "Une saleté gênait la soupape",
+      "faire": [
+       "Le manœuvrer régulièrement pour que le tartre ne le bloque pas."
+      ],
+      "fiche": "groupe-securite"
+     },
+     "non": {
+      "q": "La pression de l'eau dépasse-t-elle 3 bars ?",
+      "aide": "La mesurer avec un manomètre.",
+      "oui": {
+       "cause": "Trop de pression",
+       "faire": [
+        "Poser un réducteur de pression en amont, réglé à 3 bars."
+       ],
+       "fiche": "pression-coups-belier"
+      },
+      "non": {
+       "cause": "Le groupe est usé",
+       "faire": [
+        "Le remplacer par un modèle 7 bars marqué NF.",
+        "Courant coupé et ballon vidé avant de démonter."
+       ],
+       "fiche": "groupe-securite"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "wc",
+   "titre": "Chasse d'eau qui coule",
+   "detail": "Coule sans arrêt, ou se remplit mal",
+   "motsCles": [
+    "chasse coule",
+    "wc coule",
+    "reservoir"
+   ],
+   "arbre": {
+    "q": "L'eau coule-t-elle sans arrêt dans la cuvette ?",
+    "oui": {
+     "q": "Arrivée d'eau fermée, le réservoir se vide-t-il quand même ?",
+     "oui": {
+      "cause": "Le joint de cloche, au fond du réservoir",
+      "faire": [
+       "Le nettoyer au vinaigre blanc.",
+       "S'il est marqué, le changer en venant avec l'ancien."
+      ],
+      "fiche": "chasse-eau"
+     },
+     "non": {
+      "cause": "Le flotteur ou son robinet",
+      "faire": [
+       "Baisser le flotteur : eau environ 2 cm sous le trop-plein.",
+       "S'il ne ferme toujours pas, changer le robinet flotteur."
+      ],
+      "fiche": "chasse-eau"
+     }
+    },
+    "non": {
+     "q": "Le réservoir se remplit-il lentement ?",
+     "oui": {
+      "cause": "Robinet d'arrêt mal ouvert ou calcaire",
+      "faire": [
+       "Ouvrir le robinet d'arrêt à fond.",
+       "Chercher du calcaire dans le robinet flotteur, ou le remplacer."
+      ],
+      "fiche": "chasse-eau"
+     },
+     "non": {
+      "cause": "L'eau est peut-être par terre",
+      "faire": [
+       "Au pied ou derrière la cuvette : voir la pose et les joints du WC."
+      ],
+      "fiche": "wc-poser-suspendu"
+     }
+    }
+   }
+  },
+  {
+   "id": "robinet",
+   "titre": "Robinet qui goutte",
+   "detail": "Au bec ou au pied",
+   "motsCles": [
+    "robinet goutte",
+    "robinet fuit",
+    "mitigeur goutte"
+   ],
+   "arbre": {
+    "q": "Le robinet a-t-il un seul levier ?",
+    "oui": {
+     "q": "Goutte-t-il au bec ?",
+     "oui": {
+      "cause": "La cartouche est usée",
+      "faire": [
+       "Couper l'eau et démonter.",
+       "Venir avec l'ancienne : marque, modèle, diamètre et ergots doivent être les mêmes."
+      ],
+      "fiche": "robinet-goutte"
+     },
+     "non": {
+      "cause": "Des joints toriques usés ou entartrés",
+      "faire": [
+       "Les changer et les graisser au silicone."
+      ],
+      "fiche": "robinet-goutte"
+     }
+    },
+    "non": {
+     "q": "La poignée fait-elle plusieurs tours pour fermer ?",
+     "aide": "Une tête céramique ferme en un quart ou un demi-tour.",
+     "oui": {
+      "cause": "Le joint de clapet",
+      "faire": [
+       "Fermer le robinet d'arrêt chaud, puis le froid, pour trouver le côté usé.",
+       "Changer le joint. Si ça goutte encore, roder le siège."
+      ],
+      "fiche": "robinet-goutte"
+     },
+     "non": {
+      "cause": "La tête à disques céramique",
+      "faire": [
+       "Remplacer la tête complète.",
+       "Venir avec l'ancienne pour prendre la même."
+      ],
+      "fiche": "robinet-goutte"
+     }
+    }
+   }
+  },
+  {
+   "id": "bouche",
+   "titre": "L'eau ne s'évacue plus",
+   "detail": "Évier, douche, WC",
+   "motsCles": [
+    "evier bouche",
+    "douche bouchee",
+    "wc bouche",
+    "canalisation"
+   ],
+   "arbre": {
+    "q": "Un produit déboucheur a-t-il déjà été versé ?",
+    "oui": {
+     "cause": "Attention, risque de brûlure",
+     "faire": [
+      "Ne rien ajouter : ni autre produit, ni Javel, ni vinaigre.",
+      "Pas de ventouse, pas de furet, ne pas démonter le siphon.",
+      "Aérer et appeler un plombier, en le prévenant."
+     ],
+     "fiche": "deboucher",
+     "pro": true
+    },
+    "non": {
+     "q": "Est-ce le WC ?",
+     "oui": {
+      "cause": "Un bouchon dans le WC",
+      "faire": [
+       "Ventouse, puis canne à manivelle avec protection de cuvette.",
+       "Ne pas verser d'eau bouillante."
+      ],
+      "fiche": "deboucher"
+     },
+     "non": {
+      "q": "Plusieurs appareils se bouchent-ils ensemble ?",
+      "oui": {
+       "cause": "Le bouchon est plus loin, dans le tuyau commun",
+       "faire": [
+        "Essayer le furet, en tournant et sans forcer.",
+        "Sans résultat, appeler un plombier."
+       ],
+       "fiche": "deboucher",
+       "pro": true
+      },
+      "non": {
+       "cause": "Le bouchon est sans doute dans le siphon",
+       "faire": [
+        "Ventouse, trop-plein bouché avec un ruban adhésif.",
+        "Puis démonter le siphon au-dessus d'un seau.",
+        "Puis passer le furet."
+       ],
+       "fiche": "deboucher"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "odeur",
+   "titre": "Mauvaise odeur d'évacuation",
+   "detail": "Évier, douche, WC",
+   "motsCles": [
+    "odeur egout",
+    "ca sent mauvais",
+    "remontee odeur"
+   ],
+   "alerte": "Odeur de gaz : sortir sans toucher à l'électricité, puis appeler le 0 800 47 33 33 depuis dehors.",
+   "arbre": {
+    "q": "L'appareil est-il resté longtemps sans servir ?",
+    "oui": {
+     "cause": "Le siphon a séché",
+     "faire": [
+      "Faire couler de l'eau, puis recommencer de temps en temps."
+     ],
+     "fiche": "siphons-odeurs"
+    },
+    "non": {
+     "q": "Le siphon se vide-t-il quand un autre appareil s'écoule ?",
+     "aide": "Écouter un glouglou, puis regarder s'il reste de l'eau.",
+     "oui": {
+      "cause": "Le réseau manque d'air",
+      "faire": [
+       "Vérifier la sortie de ventilation du toit : ne jamais la fermer.",
+       "Envisager un clapet aérateur, là où il est permis."
+      ],
+      "fiche": "siphons-odeurs"
+     },
+     "non": {
+      "cause": "Le siphon est sale, ou ses joints sont usés",
+      "faire": [
+       "Nettoyer le siphon et changer ses joints.",
+       "Vérifier qu'il garde bien 50 mm d'eau."
+      ],
+      "fiche": "siphons-odeurs"
+     }
+    }
+   }
+  },
+  {
+   "id": "pression",
+   "titre": "Peu d'eau, ou tuyaux qui claquent",
+   "detail": "Pression, coup de bélier",
+   "motsCles": [
+    "coup de belier",
+    "tuyau claque",
+    "peu de pression",
+    "debit faible"
+   ],
+   "arbre": {
+    "q": "Les tuyaux claquent-ils quand on ferme ?",
+    "oui": {
+     "q": "La pression dépasse-t-elle 3 bars ?",
+     "aide": "La mesurer au manomètre, sur le robinet du lave-linge ou du jardin.",
+     "oui": {
+      "cause": "Trop de pression",
+      "faire": [
+       "Réducteur de pression juste après le compteur, réglé à 3 bars."
+      ],
+      "fiche": "pression-coups-belier"
+     },
+     "non": {
+      "cause": "Un coup de bélier",
+      "faire": [
+       "Visser un anti-bélier au plus près de l'appareil qui claque."
+      ],
+      "fiche": "pression-coups-belier"
+     }
+    },
+    "non": {
+     "q": "Le débit est-il faible à un seul robinet ?",
+     "oui": {
+      "cause": "Ce robinet est bouché",
+      "faire": [
+       "Nettoyer le mousseur ou le pommeau.",
+       "Contrôler son robinet d'arrêt."
+      ],
+      "fiche": "pression-coups-belier"
+     },
+     "non": {
+      "cause": "Le problème est à l'entrée du logement",
+      "faire": [
+       "Vanne mal ouverte, réducteur bloqué, fuite ou tuyaux entartrés."
+      ],
+      "fiche": "pression-coups-belier"
+     }
+    }
+   }
+  },
+  {
+   "id": "poele",
+   "titre": "Poêle à granulés qui s'éteint",
+   "detail": "Démarre mal, alarme, fumée",
+   "motsCles": [
+    "poele granules eteint",
+    "poele panne",
+    "pellet"
+   ],
+   "arbre": {
+    "q": "Y a-t-il de la fumée dans la pièce, ou des maux de tête ?",
+    "oui": {
+     "cause": "Danger : monoxyde de carbone",
+     "faire": [
+      "Aérer, arrêter le poêle et sortir.",
+      "Appeler le 18 ou le 112.",
+      "Ne pas rallumer avant le passage d'un professionnel."
+     ],
+     "fiche": "poele-encrasse-eteint",
+     "pro": true
+    },
+    "non": {
+     "q": "Le creuset est-il plein ou ses trous bouchés ?",
+     "oui": {
+      "cause": "Le feu manque d'air",
+      "faire": [
+       "Poêle éteint et froid : vider les cendres et déboucher tous les trous.",
+       "Nettoyer la vitre et bien fermer la porte, puis relancer."
+      ],
+      "fiche": "poele-encrasse-eteint"
+     },
+     "non": {
+      "q": "Affiche-t-il une alarme de pressostat ?",
+      "oui": {
+       "cause": "Les fumées sortent mal",
+       "faire": [
+        "Vérifier que la porte ferme bien.",
+        "Conduit encrassé ou vent fort possibles.",
+        "Si l'alarme revient : professionnel."
+       ],
+       "fiche": "poele-encrasse-eteint",
+       "pro": true
+      },
+      "non": {
+       "cause": "Granulés, bougie ou sonde de fumées",
+       "faire": [
+        "Vérifier que le réservoir n'est pas vide et que les granulés sont secs.",
+        "Sinon, bougie usée ou sonde : dépanneur."
+       ],
+       "fiche": "poele-encrasse-eteint"
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "foret",
+   "titre": "Le foret ne perce pas",
+   "detail": "Mur trop dur, foret bloqué",
+   "motsCles": [
+    "foret bloque",
+    "perceuse avance pas",
+    "beton trop dur"
+   ],
+   "alerte": "Câble ou tuyau touché : arrêter tout de suite et voir la page Urgence.",
+   "arbre": {
+    "q": "Le foret est-il coincé dans le mur ?",
+    "oui": {
+     "cause": "Foret bloqué",
+     "faire": [
+      "Perceuse : inverser le sens et reculer doucement, en tenant fermement.",
+      "Perforateur : éteindre, libérer l'outil, puis débloquer le foret.",
+      "Ne jamais redémarrer avec le foret bloqué."
+     ],
+     "fiche": "foret-bloque-perce-pas"
+    },
+    "non": {
+     "q": "La machine tourne-t-elle dans le bon sens, percussion activée pour le béton ?",
+     "oui": {
+      "q": "Le foret bute-t-il net, au même endroit ?",
+      "oui": {
+       "cause": "Peut-être une armature en métal",
+       "faire": [
+        "Déplacer le trou.",
+        "Ne pas couper le fer d'un linteau ou d'une poutre."
+       ],
+       "fiche": "foret-bloque-perce-pas"
+      },
+      "non": {
+       "cause": "Foret usé, ou béton trop dur pour la machine",
+       "faire": [
+        "Prendre un foret béton neuf.",
+        "Dans un béton dur : un perforateur SDS-plus."
+       ],
+       "fiche": "perceuse-visseuse-perforateur"
+      }
+     },
+     "non": {
+      "cause": "Mauvais réglage",
+      "faire": [
+       "Remettre le sens normal.",
+       "Activer la percussion pour la brique et le béton, jamais pour le carrelage."
+      ],
+      "fiche": "foret-bloque-perce-pas"
+     }
+    }
+   }
+  },
+  {
+   "id": "serrure",
+   "titre": "La clé ne tourne plus",
+   "detail": "Tourne dans le vide, bloque, casse",
+   "motsCles": [
+    "cle tourne dans le vide",
+    "serrure bloquee",
+    "cle cassee"
+   ],
+   "arbre": {
+    "q": "La clé est-elle cassée dans la serrure ?",
+    "oui": {
+     "cause": "Morceau à sortir",
+     "faire": [
+      "Pince fine ou extracteur de clé, sans enfoncer le morceau.",
+      "Jamais de colle.",
+      "Sinon, sortir le cylindre et pousser le morceau."
+     ],
+     "fiche": "cle-tourne-vide"
+    },
+    "non": {
+     "q": "La clé tourne-t-elle dans le vide ?",
+     "oui": {
+      "cause": "Le cylindre est usé ou cassé",
+      "faire": [
+       "Porte ouverte, démonter le cylindre et le mesurer.",
+       "Le remplacer par la même taille."
+      ],
+      "fiche": "cylindre-serrure"
+     },
+     "non": {
+      "q": "Un double de la clé marche-t-il mieux ?",
+      "oui": {
+       "cause": "La clé est usée",
+       "faire": [
+        "Garder le double et en refaire un à partir de lui."
+       ],
+       "fiche": "cle-tourne-vide"
+      },
+      "non": {
+       "cause": "Cylindre encrassé ou usé",
+       "faire": [
+        "Nettoyer, puis lubrifiant spécial serrure.",
+        "Si ça ne change rien, remplacer le cylindre."
+       ],
+       "fiche": "cle-tourne-vide"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

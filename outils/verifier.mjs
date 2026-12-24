@@ -72,6 +72,16 @@ for (const f of JSON.parse(lire('data/pieces.json')).familles) { if (!PIECES[f.i
   for (const x of f.pieces) { lien(x.fiche, `pièces / ${x.nom}`); if (!PIECES[x.id]) erreurs.push(`pièces / ${x.nom} : dessin manquant`); if (vues.has(x.id)) erreurs.push(`pièces / ${x.id} : id déjà utilisé`); vues.add(x.id); if (!x.signe || !x.pour) erreurs.push(`pièces / ${x.nom} : texte manquant`); } }
 for (const g of JSON.parse(lire('data/etapes.json')).guides) { lien(g.fiche, `pas à pas / ${g.titre}`); if (SCENES[g.id]?.length !== g.etapes.length) erreurs.push(`pas à pas / ${g.titre} : ${g.etapes.length} étapes pour ${SCENES[g.id]?.length || 0} dessins`); }
 
+// Pannes : chaque réponse mène à une question ou à une cause avec sa fiche.
+const branche = (n, ou) => { if (n?.q) { branche(n.oui, ou + ' › oui'); branche(n.non, ou + ' › non'); } else if (!n?.cause || !n.faire?.length) erreurs.push(`${ou} : cause ou geste manquant`); else lien(n.fiche, ou); };
+for (const p of JSON.parse(lire('data/pannes.json')).pannes) branche(p.arbre, `pannes / ${p.titre}`);
+// Étiquettes : une source ou une fiche pour chacune, et chaque exemple affiché doit être reconnu.
+const { lireEtiquette } = await import('../js/etiquettes.js'), eq = JSON.parse(lire('data/etiquettes.json'));
+for (const e of eq.entrees) { if (e.fiche) lien(e.fiche, `étiquettes / ${e.sigle}`); if (!e.fiche && !e.sources?.length) erreurs.push(`étiquettes / ${e.sigle} : aucune source`); if (!lireEtiquette(e.sigle, eq).some(x => x.id === e.id)) erreurs.push(`étiquettes / ${e.sigle} : exemple non reconnu`); }
+// Langues : chaque phrase et chaque choix traduits partout.
+const la = JSON.parse(lire('data/langues.json'));
+for (const p of la.phrases) for (const x of [p, ...(p.choix || [])]) for (const l of la.langues) if (!x.t[l.id]) erreurs.push(`langues / ${x.fr} : pas de traduction en ${l.fr}`);
+
 const sw = lire('sw.js');
 for (const d of ['css', 'js', 'data', 'icones']) for (const n of readdirSync(new URL(d + '/', base))) if (!sw.includes(`'${d}/${n}'`)) erreurs.push(`sw.js : ${d}/${n} absent de la liste FICHIERS`);
 

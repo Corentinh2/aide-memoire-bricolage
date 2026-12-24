@@ -303,3 +303,25 @@ summary::after{transition:transform .2s}
   .barre a:hover{color:var(--accent)}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}#ouverture{animation-delay:5s!important}.schema .anime{animation:none!important}}
+
+/* panne, étiquette, langues, règle, accès */
+.neutre .marque{visibility:hidden}
+.ouinon{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0;max-width:560px}
+.ouinon .bouton{min-height:96px;font-size:1.6rem;font-weight:800}
+.puces{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.lue{border-left:4px solid var(--jaune);padding-left:14px;margin:18px 0 26px}.lue h2{margin-top:0}
+.traduit{font-size:clamp(1.9rem,9vw,3rem);line-height:1.25;font-weight:800;margin:22px 0 10px;overflow-wrap:anywhere}
+.reponses{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0;max-width:640px}
+.reponses .bouton{flex-direction:column;min-height:88px;gap:4px}.reponses b{font-size:1.25rem}.reponses small{color:var(--doux)}
+.reponses [aria-pressed=true]{background:var(--accent);color:var(--sur-accent)}.reponses [aria-pressed=true] small{color:inherit}
+.rangee.deux{display:grid;grid-template-columns:1fr 1fr;max-width:460px}
+.deux [aria-pressed=true],.deux [aria-current]{background:var(--accent);color:var(--sur-accent)}
+.mesure{position:relative;margin:0 -16px;background:var(--carte);border-block:2px solid var(--electrique);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+.mesure svg{display:block;stroke:var(--encre);stroke-width:1.200;fill:none}.mesure text{fill:var(--encre);stroke:none;font-size:15px;font-weight:700}
+.mesure .fil{stroke:#e5322d;stroke-width:2.500}.mesure circle{stroke:var(--electrique);stroke-width:3;fill:rgba(0,105,200,.12)}
+.etalon{height:240px;cursor:default;touch-action:auto}
+#carte{box-sizing:border-box;height:270px;border-right:3px solid #e5322d;background:var(--bleu-fond);color:var(--bleu);display:grid;place-items:center;font-weight:700;text-align:center}
+.lecture{display:grid;grid-template-columns:64px 1fr 64px;gap:10px;align-items:center;max-width:460px;margin:14px 0}
+.lecture .bouton{min-height:58px;font-size:1.6rem}.lecture output{text-align:center;font-size:2rem;font-weight:800;font-variant-numeric:tabular-nums}.lecture input{width:100%;min-height:48px}
+.qr{background:#fff;max-width:440px;margin:14px 0;border:1px solid var(--trait)}.qr svg{display:block;width:100%;height:auto}
+@media(min-width:640px){.mesure{margin:0}}
