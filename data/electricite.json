@@ -2080,6 +2080,108 @@
         {"id": "s10", "titre": "Équivalences de puissance des ampoules", "editeur": "Bâtir Moins Cher", "url": "https://www.batirmoinscher.com/blog/les-equivalences-de-puissance-selon-le-type-dampoule/", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "prise-lampe-panne",
+      "titre": "Prise ou lampe qui ne marche plus",
+      "sousCategorie": "protection",
+      "motsCles": ["prise", "lampe", "plafonnier", "panne", "ampoule", "interrupteur", "disjoncteur"],
+      "synonymes": ["ma prise ne marche plus", "plus de courant dans la prise", "ma lampe ne s'allume plus", "le plafonnier ne marche plus", "plus de lumière"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Essayer d'abord un autre appareil ou une autre ampoule, puis regarder si un disjoncteur est tombé. Il retombe, ou la prise chauffe : ne plus s'en servir et appeler un électricien.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Une seule prise ou lampe, ou plusieurs ?", "L'appareil marche-t-il sur une autre prise ?", "Une manette est-elle tombée au tableau ?", "Y a-t-il une odeur, une trace noire ou de la chaleur ?", "La prise est-elle commandée par un interrupteur ?"],
+      "solution": {
+        "courante": {"texte": "Tester sans rien démonter : autre appareil, autre ampoule, interrupteurs de la pièce, multiprise, puis tableau.", "sources": ["s2", "s3"]},
+        "alternatives": [
+          {"cas": "Un disjoncteur est tombé", "texte": "Débrancher les appareils du circuit et réarmer une seule fois. Rebrancher un par un pour trouver l'appareil en défaut.", "sources": ["s2"]},
+          {"cas": "Une seule prise est morte", "texte": "Contact usé, borne desserrée ou fil abîmé : la prise est à vérifier, courant coupé.", "sources": ["s1"]},
+          {"cas": "Une seule lampe est éteinte", "texte": "Essayer l'ampoule sur une autre lampe. Ensuite, penser à la douille, à l'interrupteur ou à la connexion au plafond.", "sources": ["s3"]},
+          {"cas": "Plusieurs lampes éteintes", "texte": "Le défaut est plutôt sur le circuit : disjoncteur, boîte de dérivation ou neutre. Électricien.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Couper l'alimentation générale et vérifier l'absence de tension avant d'ouvrir une prise.", "sources": ["s1"]},
+          {"texte": "Interrupteur sur arrêt ne veut pas dire hors tension : couper au disjoncteur avant de toucher une lampe.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Plafonnier à LED intégrées : l'électronique peut tomber en panne seule. Il n'y a pas d'ampoule à changer.", "sources": ["s3"]},
+          {"texte": "Certaines prises de salon sont commandées par un interrupteur : essayer ceux de la pièce.", "sources": ["s2"]},
+          {"texte": "Si le disjoncteur général ne tient pas en position marche, Enedis demande de l'appeler.", "sources": ["s4"]}
+        ]
+      },
+      "complements": ["Ampoule au même culot", "Prise ou interrupteur de remplacement", "Vérificateur d'absence de tension", "Bornes de connexion", "Lampe de poche"],
+      "erreurs": [
+        {"texte": "Continuer à utiliser une prise qui chauffe, noircit ou sent le brûlé.", "sources": ["s2", "s1"], "danger": true},
+        {"texte": "Réarmer encore et encore un disjoncteur qui retombe.", "sources": ["s1"], "danger": true},
+        {"texte": "Démonter la prise en coupant seulement l'interrupteur de la pièce.", "sources": ["s3"], "danger": true}
+      ],
+      "professionnel": ["Prise ou douille chaude, noire ou qui sent le brûlé", "Disjoncteur qui retombe sans aucun appareil branché", "Trace d'eau près d'une prise ou d'une lampe", "Plusieurs prises ou lampes mortes, sans manette tombée"],
+      "faq": [
+        {"q": "Aucun disjoncteur n'est tombé, d'où vient la panne ?", "r": "Souvent de l'appareil, d'une multiprise coupée ou d'un interrupteur. Sinon, d'une borne desserrée ou d'un fil abîmé : électricien.", "sources": ["s2", "s1"]},
+        {"q": "Je peux changer la prise moi-même ?", "r": "Oui si le courant est coupé au général et l'absence de tension vérifiée. Au moindre doute, électricien.", "sources": ["s1"]},
+        {"q": "L'ampoule est neuve et rien ne s'allume, pourquoi ?", "r": "L'essayer ailleurs : elle peut ne pas aller avec le variateur. Si elle marche, le défaut vient de la douille, de l'interrupteur ou des fils.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Que faire quand une prise ne fonctionne plus ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/que-faire-quand-une-prise-de-courant-ne-fonctionne-pas-ou-plus", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Prise électrique qui ne marche plus : que vérifier ?", "editeur": "OnBricole", "url": "https://www.onbricole.fr/guides-pratiques/electricite-et-eclairage/prise-electrique-qui-ne-marche-plus-que-verifier-avant-dappeler", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Plafonnier qui ne s'allume plus", "editeur": "Sparx Élec", "url": "https://www.sparx-elec.fr/plafonnier-ne-s-allume-plus/", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Comment identifier une panne électrique ?", "editeur": "Enedis", "url": "https://www.enedis.fr/faq/panne-de-courant/comment-identifier-une-panne-electrique", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "relier-fils",
+      "titre": "Relier des fils : bornes et dominos",
+      "sousCategorie": "circuits",
+      "motsCles": ["borne", "domino", "wago", "connexion", "boîte de dérivation", "épissure", "sucre"],
+      "synonymes": ["raccorder deux fils", "rallonger un fil", "borne automatique", "borne à levier", "sucre électrique", "connecter des fils"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Toujours une vraie borne, dans une boîte fermée qui reste accessible. Fil souple : borne à levier ; le domino n'est pas interdit, s'il est bien serré et à la bonne taille.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Fil rigide (un seul brin) ou souple (plusieurs brins) ?", "Quelle section : 1,5, 2,5 ou plus ?", "Combien de fils à relier ensemble ?", "Où sera la boîte, et pourra-t-on l'ouvrir ?"],
+      "solution": {
+        "courante": {"texte": "Borne à levier : elle accepte le fil rigide et le fil souple, et se rouvre. Exemple, WAGO 221 : jusqu'à 4 mm², 32 A.", "sources": ["s3", "s2"]},
+        "alternatives": [
+          {"cas": "Fil rigide seulement", "texte": "Borne à pousser, plus petite. Exemple, WAGO 2273 : rigide de 0,5 à 2,5 mm², 24 A.", "sources": ["s2"]},
+          {"cas": "Fil de 6 mm²", "texte": "Borne prévue pour cette taille. Exemple, WAGO 221-613 : 6 mm² et 41 A.", "sources": ["s3", "s1"]},
+          {"cas": "Domino", "texte": "Fil souple : sertir un embout au bout du fil avant de serrer.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Connexion dans une boîte fermée et accessible, avec un connecteur conforme à la NF EN 60998, selon un guide qui cite la NF C 15-100. Texte de la norme non lu.", "sources": ["s1"]},
+          {"texte": "Section et intensité : celles de la fiche de la borne ne doivent pas être dépassées.", "sources": ["s1"]},
+          {"texte": "WAGO 221 jusqu'à 4 mm² : dénuder 11 mm. Modèles 6 mm² : 12 à 14 mm.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Deux fils de tailles différentes : borne à levier plutôt que domino, où le plus fin serre mal.", "sources": ["s1"]},
+          {"texte": "Fil déjà écrasé par une vis : recouper et dénuder à neuf.", "sources": ["s3"]},
+          {"texte": "Tirer légèrement sur chaque fil avant de fermer la boîte."}
+        ]
+      },
+      "complements": ["Boîte de dérivation avec couvercle", "Bornes au bon nombre d'entrées", "Pince à dénuder", "Embouts de câblage et pince à sertir", "Vérificateur d'absence de tension"],
+      "erreurs": [
+        {"texte": "Torsader les fils et mettre du ruban adhésif : c'est ce qui est interdit.", "sources": ["s1"], "danger": true},
+        {"texte": "Enfermer une connexion dans le plâtre ou derrière une cloison.", "sources": ["s1"], "danger": true},
+        {"texte": "Mettre un fil souple dans une borne réservée au fil rigide.", "sources": ["s2"], "danger": true},
+        {"texte": "Trop serrer un domino : le fil peut casser. Pas assez : le contact chauffe.", "sources": ["s1"]}
+      ],
+      "professionnel": ["Fils abîmés, trop courts ou qui ont chauffé", "Raccord dans le tableau électrique", "Circuit de plaque de cuisson ou de chauffe-eau", "Fils en aluminium, ou couleurs qu'on ne reconnaît pas"],
+      "faq": [
+        {"q": "Le domino est-il interdit ?", "r": "Non. C'est la connexion à nu, sous ruban adhésif ou enfermée dans le plâtre, qui l'est.", "sources": ["s1"]},
+        {"q": "Je peux cacher la boîte derrière du placo ?", "r": "Non : il faut pouvoir l'ouvrir sans casser. Laisser un couvercle visible.", "sources": ["s1"]},
+        {"q": "Comment savoir si mon fil est rigide ou souple ?", "r": "Rigide : un seul brin épais, qui garde sa forme. Souple : plusieurs brins fins, comme sur un cordon de lampe."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Domino électrique : interdit ou pas ? (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/raccordement-electrique/interdiction-domino-electricite-derivation/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Bornes WAGO 221 ou 2273 : laquelle choisir ?", "editeur": "Sparx Élec", "url": "https://www.sparx-elec.fr/wago-221-vs-2273/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Bornes WAGO 221 : références, sections et dénudage", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/outils-electricite/materiel-electrique/wago-221-nouvelles-bornes-automatiques/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

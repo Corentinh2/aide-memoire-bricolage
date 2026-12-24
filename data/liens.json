@@ -128,7 +128,8 @@
   "circuit-eclairage": [
    "va-et-vient",
    "ampoules-led",
-   "sections-disjoncteurs"
+   "sections-disjoncteurs",
+   "relier-fils"
   ],
   "circuits-specialises": [
    "sections-disjoncteurs",
@@ -142,12 +143,14 @@
   ],
   "cables-gaines-couleurs": [
    "sections-disjoncteurs",
-   "ajouter-prise"
+   "ajouter-prise",
+   "relier-fils"
   ],
   "ajouter-prise": [
    "circuit-prises",
    "prises-sans-terre",
-   "cables-gaines-couleurs"
+   "cables-gaines-couleurs",
+   "relier-fils"
   ],
   "prise-rj45": [
    "cables-gaines-couleurs",
@@ -171,7 +174,8 @@
   "disjoncteur-saute": [
    "differentiels-types",
    "chauffe-eau-panne",
-   "gestes-urgence"
+   "gestes-urgence",
+   "prise-lampe-panne"
   ],
   "prises-sans-terre": [
    "terre-liaison-equipotentielle",
@@ -200,7 +204,8 @@
   ],
   "ampoules-led": [
    "variateur-led",
-   "circuit-eclairage"
+   "circuit-eclairage",
+   "prise-lampe-panne"
   ],
   "volumes-salle-bains": [
    "chauffage-salle-de-bains",
@@ -275,7 +280,8 @@
   "trouver-fuite": [
    "etancheite-filetages",
    "gestes-urgence",
-   "qui-paie-locataire"
+   "qui-paie-locataire",
+   "vanne-bloquee"
   ],
   "chasse-eau": [
    "wc-poser-suspendu",
@@ -290,7 +296,8 @@
   "remplacer-mitigeur": [
    "robinet-goutte",
    "filetages",
-   "etancheite-filetages"
+   "etancheite-filetages",
+   "vanne-bloquee"
   ],
   "wc-poser-suspendu": [
    "chasse-eau",
@@ -350,7 +357,8 @@
   "chevilles-plaque-platre": [
    "fixer-charge-lourde",
    "identifier-mur",
-   "reparer-mur"
+   "reparer-mur",
+   "etageres-equerres"
   ],
   "chevilles-beton-cellulaire": [
    "identifier-mur",
@@ -368,7 +376,8 @@
   "fixer-charge-lourde": [
    "identifier-mur",
    "scellement-chimique",
-   "chevilles-plaque-platre"
+   "chevilles-plaque-platre",
+   "etageres-equerres"
   ],
   "tringle-store": [
    "identifier-mur",
@@ -377,7 +386,8 @@
   "choisir-vis": [
    "boulons-inox",
    "fixation-exterieure",
-   "perceuse-visseuse-perforateur"
+   "perceuse-visseuse-perforateur",
+   "vis-cassee"
   ],
   "boulons-inox": [
    "choisir-vis",
@@ -489,12 +499,43 @@
   "gestes-urgence": [
    "detecteurs-co-fumee",
    "trouver-fuite",
-   "disjoncteur-saute"
+   "disjoncteur-saute",
+   "pompe-cave"
   ],
   "qui-paie-locataire": [
    "ramonage-entretien",
    "trouver-fuite",
    "chauffe-eau-panne"
+  ],
+  "prise-lampe-panne": [
+   "disjoncteur-saute",
+   "ampoules-led",
+   "relier-fils"
+  ],
+  "relier-fils": [
+   "cables-gaines-couleurs",
+   "ajouter-prise",
+   "circuit-eclairage"
+  ],
+  "vis-cassee": [
+   "choisir-vis",
+   "trou-trop-grand",
+   "forets-materiau"
+  ],
+  "vanne-bloquee": [
+   "trouver-fuite",
+   "filetages",
+   "etancheite-filetages"
+  ],
+  "pompe-cave": [
+   "gestes-urgence",
+   "trouver-fuite",
+   "differentiels-types"
+  ],
+  "etageres-equerres": [
+   "identifier-mur",
+   "fixer-charge-lourde",
+   "chevilles-plaque-platre"
   ]
  },
  "calculs": {
@@ -515,7 +556,8 @@
    "chevilles-brique-creuse-parpaing",
    "chevilles-plaque-platre",
    "chevilles-beton-cellulaire",
-   "fixer-charge-lourde"
+   "fixer-charge-lourde",
+   "etageres-equerres"
   ],
   "filetage": [
    "filetages",

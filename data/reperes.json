@@ -1074,6 +1074,40 @@
    "nom": "Réducteur de pression",
    "sert": "Baisse la pression de l'eau du logement.",
    "fiche": "pression-coups-belier"
+  },
+  {
+   "dit": [
+    "le sucre pour les fils",
+    "le petit cube pour relier les fils"
+   ],
+   "nom": "Domino ou borne de connexion",
+   "sert": "Relier des fils dans une boîte.",
+   "fiche": "relier-fils"
+  },
+  {
+   "dit": [
+    "le truc pour enlever les vis cassées"
+   ],
+   "nom": "Extracteur de vis",
+   "sert": "Retirer une vis cassée ou sans tête.",
+   "fiche": "vis-cassee"
+  },
+  {
+   "dit": [
+    "le robinet avec une manette rouge",
+    "le truc pour couper l'eau"
+   ],
+   "nom": "Robinet d'arrêt quart de tour",
+   "sert": "Couper l'eau d'un appareil ou du logement.",
+   "fiche": "vanne-bloquee"
+  },
+  {
+   "dit": [
+    "la barre avec des trous pour étagère"
+   ],
+   "nom": "Crémaillère murale",
+   "sert": "Porter des tablettes à hauteur réglable.",
+   "fiche": "etageres-equerres"
   }
  ]
 }

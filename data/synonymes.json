@@ -438,8 +438,6 @@
    "convecteur disjoncte",
    "radiateur disjoncte",
    "four disjoncte",
-   "prise marche plus",
-   "prise fonctionne plus",
    "coupure courant",
    "plombs sautent"
   ],
@@ -556,7 +554,6 @@
    "accrocher télé",
    "accrocher meuble",
    "fixer télé",
-   "étagère murale",
    "meuble haut"
   ],
   "vmc-humidite": [
@@ -623,6 +620,56 @@
   "distances-securite-poele": [
    "plaque sol poêle",
    "plaque protection poêle"
+  ],
+  "prise-lampe-panne": [
+   "prise marche plus",
+   "prise fonctionne plus",
+   "prise morte",
+   "lampe allume plus",
+   "plafonnier marche plus",
+   "plus de lumière",
+   "lumière marche plus"
+  ],
+  "relier-fils": [
+   "domino",
+   "wago",
+   "raccorder fils",
+   "relier fils",
+   "rallonger fil",
+   "connecter fils",
+   "sucre électrique"
+  ],
+  "vis-cassee": [
+   "vis cassée",
+   "vis foirée",
+   "vis abîmée",
+   "vis bloquée",
+   "vis rouillée",
+   "extracteur vis"
+  ],
+  "vanne-bloquee": [
+   "vanne bloquée",
+   "robinet arrêt bloqué",
+   "vanne arrêt",
+   "robinet arrêt",
+   "robinet grippé",
+   "couper eau"
+  ],
+  "pompe-cave": [
+   "cave inondée",
+   "pompe cave",
+   "vide-cave",
+   "pompe relevage",
+   "garage inondé",
+   "sous-sol inondé",
+   "eau cave",
+   "pompe immergée"
+  ],
+  "etageres-equerres": [
+   "étagère",
+   "équerre",
+   "crémaillère",
+   "tablette murale"
   ]
  }
 }

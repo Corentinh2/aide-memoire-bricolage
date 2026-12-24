@@ -1,6 +1,24 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-fiches",
+   "date": "2026-12-24",
+   "titre": "Six nouvelles fiches",
+   "points": [
+    "Pannes, raccords électriques, vis cassée, robinet d'arrêt, cave inondée et étagères.",
+    "Quatre mots de plus dans le dictionnaire client."
+   ],
+   "liens": [],
+   "fiches": [
+    "prise-lampe-panne",
+    "relier-fils",
+    "vis-cassee",
+    "vanne-bloquee",
+    "pompe-cave",
+    "etageres-equerres"
+   ]
+  },
+  {
    "id": "2026-12-24",
    "date": "2026-12-24",
    "titre": "Des outils pour aller plus vite",

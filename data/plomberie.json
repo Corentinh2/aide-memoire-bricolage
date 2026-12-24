@@ -1973,6 +1973,120 @@
         {"id": "s8", "titre": "Règlement sanitaire départemental de la Vendée, article 99.3", "editeur": "Préfecture de la Vendée", "url": "https://www.vendee.gouv.fr/contenu/telechargement/4977/51746/file/RSD85-TITRE4-Dechets_et_salubrite_generale.pdf", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "vanne-bloquee",
+      "titre": "Robinet d'arrêt bloqué ou qui ne ferme plus",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["robinet d'arrêt", "vanne", "vanne d'arrêt", "grippé", "compteur", "quart de tour"],
+      "synonymes": ["ma vanne est bloquée", "le robinet d'arrêt ne tourne plus", "je n'arrive pas à couper l'eau", "la vanne ne ferme plus", "robinet grippé"],
+      "reponse": "Ne pas forcer : la tige peut casser et l'eau couler sans arrêt. Couper l'eau au compteur, essayer le vinaigre blanc et de petits mouvements, sinon remplacer le robinet.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Est-il bloqué, ou tourne-t-il sans couper l'eau ?", "Où est-il : sous l'évier, au WC, au compteur ?", "Se ferme-t-il en un quart de tour ou en plusieurs tours ?", "Y a-t-il une fuite en ce moment ?", "Quel filetage ou quel tube ?"],
+      "solution": {
+        "courante": {"texte": "Chiffon imbibé de vinaigre blanc autour du robinet, 2 à 3 heures, puis petits allers-retours sans à-coups.", "sources": ["s3", "s1"]},
+        "alternatives": [
+          {"cas": "Il tourne mais ne ferme plus", "texte": "Calcaire ou joint usé. Eau coupée au compteur, changer la tête ou le robinet entier.", "sources": ["s2"]},
+          {"cas": "À remplacer", "texte": "Robinet quart de tour à bille : il ne dépend plus d'un joint écrasé et se grippe rarement.", "sources": ["s2", "s3"]},
+          {"cas": "Le robinet du compteur est bloqué", "texte": "Appeler le service des eaux avant de forcer."},
+          {"cas": "Fuite en cours", "texte": "Couper au compteur. Couper aussi le courant si l'eau atteint une prise et si le tableau est au sec.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Robinet avant compteur : il appartient au service des eaux. Certains règlements interdisent d'y toucher, d'autres le permettent faute de robinet après compteur : lire le sien.", "sources": ["s4", "s5"]}
+        ],
+        "norme": [],
+        "conseil": [
+          {"texte": "Manœuvrer chaque robinet d'arrêt une fois par an pour qu'il ne se bloque pas.", "sources": ["s3"]},
+          {"texte": "Levier dans le sens du tuyau : ouvert. En travers : fermé.", "sources": ["s3"]},
+          {"texte": "Dégrippant : plusieurs guides le conseillent, d'autres l'évitent sur l'eau potable. Commencer par le vinaigre.", "sources": ["s3", "s6"], "aVerifier": true},
+          {"texte": "Eau chaude coupée et ballon vide : couper aussi le chauffe-eau au disjoncteur.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Robinet d'arrêt quart de tour au bon filetage", "Joints neufs", "Ruban PTFE ou filasse", "Clé à molette", "Seau et chiffons"],
+      "erreurs": [
+        {"texte": "Démonter le robinet sans avoir coupé l'eau en amont.", "sources": ["s2"], "danger": true},
+        {"texte": "Taper dessus ou prendre une clé trop grande : le corps peut se fendre.", "sources": ["s3", "s6"]},
+        {"texte": "Attendre une fuite pour découvrir que la vanne est bloquée.", "sources": ["s6"]}
+      ],
+      "professionnel": ["Robinet qui ne cède pas après plusieurs essais", "Vanne générale ou robinet du compteur à remplacer", "Tuyau ancien, en plomb ou très corrodé", "Immeuble : prévenir le syndic avant de couper une colonne"],
+      "faq": [
+        {"q": "Je peux le réparer sans couper l'eau ?", "r": "Non : il est sous pression. Couper au compteur, puis vider par un robinet plus bas.", "sources": ["s2"]},
+        {"q": "Quel modèle remettre ?", "r": "Un quart de tour à bille, au même filetage. Venir avec l'ancien, ou une photo et la mesure.", "sources": ["s2"]},
+        {"q": "Où couper si je ne trouve pas le robinet ?", "r": "Au compteur : dans un regard près du portail en maison, dans un placard technique en appartement.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Robinet d'arrêt grippé : comment le débloquer", "editeur": "Les Dépanneurs de Paris", "url": "https://www.lesdepanneursdeparis.fr/blog/robinet-grippe-debloquer-methode", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Robinet d'arrêt qui ne ferme plus", "editeur": "Sparx Élec", "url": "https://www.sparx-elec.fr/robinet-arret-eau-ne-ferme-plus/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Couper l'eau et dégripper un robinet d'arrêt", "editeur": "Raynier Plomberie", "url": "https://raynier-plomberie.fr/blog/couper-eau-degripper-robinet-arret/", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Règlement du service de l'eau potable", "editeur": "Agglomération montargoise", "url": "https://www.agglo-montargoise.fr/agglo-montargoise/fichiers/17-244_reglement-de-service-eau-potable.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s5", "titre": "Règlement du service de l'eau (2025)", "editeur": "Cap Atlantique", "url": "https://www.cap-atlantique.fr/app/uploads/sites/6/2025/09/75687_SEPIG_CAPATLANTIQUE_-LABAULE-GUERANDE-AGGLO-RDS_EAU.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s6", "titre": "Comment dégripper un robinet d'arrêt ?", "editeur": "Bricoleur du Dimanche", "url": "https://www.bricoleurdudimanche.com/comment-degripper-un-robinet-d-arret", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "pompe-cave",
+      "titre": "Cave inondée : quelle pompe, quels gestes ?",
+      "sousCategorie": "evacuation",
+      "motsCles": ["pompe", "vide-cave", "inondation", "cave", "relevage", "eau chargée", "flotteur"],
+      "synonymes": ["ma cave est inondée", "pompe de relevage", "pompe pour vider la cave", "eau dans le garage", "pompe immergée", "sous-sol inondé"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Couper le courant avant de descendre, seulement si le tableau est au sec. Eau propre : pompe vide-cave ; eau boueuse : pompe pour eaux chargées, et pomper lentement.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Le courant est-il coupé ?", "Eau claire, boueuse, ou eaux d'égout ?", "Quelle hauteur d'eau, et quelle surface ?", "À quelle hauteur faut-il la rejeter ?", "Est-ce une fois, ou à chaque pluie ?"],
+      "solution": {
+        "courante": {"texte": "Pompe posée au point le plus bas, tuyau vers l'extérieur, branchée hors de la zone inondée sur une prise protégée par un 30 mA.", "sources": ["s1", "s4"]},
+        "alternatives": [
+          {"cas": "Eau claire", "texte": "Pompe vide-cave. Exemple, une Gardena 6000 pour eaux claires : impuretés de 5 mm au plus.", "sources": ["s5"]},
+          {"cas": "Eau boueuse", "texte": "Pompe pour eaux chargées. Exemple, la Gardena 6000 correspondante : impuretés de 25 mm au plus.", "sources": ["s5"]},
+          {"cas": "Finir presque à sec", "texte": "Modèle « serpillière », qui aspire une faible hauteur d'eau.", "sources": ["s2"]},
+          {"cas": "Eau qui revient souvent", "texte": "Pompe automatique à flotteur dans un point bas, et recherche de la cause par un professionnel.", "sources": ["s2"]},
+          {"cas": "Eaux de WC ou d'égout", "texte": "Ni l'une ni l'autre : les notices lues l'interdisent. Il faut une vraie station de relevage.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [
+          {"texte": "Assurance : déclarer dans le délai du contrat, qui est d'au moins 5 jours ouvrés.", "sources": ["s1"]},
+          {"texte": "Catastrophe naturelle : déclarer au plus tard 30 jours après la publication de l'arrêté.", "sources": ["s6"]}
+        ],
+        "norme": [
+          {"texte": "Notice Kärcher : prise avec terre et protection différentielle de 30 mA au plus.", "sources": ["s4"]},
+          {"texte": "Eau à 35 °C au plus. Pas d'huile, de graisse, d'essence ni d'eau salée.", "sources": ["s4", "s5"]},
+          {"texte": "Ne pas laisser tourner plus de 10 minutes tuyau fermé, et arrêter la pompe quand il n'y a plus d'eau (notice Gardena).", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Pomper lentement : l'eau du sol pousse sur les murs, et un vide trop rapide peut les abîmer.", "sources": ["s3", "s1"]},
+          {"texte": "Lire la hauteur de refoulement : plus l'eau monte haut, moins la pompe débite.", "sources": ["s2"]},
+          {"texte": "Prendre des photos avant de nettoyer.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Tuyau de refoulement et raccord au bon diamètre", "Colliers", "Clapet anti-retour, si la pompe reste en place", "Bottes et gants", "Rallonge prévue pour l'extérieur, gardée au sec"],
+      "erreurs": [
+        {"texte": "Descendre dans l'eau sans avoir coupé le courant.", "sources": ["s1", "s3"], "danger": true},
+        {"texte": "Toucher un tableau électrique mouillé.", "sources": ["s3"], "danger": true},
+        {"texte": "Faire tourner une pompe à moteur essence à l'intérieur : elle dégage du monoxyde de carbone.", "sources": ["s1"], "danger": true},
+        {"texte": "Remettre le courant sans faire contrôler l'installation.", "sources": ["s7", "s3"], "danger": true}
+      ],
+      "professionnel": ["Tableau ou prises touchés par l'eau", "Fissure ou mur qui bouge", "Eaux d'égout", "Cave inondée plusieurs fois"],
+      "faq": [
+        {"q": "Pourquoi ne pas tout vider vite ?", "r": "Dehors, le sol est plein d'eau et pousse sur le mur. Vider lentement laisse la pression baisser des deux côtés.", "sources": ["s1", "s3"]},
+        {"q": "À quoi sert le flotteur ?", "r": "Il démarre la pompe quand l'eau monte et l'arrête quand elle baisse.", "sources": ["s2"]},
+        {"q": "Je dois l'amorcer ?", "r": "Non : une pompe immergée est déjà dans l'eau.", "sources": ["s2"]},
+        {"q": "Le tableau est dans la cave inondée, que faire ?", "r": "Ne pas descendre. Appeler Enedis au 09 72 67 50 suivi du numéro du département ; en cas de danger, le 18 ou le 112.", "sources": ["s8"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Cave inondée : couper le courant et pomper (cite Enedis et Episeine)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/cave-inondee-orage-couper-courant-pomper-qui-paie", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Choisir une pompe vide-cave", "editeur": "Pompes H2O", "url": "https://www.pompes-h2o.com/fr/blog/pompes-de-relevage-et-eaux-usees/choisir-une-pompe-vide-cave", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Quoi faire après une inondation", "editeur": "Ville de Montréal", "url": "https://montreal.ca/articles/quoi-faire-apres-une-inondation-4670", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Consignes de sécurité des pompes", "editeur": "Kärcher", "url": "https://s1.kaercher-media.com/documents/manuals/raw/000/BTA-5421700-000-04.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s5", "titre": "Notice des pompes 6000, eaux claires et eaux chargées", "editeur": "Gardena", "url": "https://www.kamody.cz/soubory/relatedfile/FR_GARDENA__1777-1790.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s6", "titre": "Assurance et catastrophe naturelle", "editeur": "Service-Public", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3076", "consulteLe": "2026-12-24"},
+        {"id": "s7", "titre": "Guide inondations : conseils et indemnisation (2001)", "editeur": "Ministère de l'Écologie", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/dgaln_guide_inondations_conseils_et_indemnisation_2001.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s8", "titre": "Dépannage et urgences", "editeur": "Enedis", "url": "https://www.enedis.fr/aide-contact/depannage-et-urgences", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

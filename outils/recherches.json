@@ -8,7 +8,7 @@
   "mon évier est bouché": "deboucher",
   "quelle cheville pour du placo": "chevilles-plaque-platre",
   "accrocher une télé au mur": "fixer-charge-lourde",
-  "ma prise ne marche plus": "disjoncteur-saute",
+  "ma prise ne marche plus": "prise-lampe-panne",
   "plus de courant dans une pièce": "disjoncteur-saute",
   "ampoule qui grille tout le temps": "ampoules-led",
   "changer un interrupteur": "va-et-vient",
@@ -59,8 +59,21 @@
   "tronçonneuse": "?",
   "niveau laser": "?",
   "poste à souder": "?",
-  "domino wago": "?",
-  "crémaillère": "?",
-  "xyzabc": "?"
+  "xyzabc": "?",
+  "ma lampe ne s'allume plus": "prise-lampe-panne",
+  "domino wago": "relier-fils",
+  "raccorder deux fils électriques": "relier-fils",
+  "vis foirée": "vis-cassee",
+  "ma vis est cassée dans le mur": "vis-cassee",
+  "vis rouillée": "vis-cassee",
+  "robinet d'arrêt bloqué": "vanne-bloquee",
+  "je n'arrive pas à couper l'eau": "vanne-bloquee",
+  "pompe de relevage cave inondée": "pompe-cave",
+  "pompe vide cave": "pompe-cave",
+  "crémaillère": "etageres-equerres",
+  "équerre charge étagère": "etageres-equerres",
+  "poser une étagère": "etageres-equerres",
+  "fuite d'eau": "trouver-fuite",
+  "changer un robinet": "remplacer-mitigeur"
  }
 }

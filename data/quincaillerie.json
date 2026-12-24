@@ -1706,6 +1706,107 @@
         {"id": "s12", "titre": "Tringle Hugad, fiche produit : charge et supports", "editeur": "IKEA", "url": "https://www.ikea.com/fr/fr/p/hugad-tringle-a-rideau-blanc-30217140/", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "vis-cassee",
+      "titre": "Vis cassée ou abîmée : la retirer",
+      "sousCategorie": "visserie",
+      "motsCles": ["vis", "extracteur", "vis foirée", "dégrippant", "empreinte", "boulon"],
+      "synonymes": ["ma vis est foirée", "la tête de vis est abîmée", "vis cassée dans le mur", "vis rouillée bloquée", "le tournevis tourne dans le vide", "enlever une vis"],
+      "reponse": "Tête abîmée : arrêter de forcer et essayer un élastique entre l'embout et la vis. Vis cassée à ras : extracteur de vis, dans un petit trou percé bien au centre.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["La tête est-elle encore là ?", "La vis est-elle dans du bois, du métal ou un mur ?", "Quel diamètre ?", "Est-elle rouillée ?", "La pièce autour est-elle fragile ?"],
+      "solution": {
+        "courante": {"texte": "Bon embout neuf, appuyer fort et tourner lentement. S'il glisse encore, intercaler un élastique large.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "La tige dépasse", "texte": "L'attraper avec une pince-étau et dévisser."},
+          {"cas": "La tête est détruite", "texte": "Extracteur : percer au centre un trou un peu plus petit que l'outil, puis tourner lentement à l'envers.", "sources": ["s3"]},
+          {"cas": "La tête est accessible, mais lisse", "texte": "Tailler une fente avec un petit disque à tronçonner, puis prendre un tournevis plat.", "sources": ["s1"]},
+          {"cas": "La vis est rouillée", "texte": "Dégrippant, laisser agir, puis réessayer.", "sources": ["s1", "s3"]},
+          {"cas": "Dans un mur, impossible à sortir", "texte": "La laisser, et refaire un trou plus loin."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Extracteur : le diamètre du perçage est celui du tableau livré avec le coffret, toujours un peu plus petit que l'extracteur.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Marquer le centre au pointeau : un trou de travers peut faire casser l'extracteur.", "sources": ["s3"]},
+          {"texte": "Vis Torx ou six pans foirée : il existe des extracteurs qui s'emploient sans percer.", "sources": ["s3"]},
+          {"texte": "Vitesse lente, sans à-coups.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Coffret d'extracteurs", "Forets pour métal", "Pointeau et marteau", "Dégrippant", "Pince-étau", "Embouts neufs", "Lunettes de protection"],
+      "erreurs": [
+        {"texte": "Chauffer une vis encore mouillée de dégrippant : il est inflammable.", "sources": ["s2"], "danger": true},
+        {"texte": "Percer ou meuler sans lunettes.", "danger": true},
+        {"texte": "Forcer sur l'extracteur : s'il casse dans la vis, c'est bien plus difficile.", "sources": ["s3"]}
+      ],
+      "professionnel": ["Vis de frein, de levage ou de moteur", "Extracteur cassé dans la pièce", "Vis soudée par la rouille ou pièce de valeur"],
+      "faq": [
+        {"q": "Dans quel sens tourne l'extracteur ?", "r": "À l'envers, dans le sens inverse des aiguilles d'une montre. Il mord dans la vis et la dévisse.", "sources": ["s3"]},
+        {"q": "L'élastique, ça marche vraiment ?", "r": "Parfois, si la tête est seulement un peu usée. C'est le premier essai, car il n'abîme rien.", "sources": ["s1", "s2"]},
+        {"q": "Quel extracteur choisir ?", "r": "Selon le diamètre de la vis : le coffret l'indique. Exemple : un kit Würth va de M3 à M24.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Dévisser une vis cassée ou foirée", "editeur": "Theme.fm", "url": "https://theme.fm/devisser-vis-cassee", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Enlever une vis bloquée", "editeur": "Mutec", "url": "https://www.mutec-france.fr/comment-enlever-une-visse-bloquee/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Retirer une vis cassée avec un extracteur", "editeur": "Würth", "url": "https://infos.wurth.fr/comment-retirer-une-vis-cassee-avec-un-extracteur-de-vis/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "etageres-equerres",
+      "titre": "Étagères, équerres et crémaillères",
+      "sousCategorie": "chevilles",
+      "motsCles": ["étagère", "équerre", "crémaillère", "tablette", "console", "charge"],
+      "synonymes": ["poser une étagère", "quelle équerre choisir", "étagère qui plie", "étagère invisible", "fixer une tablette", "combien d'équerres"],
+      "reponse": "Une équerre d'au moins deux tiers de la profondeur, et 80 cm d'écart au plus pour une planche de 3 cm. C'est le point le plus faible qui compte : le mur, la cheville, l'équerre ou la planche.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Quel mur : béton, brique, plaque de plâtre ?", "Qu'est-ce qui sera posé dessus ?", "Quelle longueur et quelle profondeur ?", "Quelle épaisseur de planche ?", "Faut-il pouvoir changer la hauteur ?"],
+      "solution": {
+        "courante": {"texte": "Deux équerres vissées dans un mur solide, longue branche contre le mur si l'équerre n'est pas symétrique, et planche assez épaisse."},
+        "alternatives": [
+          {"cas": "Planche de plus de 1,20 m, ou livres", "texte": "Trois équerres. Un mètre de livres pèse 25 à 35 kg.", "sources": ["s2"]},
+          {"cas": "Plaque de plâtre", "texte": "Viser les montants, à 40 ou 60 cm les uns des autres. Sinon, 10 à 15 kg réalistes pour une étagère sur deux équerres avec des chevilles métalliques.", "sources": ["s2", "s3"]},
+          {"cas": "Hauteur à changer", "texte": "Crémaillères murales, avec des consoles de la même gamme."},
+          {"cas": "Étagère sans équerre visible", "texte": "Objets légers. Exemple, la Lack de 30 cm d'IKEA : 3 kg au plus.", "sources": ["s4"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Charge : celle de la fiche du produit, pour un mur donné. Exemple : plus de 50 kg pour deux équerres Chez Gustav de 6 mm, écartées de 60 cm.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Planche de 4 cm et plus : 100 cm d'écart au plus.", "sources": ["s2"]},
+          {"texte": "Laisser dépasser la planche de moins de 15 cm de chaque côté.", "sources": ["s2"]},
+          {"texte": "Compter aussi le poids de la planche : environ 9 kg pour du chêne de 120 × 25 cm en 4 cm.", "sources": ["s2"]},
+          {"texte": "Un objet lourd au milieu fatigue la planche deux fois plus que le même poids étalé.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Chevilles et vis adaptées au mur", "Vis courtes pour la planche", "Niveau à bulle", "Foret adapté au mur", "Détecteur de câbles, tuyaux et montants"],
+      "erreurs": [
+        {"texte": "Se fier au poids écrit sur l'équerre sans regarder le mur.", "sources": ["s3"]},
+        {"texte": "Percer au-dessus ou au-dessous d'une prise sans détecter les câbles.", "danger": true},
+        {"texte": "Mettre une charge lourde au-dessus d'un lit sur des chevilles pour plaque de plâtre.", "danger": true},
+        {"texte": "Prendre une planche trop fine : elle plie, et ne se redresse pas.", "sources": ["s2"]}
+      ],
+      "professionnel": ["Mur qui s'effrite", "Charge lourde au-dessus d'un lit ou d'un passage", "Cloison dont on ne trouve pas les montants"],
+      "faq": [
+        {"q": "Combien d'équerres pour 1,20 m ?", "r": "Trois de préférence. Deux, à 15 cm des bords, donnent 90 cm d'écart : trop pour une planche de 3 cm.", "sources": ["s2"]},
+        {"q": "Mon étagère penche vers l'avant, pourquoi ?", "r": "Souvent, la cheville du haut s'arrache : la charge fait levier. La refaire avec une fixation adaptée au mur, et alléger.", "sources": ["s3"]},
+        {"q": "Quelle longueur d'équerre pour une planche de 25 cm ?", "r": "Au moins 17 cm, soit les deux tiers.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment choisir une équerre d'étagère", "editeur": "Ciel de Pluie", "url": "https://cieldepluie.fr/travaux/comment-choisir-equerre-detagere-guide-complet-conseils/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Équerres pour étagère : espacement et charge", "editeur": "Le Fer Forgé", "url": "https://le-fer-forge.fr/ouvrages/deco-murale/potence-etagere-murale/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Quel poids une étagère murale peut-elle supporter ?", "editeur": "Mon Espace Rangement", "url": "https://monespacerangement.com/blogs/nos-articles-de-blog/quel-est-le-poids-maximum-quune-etagere-murale-peut-supporter", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Étagère murale Lack, fiche produit : charge", "editeur": "IKEA", "url": "https://www.ikea.com/fr/fr/p/lack-etagere-murale-blanc-50282177/", "consulteLe": "2026-12-24"},
+        {"id": "s5", "titre": "Équerre de 28 cm en acier de 6 mm, fiche produit", "editeur": "Chez Gustav", "url": "https://chezgustav.com/equerre-etagere/212-equerre-pour-etagere-de-27-a-32-cm.html", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

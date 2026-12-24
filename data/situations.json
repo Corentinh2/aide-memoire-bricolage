@@ -7,6 +7,7 @@
         { "t": "Personne électrisée ou câble touché", "fiche": "gestes-urgence" },
         { "t": "Alarme CO, maux de tête", "fiche": "gestes-urgence" },
         { "t": "Feu de cheminée", "fiche": "gestes-urgence" },
+        { "t": "Cave ou garage inondé", "fiche": "pompe-cave" },
         { "t": "Grosse fuite d'eau", "fiche": "gestes-urgence" },
         { "t": "Quelqu'un a cambriolé ou forcé la porte", "fiche": "securite-maison" } ] },
 
@@ -33,6 +34,7 @@
           { "t": "Joint noir ou décollé", "fiche": "refaire-joint-douche" },
           { "t": "L'eau s'écoule mal", "fiche": "deboucher" },
           { "t": "Tout est à refaire", "fiche": "poser-douche" } ] },
+        { "t": "Le robinet d'arrêt est bloqué", "fiche": "vanne-bloquee" },
         { "t": "D'un radiateur", "fiche": "remplacer-radiateur-eau" } ] },
 
     { "id": "disjoncte", "titre": "Ça disjoncte", "detail": "Plus de courant, prise, tableau",
@@ -43,6 +45,7 @@
           { "t": "Trouver l'appareil en cause", "fiche": "disjoncteur-saute" },
           { "t": "Remplacer le différentiel", "fiche": "differentiels-types" } ] },
         { "t": "Le disjoncteur général", "fiche": "disjoncteur-saute" },
+        { "t": "Une seule prise ou lampe est morte", "fiche": "prise-lampe-panne" },
         { "t": "Rien n'est tombé", "q": "Qu'est-ce qui ne marche pas ?", "choix": [
           { "t": "Une lampe LED clignote ou reste allumée", "fiche": "variateur-led" },
           { "t": "Un interrupteur", "fiche": "va-et-vient" },
@@ -97,6 +100,7 @@
         { "t": "Carrelage", "fiche": "percer-carrelage" },
         { "t": "Dehors ou façade isolée", "fiche": "fixation-exterieure" },
         { "t": "Le trou est raté ou trop grand", "fiche": "trou-trop-grand" },
+        { "t": "Une étagère", "fiche": "etageres-equerres" },
         { "t": "Une tringle ou un store", "fiche": "tringle-store" } ] },
 
     { "id": "bouche", "titre": "Ça s'écoule mal ou ça sent", "detail": "Évier, WC, odeurs",
@@ -154,6 +158,7 @@
           { "t": "Joint, étanchéité", "fiche": "choisir-mastic" },
           { "t": "Reboucher un mur", "fiche": "reparer-mur" } ] },
         { "t": "Batterie d'outil", "fiche": "batteries-outils" },
+        { "t": "Retirer une vis cassée ou abîmée", "fiche": "vis-cassee" },
         { "t": "Se protéger", "fiche": "equipements-protection" },
         { "t": "Louer ou acheter ?", "fiche": "louer-acheter" } ] },
 
@@ -173,6 +178,7 @@
         { "t": "Fil, câble ou gaine", "q": "Que cherche le client ?", "choix": [
           { "t": "La section et le disjoncteur", "fiche": "sections-disjoncteurs" },
           { "t": "Le type de fil, la couleur, la gaine", "fiche": "cables-gaines-couleurs" } ] },
+        { "t": "Relier des fils", "fiche": "relier-fils" },
         { "t": "Tableau ou terre", "q": "Quel sujet ?", "choix": [
           { "t": "Refaire le tableau", "fiche": "composer-tableau" },
           { "t": "Différentiel", "fiche": "differentiels-types" },
