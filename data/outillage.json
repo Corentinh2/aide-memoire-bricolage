@@ -1237,6 +1237,206 @@
         {"id": "s4", "titre": "Les accessoires Starlock, en anglais (2018)", "editeur": "Axminster", "url": "https://www.axminstertools.com/ideas-advice/bosch-starlock/", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "choisir-compresseur",
+      "titre": "Choisir un compresseur",
+      "sousCategorie": "commun",
+      "motsCles": ["compresseur", "air comprimé", "cuve", "débit", "gonflage", "soufflette"],
+      "synonymes": ["compresseur pour gonfler les pneus", "compresseur pour peindre", "agrafeuse pneumatique", "clé à chocs pneumatique", "quelle cuve de compresseur"],
+      "reponse": "Partir de l'outil : lire son besoin en litres par minute, ajouter 30 %, et comparer au débit restitué du compresseur. La cuve n'est qu'une réserve.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Pour quel outil ?", "Par à-coups ou en continu ?", "Quelle pression demande l'outil ?", "Le bruit gêne-t-il ?", "Faut-il le déplacer ?"],
+      "solution": {
+        "courante": {"texte": "Gonflage et soufflette : une cuve de 6 à 24 L suffit.", "sources": ["s3"]},
+        "alternatives": [
+          {"cas": "Agrafeuse, clé à chocs, par à-coups", "texte": "Cuve de 50 L.", "sources": ["s3"]},
+          {"cas": "Peinture au pistolet", "texte": "200 à 300 L par minute en continu, cuve de 50 L au moins et filtre à eau.", "sources": ["s2"]},
+          {"cas": "Ponçage ou sablage", "texte": "Cuve de 100 L et plus, gros débit.", "sources": ["s3", "s1"]},
+          {"cas": "Entretien réduit", "texte": "Modèle sans huile : pas de vidange.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Purger la cuve après usage : l'eau la rouille de l'intérieur.", "sources": ["s4", "s3"]},
+          {"texte": "Rallonge électrique : 2,5 mm² et déroulée en entier, selon une notice. Mieux vaut rallonger le tuyau d'air.", "sources": ["s5"]}
+        ],
+        "conseil": [
+          {"texte": "Débit « aspiré » : le gros chiffre du carton. L'air qui sort vraiment, le débit restitué, est bien plus faible.", "sources": ["s1", "s3", "s2"]},
+          {"texte": "Bruit : environ 69 dB(A) pour un modèle silencieux, 80 à 85 pour un modèle à courroie.", "sources": ["s1"]},
+          {"texte": "Le poser à plat, dans un endroit aéré, à 50 cm d'un mur.", "sources": ["s5"]}
+        ]
+      },
+      "complements": ["Tuyau et raccords rapides de la même norme", "Soufflette et embouts de gonflage", "Filtre-régulateur", "Huile, si le modèle en demande", "Protection auditive et lunettes"],
+      "erreurs": [
+        {"texte": "Choisir sur les litres de cuve ou les chevaux seulement.", "sources": ["s1"]},
+        {"texte": "Souffler de l'air comprimé vers une personne ou sur ses vêtements.", "danger": true},
+        {"texte": "Modifier la soupape de sécurité ou garder une cuve rouillée.", "danger": true}
+      ],
+      "professionnel": ["Cuve rouillée ou qui fuit", "Réseau d'air fixe dans un atelier", "Modèle triphasé"],
+      "faq": [
+        {"q": "Un petit compresseur peut-il servir à une clé à chocs ?", "r": "Mal : elle demande 300 à 400 L par minute par rafales, selon un guide. Lire la notice de la clé.", "sources": ["s2"]},
+        {"q": "Comment purger la cuve ?", "r": "Garder un peu de pression, 1 à 2 bars, et ouvrir doucement le robinet du dessous jusqu'à ce qu'il ne sorte que de l'air. Suivre la notice.", "sources": ["s4"]},
+        {"q": "Avec ou sans huile ?", "r": "Sans huile : pas de vidange et souvent moins de bruit. Avec huile : contrôler le niveau.", "sources": ["s1", "s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment choisir un compresseur ?", "editeur": "BPAC", "url": "https://www.bpac.fr/info/choisir-compresseur-air/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Quel compresseur pour quel usage ? (2026)", "editeur": "Compresseur.net", "url": "https://compresseur.net/usages/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Litres de cuve selon l'usage", "editeur": "e-garage", "url": "https://www.e-garage.fr/compresseur-garage-cuve/", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Entretien et sécurité du compresseur", "editeur": "Mon Compresseur", "url": "https://moncompresseur.fr/entretien-compresseur-securite/", "consulteLe": "2026-12-24"},
+        {"id": "s5", "titre": "Notice d'emploi de compresseurs monobloc", "editeur": "Foussier", "url": "https://static.foussier.fr/document/nm/357273-NM1.pdf", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "niveau-laser",
+      "titre": "Choisir un niveau laser",
+      "sousCategorie": "commun",
+      "motsCles": ["niveau laser", "laser", "niveau à bulle", "aplomb", "croix laser", "cellule"],
+      "synonymes": ["laser pour carrelage", "laser vert ou rouge", "tracer une ligne droite", "laser extérieur", "mettre à niveau"],
+      "reponse": "Dedans : un laser en croix suffit, vert si la pièce est lumineuse. Dehors, en plein jour, le trait disparaît : il faut un modèle rotatif ou compatible, avec une cellule de réception.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Dedans ou dehors ?", "Pour quoi : carrelage, cuisine, cloison, terrasse ?", "Quelle distance ?", "Pièce lumineuse ou sombre ?"],
+      "solution": {
+        "courante": {"texte": "Laser en croix à mise à niveau automatique, ±0,3 mm par mètre, avec un trépied.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Petits travaux : cadres, étagères", "texte": "Modèle simple. Exemple : ±0,6 mm par mètre, 12 m de portée.", "sources": ["s1"]},
+          {"cas": "Cloisons, faux plafond, cuisine", "texte": "Modèle à plans sur 360 degrés.", "sources": ["s1"]},
+          {"cas": "Terrasse, terrassement", "texte": "Laser rotatif et cellule de réception.", "sources": ["s2"]},
+          {"cas": "Petit budget", "texte": "Niveau à bulle et cordeau : toujours utiles."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [],
+        "conseil": [
+          {"texte": "Lire la classe laser sur l'étiquette, et ne jamais regarder le faisceau."},
+          {"texte": "Le vert se voit mieux, mais consomme plus et coûte plus.", "sources": ["s2", "s1"]},
+          {"texte": "±0,3 mm par mètre : 3 mm d'écart possible au bout de 10 m.", "sources": ["s1"]},
+          {"texte": "Cellule : vérifier qu'elle accepte le vert et le modèle. Exemple : la LR 7 de Bosch prend rouge et vert, jusqu'à 50 m.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Trépied ou support mural", "Piles ou batterie", "Cellule de réception pour dehors", "Mètre ou télémètre", "Cordeau à tracer"],
+      "erreurs": [
+        {"texte": "Regarder le faisceau, ou le laisser à hauteur des yeux des enfants.", "danger": true},
+        {"texte": "Croire que le vert suffit en plein soleil.", "sources": ["s2"]},
+        {"texte": "Le poser sur un support qui bouge."},
+        {"texte": "Le ranger sans bloquer le pendule, si le modèle a un verrou."}
+      ],
+      "professionnel": ["Implantation d'une maison", "Pentes de terrasse ou d'évacuation longues"],
+      "faq": [
+        {"q": "Vert ou rouge ?", "r": "Vert pour une pièce lumineuse. Rouge si la pièce est sombre : moins cher et plus économe.", "sources": ["s1", "s2"]},
+        {"q": "Pourquoi mon laser clignote ?", "r": "Souvent, il est trop penché pour se mettre à niveau. Le redresser et lire la notice."},
+        {"q": "Comment vérifier qu'il est juste ?", "r": "Marquer un point au mur, tourner l'appareil d'un demi-tour et comparer selon la notice."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Niveaux laser Bosch : comparatif (2026)", "editeur": "Niveaux-laser.com", "url": "https://www.niveaux-laser.com/meilleurs-niveaux-laser-bosch/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Niveau laser rotatif : critères", "editeur": "GuideMaison", "url": "https://www.guidemaison.net/niveau-laser-rotatif/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Cellule de réception Bosch LR 7, fiche produit", "editeur": "Topographie Laser", "url": "https://www.topographie-laser.eu/cellule-de-reception-bosch-lr7.html", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "serre-joints",
+      "titre": "Quel serre-joint choisir ?",
+      "sousCategorie": "commun",
+      "motsCles": ["serre-joint", "presse", "dormant", "collage", "serrage", "étau"],
+      "synonymes": ["tenir deux planches", "serrer un collage", "presse à une main", "serre joint pour porte", "maintenir une pièce"],
+      "reponse": "Tenir une pièce : modèle à une main. Coller du bois : modèle à vis, un tous les 20 à 30 cm, avec des cales pour ne pas marquer.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Tenir, ou coller ?", "Quelle épaisseur ou quelle largeur ?", "À quelle distance du bord ?", "Un cadre ou un angle ?"],
+      "solution": {
+        "courante": {"texte": "Pour débuter : deux modèles à une main et deux à vis, plus grands que la pièce à serrer.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Panneau, porte, plan de travail", "texte": "Serre-joint dormant, souvent de 60 à 250 cm.", "sources": ["s3"]},
+          {"cas": "Cadre, meuble à angle droit", "texte": "Serre-joint d'angle : il positionne, mais serre peu.", "sources": ["s3"]},
+          {"cas": "Forme ronde ou cadre", "texte": "Serre-joint à sangle.", "sources": ["s3"]},
+          {"cas": "Pièce étroite, baguette", "texte": "Un tous les 30 à 40 cm suffit.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Lecture : 80 × 500 veut dire 80 mm de profondeur et 500 mm d'ouverture.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Essayer à blanc, sans colle, avant de coller.", "sources": ["s2"]},
+          {"texte": "Panneaux lamellés : plus rapprochés, tous les 15 à 20 cm.", "sources": ["s2"]},
+          {"texte": "Serrer jusqu'à voir un petit filet de colle, sans l'écraser."},
+          {"texte": "Garder serré le temps écrit sur la colle."}
+        ]
+      },
+      "complements": ["Cales en bois ou patins", "Colle à bois", "Chiffon humide pour la colle", "Équerre"],
+      "erreurs": [
+        {"texte": "Serrer sans cale : le métal marque le bois.", "sources": ["s2"]},
+        {"texte": "Trop serrer : la colle est chassée du joint."},
+        {"texte": "En prendre trop peu : le joint s'ouvre entre deux.", "sources": ["s2"]}
+      ],
+      "professionnel": ["Assemblage qui porte une charge : escalier, charpente"],
+      "faq": [
+        {"q": "Combien m'en faut-il ?", "r": "Longueur du joint divisée par 25 cm environ, et au moins deux.", "sources": ["s1", "s2"]},
+        {"q": "Une main ou à vis ?", "r": "Une main : rapide, force modérée. À vis : beaucoup plus de force, pour coller.", "sources": ["s1"]},
+        {"q": "Comment éviter les traces ?", "r": "Une cale de bois entre la mâchoire et la pièce.", "sources": ["s2", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Quel serre-joint pour quel travail ?", "editeur": "Happy Brico", "url": "https://happybrico.fr/serre-joint-quel-modele-choisir-pour-quel-travail", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Bien coller avec les serre-joints Bessey", "editeur": "Crebes", "url": "https://crebes-werkzeuge.de/fr/blogs/news/richtig-verleimen-mit-bessey-schraubzwingen-schritt-fur-schritt-anleitung", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Serre-joint : le guide", "editeur": "Serrejoint.com", "url": "https://serrejoint.com/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "defonceuse-rabot",
+      "titre": "Défonceuse, affleureuse ou rabot ?",
+      "sousCategorie": "coupe",
+      "motsCles": ["défonceuse", "affleureuse", "rabot", "fraise", "rainure", "chanfrein"],
+      "synonymes": ["faire une rainure", "arrondir un bord", "raboter une porte", "quelle fraise choisir", "creuser le bois"],
+      "reponse": "Rainure ou profil dans le bois : défonceuse. Petits bords et stratifié : affleureuse ; enlever de l'épaisseur sur une porte ou une planche : rabot.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Creuser, arrondir un bord, ou enlever de l'épaisseur ?", "Quel bois, avec des clous dedans ?", "Quelle profondeur ?", "A-t-on déjà des fraises, et de quelle queue ?"],
+      "solution": {
+        "courante": {"texte": "Défonceuse à vitesse réglable, avec pinces de 6 et 8 mm : la queue de 8 est la plus courante.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Petits travaux, une main", "texte": "Affleureuse, fraises à queue de 6 mm le plus souvent.", "sources": ["s1", "s3"]},
+          {"cas": "Grosses fraises, plan de travail", "texte": "Défonceuse puissante, queue de 12 mm.", "sources": ["s1", "s3"]},
+          {"cas": "Porte qui frotte", "texte": "Rabot, par passes très fines. Peu de matière à ôter : poncer suffit."},
+          {"cas": "Bord en stratifié", "texte": "Fraise à affleurer avec roulement.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Rabot : ne jamais passer sur un clou, une vis ou du métal.", "sources": ["s2"]},
+          {"texte": "Fraise : serrer au moins les trois quarts de la queue dans la pince.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Avancer contre le sens de rotation de la fraise, à vitesse régulière.", "sources": ["s4"]},
+          {"texte": "Profil profond : plusieurs passes.", "sources": ["s3"]},
+          {"texte": "Grande fraise : vitesse plus lente.", "sources": ["s3"]},
+          {"texte": "Porte : raboter depuis les bords vers le milieu, pour ne pas éclater le bois."}
+        ]
+      },
+      "complements": ["Coffret de fraises à la bonne queue", "Guide parallèle", "Serre-joints", "Aspirateur et adaptateur", "Masque FFP2, lunettes, protection auditive"],
+      "erreurs": [
+        {"texte": "Avancer dans le sens de rotation : la machine peut être arrachée des mains.", "sources": ["s4"], "danger": true},
+        {"texte": "Poser le rabot avant l'arrêt complet de la lame.", "sources": ["s2"], "danger": true},
+        {"texte": "Changer de fraise ou de fer sans débrancher ou retirer la batterie.", "danger": true},
+        {"texte": "Mettre une fraise de 6,35 mm dans une pince de 6 : il faut un manchon ou une pince prévus pour.", "sources": ["s1"]}
+      ],
+      "professionnel": ["Porte coupe-feu ou blindée : ne pas raboter", "Plan de travail à découper avec des raccords d'angle"],
+      "faq": [
+        {"q": "Une affleureuse peut-elle remplacer une défonceuse ?", "r": "Pour les petits bords, oui. Pour des rainures profondes, non : elle est moins puissante.", "sources": ["s3"]},
+        {"q": "Quelles fraises pour commencer ?", "r": "Droite, quart-de-rond, chanfrein, et à affleurer avec roulement."},
+        {"q": "Mon bois éclate au bord, pourquoi ?", "r": "Souvent une passe trop profonde, une fraise usée ou le mauvais sens. Enlever moins de bois à chaque passage."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Les fraises de défonceuse", "editeur": "Probois Machinoutils", "url": "https://blog.probois-machinoutils.com/tout-savoir-sur-les-fraises-de-defonceuse/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Notice du rabot GHO 12V-20", "editeur": "Bosch", "url": "https://www.outilonline.com/catalog/bosch/notice_rabot_GHO12V-20_Bosch.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Défonceuse et fraises : comment choisir ?", "editeur": "CIACOM", "url": "https://www.ciacom.fr/conseils/defonceuse-et-fraises-comment-choisir", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Notice de la défonceuse POF 1400 ACE", "editeur": "Bosch", "url": "https://www.bosch-diy.com/storage/diy/zip-manuals/pof-1400-ace-100014149-zip-431754/fr-FR/25682716278286713099.html", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

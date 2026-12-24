@@ -1,6 +1,31 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-suite",
+   "date": "2026-12-24",
+   "titre": "Treize nouvelles fiches",
+   "points": [
+    "Électricité, plomberie, quincaillerie, chauffage et outillage : tous les sujets qui manquaient.",
+    "Cinq mots de plus dans le dictionnaire client."
+   ],
+   "liens": [],
+   "fiches": [
+    "rallonge-multiprise",
+    "multimetre",
+    "groupe-electrogene",
+    "surpresseur",
+    "colonne-douche",
+    "rivets-metal",
+    "ferme-porte",
+    "stocker-bois-granules",
+    "chaudiere-pression",
+    "choisir-compresseur",
+    "niveau-laser",
+    "serre-joints",
+    "defonceuse-rabot"
+   ]
+  },
+  {
    "id": "2026-12-24-fiches",
    "date": "2026-12-24",
    "titre": "Six nouvelles fiches",

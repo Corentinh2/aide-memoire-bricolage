@@ -4,12 +4,14 @@
    "conduit-tubage",
    "distances-securite-poele",
    "arrivee-air-poele",
-   "aides-rge-poele"
+   "aides-rge-poele",
+   "stocker-bois-granules"
   ],
   "poele-buches": [
    "conduit-tubage",
    "distances-securite-poele",
-   "ramonage-entretien"
+   "ramonage-entretien",
+   "stocker-bois-granules"
   ],
   "conduit-tubage": [
    "liaison-emaille-flexible",
@@ -37,7 +39,8 @@
   "detecteurs-co-fumee": [
    "gestes-urgence",
    "arrivee-air-poele",
-   "chauffage-appoint"
+   "chauffage-appoint",
+   "groupe-electrogene"
   ],
   "ramonage-entretien": [
    "poele-encrasse-eteint",
@@ -78,7 +81,8 @@
   ],
   "chauffage-appoint": [
    "detecteurs-co-fumee",
-   "choisir-radiateur-electrique"
+   "choisir-radiateur-electrique",
+   "rallonge-multiprise"
   ],
   "remplacer-radiateur-eau": [
    "robinet-thermostatique",
@@ -91,7 +95,8 @@
   ],
   "purger-radiateur": [
    "radiateur-chauffe-mal",
-   "desembouer-chauffage"
+   "desembouer-chauffage",
+   "chaudiere-pression"
   ],
   "desembouer-chauffage": [
    "radiateur-chauffe-mal",
@@ -100,7 +105,8 @@
   "radiateur-chauffe-mal": [
    "purger-radiateur",
    "desembouer-chauffage",
-   "robinet-thermostatique"
+   "robinet-thermostatique",
+   "chaudiere-pression"
   ],
   "plancher-chauffant": [
    "thermostat-programmation",
@@ -297,7 +303,8 @@
    "robinet-goutte",
    "filetages",
    "etancheite-filetages",
-   "vanne-bloquee"
+   "vanne-bloquee",
+   "colonne-douche"
   ],
   "wc-poser-suspendu": [
    "chasse-eau",
@@ -306,7 +313,8 @@
   "poser-douche": [
    "refaire-joint-douche",
    "evacuation-diametres-pentes",
-   "volumes-salle-bains"
+   "volumes-salle-bains",
+   "colonne-douche"
   ],
   "robinet-exterieur-gel": [
    "choisir-tube",
@@ -328,7 +336,8 @@
   ],
   "pression-coups-belier": [
    "groupe-securite",
-   "diametres-alimentation"
+   "diametres-alimentation",
+   "surpresseur"
   ],
   "calcaire-adoucisseur": [
    "choisir-chauffe-eau",
@@ -391,7 +400,8 @@
   ],
   "boulons-inox": [
    "choisir-vis",
-   "fixation-exterieure"
+   "fixation-exterieure",
+   "rivets-metal"
   ],
   "cylindre-serrure": [
    "choisir-serrure",
@@ -408,7 +418,8 @@
   ],
   "charnieres-paumelles": [
    "choisir-serrure",
-   "choisir-vis"
+   "choisir-vis",
+   "ferme-porte"
   ],
   "securite-maison": [
    "cylindre-serrure",
@@ -416,7 +427,8 @@
   ],
   "choisir-colle": [
    "choisir-mastic",
-   "fixer-charge-lourde"
+   "fixer-charge-lourde",
+   "serre-joints"
   ],
   "choisir-mastic": [
    "refaire-joint-douche",
@@ -490,7 +502,8 @@
   ],
   "louer-acheter": [
    "perceuse-visseuse-perforateur",
-   "nettoyeur-haute-pression"
+   "nettoyeur-haute-pression",
+   "choisir-compresseur"
   ],
   "nettoyeur-haute-pression": [
    "louer-acheter",
@@ -510,7 +523,8 @@
   "prise-lampe-panne": [
    "disjoncteur-saute",
    "ampoules-led",
-   "relier-fils"
+   "relier-fils",
+   "multimetre"
   ],
   "relier-fils": [
    "cables-gaines-couleurs",
@@ -536,6 +550,67 @@
    "identifier-mur",
    "fixer-charge-lourde",
    "chevilles-plaque-platre"
+  ],
+  "rallonge-multiprise": [
+   "chauffage-appoint",
+   "ajouter-prise",
+   "prise-lampe-panne"
+  ],
+  "multimetre": [
+   "prise-lampe-panne",
+   "disjoncteur-saute",
+   "relier-fils"
+  ],
+  "groupe-electrogene": [
+   "gestes-urgence",
+   "detecteurs-co-fumee",
+   "rallonge-multiprise"
+  ],
+  "surpresseur": [
+   "pression-coups-belier",
+   "diametres-alimentation",
+   "pompe-cave"
+  ],
+  "colonne-douche": [
+   "remplacer-mitigeur",
+   "percer-carrelage",
+   "filetages"
+  ],
+  "rivets-metal": [
+   "choisir-vis",
+   "forets-materiau",
+   "boulons-inox"
+  ],
+  "ferme-porte": [
+   "charnieres-paumelles",
+   "choisir-serrure"
+  ],
+  "stocker-bois-granules": [
+   "poele-buches",
+   "installer-poele-granules",
+   "poele-encrasse-eteint"
+  ],
+  "chaudiere-pression": [
+   "purger-radiateur",
+   "radiateur-chauffe-mal",
+   "desembouer-chauffage"
+  ],
+  "choisir-compresseur": [
+   "louer-acheter",
+   "equipements-protection"
+  ],
+  "niveau-laser": [
+   "fixer-charge-lourde",
+   "etageres-equerres"
+  ],
+  "serre-joints": [
+   "choisir-colle",
+   "defonceuse-rabot"
+  ],
+  "defonceuse-rabot": [
+   "choisir-scie",
+   "charnieres-paumelles",
+   "equipements-protection"
   ]
  },
  "calculs": {

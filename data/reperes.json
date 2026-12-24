@@ -1108,6 +1108,48 @@
    "nom": "Crémaillère murale",
    "sert": "Porter des tablettes à hauteur réglable.",
    "fiche": "etageres-equerres"
+  },
+  {
+   "dit": [
+    "le bras qui ferme la porte tout seul"
+   ],
+   "nom": "Ferme-porte (groom)",
+   "sert": "Fermer une porte sans la claquer.",
+   "fiche": "ferme-porte"
+  },
+  {
+   "dit": [
+    "le clou creux pour la tôle",
+    "le truc avec la pince pour les tôles"
+   ],
+   "nom": "Rivet aveugle (rivet pop)",
+   "sert": "Assembler deux tôles par un seul côté.",
+   "fiche": "rivets-metal"
+  },
+  {
+   "dit": [
+    "la pince pour tenir les planches"
+   ],
+   "nom": "Serre-joint",
+   "sert": "Tenir ou serrer des pièces pendant le collage.",
+   "fiche": "serre-joints"
+  },
+  {
+   "dit": [
+    "la machine pour arrondir les bords"
+   ],
+   "nom": "Affleureuse ou défonceuse",
+   "sert": "Arrondir, creuser ou affleurer le bois.",
+   "fiche": "defonceuse-rabot"
+  },
+  {
+   "dit": [
+    "le trait rouge sur le mur",
+    "le trait vert sur le mur"
+   ],
+   "nom": "Niveau laser",
+   "sert": "Tracer une ligne droite à niveau.",
+   "fiche": "niveau-laser"
   }
  ]
 }

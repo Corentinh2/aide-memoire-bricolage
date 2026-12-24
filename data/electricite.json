@@ -2182,6 +2182,154 @@
         {"id": "s3", "titre": "Bornes WAGO 221 : références, sections et dénudage", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/outils-electricite/materiel-electrique/wago-221-nouvelles-bornes-automatiques/", "consulteLe": "2026-12-24"}
       ],
       "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "rallonge-multiprise",
+      "titre": "Rallonges et multiprises",
+      "sousCategorie": "circuits",
+      "motsCles": ["rallonge", "multiprise", "enrouleur", "bloc multiprise", "puissance"],
+      "synonymes": ["multiprise sur multiprise", "brancher un radiateur sur une multiprise", "rallonge qui chauffe", "enrouleur de jardin", "combien de watts sur une multiprise"],
+      "reponse": "Additionner les watts des appareils et rester sous la limite écrite sur la multiprise, souvent 3 500 W. Jamais une multiprise sur une autre, et toujours dérouler un enrouleur en entier.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Quels appareils, et combien de watts ?", "Quelle longueur ?", "Dedans ou dehors ?", "Est-ce pour un jour, ou pour toujours ?"],
+      "solution": {
+        "courante": {"texte": "Une seule multiprise par prise murale, avec assez de prises et marquée NF.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Radiateur ou gros appareil chauffant", "texte": "Le brancher seul sur une prise murale.", "sources": ["s3"]},
+          {"cas": "Dehors", "texte": "Rallonge prévue pour l'extérieur, déroulée puis rangée après usage."},
+          {"cas": "Besoin permanent", "texte": "Faire ajouter une prise : voir la fiche « Ajouter une prise »."},
+          {"cas": "Enrouleur", "texte": "Lire les deux puissances. Exemple de 15 m : 3 500 W déroulé, 1 000 W enroulé.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "La limite est écrite sur le produit : elle passe avant les 3 500 W habituels.", "sources": ["s3"]},
+          {"texte": "Une prise murale donne environ 3 600 W en tout, même avec une multiprise.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "En cascade, tout le courant passe dans la première multiprise.", "sources": ["s1", "s2"]},
+          {"texte": "Garder la multiprise visible et sans poussière, pas sous un tapis."}
+        ]
+      },
+      "complements": ["Multiprise avec interrupteur", "Multiprise avec parafoudre pour l'informatique", "Rallonge à la bonne longueur", "Enrouleur pour l'extérieur"],
+      "erreurs": [
+        {"texte": "Brancher une multiprise sur une autre.", "sources": ["s2", "s1"], "danger": true},
+        {"texte": "Laisser un câble enroulé sous un gros appareil : il chauffe.", "sources": ["s3"], "danger": true},
+        {"texte": "Garder une multiprise qui chauffe, noircit ou sent le brûlé. La débrancher et la remplacer.", "sources": ["s1"], "danger": true}
+      ],
+      "professionnel": ["Prises murales trop peu nombreuses", "Prise murale qui chauffe", "Disjoncteur qui saute souvent"],
+      "faq": [
+        {"q": "Combien de watts sur une multiprise ?", "r": "Le chiffre écrit dessus, souvent 3 500 W. Additionner les étiquettes des appareils.", "sources": ["s1", "s3"]},
+        {"q": "Télé, box et console ensemble, ça va ?", "r": "En général oui : ces appareils consomment peu. Vérifier quand même le total des étiquettes.", "sources": ["s3"]},
+        {"q": "Je peux mettre une rallonge puis une multiprise ?", "r": "À éviter : tout passe dans la rallonge. Prendre plutôt une multiprise avec un cordon plus long.", "sources": ["s2", "s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Multiprise sur multiprise : les risques", "editeur": "ENGIE", "url": "https://particuliers.engie.fr/electricite/conseils-electricite/conseils-installation-electrique/multiprise-sur-multiprise.html", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Pourquoi ne pas brancher une multiprise sur une autre ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/pourquoi-ne-pas-brancher-une-multiprise-sur-une-rallonge-multiprise", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Radiateur d'appoint et multiprise (cite Promotelec)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/multiprise-appareils-a-ne-jamais-brancher", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "multimetre",
+      "titre": "Multimètre et testeurs : lequel, et comment ?",
+      "sousCategorie": "protection",
+      "motsCles": ["multimètre", "testeur", "VAT", "voltmètre", "continuité", "vérificateur"],
+      "synonymes": ["tester une prise", "tester une pile", "tournevis testeur", "appareil pour mesurer le courant", "vérifier si il y a du courant"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Pour savoir s'il n'y a plus de courant : un vérificateur d'absence de tension (VAT). Pour mesurer une pile, une prise ou un fil coupé : un multimètre, CAT III au moins pour le tableau.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Que veut-on tester : pile, prise, fil, tableau ?", "Est-ce sous tension ou courant coupé ?", "A-t-on déjà utilisé un multimètre ?"],
+      "solution": {
+        "courante": {"texte": "Multimètre à calibre automatique : on choisit seulement la fonction. Fil noir sur COM, fil rouge sur VΩ.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Travailler sur les fils", "texte": "VAT à deux pointes : il ne sert qu'à confirmer l'absence de tension.", "sources": ["s1"]},
+          {"cas": "Vérifier une prise", "texte": "Testeur à brancher : pas de pointe nue à enfoncer.", "sources": ["s3"]},
+          {"cas": "Pile ou batterie", "texte": "Fonction V continu (V⎓), rouge sur le plus, noir sur le moins.", "sources": ["s2"]},
+          {"cas": "Fil coupé, fusible", "texte": "Fonction continuité, toujours courant coupé. Près de 0 ohm : bon. OL : coupé.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Tableau électrique : appareil de catégorie CAT III au minimum.", "sources": ["s2"]},
+          {"texte": "Continuité et résistance : toujours hors tension.", "sources": ["s2"]}
+        ],
+        "conseil": [
+          {"texte": "Prise en bon état : environ 230 V entre les deux trous, 230 V entre la phase et la terre, presque 0 entre le neutre et la terre.", "sources": ["s3"]},
+          {"texte": "Modèle à réglage manuel : partir du calibre le plus élevé, puis descendre.", "sources": ["s2"]},
+          {"texte": "Les trois bonnes valeurs ne prouvent pas tout : une inversion du neutre et de la terre donne les mêmes.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["VAT à deux pointes", "Testeur de prise", "Piles et fusibles de rechange", "Cordons à pointes isolées"],
+      "erreurs": [
+        {"texte": "Se fier au multimètre ou au tournevis testeur pour travailler sur un fil. Prendre un VAT.", "danger": true},
+        {"texte": "Mesurer une tension avec le fil rouge sur la borne 10 A.", "sources": ["s2"], "danger": true},
+        {"texte": "Utiliser des pointes abîmées ou fendues.", "sources": ["s3"], "danger": true}
+      ],
+      "professionnel": ["Mesure dans le tableau sans habitude", "Valeurs anormales sur une prise", "Absence de terre"],
+      "faq": [
+        {"q": "Quelle différence entre VAT et multimètre ?", "r": "Le VAT répond seulement à « y a-t-il du courant ? ». Le multimètre donne des mesures.", "sources": ["s1"]},
+        {"q": "Pourquoi je lis 0 sur ma prise ?", "r": "Les trous ont une sécurité enfant : il faut deux pointes en même temps. Sinon, le circuit est coupé.", "sources": ["s3"]},
+        {"q": "CAT II ou CAT III ?", "r": "CAT III au moins dès qu'on va au tableau.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Multimètre et contrôles hors tension", "editeur": "Me Dépanner", "url": "https://www.medepanner.fr/vie-pratique/meilleur-multimetre-debutant-controles-hors-tension/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Utiliser un multimètre", "editeur": "Bâtir Moins Cher", "url": "https://www.batirmoinscher.com/blog/comment-se-servir-dun-multimetre/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Tester une prise au multimètre", "editeur": "MMI Solutions", "url": "https://mmisolutions.fr/comment-tester-une-prise-electrique/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "groupe-electrogene",
+      "titre": "Groupe électrogène : choix et dangers",
+      "sousCategorie": "zones",
+      "motsCles": ["groupe électrogène", "générateur", "coupure", "inverter", "secours"],
+      "synonymes": ["générateur de courant", "électricité en cas de coupure", "groupe pour congélateur", "brancher un groupe sur la maison"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Toujours dehors, loin des portes et fenêtres : le monoxyde de ses fumées est mortel et sans odeur. Ne jamais le brancher sur une prise de la maison ; brancher les appareils directement sur lui.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Quels appareils faire marcher en même temps ?", "Y a-t-il un moteur : frigo, congélateur, pompe ?", "Des appareils sensibles : ordinateur, chaudière ?", "Où sera-t-il posé ?"],
+      "solution": {
+        "courante": {"texte": "Additionner les watts des appareils, ajouter la plus grosse pointe de démarrage, et comparer à la puissance continue du groupe.", "sources": ["s2", "s4"]},
+        "alternatives": [
+          {"cas": "Ordinateur, appareils sensibles", "texte": "Modèle « inverter » : sa tension est plus régulière.", "sources": ["s3"]},
+          {"cas": "Frigo, congélateur ou pompe", "texte": "Compter trois fois la puissance affichée au démarrage.", "sources": ["s2"]},
+          {"cas": "Alimenter la maison", "texte": "Inverseur de source posé par un électricien.", "sources": ["s3"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Interdit de raccorder un générateur au logement par une prise, selon un guide qui cite la NF C 15-100. Texte de la norme non lu.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Distance : 6 m de toute ouverture, valeur de Santé Canada reprise par l'Anses. Aucune distance française trouvée.", "sources": ["s4"]},
+          {"texte": "La puissance maximale ne dure que quelques secondes : choisir selon la puissance continue.", "sources": ["s4"]},
+          {"texte": "Le poser au sec, à plat, échappement tourné à l'opposé des maisons.", "sources": ["s4"]},
+          {"texte": "Le faire tourner de temps en temps, et vérifier l'huile avant chaque démarrage.", "sources": ["s4"]}
+        ]
+      },
+      "complements": ["Rallonge d'extérieur, déroulée", "Huile moteur", "Bidon homologué", "Détecteur de monoxyde de carbone", "Lampe de poche"],
+      "erreurs": [
+        {"texte": "Le faire tourner dans un garage, une cave, une véranda ou près d'une fenêtre, même ouverte.", "sources": ["s1"], "danger": true},
+        {"texte": "Le brancher sur une prise murale : le courant repart vers le réseau et peut tuer un technicien.", "sources": ["s2", "s3"], "danger": true},
+        {"texte": "Faire le plein moteur chaud ou en marche.", "danger": true}
+      ],
+      "professionnel": ["Alimenter le tableau de la maison", "Secours permanent ou démarrage automatique", "Matériel médical à alimenter"],
+      "faq": [
+        {"q": "Dans le garage, porte ouverte, c'est bon ?", "r": "Non. Santé publique France exclut le garage et les endroits proches des ouvertures.", "sources": ["s1"]},
+        {"q": "Quelle puissance pour un frigo et des lampes ?", "r": "Selon un vendeur, 2 000 à 3 500 W suffisent dans la plupart des coupures. Faire l'addition avec les étiquettes.", "sources": ["s4"]},
+        {"q": "Maux de tête près du groupe, que faire ?", "r": "Sortir tout de suite à l'air et appeler les secours : voir la fiche « Gestes d'urgence ».", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Monoxyde de carbone : les bons gestes (novembre 2025)", "editeur": "Santé publique France", "url": "https://www.santepubliquefrance.fr/index.php/presse/intoxications-au-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Groupe électrogène pendant une coupure (cite l'Anses et Enedis)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/groupe-electrogene-choisir-securite-avant-achat", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Groupe électrogène : définition et raccordement", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/glossaire-electricite/groupe-electrogene/", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Utiliser un groupe électrogène portable (cite l'Anses)", "editeur": "France Générateur", "url": "https://france-generateur.com/blogs/news/utiliser-groupe-electrogene-portable-coupure-courant", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

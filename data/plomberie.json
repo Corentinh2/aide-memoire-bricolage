@@ -2087,6 +2087,103 @@
         {"id": "s8", "titre": "Dépannage et urgences", "editeur": "Enedis", "url": "https://www.enedis.fr/aide-contact/depannage-et-urgences", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "surpresseur",
+      "titre": "Surpresseur : pas assez de pression d'eau",
+      "sousCategorie": "eau-chaude",
+      "motsCles": ["surpresseur", "pression", "pompe", "ballon", "débit", "puits"],
+      "synonymes": ["pas assez de pression", "augmenter la pression", "pression faible à l'étage", "pompe pour la pression", "eau de puits dans la maison"],
+      "reponse": "Mesurer d'abord : 3 bars environ suffisent dans une maison. Sous 2 bars, chercher un filtre bouché ou un réducteur mal réglé avant d'acheter un surpresseur.",
+      "reponseSources": ["s1"],
+      "questionsClient": ["Quelle pression au manomètre ?", "Partout, ou à un seul robinet ?", "Eau de ville, puits ou cuve ?", "Combien d'étages et de points d'eau ensemble ?", "Y a-t-il un réducteur de pression ?"],
+      "solution": {
+        "courante": {"texte": "Surpresseur avec ballon, choisi selon le débit et la hauteur, posé après le compteur.", "sources": ["s1", "s2"]},
+        "alternatives": [
+          {"cas": "Un seul robinet faible", "texte": "Le plus souvent le mousseur ou le flexible : les nettoyer d'abord."},
+          {"cas": "Eau de puits ou de cuve", "texte": "Surpresseur avec clapet anti-retour et filtre au bout du tuyau d'aspiration.", "sources": ["s2"]},
+          {"cas": "Étage élevé", "texte": "Compter 0,6 bar de plus pour 6 m de hauteur.", "sources": ["s1"]},
+          {"cas": "Toute la rue manque de pression", "texte": "Appeler le service des eaux."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Raccordement électrique à confier à un électricien.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Eau de ville : demander au service des eaux avant d'installer. Les sources lues se contredisent sur l'autorisation.", "aVerifier": true},
+          {"texte": "Au-delà de 5 bars, les joints s'usent plus vite : prévoir un réducteur.", "sources": ["s1"]},
+          {"texte": "Le raccorder avec des flexibles, pour limiter les vibrations.", "sources": ["s1"]},
+          {"texte": "Le ballon évite que la pompe démarre à chaque verre d'eau.", "sources": ["s2"]}
+        ]
+      },
+      "complements": ["Manomètre", "Clapet anti-retour", "Flexibles et vannes d'arrêt", "Filtre", "Protection contre le manque d'eau"],
+      "erreurs": [
+        {"texte": "Acheter sans avoir mesuré la pression."},
+        {"texte": "Penser qu'il crée du débit : il relève seulement la pression de l'eau disponible.", "sources": ["s1"]},
+        {"texte": "Relier un puits au réseau d'eau de ville : risque de polluer l'eau potable.", "danger": true}
+      ],
+      "professionnel": ["Eau de ville : raccord après le compteur", "Immeuble", "Pression qui a chuté d'un coup : fuite possible"],
+      "faq": [
+        {"q": "Comment mesurer sans manomètre ?", "r": "Pour le débit : chronométrer un seau de 10 L. En 30 secondes, cela fait 20 L par minute.", "sources": ["s1"]},
+        {"q": "Quelle taille de ballon ?", "r": "Seul un quart à un tiers du volume sert vraiment. Un 24 L évite moins de démarrages qu'un 50 L.", "sources": ["s2"]},
+        {"q": "Pourquoi 3 bars ?", "r": "En dessous de 2 bars, douche thermostatique ou lave-linge peuvent mal marcher.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Quel surpresseur pour une maison ?", "editeur": "Motralec", "url": "https://www.motralec.com/blog/quel-surpresseur-pour-alimenter-une-maison-", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Fonctionnement d'un surpresseur", "editeur": "Cuve-Expert", "url": "https://cuve-expert.fr/blog/fonctionnement-pompe-surpresseur/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "colonne-douche",
+      "titre": "Changer une colonne, un flexible ou une douchette",
+      "sousCategorie": "robinetterie",
+      "motsCles": ["colonne de douche", "flexible", "douchette", "pommeau", "ciel de pluie", "barre de douche"],
+      "synonymes": ["changer ma colonne de douche", "flexible qui fuit", "pommeau de douche", "douche pluie", "pomme de douche entartrée"],
+      "reponse": "Colonne : mesurer l'écart entre les deux arrivées, 150 mm en général. Flexible et douchette : le raccord le plus courant est le 15/21, et ils se changent à la main.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Changer tout, ou seulement le flexible ?", "Quel écart entre les deux arrivées ?", "Quelle hauteur sous plafond ?", "Quelle pression, et quel chauffe-eau ?", "Faut-il éviter de percer le carrelage ?"],
+      "solution": {
+        "courante": {"texte": "Garder le mitigeur s'il marche : flexible et joints neufs, vissés à la main."},
+        "alternatives": [
+          {"cas": "Écart pas tout à fait de 150 mm", "texte": "Raccords excentrés livrés avec le mitigeur : ils rattrapent environ 130 à 170 mm.", "sources": ["s1"]},
+          {"cas": "Ciel de pluie", "texte": "Il demande du débit : 18 à 20 L par minute pour un modèle de 25 cm.", "sources": ["s1"]},
+          {"cas": "Jet faible ou de travers", "texte": "Calcaire : tremper la douchette dans du vinaigre blanc, puis rincer."},
+          {"cas": "Personnes fragiles, enfants", "texte": "Mitigeur thermostatique : il coupe l'eau chaude si l'eau froide manque.", "sources": ["s1"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Colonne thermostatique : 1 bar au moins aux deux arrivées, 3 bars conseillés.", "sources": ["s1"]},
+          {"texte": "Eau chaude à gauche, eau froide à droite.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Étanchéité des raccords excentrés au mur : ruban PTFE ou filasse.", "sources": ["s1", "s2"]},
+          {"texte": "Écrous du mitigeur : ils portent un joint plat, pas de ruban."},
+          {"texte": "Faire couler l'eau pour rincer les tuyaux avant de monter la colonne."}
+        ]
+      },
+      "complements": ["Flexible et joints", "Raccords excentrés et rosaces", "Ruban PTFE", "Foret pour carrelage et chevilles", "Silicone sanitaire", "Clé à molette et chiffon"],
+      "erreurs": [
+        {"texte": "Acheter la colonne sans avoir mesuré l'écart.", "sources": ["s1"]},
+        {"texte": "Serrer les écrous chromés sans chiffon : ils se rayent."},
+        {"texte": "Percer le carrelage sans chercher les tuyaux derrière.", "danger": true}
+      ],
+      "professionnel": ["Arrivées écartées de plus de 170 mm ou de moins de 128 mm", "Tuyau qui bouge dans le mur", "Fuite derrière le carrelage"],
+      "faq": [
+        {"q": "Le flexible est-il universel ?", "r": "Presque : le raccord courant est le 15/21. Comparer avec l'ancien, et choisir la longueur.", "sources": ["s3"]},
+        {"q": "Un ciel de pluie avec un petit chauffe-eau instantané ?", "r": "Risqué : il faut du débit et une pression régulière. Lire la notice des deux appareils.", "sources": ["s1"]},
+        {"q": "Je dois couper l'eau ?", "r": "Pour le flexible, fermer le mitigeur suffit. Pour la colonne, couper l'arrivée d'eau."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Colonne de douche thermostatique : la pose", "editeur": "Construire sa Maison", "url": "https://construire-sa-maison-soi-meme.com/par-piece/salle-de-bain/colonne-douche-thermostatique/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Installer un thermostatique Grohe", "editeur": "WC-Douche", "url": "https://www.wc-douche.fr/installation-du-mitigeur-thermostatique-douche-grohe-guide-complet/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Flexible de douche Relexaflex, raccord G 1/2", "editeur": "Grohe", "url": "https://www.grohe.com/fr-FR/produit/28154001", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

@@ -1807,6 +1807,104 @@
         {"id": "s5", "titre": "Équerre de 28 cm en acier de 6 mm, fiche produit", "editeur": "Chez Gustav", "url": "https://chezgustav.com/equerre-etagere/212-equerre-pour-etagere-de-27-a-32-cm.html", "consulteLe": "2026-12-24"}
       ],
       "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "rivets-metal",
+      "titre": "Assembler du métal : rivets et vis",
+      "sousCategorie": "visserie",
+      "motsCles": ["rivet", "pince à riveter", "taraud", "tôle", "rivet pop", "écrou"],
+      "synonymes": ["rivet pop", "quel rivet choisir", "fixer deux tôles", "visser dans du métal", "faire un filetage", "tarauder un trou"],
+      "reponse": "Deux tôles accessibles d'un seul côté : rivet aveugle, percé 0,1 à 0,2 mm plus large que lui. Métal épais et vis démontable : tarauder, par exemple au foret de 5 mm pour du M6.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": ["Quelle épaisseur totale à serrer ?", "Quel métal : acier, alu, inox ?", "A-t-on accès aux deux côtés ?", "Faut-il pouvoir démonter ?", "Dedans ou dehors ?"],
+      "solution": {
+        "courante": {"texte": "Rivet dont la longueur dépasse l'épaisseur totale du diamètre du rivet : 7 mm à serrer en rivet de 3 donnent 10 mm. Le tableau de la boîte passe avant.", "sources": ["s2"]},
+        "alternatives": [
+          {"cas": "Démontable, tôle fine", "texte": "Vis autoforeuse, ou vis à tôle avec avant-trou."},
+          {"cas": "Accès des deux côtés", "texte": "Boulon, rondelle et écrou."},
+          {"cas": "Métal épais", "texte": "Taraudage : foret de 5 mm pour M6, 6,8 pour M8, 8,5 pour M10.", "sources": ["s3"]},
+          {"cas": "Dehors", "texte": "Rivet du même métal que les pièces, pour éviter la corrosion.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Rivet de 4 mm : percer à 4,1 ou 4,2 mm, selon Gesipa.", "sources": ["s1"]},
+          {"texte": "Ces forets de taraudage valent pour un taraud coupant au pas courant.", "sources": ["s3"]}
+        ],
+        "conseil": [
+          {"texte": "Taraud : un demi-tour en avant, un quart de tour en arrière, avec de l'huile de coupe.", "sources": ["s4"]},
+          {"texte": "Enlever les bavures du trou avant de poser le rivet.", "sources": ["s2"]},
+          {"texte": "Marquer au pointeau avant de percer le métal."}
+        ]
+      },
+      "complements": ["Pince à riveter", "Forets HSS, ou au cobalt pour l'inox", "Pointeau", "Tarauds et tourne-à-gauche", "Huile de coupe", "Lunettes et gants"],
+      "erreurs": [
+        {"texte": "Percer un M6 avec un foret de 6 : il ne reste plus de matière pour le filet.", "sources": ["s4"]},
+        {"texte": "Rivet trop court : il ne forme pas son bourrelet. Trop long : il serre mal.", "sources": ["s2"]},
+        {"texte": "Percer une tôle tenue à la main : elle peut tourner et couper. La serrer.", "danger": true}
+      ],
+      "professionnel": ["Pièce de sécurité : frein, levage, garde-corps", "Structure porteuse", "Réservoir ou tuyau de gaz"],
+      "faq": [
+        {"q": "Comment enlever un rivet ?", "r": "Percer la tête avec un foret du même diamètre, puis chasser le reste."},
+        {"q": "Rivet alu ou acier ?", "r": "Le même métal que les pièces, surtout dehors.", "sources": ["s2"]},
+        {"q": "Quelle longueur de rivet ?", "r": "Épaisseur totale plus le diamètre du rivet, puis vérifier la plage écrite sur la boîte.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Calculer la longueur des rivets aveugles", "editeur": "Gesipa", "url": "https://www.gesipa.fr/service/gesipa-explique/calculer-la-longueur-des-rivets-aveugles/", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Choisir et poser un rivet (cite Würth)", "editeur": "Le Monde du Bricolage", "url": "https://www.lemondedubricolage.com/guide-pratique-pour-choisir-et-poser-un-rivet/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Perçage avant taraudage : tableau", "editeur": "JS Fournitures", "url": "https://www.js-fournitures.fr/quel-diametre-de-percage-avant-taraudage-tableau-m3-a-m24/", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Quel foret pour quel taraudage ?", "editeur": "Fredobrico", "url": "https://fredobrico.com/quel-foret-pour-quel-taraudage/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "ferme-porte",
+      "titre": "Ferme-porte : choisir et régler",
+      "sousCategorie": "portes",
+      "motsCles": ["ferme-porte", "groom", "vérin de porte", "porte qui claque", "EN 1154"],
+      "synonymes": ["groom", "bras de porte", "la porte claque", "porte qui ne se ferme pas toute seule", "régler un ferme-porte"],
+      "reponse": "Choisir la force selon la largeur et le poids de la porte : force 2 jusqu'à 85 cm et 40 kg, force 3 jusqu'à 95 cm et 60 kg. Porte qui claque : régler la vis de fin de course.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Quelle largeur et quel poids de porte ?", "Dedans ou dehors, avec du vent ?", "Bois, métal ou PVC ?", "Est-ce une porte coupe-feu ?", "L'ancien fuit-il ?"],
+      "solution": {
+        "courante": {"texte": "Modèle à force réglable, par exemple 2 à 4. Vérifier le gabarit de perçage si on remplace l'ancien.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Porte de moins de 75 cm, 20 kg", "texte": "Force 1.", "sources": ["s1"]},
+          {"cas": "Jusqu'à 1,10 m et 80 kg", "texte": "Force 4.", "sources": ["s1"]},
+          {"cas": "Porte légère", "texte": "Paumelles à ressort ou petit ferme-porte à bras."},
+          {"cas": "De l'huile coule", "texte": "Le remplacer : il ne se répare pas.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Forces de 1 à 7 selon la norme EN 1154. Largeur et poids doivent tous les deux convenir.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Tourner les vis d'un quart de tour à la fois, puis essayer.", "sources": ["s2"]},
+          {"texte": "Première vis : vitesse. Seconde vis : les derniers degrés.", "sources": ["s2"]},
+          {"texte": "Fermeture en 5 à 7 secondes environ depuis 90 degrés, selon GEZE.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Vis adaptées au cadre", "Platine de fixation pour cadre métal", "Foret adapté", "Butée de porte"],
+      "erreurs": [
+        {"texte": "Dévisser à fond une vis de réglage : l'huile est sous pression.", "sources": ["s2"]},
+        {"texte": "Choisir une force trop grande : la porte devient dure à ouvrir."},
+        {"texte": "Bloquer ou retirer le ferme-porte d'une porte coupe-feu.", "danger": true}
+      ],
+      "professionnel": ["Porte coupe-feu ou issue de secours", "Immeuble : voir le syndic", "Porte vitrée ou très lourde"],
+      "faq": [
+        {"q": "Ma porte claque, que faire ?", "r": "Visser un peu la vis de fin de course, par quart de tour.", "sources": ["s2"]},
+        {"q": "Elle ne se ferme pas jusqu'au bout ?", "r": "Donner un peu plus de vitesse à la fin de course, et vérifier que la porte ne frotte pas.", "sources": ["s3", "s2"]},
+        {"q": "Que veut dire 2/4 ?", "r": "La force se règle de 2 à 4.", "sources": ["s1"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "La norme EN 1154 : forces des ferme-portes", "editeur": "JPM", "url": "https://www.jpm.fr/site-documents/normes/jpm-norme-en1154.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Ferme-porte : installer et régler", "editeur": "Sparx Élec", "url": "https://www.sparx-elec.fr/ferme-porte-installation-reglage/", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Régler correctement un ferme-porte", "editeur": "GEZE", "url": "https://www.geze.fr/fr/decouvrir/informations-sur-les-produits/regler-correctement-les-ferme-portes", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

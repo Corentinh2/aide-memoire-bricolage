@@ -53,7 +53,7 @@ export function creerIndex(fiches, groupes, nomSousCategorie, expressions = {}) 
     for (const [m, p] of poids) {
       if (m === mot) note = Math.max(note, p);
       else if (mot.length >= 2 && m.startsWith(mot)) note = Math.max(note, p * .8);
-      else if (max && m.length >= 4 && distance(mot, m, max) <= max) note = Math.max(note, p * .5);
+      else if (max && m.length >= 4 && distance(mot, m, max) <= (m[0] === mot[0] ? max : 1)) note = Math.max(note, p * .5);
     }
     return note;
   };

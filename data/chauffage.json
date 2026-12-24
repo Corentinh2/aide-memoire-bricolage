@@ -1892,6 +1892,106 @@
         {"id": "s13", "titre": "Kit de réparation des tubes noyés dans la chape", "editeur": "Thermacome", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--7Xho5nA4--/v1/documents/7201/2101251151472506317789.pdf", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "stocker-bois-granules",
+      "titre": "Stocker son bois et ses granulés",
+      "sousCategorie": "poeles",
+      "motsCles": ["bois", "bûches", "granulés", "stockage", "humidité", "abri"],
+      "synonymes": ["où ranger les granulés", "bois humide", "faire sécher du bois", "stockage pellets", "combien de temps sécher le bois"],
+      "avertissement": "conduit-fumee",
+      "reponse": "Bûches : dehors, couvertes, surélevées et bien ventilées ; 18 mois de séchage si elles sont fraîches. Granulés : sacs au sec sur une palette, dans un local aéré.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Bûches ou granulés ?", "Bois déjà sec, ou fraîchement coupé ?", "Quelle quantité ?", "Le local est-il sec et aéré ?", "Donne-t-il sur la maison ?"],
+      "solution": {
+        "courante": {"texte": "Abri couvert, si possible contre un mur, avec de l'air dessous et sur les côtés. Rentrer les bûches 48 h avant de les brûler.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Bois fraîchement coupé", "texte": "Le fendre, puis 18 mois sur palettes ou tasseaux.", "sources": ["s1", "s2"]},
+          {"cas": "Granulés en sac", "texte": "Local non humide, sacs sur palette. Ne pas acheter plus qu'une année d'avance.", "sources": ["s1"]},
+          {"cas": "Granulés en vrac", "texte": "Silo prévu pour cela, installé par un professionnel."},
+          {"cas": "Vérifier l'humidité", "texte": "Humidimètre à pointes, sur une bûche fendue."}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Humidité, ADEME : 20 % au plus pour le bois et 10 % pour les granulés. Une autre fiche ADEME classe les bûches comme sèches sous 23 %.", "sources": ["s2", "s1"]}
+        ],
+        "conseil": [
+          {"texte": "Préférer les bois durs : chêne, hêtre, charme.", "sources": ["s1"]},
+          {"texte": "Du bois à 40 % d'humidité fait perdre environ un quart du rendement par rapport à 20 %.", "sources": ["s2"]},
+          {"texte": "Une cave enterrée est souvent trop humide pour les granulés.", "sources": ["s3"]}
+        ]
+      },
+      "complements": ["Abri à bûches ou bâche respirante", "Palettes ou tasseaux", "Humidimètre", "Détecteur de monoxyde de carbone", "Allume-feux"],
+      "erreurs": [
+        {"texte": "Entasser une grosse quantité de granulés dans un local fermé : ils peuvent dégager du monoxyde de carbone, même sans feu.", "sources": ["s4"], "danger": true},
+        {"texte": "Boucher la grille d'aération pour garder les granulés au sec.", "sources": ["s4"], "danger": true},
+        {"texte": "Brûler du bois peint, verni ou traité : fumées toxiques.", "sources": ["s2"], "danger": true},
+        {"texte": "Poser les sacs à même le sol : les granulés gonflent et bloquent le poêle.", "sources": ["s3"]}
+      ],
+      "professionnel": ["Silo ou livraison en vrac", "Maux de tête près du stock : sortir et appeler les secours", "Encrassement rapide du conduit"],
+      "faq": [
+        {"q": "Quelques sacs dans le garage, c'est dangereux ?", "r": "Rarement, si le garage est aéré. Le risque vise surtout les gros stocks dans un local fermé.", "sources": ["s4"]},
+        {"q": "Comment voir si le bois est sec ?", "r": "Il est plus léger, fendu aux bouts et sonne clair. L'humidimètre est plus sûr."},
+        {"q": "Mes granulés ont pris l'eau, je les utilise ?", "r": "Non : ils gonflent, s'agglomèrent et peuvent bloquer la vis du poêle.", "sources": ["s3"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Se chauffer au bois : le bois utilisé, infographie", "editeur": "ADEME", "url": "https://librairie.ademe.fr/index.php?controller=attachment&id_attachment=7476&preview=1", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Le chauffage au bois, mode d'emploi (2018)", "editeur": "ADEME, copie CAPI", "url": "https://capi-agglo.fr/wp-content/uploads/2019/06/guide-pratique-chauffage-bois-mode-emploi-ADEME.pdf", "consulteLe": "2026-12-24"},
+        {"id": "s3", "titre": "Stocker une palette de granulés (cite l'ADEME)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/stocker-palette-granules-humidite-garage-abri", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Granulés stockés et monoxyde de carbone (cite l'Anses, avril 2026)", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/granules-stockage-cave-monoxyde-de-carbone", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
+    },
+    {
+      "id": "chaudiere-pression",
+      "titre": "Chaudière qui perd sa pression",
+      "sousCategorie": "radiateurs-eau",
+      "motsCles": ["chaudière", "pression", "manomètre", "vase d'expansion", "remplissage", "soupape"],
+      "synonymes": ["la pression de ma chaudière baisse", "remettre de l'eau dans la chaudière", "chaudière à zéro", "manomètre dans le rouge", "ma chaudière est en sécurité"],
+      "avertissement": "gaz",
+      "reponse": "À froid, viser 1 à 1,5 bar, un peu plus avec des étages. Remettre de l'eau une ou deux fois par an est normal ; chaque semaine ou chaque mois, il y a un défaut à chercher.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": ["Quelle pression, chaudière froide ?", "Depuis quand, et à quel rythme ?", "A-t-on purgé les radiateurs ?", "Y a-t-il des traces d'eau ?", "La pression monte-t-elle beaucoup en chauffe ?"],
+      "solution": {
+        "courante": {"texte": "Chaudière arrêtée et froide : ouvrir très doucement le robinet de remplissage, surveiller l'aiguille, refermer à fond vers 1,5 bar. Suivre la notice.", "sources": ["s1"]},
+        "alternatives": [
+          {"cas": "Après une purge", "texte": "C'est normal : un seul appoint.", "sources": ["s2"]},
+          {"cas": "Elle monte fort en chauffe, puis chute à froid", "texte": "Vase d'expansion dégonflé, la cause la plus fréquente. Chauffagiste.", "sources": ["s2"]},
+          {"cas": "Aucune fuite visible", "texte": "La soupape peut couler dans un tuyau d'évacuation caché.", "sources": ["s2"]},
+          {"cas": "La pression monte toute seule", "texte": "Robinet de remplissage mal fermé, ou défaut interne.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Soupape de sécurité du chauffage : elle s'ouvre en général à 3 bars.", "sources": ["s1"]}
+        ],
+        "conseil": [
+          {"texte": "Éviter de dépasser 2 bars à froid.", "sources": ["s1"]},
+          {"texte": "Regarder sous les radiateurs, les robinets et les purgeurs.", "sources": ["s1"]},
+          {"texte": "Noter la date et la pression : cela aide le chauffagiste."}
+        ]
+      },
+      "complements": ["Joints et purgeur de radiateur", "Clé de purge", "Chiffon et cuvette", "Lampe de poche"],
+      "erreurs": [
+        {"texte": "Remettre de l'eau sans arrêt sans chercher la cause.", "sources": ["s2"]},
+        {"texte": "Remplir chaudière chaude, ou ouvrir le robinet d'un coup.", "sources": ["s1"]},
+        {"texte": "Ouvrir l'appareil ou toucher au circuit de gaz.", "danger": true},
+        {"texte": "Boucher une soupape qui goutte.", "danger": true}
+      ],
+      "professionnel": ["Pression qui rechute en quelques jours ou semaines", "Vase d'expansion ou soupape à changer", "Fuite sous la chaudière", "Code d'erreur qui revient"],
+      "faq": [
+        {"q": "Où est le robinet de remplissage ?", "r": "Souvent sous la chaudière. Il change selon les modèles : voir la notice."},
+        {"q": "La pression est à zéro, c'est dangereux ?", "r": "La chaudière se met d'elle-même en sécurité. Remettre de l'eau selon la notice ; si elle rechute, appeler.", "sources": ["s1"]},
+        {"q": "La pression monte quand ça chauffe, c'est normal ?", "r": "Oui, un peu : l'eau chaude prend plus de place. Vers 2 bars en chauffe, c'est normal.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Baisse de pression de la chaudière", "editeur": "HomeServe", "url": "https://www.homeserve.fr/conseils-actualites/chauffage/baisse-de-pression-chaudiere", "consulteLe": "2026-12-24"},
+        {"id": "s2", "titre": "Chaudière qui perd de la pression : causes", "editeur": "Énergie Locale", "url": "https://www.energie-locale.fr/conseils/chaudiere-gaz-perd-pression-causes-remise-en-pression/", "consulteLe": "2026-12-24"}
+      ],
+      "verifieLe": "2026-12-24"
     }
   ]
 }

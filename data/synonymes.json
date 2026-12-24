@@ -489,7 +489,6 @@
   ],
   "poele-buches": [
    "quel bois chauffage",
-   "bois de chauffage",
    "insert"
   ],
   "deboucher": [
@@ -527,7 +526,6 @@
    "joint douche"
   ],
   "poser-douche": [
-   "colonne de douche",
    "remplacer baignoire"
   ],
   "charnieres-paumelles": [
@@ -580,8 +578,6 @@
    "mèche bloquée"
   ],
   "pression-coups-belier": [
-   "pas de pression",
-   "pression faible",
    "tuyau cogne",
    "bruit tuyau"
   ],
@@ -670,6 +666,87 @@
    "équerre",
    "crémaillère",
    "tablette murale"
+  ],
+  "rallonge-multiprise": [
+   "rallonge",
+   "multiprise",
+   "enrouleur électrique"
+  ],
+  "multimetre": [
+   "multimètre",
+   "tester prise",
+   "tester pile",
+   "tournevis testeur",
+   "voltmètre"
+  ],
+  "groupe-electrogene": [
+   "groupe électrogène",
+   "générateur courant"
+  ],
+  "surpresseur": [
+   "surpresseur",
+   "augmenter pression",
+   "pas de pression",
+   "pas assez pression",
+   "pression faible"
+  ],
+  "colonne-douche": [
+   "colonne de douche",
+   "flexible douche",
+   "pommeau douche",
+   "douchette",
+   "ciel de pluie",
+   "pomme de douche"
+  ],
+  "rivets-metal": [
+   "rivet",
+   "taraud",
+   "tarauder",
+   "visser métal",
+   "riveter"
+  ],
+  "ferme-porte": [
+   "ferme-porte",
+   "groom",
+   "porte claque vent",
+   "vérin porte"
+  ],
+  "stocker-bois-granules": [
+   "stocker bois",
+   "stocker granulés",
+   "ranger granulés",
+   "bois humide",
+   "sécher bois",
+   "stockage granulés",
+   "stockage bois",
+   "stockage pellets"
+  ],
+  "chaudiere-pression": [
+   "chaudière pression",
+   "pression chaudière",
+   "vase d'expansion",
+   "chaudière manomètre",
+   "chaudière en panne"
+  ],
+  "choisir-compresseur": [
+   "compresseur",
+   "air comprimé",
+   "gonfler pneu"
+  ],
+  "niveau-laser": [
+   "niveau laser",
+   "laser"
+  ],
+  "serre-joints": [
+   "serre-joint",
+   "serre joint"
+  ],
+  "defonceuse-rabot": [
+   "défonceuse",
+   "affleureuse",
+   "rabot",
+   "raboter porte",
+   "rainure bois"
   ]
  }
 }

@@ -81,6 +81,8 @@
             { "t": "Choisir le conduit ou tuber", "fiche": "conduit-tubage" } ] } ] },
         { "t": "Chauffage d'appoint", "fiche": "chauffage-appoint" },
         { "t": "Climatisation réversible", "fiche": "clim-reversible-kit" },
+        { "t": "La chaudière perd sa pression", "fiche": "chaudiere-pression" },
+        { "t": "Stocker bois ou granulés", "fiche": "stocker-bois-granules" },
         { "t": "Régler ou programmer", "fiche": "thermostat-programmation" } ] },
 
     { "id": "accrocher", "titre": "Je veux accrocher", "detail": "Mur, cheville, poids",
@@ -125,6 +127,8 @@
           { "t": "À un seul robinet", "fiche": "pression-coups-belier" },
           { "t": "Partout", "fiche": "pression-coups-belier" },
           { "t": "Depuis des travaux", "fiche": "diametres-alimentation" } ] },
+        { "t": "Pas assez de pression partout", "fiche": "surpresseur" },
+        { "t": "Colonne, flexible ou douchette", "fiche": "colonne-douche" },
         { "t": "Les tuyaux claquent", "fiche": "pression-coups-belier" },
         { "t": "Calcaire", "fiche": "calcaire-adoucisseur" },
         { "t": "Gel ou robinet de jardin", "fiche": "robinet-exterieur-gel" } ] },
@@ -135,6 +139,7 @@
         { "t": "Changer le cylindre", "fiche": "cylindre-serrure" },
         { "t": "Changer toute la serrure", "fiche": "choisir-serrure" },
         { "t": "La porte frotte, grince ou penche", "fiche": "charnieres-paumelles" },
+        { "t": "Elle claque, ou doit se fermer seule", "fiche": "ferme-porte" },
         { "t": "Mieux protéger la maison", "fiche": "securite-maison" } ] },
 
     { "id": "outil", "titre": "Quel outil ou consommable ?", "detail": "Percer, couper, poncer, coller",
@@ -159,6 +164,11 @@
           { "t": "Reboucher un mur", "fiche": "reparer-mur" } ] },
         { "t": "Batterie d'outil", "fiche": "batteries-outils" },
         { "t": "Retirer une vis cassée ou abîmée", "fiche": "vis-cassee" },
+        { "t": "Assembler du métal", "fiche": "rivets-metal" },
+        { "t": "Serrer pendant un collage", "fiche": "serre-joints" },
+        { "t": "Mettre à niveau", "fiche": "niveau-laser" },
+        { "t": "Gonfler, agrafer, peindre à l'air", "fiche": "choisir-compresseur" },
+        { "t": "Rainure, bord arrondi, raboter", "fiche": "defonceuse-rabot" },
         { "t": "Se protéger", "fiche": "equipements-protection" },
         { "t": "Louer ou acheter ?", "fiche": "louer-acheter" } ] },
 
@@ -179,6 +189,9 @@
           { "t": "La section et le disjoncteur", "fiche": "sections-disjoncteurs" },
           { "t": "Le type de fil, la couleur, la gaine", "fiche": "cables-gaines-couleurs" } ] },
         { "t": "Relier des fils", "fiche": "relier-fils" },
+        { "t": "Rallonge ou multiprise", "fiche": "rallonge-multiprise" },
+        { "t": "Mesurer ou tester", "fiche": "multimetre" },
+        { "t": "Courant de secours", "fiche": "groupe-electrogene" },
         { "t": "Tableau ou terre", "q": "Quel sujet ?", "choix": [
           { "t": "Refaire le tableau", "fiche": "composer-tableau" },
           { "t": "Différentiel", "fiche": "differentiels-types" },
