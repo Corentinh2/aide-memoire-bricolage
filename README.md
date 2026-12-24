@@ -48,6 +48,7 @@ Deux marques importantes :
 | `data/synonymes.json` | `groupes` : mots équivalents. `expressions` : phrases de clients qui mènent à une fiche |
 | `data/reperes.json` | Tableaux, comparatifs, schémas et dictionnaire client |
 | `data/liens.json` | « Voir aussi » et calculs proposés dans les fiches |
+| `data/urgence.json` | Page « Urgence » : numéros et gestes, repris de la fiche « Gestes d'urgence » |
 | `data/nouveautes.json` | Page « Quoi de neuf » |
 | `outils/recherches.json` | Phrases de clients du test de recherche |
 | `data/situations.json` | « Quoi demander au client » : questions, choix, puis fiche |

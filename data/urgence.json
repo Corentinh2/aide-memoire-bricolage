@@ -1,0 +1,165 @@
+{
+ "fiche": "gestes-urgence",
+ "numeros": [
+  {
+   "nom": "Pompiers",
+   "numero": "18",
+   "detail": "Feu, accident, CO"
+  },
+  {
+   "nom": "SAMU",
+   "numero": "15",
+   "detail": "Urgence médicale"
+  },
+  {
+   "nom": "Urgences Europe",
+   "numero": "112",
+   "detail": "Partout, si on hésite"
+  },
+  {
+   "nom": "Par SMS",
+   "numero": "114",
+   "detail": "Si on ne peut pas parler ou entendre",
+   "sms": true
+  }
+ ],
+ "cas": [
+  {
+   "id": "gaz",
+   "titre": "Odeur de gaz",
+   "appels": [
+    {
+     "nom": "Urgence gaz",
+     "numero": "0 800 47 33 33",
+     "detail": "Gratuit, 24 h/24"
+    }
+   ],
+   "gestes": [
+    "Ouvrir les fenêtres et fermer le robinet de gaz, si possible.",
+    "Sortir, sans ascenseur.",
+    "Appeler une fois dehors."
+   ],
+   "jamais": "Allumer ou éteindre une lumière, sonner ou téléphoner à l'intérieur.",
+   "mots": [
+    "odeur de gaz",
+    "sent le gaz",
+    "fuite de gaz"
+   ]
+  },
+  {
+   "id": "co",
+   "titre": "Alarme CO, maux de tête, nausées",
+   "appels": [
+    {
+     "nom": "Pompiers",
+     "numero": "18",
+     "detail": ""
+    },
+    {
+     "nom": "Europe",
+     "numero": "112",
+     "detail": ""
+    }
+   ],
+   "gestes": [
+    "Ouvrir portes et fenêtres.",
+    "Arrêter les appareils.",
+    "Sortir, puis appeler."
+   ],
+   "jamais": "Rentrer dans le logement sans l'accord des secours.",
+   "mots": [
+    "alarme co",
+    "alarme monoxyde",
+    "intoxication monoxyde",
+    "détecteur co sonne"
+   ]
+  },
+  {
+   "id": "electricite",
+   "titre": "Personne électrisée",
+   "appels": [
+    {
+     "nom": "SAMU",
+     "numero": "15",
+     "detail": ""
+    },
+    {
+     "nom": "Pompiers",
+     "numero": "18",
+     "detail": ""
+    }
+   ],
+   "gestes": [
+    "Couper le courant au disjoncteur.",
+    "Appeler les secours.",
+    "Même si la personne va bien : la faire examiner par un médecin."
+   ],
+   "jamais": "Toucher la personne tant que le courant n'est pas coupé.",
+   "mots": [
+    "électrocuté",
+    "électrisé",
+    "électrocution",
+    "pris décharge",
+    "pris le jus"
+   ]
+  },
+  {
+   "id": "feu",
+   "titre": "Feu de cheminée",
+   "appels": [
+    {
+     "nom": "Pompiers",
+     "numero": "18",
+     "detail": ""
+    },
+    {
+     "nom": "Europe",
+     "numero": "112",
+     "detail": ""
+    }
+   ],
+   "gestes": [
+    "Faire sortir tout le monde.",
+    "Appeler les pompiers.",
+    "Couper le tirage seulement si c'est sans danger."
+   ],
+   "jamais": "Jeter de l'eau dans le foyer : vapeur brûlante.",
+   "mots": [
+    "feu de cheminée",
+    "feu de conduit",
+    "cheminée en feu"
+   ]
+  },
+  {
+   "id": "eau",
+   "titre": "Grosse fuite d'eau",
+   "appels": [],
+   "gestes": [
+    "Couper l'eau au robinet d'arrêt, sinon au compteur.",
+    "Prévenir le voisin ou le syndic.",
+    "Protéger les meubles et prendre des photos."
+   ],
+   "jamais": "Toucher un disjoncteur ou une prise les pieds dans l'eau.",
+   "mots": [
+    "grosse fuite",
+    "inondation",
+    "dégât des eaux"
+   ]
+  },
+  {
+   "id": "reseau",
+   "titre": "Câble tombé, panne du réseau électrique",
+   "enedis": true,
+   "appels": [],
+   "gestes": [
+    "Rester à 3 m au moins et éloigner les autres.",
+    "Appeler Enedis, 24 h/24."
+   ],
+   "jamais": "Toucher le câble, ou une personne en contact avec lui.",
+   "mots": [
+    "câble tombé",
+    "fil électrique tombé"
+   ]
+  }
+ ]
+}

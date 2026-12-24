@@ -35,6 +35,9 @@ export const enregistrerCarnet = t => ecrire('carnet', t);
 export const nouveauteVue = () => lire('nouveaute', '');
 export const marquerNouveaute = id => ecrire('nouveaute', id);
 
+export const departement = () => { const d = lire('departement', ''); return /^\d\d$/.test(d) ? d : ''; };
+export const enregistrerDepartement = d => ecrire('departement', d);
+
 export const theme = () => { try { return localStorage.getItem(P + 'theme') || ''; } catch { return ''; } };
 export function changerTheme(t) {
   try { t ? localStorage.setItem(P + 'theme', t) : localStorage.removeItem(P + 'theme'); } catch { /* stockage bloqué */ }

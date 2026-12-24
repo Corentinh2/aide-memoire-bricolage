@@ -26,7 +26,7 @@ const dessin = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path pathLengt
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const vibrer = () => { if (!calme()) navigator.vibrate?.(12); };
 let situations = [], paniers = [], rayons = [], avertissements = {}, fiches = [], chercher = () => [], calculs = null, requete = '', invite = null;
-let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], chercherOutils = () => [];
+let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, chercherOutils = () => [], chercherUrgence = () => [];
 const CALCULS = { radiateur: 'Puissance de radiateur', cable: 'Câble et disjoncteur', cheville: 'Choix de cheville', filetage: 'Convertir un filetage', 'chauffe-eau': 'Taille de chauffe-eau', pente: "Pente d'évacuation", mastic: 'Cartouches de mastic', enduit: "Quantité d'enduit", vis: 'Chevilles et vis' };
 const jour = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
 
@@ -71,6 +71,8 @@ function brancherRecherche() {
     if (!l.length) res.innerHTML = `<p class="vide">Aucune fiche pour « ${esc(requete)} ». Essayer un autre mot ou passer par un rayon.</p>${utile}${noter}`;
     else if (!l.sur) res.innerHTML = `${utile.replace('Aussi utile', 'Sans doute ceci') || '<p class="incertain"><b>Pas de fiche précise sur ce sujet.</b> Les fiches ci-dessous en parlent seulement au passage.</p>'}${noter}<h2>Fiches proches</h2>${liste(l.slice(0, 5))}`;
     else res.innerHTML = `<h2>${l.length} fiche${l.length > 1 ? 's' : ''}</h2>${liste(l.slice(0, 3))}${utile}${l.length > 3 ? `<h2>Autres fiches</h2>${liste(l.slice(3))}` : ''}`;
+    const urg = chercherUrgence(requete)[0];
+    if (urg) res.insertAdjacentHTML('afterbegin', `<p class="alerte-recherche"><a class="appel" href="#/urgence/${urg.id}"><b>Urgence</b><span>${esc(urg.nom)} : les gestes et les numéros</span></a></p>`);
     const b = res.querySelector('#noter');
     if (b) b.onclick = () => { const ok = S.ajouterQuestion(requete); b.outerHTML = `<span class="doux">${ok ? 'Question notée.' : 'Enregistrement impossible.'} <a href="#/questions">Voir la liste</a></span>`; };
   };
@@ -175,6 +177,21 @@ function pageQuestions() {
   const env = vue.querySelector('#envoyer'); if (env) env.onclick = () => partager('Questions sans réponse', ouvertes.map(q => '- ' + q.texte).join('\n'), '', etat);
   vue.querySelector('#carnet').oninput = e => { vue.querySelector('#etat-carnet').textContent = S.enregistrerCarnet(e.target.value) ? 'Carnet enregistré' : 'Enregistrement impossible : stockage plein ou bloqué'; };
 }
+// Urgence : gestes repris de la fiche « Gestes d'urgence ». Contenu dans data/urgence.json.
+function pageUrgence(id) {
+  const appel = (a, grand) => `<a class="appel${grand ? ' grand-appel' : ''}" href="${a.sms ? 'sms' : 'tel'}:${a.numero.replace(/ /g, '')}"><b>${esc(a.numero)}</b><span>${esc(a.nom)}${grand && a.detail ? `<small>${esc(a.detail)}</small>` : ''}</span></a>`;
+  const enedis = d => d ? appel({ nom: 'Enedis, dépannage', numero: '09 72 67 50 ' + d }) : '';
+  vue.innerHTML = `<h1>Urgence</h1><p class="alerte" role="note">Se mettre à l'abri d'abord, appeler ensuite.</p><div class="appels">${urgence.numeros.map(a => appel(a, true)).join('')}</div>
+    <h2>Que se passe-t-il ?</h2><div class="fiche">${urgence.cas.map(k => `<details id="cas-${k.id}"${k.id === id ? ' open' : ''}><summary>${esc(k.titre)}</summary><div><ol class="gestes">${k.gestes.map(g => `<li>${esc(g)}</li>`).join('')}</ol>
+      <p class="jamais"><b>Jamais :</b> ${esc(k.jamais)}</p>${k.appels.length ? `<div class="appels">${k.appels.map(a => appel(a)).join('')}</div>` : ''}
+      ${k.enedis ? `<label class="champ">Numéro du département (2 chiffres)<input id="dep" inputmode="numeric" maxlength="2" value="${esc(S.departement())}"></label><div class="appels" id="enedis" aria-live="polite">${enedis(S.departement())}</div>` : ''}</div></details>`).join('')}</div>
+    <h2>Détails et sources</h2>${liste(parId([urgence.fiche]))}`;
+  const dep = vue.querySelector('#dep');
+  if (dep) dep.oninput = () => { const d = /^\d\d$/.test(dep.value) && dep.value !== '00' ? dep.value : ''; if (d) S.enregistrerDepartement(d); vue.querySelector('#enedis').innerHTML = enedis(d); };
+  // Un seul cas ouvert à la fois : l'écran reste court.
+  if (id) (vue.querySelector('#cas-' + CSS.escape(id)) || vue).scrollIntoView();
+  vue.querySelectorAll('.fiche details').forEach(d => d.addEventListener('toggle', () => { if (d.open) vue.querySelectorAll('.fiche details[open]').forEach(x => { if (x !== d) x.open = false; }); }));
+}
 function pageNouveautes() {
   if (nouveautes[0]) S.marquerNouveaute(nouveautes[0].id);
   vue.innerHTML = `<h1>Quoi de neuf</h1>${nouveautes.map(n => `<h2>${esc(n.titre)}</h2><p class="doux">${esc(jour(n.date))}</p><ul class="grand">${n.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>${n.liens?.length ? `<div class="rangee">${n.liens.map(([u, t]) => `<a class="bouton" href="${esc(u)}">${esc(t)}</a>`).join('')}</div>` : ''}${n.fiches?.length ? liste(parId(n.fiches)) : ''}`).join('')}`;
@@ -263,9 +280,9 @@ function naviguer() {
   const [page = '', id, suite] = location.hash.replace(/^#\/?/, '').split('/');
   ({ '': accueil, recherche: pageRecherche, rayon: pageRayon, fiche: pageFiche, favoris: pageFavoris, calculs: pageCalculs, plus: pagePlus,
     situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier, outils: pageOutils,
-    client: pageClient, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes }[page] || introuvable)(id, suite);
-  document.querySelectorAll('.barre a').forEach(a => a.dataset.nav === (ONGLETS[page] || page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (page !== 'calculs' || !id) window.scrollTo(0, 0);
+    client: pageClient, urgence: pageUrgence, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes }[page] || introuvable)(id, suite);
+  document.querySelectorAll('.barre a,.tete .urgence').forEach(a => a.dataset.nav === (ONGLETS[page] || page || 'accueil') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (!id || !['calculs', 'urgence'].includes(page)) window.scrollTo(0, 0);
   if (!premier && !calme()) vue.animate([{ opacity: 0, transform: `translateX(${retour ? -18 : 18}px)` }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'cubic-bezier(.2,.7,.3,1)' });
 }
 const finOuverture = () => { const o = document.getElementById('ouverture'); if (o) { o.classList.add('fini'); setTimeout(() => o.remove(), 260); } };
@@ -303,11 +320,13 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
 (async () => {
   serviceWorker();
   try {
-    const [r, s, q, p, rep, li, nv] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes'].map(x => json(`data/${x}.json`)));
-    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes;
+    const [r, s, q, p, rep, li, nv, ur] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence'].map(x => json(`data/${x}.json`)));
+    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur;
     rayons = r.rayons; avertissements = r.avertissements;
     fiches = (await Promise.all(rayons.map(async x => (await json(`data/${x.id}.json`)).fiches.map(f => ({ ...f, rayon: x.id }))))).flat();
     chercher = creerIndex(fiches, s.groupes, sousCat, s.expressions);
+    // Une situation d'urgence reconnue passe avant toutes les fiches.
+    chercherUrgence = creerIndex(urgence.cas.map(k => ({ id: k.id, titre: '', nom: k.titre })), [], () => '', Object.fromEntries(urgence.cas.map(k => [k.id, k.mots])));
     // Mêmes règles de recherche pour les tableaux, schémas, calculs, paniers et le dictionnaire.
     const outil = (lien, titre, detail, motsCles, synonymes = []) => ({ id: lien + titre, lien, titre, detail, motsCles, synonymes });
     const outils = [...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),

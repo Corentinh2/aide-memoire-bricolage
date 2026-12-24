@@ -16,7 +16,15 @@ html{-webkit-text-size-adjust:100%}
 /* La page glisse à l'ouverture : elle ne doit jamais élargir l'écran. */
 html,body{overflow-x:clip}
 body{margin:0;background-color:var(--fond);background-image:linear-gradient(var(--grille) 1px,transparent 1px),linear-gradient(90deg,var(--grille) 1px,transparent 1px);background-size:28px 28px;color:var(--encre);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:680px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom));outline:0}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top))}
+/* bandeau du haut : toujours visible, avec le bouton Urgence */
+.tete{position:sticky;top:0;z-index:7;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:env(safe-area-inset-top) 8px 0 16px;background:var(--nuit);color:#fff}
+.marque{color:#fff;font-weight:800;text-decoration:none;display:flex;align-items:center;min-height:48px}
+.urgence{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;background:#c81e1e;color:#fff;font-weight:800;text-decoration:none;border-radius:3px 12px 3px 12px;border:2px solid transparent;touch-action:manipulation}
+.urgence svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.urgence[aria-current]{border-color:#fff}
+.urgence:focus-visible,.marque:focus-visible{outline-color:var(--jaune)}
+main{max-width:680px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom));outline:0}
 h1{font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;font-weight:800;margin:0 0 12px;text-wrap:balance}
 h2{font-size:1.1rem;margin:26px 0 10px;padding-left:11px;border-left:4px solid var(--jaune)}
 h3{font-size:1rem;margin:16px 0 6px}
@@ -28,7 +36,7 @@ button,a{touch-action:manipulation}
 .doux{color:var(--doux);font-size:.92rem}
 .vide{color:var(--doux);padding:18px 0}
 /* accueil */
-.hero{margin:calc(-16px - env(safe-area-inset-top)) -16px 0;padding:calc(22px + env(safe-area-inset-top)) 16px 26px;color:#fff;
+.hero{margin:-16px -16px 0;padding:18px 16px 26px;color:#fff;
   background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(135deg,var(--nuit),var(--electrique));
   clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%)}
 .recherche input{width:100%;min-height:58px;padding:0 16px;border:3px solid var(--jaune);border-radius:4px 14px 4px 14px;background:var(--carte);color:var(--encre);font-size:1.1rem}
@@ -106,8 +114,8 @@ label.champ input,label.champ select{display:block;width:100%;min-height:52px;ma
 .barre a{flex:1;max-width:136px;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.78rem;text-decoration:none;color:var(--doux)}
 .barre svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .barre a[aria-current]{color:var(--accent);font-weight:700;box-shadow:inset 0 4px var(--jaune)}
-.maj{position:sticky;top:0;z-index:6}
-.maj button{width:100%;min-height:52px;padding-top:env(safe-area-inset-top);border:0;background:var(--accent);color:var(--sur-accent);font-weight:700}
+.maj{position:sticky;top:calc(56px + env(safe-area-inset-top));z-index:6}
+.maj button{width:100%;min-height:52px;border:0;background:var(--accent);color:var(--sur-accent);font-weight:700}
 /* repères, questions, mode client */
 .neuf{margin-top:12px}
 .neuf a{border-left-color:var(--jaune)}
@@ -212,6 +220,17 @@ summary::after{transition:transform .2s}
 .commandes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .etat-schema{margin:10px 0 0;font-weight:700;text-align:center}
 @media (max-width:420px){.t4{font-size:.8rem}.t4 th,.t4 td{padding:10px 5px}.t4 thead th{font-size:.78rem}}
+/* page Urgence */
+.alerte-recherche{margin:16px 0 0}
+.appels{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.appel{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 14px;background:#c81e1e;color:#fff;text-decoration:none;border-radius:3px 14px 3px 14px;transition:transform .12s}
+.appel:active{transform:scale(.97)}
+.appel b{font-size:1.35rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.appel:only-child{grid-column:1/-1}
+.grand-appel{min-height:98px}.grand-appel b{font-size:2.1rem}
+.appel span{font-weight:700}.appel small{display:block;font-weight:500;line-height:1.25}
+.gestes{margin:0 0 12px;padding-left:26px;font-size:1.1rem}.gestes li{margin:0 0 10px;padding-left:4px}.gestes li::marker{font-weight:800}
+.jamais{background:var(--rouge-fond);color:var(--rouge);padding:12px 14px;border-radius:3px 12px 3px 12px}
 /* ---------- tablette ---------- */
 @media (min-width:640px){
   main{max-width:900px;padding-left:24px;padding-right:24px}
@@ -230,8 +249,13 @@ summary::after{transition:transform .2s}
 @media (min-width:1000px){
   body{padding-left:212px}
   main{max-width:1160px;padding:28px 36px 60px}
-  .barre{inset:0 auto 0 0;width:212px;flex-direction:column;justify-content:flex-start;gap:4px;padding:24px 12px;border-top:0;border-right:2px solid var(--electrique)}
-  .barre::before{content:"Aide-mémoire bricolage";font-weight:800;font-size:1.15rem;line-height:1.2;padding:0 12px 18px;color:var(--encre)}
+  .barre{inset:0 auto 0 0;width:212px;flex-direction:column;justify-content:flex-start;gap:4px;padding:138px 12px 24px;border-top:0;border-right:2px solid var(--electrique)}
+  .tete{position:fixed;inset:0 auto auto 0;width:210px;flex-direction:column;align-items:stretch;padding:18px 12px 0;background:none;color:var(--encre)}
+  .marque{color:var(--encre);font-size:1.15rem;padding:0 12px;min-height:40px}
+  .urgence{justify-content:center}.urgence[aria-current]{border-color:var(--jaune)}
+  .maj{top:0}
+  html{scroll-padding-top:12px}
+  .appels{max-width:820px}.appels:has(.grand-appel){grid-template-columns:repeat(4,1fr);max-width:none}
   .barre a{flex:none;max-width:none;min-height:52px;flex-direction:row;justify-content:flex-start;gap:14px;padding:0 14px;font-size:1rem;border-radius:3px 12px 3px 12px}
   .barre a[aria-current]{box-shadow:inset 4px 0 var(--jaune);background:var(--fond)}
   .barre::after{content:"Touche / : chercher";margin-top:auto;padding:0 12px;font-size:.88rem;color:var(--doux)}

@@ -60,6 +60,12 @@ for (const [id, l] of Object.entries(li.voirAussi)) { lien(id, 'liens'); l.forEa
 Object.entries(li.calculs).forEach(([c, l]) => l.forEach(x => lien(x, `liens / calcul ${c}`)));
 nv.forEach((n, i) => { if (!n.id || !n.titre || !n.points?.length || !/^\d{4}-\d{2}-\d{2}$/.test(n.date)) erreurs.push(`nouveautés : entrée ${i + 1} incomplète`); n.fiches?.forEach(f => lien(f, 'nouveautés')); });
 
+// Urgence : numéros valides, gestes présents, et mêmes numéros que la fiche source.
+const ur = JSON.parse(lire('data/urgence.json')); lien(ur.fiche, 'urgence');
+const source = rayons.flatMap(r => JSON.parse(lire(`data/${r.id}.json`)).fiches).find(f => f.id === ur.fiche), texteSource = JSON.stringify(source || '');
+for (const a of [...ur.numeros, ...ur.cas.flatMap(k => k.appels)]) if (!/^[\d ]+$/.test(a.numero) || !new RegExp(`(^|\\D)${a.numero}(\\D|$)`).test(texteSource)) erreurs.push(`urgence : numéro « ${a.numero} » absent de la fiche ${ur.fiche}`);
+for (const k of ur.cas) if (!k.gestes?.length || !k.jamais) erreurs.push(`urgence / ${k.titre} : gestes ou « jamais » manquant`);
+
 const sw = lire('sw.js');
 for (const d of ['css', 'js', 'data', 'icones']) for (const n of readdirSync(new URL(d + '/', base))) if (!sw.includes(`'${d}/${n}'`)) erreurs.push(`sw.js : ${d}/${n} absent de la liste FICHIERS`);
 

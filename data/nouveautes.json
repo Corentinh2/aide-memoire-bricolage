@@ -1,6 +1,21 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-urgence",
+   "date": "2026-12-24",
+   "titre": "Bouton Urgence",
+   "points": [
+    "Visible en haut de toutes les pages.",
+    "Numéros à appeler d'un appui, et les gestes pour 6 situations."
+   ],
+   "liens": [
+    [
+     "#/urgence",
+     "Ouvrir la page Urgence"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-24-schemas",
    "date": "2026-12-24",
    "titre": "14 schémas redessinés",

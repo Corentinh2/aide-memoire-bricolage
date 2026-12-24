@@ -5,7 +5,7 @@ const FICHIERS = [
   './', 'manifest.webmanifest', 'css/style.css',
   'js/app.js', 'js/recherche.js', 'js/stockage.js', 'js/calculateurs.js', 'js/schemas.js',
   'data/rayons.json', 'data/synonymes.json', 'data/calculateurs.json', 'data/situations.json', 'data/paniers.json',
-  'data/reperes.json', 'data/liens.json', 'data/nouveautes.json',
+  'data/reperes.json', 'data/liens.json', 'data/nouveautes.json', 'data/urgence.json',
   'data/chauffage.json', 'data/electricite.json', 'data/plomberie.json', 'data/quincaillerie.json', 'data/outillage.json', 'data/pratique.json',
   'icones/icone-192.png', 'icones/icone-512.png', 'icones/icone-masque-512.png', 'icones/apple-touch-icon.png'
 ];
