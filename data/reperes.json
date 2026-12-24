@@ -971,15 +971,18 @@
     "mèche",
     "béton",
     "bois",
-    "métal"
+    "métal",
+    "carrelage"
    ],
    "fiches": [
-    "forets-materiau"
+    "forets-materiau",
+    "percer-carrelage"
    ],
    "points": [
-    "Béton : une plaquette en carbure, plus large que la tige.",
-    "Bois : une pointe fine au centre, qui guide.",
-    "Métal : un cône simple. Pour l'inox, prendre du HSS au cobalt."
+    "Béton : plaquette en carbure brillante, plus large que le corps.",
+    "Bois : une pointe fine au centre, et deux couteaux sur les bords.",
+    "Métal : un cône simple. Pour l'inox, prendre du HSS au cobalt.",
+    "Carrelage : fer de lance, sans percussion. Grès cérame dur : diamanté."
    ]
   }
  ],

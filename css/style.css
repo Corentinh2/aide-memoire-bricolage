@@ -127,16 +127,20 @@ tbody th{font-weight:700}
 .schema text{fill:var(--encre);font-size:13px}
 .schema .gras{font-weight:700;font-size:14px}
 .schema .petit{font-size:12.5px}
-.schema path{fill:none;stroke-width:3}
-.schema .boite{fill:var(--fond);stroke:var(--encre);stroke-width:2}
+.schema path:where(:not([fill],.eau-pleine)){fill:none;stroke-width:3}
+.schema .boite{fill:var(--fond);stroke:var(--encre);stroke-width:2}.schema .boite.fine{fill:none;stroke-width:1;opacity:.35}
 .schema .borne{fill:var(--jaune);stroke:var(--encre);stroke-width:1.5}
-.schema .lampe{fill:var(--ambre-fond);stroke:var(--encre);stroke-width:2}
-.schema .trait,.schema .cote{stroke:var(--encre);stroke-width:2}
+.schema .trait,.schema .cote{stroke:var(--encre);stroke-width:2}.schema .cote{stroke-width:1.800}
 .schema .fin{stroke-width:1.2;stroke-dasharray:5 4}
-.schema .phase{stroke:#d3302f}.schema .navette{stroke:#e07b00}.schema .retour{stroke:#8a4fd0}.schema .neutre{stroke:#2f86e0}
-.schema .terre{stroke:#2e9b45;stroke-dasharray:9 5}
-.schema .v0{fill:var(--rouge-fond);stroke:var(--rouge);stroke-width:2}.schema .v1{fill:var(--ambre-fond);stroke:var(--ambre);stroke-width:2}.schema .v2{fill:var(--bleu-fond);stroke:var(--bleu);stroke-width:2}
-.schema .porte{fill:var(--bleu-fond);stroke:var(--trait);stroke-width:2}.schema .trou,.schema .came{fill:var(--jaune);stroke:var(--encre);stroke-width:1.5}
+.schema .renvoi{stroke:var(--doux);stroke-width:1.300}.schema .point{fill:var(--encre)}
+.schema .phase{stroke:#d3302f;stroke-width:4}.schema .navette{stroke:#e07b00;stroke-width:4}.schema .retour{stroke:#8a4fd0;stroke-width:4}.schema .neutre{stroke:#2f86e0;stroke-width:4}
+.schema .terre{stroke:#5fb546;stroke-width:4;stroke-dasharray:9 5}
+.schema .v0{fill:#e8604c;fill-opacity:.42;stroke:#c43a28;stroke-width:1.500}.schema .v1{fill:#ffc93c;fill-opacity:.34;stroke:#b98a00;stroke-width:2}.schema .v2{fill:#3f93ea;fill-opacity:.32;stroke:#2a6fc0;stroke-width:2}
+.schema .carreaux{stroke:var(--trait);stroke-width:1;opacity:.6}
+.schema .verre{fill:var(--fond);stroke:var(--encre);stroke-width:2}.schema .filament{stroke:var(--doux);stroke-width:1.600}.schema .halo{fill:none}
+.schema .trou-cle{fill:var(--carte);stroke:#6d5310;stroke-width:1.400}
+.schema .fond-loupe{fill:var(--fond)}.schema .bord-loupe{fill:none;stroke:var(--electrique);stroke-width:3.500}.schema .bord-loupe.mince{stroke-width:2}
+.schema .interieur{stroke:var(--fond)}
 .questions{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .question-notee{display:flex;gap:8px;align-items:stretch}
 .question-notee label{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:54px;padding:8px 12px;background:var(--carte);border:1px solid var(--trait);border-radius:3px 12px 3px 12px}
@@ -197,30 +201,13 @@ summary::after{transition:transform .2s}
 @keyframes flux{from{stroke-dashoffset:32}to{stroke-dashoffset:0}}
 .schema .eau.anime{animation-name:couler}
 @keyframes couler{from{stroke-dashoffset:36}to{stroke-dashoffset:0}}
-.schema .contact{stroke:var(--encre);stroke-width:3.5;stroke-linecap:round;transition:transform .18s}
-.schema .allumee .lampe{fill:var(--jaune);filter:drop-shadow(0 0 9px var(--jaune))}
-.schema .allumee .croix{stroke:#06122b}
-.schema .tube{fill:var(--bleu-fond);stroke:var(--encre);stroke-width:2}
-.schema .tuyau-bord{stroke:var(--encre);stroke-width:19}.schema .tuyau{stroke:var(--bleu-fond);stroke-width:15}
-.schema .tuyau-bord.gros{stroke-width:40}.schema .tuyau.gros,.schema .eau-pleine.gros{stroke-width:34}
-.schema .tuyau-bord.large{stroke-width:30}.schema .tuyau.large{stroke-width:25}
-.schema .tuyau-bord.mince{stroke-width:14}.schema .tuyau.mince{stroke-width:10}
-.schema .eau-pleine{stroke:#4aa8f0;stroke-width:15}.schema .surface{stroke:#0b63b5;stroke-width:3}
+.schema .contact{stroke:var(--encre);stroke-width:4;stroke-linecap:round}
+.schema .allumee .verre{fill:#ffe566;stroke:#c99a00}.schema .allumee .halo{fill:#ffd60a;fill-opacity:.28}.schema .allumee .filament{stroke:#e07b00}
+.schema .eau-pleine{stroke:#4aa8f0;fill:none}
 .schema .odeur{stroke:#6fa51f;stroke-width:3.500;stroke-linecap:round}.schema .stop{stroke:#e0412f;stroke-width:5;stroke-linecap:round}
 .schema .monte{stroke-width:5;stroke-dasharray:6 12}
-.schema .collier{stroke:var(--encre);stroke-width:5}
-.schema .chaud{fill:#e8604c}.schema .froid{fill:#4b93dd}.schema .boue{fill:#6b4a2b}.schema .bulles circle{fill:#fff;opacity:.85}
-.schema .colonnes-rad rect{fill:none;stroke:var(--encre);stroke-width:2.500}.schema .sur{fill:#fff;font-weight:700;font-size:15px}
-.schema .metal{fill:#a9b8cf;stroke:#40526f;stroke-width:1.500}.schema .laiton{fill:#e2b43c;stroke:#6d5310;stroke-width:1.500}.schema .rouge{fill:#d3302f;stroke:#6e1212;stroke-width:1.500}
-.schema .bois{fill:#cf9a5b;stroke:#6e4a1f;stroke-width:1.500}.schema .beton{fill:#b9c1cb;stroke:#5b6675;stroke-width:1.500}.schema .platre{fill:#eceff3;stroke:#5b6675;stroke-width:1.500}.schema .brique{fill:#cf7350;stroke:#6b2f1a;stroke-width:1.500}
-.schema .nylon{fill:#8d97a6;stroke:#39424f;stroke-width:1.500}.schema .resine{fill:#8fb9a4;stroke:#2f5d49;stroke-width:1.500}.schema .tamis{stroke:#2f5d49;stroke-width:1.200}
-.schema .filet,.schema .helice{stroke:#40526f;stroke-width:1.600}.schema .helice{stroke-width:3}.schema .carbure{fill:#ffd60a;stroke:#6d5310;stroke-width:1.500}
-.schema .vitre{fill:#2a1a12;stroke:var(--encre);stroke-width:1.500}.schema .flamme{fill:#ff9a2e;stroke:none}
-.schema .sol{fill:#8a6846}.schema .tranchee{fill:#b18a60}.schema .herbe{stroke:#4c9a3b;stroke-width:9}.schema .route{fill:#565f6c}.schema .voiture{fill:#3f8fe0;stroke:#0b2f5c;stroke-width:2}.schema .roue{fill:#1b2330;stroke:#c9d3e2;stroke-width:3}
-.schema .gaine{fill:#d3302f;stroke:#5c1111;stroke-width:2}.schema .cuivre{fill:#f0b072;stroke:#3b2410;stroke-width:1}.schema .grillage{stroke:#e0412f;stroke-width:6;stroke-dasharray:7 4}
-.schema .sol-texte{fill:#fff;font-weight:700}[data-v] .cote{stroke:var(--encre)}
-.schema .chaude{stroke:#e8604c;stroke-width:9}.schema .froide{stroke:#4b93dd;stroke-width:9}
-.schema .equerre{stroke:#7089ad;stroke-width:9;stroke-linejoin:round}.schema .equerre.mince{stroke-width:5}
+.schema .sur{fill:#fff;font-weight:700;font-size:15px}.schema .sur-clair{fill:#14233f}.schema .sol-texte{fill:#fff;font-weight:700}
+.schema .sol .cote,.schema [data-v=jardin] .cote,.schema [data-v=voiture] .cote{stroke:#fff}
 .commandes.n3{grid-template-columns:repeat(3,1fr)}.commandes .bouton{padding:8px 6px;line-height:1.2}
 .commandes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .etat-schema{margin:10px 0 0;font-weight:700;text-align:center}
