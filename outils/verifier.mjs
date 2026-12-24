@@ -45,6 +45,21 @@ const { situations } = JSON.parse(lire('data/situations.json')), { paniers } = J
 situations.forEach(s => arbre(s, `situations / ${s.titre}`));
 paniers.forEach(p => p.fiches.forEach(f => lien(f, `paniers / ${p.titre}`)));
 
+// Repères, liens « Voir aussi » et nouveautés.
+const rep = JSON.parse(lire('data/reperes.json')), li = JSON.parse(lire('data/liens.json')), nv = JSON.parse(lire('data/nouveautes.json')).nouveautes;
+const pages = new Set();
+for (const x of [...rep.tableaux, ...rep.comparatifs, ...rep.schemas]) {
+  const ou = `repères / ${x.titre}`;
+  if (pages.has(x.id)) erreurs.push(`${ou} : id déjà utilisé`); pages.add(x.id);
+  if (!x.fiches?.length) erreurs.push(`${ou} : aucune fiche, donc aucune source`); x.fiches?.forEach(f => lien(f, ou));
+  x.lignes?.forEach(l => { if (l.length !== x.colonnes.length) erreurs.push(`${ou} : ligne « ${l[0]} » incomplète`); });
+}
+rep.dictionnaire.forEach(m => { lien(m.fiche, `dictionnaire / ${m.nom}`); if (!m.dit?.length) erreurs.push(`dictionnaire / ${m.nom} : « dit » vide`); });
+for (const id of ids) if (!li.voirAussi[id]?.length) erreurs.push(`data/liens.json : « ${id} » sans « voir aussi »`);
+for (const [id, l] of Object.entries(li.voirAussi)) { lien(id, 'liens'); l.forEach(x => { lien(x, `liens / ${id}`); if (x === id) erreurs.push(`liens / ${id} : pointe vers elle-même`); }); }
+Object.entries(li.calculs).forEach(([c, l]) => l.forEach(x => lien(x, `liens / calcul ${c}`)));
+nv.forEach((n, i) => { if (!n.id || !n.titre || !n.points?.length || !/^\d{4}-\d{2}-\d{2}$/.test(n.date)) erreurs.push(`nouveautés : entrée ${i + 1} incomplète`); n.fiches?.forEach(f => lien(f, 'nouveautés')); });
+
 const sw = lire('sw.js');
 for (const d of ['css', 'js', 'data', 'icones']) for (const n of readdirSync(new URL(d + '/', base))) if (!sw.includes(`'${d}/${n}'`)) erreurs.push(`sw.js : ${d}/${n} absent de la liste FICHIERS`);
 

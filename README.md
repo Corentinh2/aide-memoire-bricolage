@@ -12,8 +12,10 @@ Aucun code à toucher : tout se passe dans le dossier `data`.
 2. Copier une fiche existante, de son `{` à son `}`, et la coller à la suite. Mettre une virgule entre deux fiches, pas après la dernière.
 3. Changer l'`id` : minuscules, chiffres et tirets, jamais utilisé ailleurs.
 4. Remplir les champs (tableau ci-dessous).
-5. Contrôler : `node outils/verifier.mjs`. Il faut lire « Aucune erreur ».
-6. Publier. Les téléphones affichent ensuite « Nouvelle version, appuyer pour actualiser ».
+5. Ajouter l'`id` dans `data/liens.json`, avec 2 ou 3 fiches proches pour « Voir aussi ».
+6. Annoncer la fiche dans `data/nouveautes.json`, tout en haut de la liste, avec un nouvel `id`.
+7. Contrôler : `node outils/verifier.mjs`, puis `node outils/tester-recherche.mjs`. Il faut lire « Aucune erreur » et « 0 ratée(s) ».
+8. Publier. Les téléphones affichent ensuite « Nouvelle version, appuyer pour actualiser ».
 
 | Champ | Contenu |
 |---|---|
@@ -43,7 +45,11 @@ Deux marques importantes :
 | Fichier | Rôle |
 |---|---|
 | `data/rayons.json` | Rayons, sous-catégories, avertissements de sécurité |
-| `data/synonymes.json` | Mots équivalents pour la recherche |
+| `data/synonymes.json` | `groupes` : mots équivalents. `expressions` : phrases de clients qui mènent à une fiche |
+| `data/reperes.json` | Tableaux, comparatifs, schémas et dictionnaire client |
+| `data/liens.json` | « Voir aussi » et calculs proposés dans les fiches |
+| `data/nouveautes.json` | Page « Quoi de neuf » |
+| `outils/recherches.json` | Phrases de clients du test de recherche |
 | `data/situations.json` | « Quoi demander au client » : questions, choix, puis fiche |
 | `data/paniers.json` | « Panier complet » |
 | `data/calculateurs.json` | Valeurs, hypothèses et sources des calculs |
@@ -69,7 +75,7 @@ Ouvrir le site une première fois avec du réseau : il marche ensuite sans conne
 
 ## Notes personnelles
 
-Les favoris, les notes et les paniers cochés restent sur le téléphone et ne sont envoyés nulle part. La page « Plus » permet d'exporter et d'importer les notes et les favoris.
+Les favoris, les notes, les questions sans réponse, le carnet et les paniers cochés restent sur le téléphone et ne sont envoyés nulle part. La page « Plus » permet d'exporter et d'importer les notes, les questions, le carnet et les favoris. Ne pas y noter le nom ni les coordonnées d'un client.
 
 ## Ajouter un fichier
 

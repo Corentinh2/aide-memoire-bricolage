@@ -22,13 +22,26 @@ export function enregistrerNote(id, texte) {
   if (texte.trim()) n[id] = { texte, date: new Date().toISOString() }; else delete n[id];
   return ecrire('notes', n);
 }
+// Questions sans réponse : { id, texte, date, faite }.
+export const questions = () => liste('questions').filter(q => q && typeof q.texte === 'string');
+export function ajouterQuestion(texte) {
+  const t = texte.trim().slice(0, 500); if (!t) return false;
+  return ecrire('questions', [{ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), texte: t, date: new Date().toISOString(), faite: false }, ...questions()]);
+}
+export const basculerQuestion = id => ecrire('questions', questions().map(q => q.id === id ? { ...q, faite: !q.faite } : q));
+export const supprimerQuestion = id => ecrire('questions', questions().filter(q => q.id !== id));
+export const carnet = () => { const c = lire('carnet', ''); return typeof c === 'string' ? c : ''; };
+export const enregistrerCarnet = t => ecrire('carnet', t);
+export const nouveauteVue = () => lire('nouveaute', '');
+export const marquerNouveaute = id => ecrire('nouveaute', id);
+
 export const theme = () => { try { return localStorage.getItem(P + 'theme') || ''; } catch { return ''; } };
 export function changerTheme(t) {
   try { t ? localStorage.setItem(P + 'theme', t) : localStorage.removeItem(P + 'theme'); } catch { /* stockage bloqué */ }
   if (t) document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme;
 }
 
-export const exporter = () => JSON.stringify({ application: 'aide-memoire-bricolage', version: 1, exporteLe: new Date().toISOString(), favoris: favoris(), notes: notes() }, null, 2);
+export const exporter = () => JSON.stringify({ application: 'aide-memoire-bricolage', version: 1, exporteLe: new Date().toISOString(), favoris: favoris(), notes: notes(), questions: questions(), carnet: carnet() }, null, 2);
 
 // Import sans perte : une note différente est ajoutée à la suite de celle du téléphone.
 export function importer(texte) {
@@ -41,6 +54,13 @@ export function importer(texte) {
     if (ici?.includes(x.texte)) continue;
     n[id] = { texte: ici && !x.texte.includes(ici) ? ici + '\n\n' + x.texte : x.texte, date: new Date().toISOString() }; total++;
   }
+  const q = questions(), connues = new Set(q.map(x => x.texte));
+  const ajout = (Array.isArray(d.questions) ? d.questions : []).filter(x => typeof x?.texte === 'string' && x.texte.trim() && !connues.has(x.texte))
+    .map((x, i) => ({ id: Date.now().toString(36) + i, texte: x.texte.slice(0, 500), date: isNaN(Date.parse(x.date)) ? new Date().toISOString() : x.date, faite: !!x.faite }));
+  const c = carnet(), venu = typeof d.carnet === 'string' ? d.carnet : '';
+  const nouveauCarnet = !venu.trim() || c.includes(venu) ? c : c && !venu.includes(c) ? c + '\n\n' + venu : venu;
+  total += ajout.length + (nouveauCarnet !== c ? 1 : 0);
+  if (!ecrire('questions', [...q, ...ajout]) || !ecrire('carnet', nouveauCarnet)) throw new Error('stockage');
   const f = Array.isArray(d.favoris) ? d.favoris.filter(x => typeof x === 'string') : [];
   if (!ecrire('notes', n) || !ecrire('favoris', [...new Set([...favoris(), ...f])])) throw new Error('stockage');
   return total;

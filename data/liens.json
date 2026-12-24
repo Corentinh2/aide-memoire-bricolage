@@ -1,0 +1,545 @@
+{
+ "voirAussi": {
+  "installer-poele-granules": [
+   "conduit-tubage",
+   "distances-securite-poele",
+   "arrivee-air-poele",
+   "aides-rge-poele"
+  ],
+  "poele-buches": [
+   "conduit-tubage",
+   "distances-securite-poele",
+   "ramonage-entretien"
+  ],
+  "conduit-tubage": [
+   "liaison-emaille-flexible",
+   "traversee-plafond-isolant",
+   "ramonage-entretien"
+  ],
+  "liaison-emaille-flexible": [
+   "conduit-tubage",
+   "distances-securite-poele"
+  ],
+  "traversee-plafond-isolant": [
+   "distances-securite-poele",
+   "conduit-tubage"
+  ],
+  "distances-securite-poele": [
+   "traversee-plafond-isolant",
+   "liaison-emaille-flexible",
+   "arrivee-air-poele"
+  ],
+  "arrivee-air-poele": [
+   "vmc-humidite",
+   "detecteurs-co-fumee",
+   "poele-encrasse-eteint"
+  ],
+  "detecteurs-co-fumee": [
+   "gestes-urgence",
+   "arrivee-air-poele",
+   "chauffage-appoint"
+  ],
+  "ramonage-entretien": [
+   "poele-encrasse-eteint",
+   "conduit-tubage",
+   "qui-paie-locataire"
+  ],
+  "aides-rge-poele": [
+   "installer-poele-granules",
+   "poele-buches"
+  ],
+  "poele-encrasse-eteint": [
+   "ramonage-entretien",
+   "arrivee-air-poele",
+   "poele-buches"
+  ],
+  "choisir-radiateur-electrique": [
+   "puissance-radiateur-electrique",
+   "fil-pilote-raccordement",
+   "thermostat-programmation"
+  ],
+  "puissance-radiateur-electrique": [
+   "choisir-radiateur-electrique",
+   "circuits-specialises"
+  ],
+  "fil-pilote-raccordement": [
+   "thermostat-programmation",
+   "choisir-radiateur-electrique",
+   "circuits-specialises"
+  ],
+  "chauffage-salle-de-bains": [
+   "volumes-salle-bains",
+   "puissance-radiateur-electrique",
+   "vmc-humidite"
+  ],
+  "thermostat-programmation": [
+   "fil-pilote-raccordement",
+   "robinet-thermostatique"
+  ],
+  "chauffage-appoint": [
+   "detecteurs-co-fumee",
+   "choisir-radiateur-electrique"
+  ],
+  "remplacer-radiateur-eau": [
+   "robinet-thermostatique",
+   "purger-radiateur",
+   "filetages"
+  ],
+  "robinet-thermostatique": [
+   "radiateur-chauffe-mal",
+   "thermostat-programmation"
+  ],
+  "purger-radiateur": [
+   "radiateur-chauffe-mal",
+   "desembouer-chauffage"
+  ],
+  "desembouer-chauffage": [
+   "radiateur-chauffe-mal",
+   "purger-radiateur"
+  ],
+  "radiateur-chauffe-mal": [
+   "purger-radiateur",
+   "desembouer-chauffage",
+   "robinet-thermostatique"
+  ],
+  "plancher-chauffant": [
+   "thermostat-programmation",
+   "identifier-mur"
+  ],
+  "vmc-humidite": [
+   "arrivee-air-poele",
+   "chauffage-salle-de-bains",
+   "refaire-joint-douche"
+  ],
+  "clim-reversible-kit": [
+   "circuits-specialises",
+   "aides-rge-poele"
+  ],
+  "circuit-prises": [
+   "sections-disjoncteurs",
+   "ajouter-prise",
+   "cables-gaines-couleurs"
+  ],
+  "brancher-plaque-cuisson": [
+   "circuits-specialises",
+   "sections-disjoncteurs",
+   "differentiels-types"
+  ],
+  "circuit-eclairage": [
+   "va-et-vient",
+   "ampoules-led",
+   "sections-disjoncteurs"
+  ],
+  "circuits-specialises": [
+   "sections-disjoncteurs",
+   "brancher-plaque-cuisson",
+   "disjoncteur-saute"
+  ],
+  "sections-disjoncteurs": [
+   "cables-gaines-couleurs",
+   "circuits-specialises",
+   "composer-tableau"
+  ],
+  "cables-gaines-couleurs": [
+   "sections-disjoncteurs",
+   "ajouter-prise"
+  ],
+  "ajouter-prise": [
+   "circuit-prises",
+   "prises-sans-terre",
+   "cables-gaines-couleurs"
+  ],
+  "prise-rj45": [
+   "cables-gaines-couleurs",
+   "sonnette-interphone"
+  ],
+  "differentiels-types": [
+   "composer-tableau",
+   "disjoncteur-saute",
+   "terre-liaison-equipotentielle"
+  ],
+  "composer-tableau": [
+   "differentiels-types",
+   "sections-disjoncteurs",
+   "consuel"
+  ],
+  "terre-liaison-equipotentielle": [
+   "prises-sans-terre",
+   "volumes-salle-bains",
+   "differentiels-types"
+  ],
+  "disjoncteur-saute": [
+   "differentiels-types",
+   "chauffe-eau-panne",
+   "gestes-urgence"
+  ],
+  "prises-sans-terre": [
+   "terre-liaison-equipotentielle",
+   "ajouter-prise"
+  ],
+  "va-et-vient": [
+   "telerupteur-detecteur",
+   "circuit-eclairage",
+   "variateur-led"
+  ],
+  "telerupteur-detecteur": [
+   "va-et-vient",
+   "circuit-eclairage"
+  ],
+  "variateur-led": [
+   "ampoules-led",
+   "va-et-vient"
+  ],
+  "motorisation-portail-volets": [
+   "installation-exterieure",
+   "circuits-specialises"
+  ],
+  "sonnette-interphone": [
+   "prise-rj45",
+   "securite-maison"
+  ],
+  "ampoules-led": [
+   "variateur-led",
+   "circuit-eclairage"
+  ],
+  "volumes-salle-bains": [
+   "chauffage-salle-de-bains",
+   "terre-liaison-equipotentielle",
+   "poser-douche"
+  ],
+  "installation-exterieure": [
+   "fixation-exterieure",
+   "differentiels-types",
+   "motorisation-portail-volets"
+  ],
+  "consuel": [
+   "composer-tableau",
+   "borne-recharge"
+  ],
+  "borne-recharge": [
+   "consuel",
+   "differentiels-types",
+   "installation-exterieure"
+  ],
+  "solaire-prise": [
+   "circuits-specialises",
+   "differentiels-types"
+  ],
+  "choisir-tube": [
+   "raccords-compatibilites",
+   "diametres-alimentation"
+  ],
+  "raccords-compatibilites": [
+   "choisir-tube",
+   "etancheite-filetages",
+   "souder-cuivre"
+  ],
+  "filetages": [
+   "etancheite-filetages",
+   "raccords-compatibilites"
+  ],
+  "etancheite-filetages": [
+   "filetages",
+   "trouver-fuite"
+  ],
+  "diametres-alimentation": [
+   "choisir-tube",
+   "pression-coups-belier"
+  ],
+  "souder-cuivre": [
+   "raccords-compatibilites",
+   "choisir-tube"
+  ],
+  "evacuation-diametres-pentes": [
+   "siphons-odeurs",
+   "raccorder-lave-linge-vaisselle",
+   "poser-douche"
+  ],
+  "siphons-odeurs": [
+   "deboucher",
+   "evacuation-diametres-pentes"
+  ],
+  "deboucher": [
+   "siphons-odeurs",
+   "evacuation-diametres-pentes"
+  ],
+  "raccorder-lave-linge-vaisselle": [
+   "evacuation-diametres-pentes",
+   "circuits-specialises",
+   "filetages"
+  ],
+  "recuperateur-eau-pluie": [
+   "robinet-exterieur-gel",
+   "evacuation-diametres-pentes"
+  ],
+  "trouver-fuite": [
+   "etancheite-filetages",
+   "gestes-urgence",
+   "qui-paie-locataire"
+  ],
+  "chasse-eau": [
+   "wc-poser-suspendu",
+   "qui-paie-locataire",
+   "calcaire-adoucisseur"
+  ],
+  "robinet-goutte": [
+   "remplacer-mitigeur",
+   "calcaire-adoucisseur",
+   "qui-paie-locataire"
+  ],
+  "remplacer-mitigeur": [
+   "robinet-goutte",
+   "filetages",
+   "etancheite-filetages"
+  ],
+  "wc-poser-suspendu": [
+   "chasse-eau",
+   "evacuation-diametres-pentes"
+  ],
+  "poser-douche": [
+   "refaire-joint-douche",
+   "evacuation-diametres-pentes",
+   "volumes-salle-bains"
+  ],
+  "robinet-exterieur-gel": [
+   "choisir-tube",
+   "recuperateur-eau-pluie"
+  ],
+  "choisir-chauffe-eau": [
+   "groupe-securite",
+   "chauffe-eau-panne",
+   "fixer-charge-lourde"
+  ],
+  "chauffe-eau-panne": [
+   "groupe-securite",
+   "disjoncteur-saute",
+   "choisir-chauffe-eau"
+  ],
+  "groupe-securite": [
+   "pression-coups-belier",
+   "chauffe-eau-panne"
+  ],
+  "pression-coups-belier": [
+   "groupe-securite",
+   "diametres-alimentation"
+  ],
+  "calcaire-adoucisseur": [
+   "choisir-chauffe-eau",
+   "robinet-goutte"
+  ],
+  "cuisson-gaz": [
+   "gestes-urgence",
+   "vmc-humidite"
+  ],
+  "identifier-mur": [
+   "chevilles-plaque-platre",
+   "chevilles-brique-creuse-parpaing",
+   "chevilles-mur-plein",
+   "chevilles-beton-cellulaire"
+  ],
+  "chevilles-mur-plein": [
+   "forets-materiau",
+   "scellement-chimique",
+   "foret-bloque-perce-pas"
+  ],
+  "chevilles-brique-creuse-parpaing": [
+   "scellement-chimique",
+   "identifier-mur",
+   "trou-trop-grand"
+  ],
+  "chevilles-plaque-platre": [
+   "fixer-charge-lourde",
+   "identifier-mur",
+   "reparer-mur"
+  ],
+  "chevilles-beton-cellulaire": [
+   "identifier-mur",
+   "fixer-charge-lourde"
+  ],
+  "scellement-chimique": [
+   "fixer-charge-lourde",
+   "trou-trop-grand"
+  ],
+  "trou-trop-grand": [
+   "scellement-chimique",
+   "reparer-mur",
+   "identifier-mur"
+  ],
+  "fixer-charge-lourde": [
+   "identifier-mur",
+   "scellement-chimique",
+   "chevilles-plaque-platre"
+  ],
+  "tringle-store": [
+   "identifier-mur",
+   "chevilles-plaque-platre"
+  ],
+  "choisir-vis": [
+   "boulons-inox",
+   "fixation-exterieure",
+   "perceuse-visseuse-perforateur"
+  ],
+  "boulons-inox": [
+   "choisir-vis",
+   "fixation-exterieure"
+  ],
+  "cylindre-serrure": [
+   "choisir-serrure",
+   "cle-tourne-vide",
+   "securite-maison"
+  ],
+  "choisir-serrure": [
+   "cylindre-serrure",
+   "charnieres-paumelles"
+  ],
+  "cle-tourne-vide": [
+   "cylindre-serrure",
+   "choisir-serrure"
+  ],
+  "charnieres-paumelles": [
+   "choisir-serrure",
+   "choisir-vis"
+  ],
+  "securite-maison": [
+   "cylindre-serrure",
+   "choisir-serrure"
+  ],
+  "choisir-colle": [
+   "choisir-mastic",
+   "fixer-charge-lourde"
+  ],
+  "choisir-mastic": [
+   "refaire-joint-douche",
+   "choisir-colle"
+  ],
+  "refaire-joint-douche": [
+   "choisir-mastic",
+   "vmc-humidite",
+   "poser-douche"
+  ],
+  "fixation-exterieure": [
+   "boulons-inox",
+   "choisir-vis"
+  ],
+  "reparer-mur": [
+   "grains-abrasifs",
+   "trou-trop-grand"
+  ],
+  "perceuse-visseuse-perforateur": [
+   "forets-materiau",
+   "batteries-outils",
+   "louer-acheter"
+  ],
+  "forets-materiau": [
+   "percer-carrelage",
+   "meches-scies-cloches",
+   "foret-bloque-perce-pas"
+  ],
+  "foret-bloque-perce-pas": [
+   "forets-materiau",
+   "perceuse-visseuse-perforateur"
+  ],
+  "percer-carrelage": [
+   "forets-materiau",
+   "identifier-mur"
+  ],
+  "meches-scies-cloches": [
+   "forets-materiau",
+   "choisir-scie"
+  ],
+  "disques-meuleuse": [
+   "equipements-protection",
+   "percer-carrelage"
+  ],
+  "choisir-scie": [
+   "choisir-lame",
+   "equipements-protection"
+  ],
+  "choisir-lame": [
+   "choisir-scie",
+   "outil-multifonction"
+  ],
+  "outil-multifonction": [
+   "choisir-lame",
+   "choisir-ponceuse"
+  ],
+  "choisir-ponceuse": [
+   "grains-abrasifs",
+   "equipements-protection"
+  ],
+  "grains-abrasifs": [
+   "choisir-ponceuse",
+   "reparer-mur"
+  ],
+  "batteries-outils": [
+   "perceuse-visseuse-perforateur"
+  ],
+  "equipements-protection": [
+   "disques-meuleuse",
+   "choisir-ponceuse"
+  ],
+  "louer-acheter": [
+   "perceuse-visseuse-perforateur",
+   "nettoyeur-haute-pression"
+  ],
+  "nettoyeur-haute-pression": [
+   "louer-acheter",
+   "equipements-protection"
+  ],
+  "gestes-urgence": [
+   "detecteurs-co-fumee",
+   "trouver-fuite",
+   "disjoncteur-saute"
+  ],
+  "qui-paie-locataire": [
+   "ramonage-entretien",
+   "trouver-fuite",
+   "chauffe-eau-panne"
+  ]
+ },
+ "calculs": {
+  "radiateur": [
+   "puissance-radiateur-electrique",
+   "choisir-radiateur-electrique",
+   "remplacer-radiateur-eau"
+  ],
+  "cable": [
+   "sections-disjoncteurs",
+   "circuits-specialises",
+   "circuit-prises",
+   "circuit-eclairage"
+  ],
+  "cheville": [
+   "identifier-mur",
+   "chevilles-mur-plein",
+   "chevilles-brique-creuse-parpaing",
+   "chevilles-plaque-platre",
+   "chevilles-beton-cellulaire",
+   "fixer-charge-lourde"
+  ],
+  "filetage": [
+   "filetages",
+   "etancheite-filetages",
+   "remplacer-mitigeur"
+  ],
+  "chauffe-eau": [
+   "choisir-chauffe-eau"
+  ],
+  "pente": [
+   "evacuation-diametres-pentes",
+   "poser-douche",
+   "raccorder-lave-linge-vaisselle"
+  ],
+  "mastic": [
+   "choisir-mastic",
+   "refaire-joint-douche"
+  ],
+  "enduit": [
+   "reparer-mur"
+  ],
+  "vis": [
+   "choisir-vis",
+   "chevilles-mur-plein"
+  ]
+ }
+}

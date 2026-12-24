@@ -10,8 +10,73 @@
   "background_color": "#04265a",
   "theme_color": "#04265a",
   "icons": [
-    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icones/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icones/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icones/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icones/icone-masque-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Chercher une fiche",
+      "short_name": "Chercher",
+      "url": "./#/recherche",
+      "icons": [
+        {
+          "src": "icones/icone-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Calculs rapides",
+      "short_name": "Calculs",
+      "url": "./#/calculs",
+      "icons": [
+        {
+          "src": "icones/icone-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Panier complet",
+      "short_name": "Paniers",
+      "url": "./#/paniers",
+      "icons": [
+        {
+          "src": "icones/icone-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Noter une question",
+      "short_name": "Question",
+      "url": "./#/questions",
+      "icons": [
+        {
+          "src": "icones/icone-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

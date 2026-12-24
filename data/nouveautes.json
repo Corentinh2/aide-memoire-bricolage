@@ -1,0 +1,35 @@
+{
+ "nouveautes": [
+  {
+   "id": "2026-12-24",
+   "date": "2026-12-24",
+   "titre": "Des outils pour aller plus vite",
+   "points": [
+    "Recherche : elle comprend mieux les phrases des clients et prévient quand le sujet n'est pas traité.",
+    "Repères : tableaux, comparatifs, schémas et dictionnaire client.",
+    "Six nouveaux calculs, dont les filetages et les quantités.",
+    "Questions sans réponse et carnet, gardés sur le téléphone.",
+    "Partage d'une fiche ou d'un panier, et mode client en grand."
+   ],
+   "liens": [
+    [
+     "#/reperes",
+     "Ouvrir les repères"
+    ],
+    [
+     "#/calculs",
+     "Ouvrir les calculs"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "titre": "Première version",
+   "points": [
+    "111 fiches, « Quoi demander au client », paniers et calculs."
+   ],
+   "liens": []
+  }
+ ]
+}

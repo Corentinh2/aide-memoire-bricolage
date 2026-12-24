@@ -21,14 +21,16 @@ Pas de logo ni de nom d'enseigne de bricolage, pas de prix, pas d'information in
 ## Publication
 
 - **Demander l'accord avant chaque push.**
-- Avant de proposer un push : `node outils/verifier.mjs` sans erreur, et essai au format téléphone.
+- Avant de proposer un push : `node outils/verifier.mjs` et `node outils/tester-recherche.mjs` sans erreur, et essai au format téléphone.
 
 ## Technique
 
 - HTML, CSS et JavaScript sans framework ni dépendance, sans étape de construction. Hébergé sur GitHub Pages, donc **chemins relatifs partout**.
-- `js/app.js` : pages et navigation par `#/…`. `js/recherche.js` : recherche. `js/stockage.js` : données du téléphone (clés `amb:`). `js/calculateurs.js` : calculs.
+- `js/app.js` : pages et navigation par `#/…`. `js/recherche.js` : recherche. `js/stockage.js` : données du téléphone (clés `amb:`). `js/calculateurs.js` : calculs. `js/schemas.js` : schémas SVG.
 - `sw.js` : tout est servi depuis le cache, puis comparé au site à l'ouverture. Pas de numéro de version à changer. Nouveau fichier : l'ajouter à `FICHIERS`. Ne jamais supprimer d'autres caches que le sien : l'adresse peut être partagée avec d'autres sites.
 - Tout texte venant de `data/` ou des notes passe par `esc()`.
+- `data/reperes.json` reprend des chiffres des fiches : si une fiche change, corriger aussi les tableaux et `data/calculateurs.json`.
+- Question mal comprise par la recherche : l'ajouter à `outils/recherches.json`, puis corriger `data/synonymes.json`.
 - Contenu dans `data/`, code ailleurs. Format des fiches : voir `README.md`.
 - Écran de 375 px sans débordement, thèmes clair et sombre, boutons d'au moins 48 px.
 

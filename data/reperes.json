@@ -1,0 +1,1079 @@
+{
+ "tableaux": [
+  {
+   "id": "fils",
+   "titre": "Fils et disjoncteurs",
+   "motsCles": [
+    "section",
+    "câble",
+    "ampérage",
+    "disjoncteur",
+    "calibre"
+   ],
+   "colonnes": [
+    "Usage",
+    "Fil",
+    "Disjoncteur (maxi)"
+   ],
+   "lignes": [
+    [
+     "Éclairage (8 points)",
+     "1,5 mm²",
+     "16 A"
+    ],
+    [
+     "Prises, 8 au plus",
+     "1,5 mm²",
+     "16 A"
+    ],
+    [
+     "Prises, 12 au plus",
+     "2,5 mm²",
+     "20 A"
+    ],
+    [
+     "Prises de cuisine, 6 au plus",
+     "2,5 mm²",
+     "20 A"
+    ],
+    [
+     "Four, lave-linge, sèche-linge…",
+     "2,5 mm²",
+     "20 A"
+    ],
+    [
+     "Chauffe-eau électrique",
+     "2,5 mm²",
+     "20 A"
+    ],
+    [
+     "Chauffage, 4 500 W au plus",
+     "2,5 mm²",
+     "20 A"
+    ],
+    [
+     "Plaque de cuisson, monophasé",
+     "6 mm²",
+     "32 A"
+    ],
+    [
+     "Volets roulants",
+     "1,5 mm²",
+     "16 A"
+    ],
+    [
+     "VMC",
+     "1,5 mm²",
+     "2 A en général"
+    ]
+   ],
+   "fiches": [
+    "sections-disjoncteurs",
+    "circuits-specialises"
+   ],
+   "note": "Un disjoncteur plus petit est permis, jamais plus gros. Tableau électrique : renvoyer vers un électricien."
+  },
+  {
+   "id": "filetages",
+   "titre": "Filetages",
+   "motsCles": [
+    "pouce",
+    "pas de vis",
+    "15/21",
+    "20/27",
+    "raccord"
+   ],
+   "colonnes": [
+    "Nom",
+    "Pouces",
+    "Mâle mesuré"
+   ],
+   "lignes": [
+    [
+     "8/13",
+     "1/4",
+     "13 mm"
+    ],
+    [
+     "12/17",
+     "3/8",
+     "17 mm"
+    ],
+    [
+     "15/21",
+     "1/2",
+     "21 mm"
+    ],
+    [
+     "20/27",
+     "3/4",
+     "26 mm"
+    ],
+    [
+     "26/34",
+     "1",
+     "33 mm"
+    ],
+    [
+     "33/42",
+     "1 1/4",
+     "42 mm"
+    ],
+    [
+     "40/49",
+     "1 1/2",
+     "48 mm"
+    ],
+    [
+     "50/60",
+     "2",
+     "60 mm"
+    ]
+   ],
+   "fiches": [
+    "filetages",
+    "etancheite-filetages"
+   ],
+   "note": "Mesurer l'extérieur du filetage mâle. Gaz : règles à part, voir la fiche."
+  },
+  {
+   "id": "evacuation",
+   "titre": "Tuyaux d'évacuation",
+   "motsCles": [
+    "PVC",
+    "diamètre",
+    "écoulement",
+    "pente"
+   ],
+   "colonnes": [
+    "Appareil",
+    "Diamètre"
+   ],
+   "lignes": [
+    [
+     "Lavabo",
+     "40 mm (siphon souvent en 32)"
+    ],
+    [
+     "Évier, douche",
+     "40 mm"
+    ],
+    [
+     "Lave-linge, lave-vaisselle",
+     "40 mm"
+    ],
+    [
+     "Baignoire à moins d'1 m",
+     "40 mm"
+    ],
+    [
+     "Baignoire à plus d'1 m",
+     "50 mm"
+    ],
+    [
+     "WC",
+     "100 mm"
+    ]
+   ],
+   "fiches": [
+    "evacuation-diametres-pentes"
+   ],
+   "note": "Pente : au moins 1 cm par mètre."
+  },
+  {
+   "id": "alimentation",
+   "titre": "Tubes d'arrivée d'eau",
+   "motsCles": [
+    "PER",
+    "multicouche",
+    "cuivre",
+    "diamètre intérieur"
+   ],
+   "colonnes": [
+    "Appareil",
+    "PER",
+    "Multicouche",
+    "Cuivre"
+   ],
+   "lignes": [
+    [
+     "Lavabo, WC, lave-linge",
+     "12",
+     "16",
+     "12x1"
+    ],
+    [
+     "Évier, douche",
+     "16",
+     "16",
+     "14x1"
+    ],
+    [
+     "Baignoire",
+     "16",
+     "20",
+     "16x1"
+    ]
+   ],
+   "fiches": [
+    "diametres-alimentation",
+    "choisir-tube"
+   ],
+   "note": "Tailles minimales pour un seul appareil par tube. C'est le diamètre intérieur qui compte."
+  },
+  {
+   "id": "chevilles",
+   "titre": "Chevilles selon le mur",
+   "motsCles": [
+    "mur",
+    "placo",
+    "brique",
+    "parpaing",
+    "béton"
+   ],
+   "colonnes": [
+    "Mur",
+    "Moins de 10 kg",
+    "10 à 30 kg",
+    "Plus de 30 kg"
+   ],
+   "lignes": [
+    [
+     "Béton",
+     "Nylon 6 × 30",
+     "Nylon 8 × 40 ou 10 × 50",
+     "Goujon métallique"
+    ],
+    [
+     "Brique pleine, pierre",
+     "Nylon 6 × 30",
+     "Nylon 8 × 40 ou 10 × 50",
+     "Scellement chimique"
+    ],
+    [
+     "Brique creuse, parpaing",
+     "Nylon universelle",
+     "Nylon longue ou métallique",
+     "Scellement avec tamis"
+    ],
+    [
+     "Plaque de plâtre",
+     "Autoforeuse",
+     "Molly ou bascule",
+     "Ossature ou renfort"
+    ],
+    [
+     "Béton cellulaire",
+     "Nylon universelle 8 × 40",
+     "Spirale spéciale",
+     "Métallique dédiée ou résine adaptée"
+    ]
+   ],
+   "fiches": [
+    "identifier-mur",
+    "fixer-charge-lourde"
+   ],
+   "note": "Poids par point de fixation. La notice de la cheville passe avant ce tableau."
+  },
+  {
+   "id": "forets",
+   "titre": "Forets selon la matière",
+   "motsCles": [
+    "mèche",
+    "percer",
+    "perçage"
+   ],
+   "colonnes": [
+    "Matière",
+    "Foret",
+    "Percussion"
+   ],
+   "lignes": [
+    [
+     "Béton, pierre, brique pleine",
+     "Carbure",
+     "Oui"
+    ],
+    [
+     "Brique creuse",
+     "Carbure ou multi-matériaux",
+     "Non"
+    ],
+    [
+     "Bois",
+     "Mèche à pointe centrale",
+     "Non"
+    ],
+    [
+     "Acier",
+     "HSS",
+     "Non"
+    ],
+    [
+     "Inox",
+     "HSS au cobalt",
+     "Non"
+    ],
+    [
+     "Grès cérame",
+     "Diamanté ou carbure spécial",
+     "Non"
+    ],
+    [
+     "Verre non trempé",
+     "Foret pour verre, avec eau",
+     "Non"
+    ]
+   ],
+   "fiches": [
+    "forets-materiau",
+    "percer-carrelage"
+   ],
+   "note": "Plus c'est dur et plus le trou est grand, plus on tourne lentement. Verre trempé : ne jamais percer."
+  },
+  {
+   "id": "ampoules",
+   "titre": "Ampoules : watts et lumens",
+   "motsCles": [
+    "LED",
+    "lumens",
+    "watts",
+    "équivalence"
+   ],
+   "colonnes": [
+    "Ancienne ampoule",
+    "LED à choisir"
+   ],
+   "lignes": [
+    [
+     "40 W",
+     "470 lm"
+    ],
+    [
+     "60 W",
+     "806 lm"
+    ],
+    [
+     "75 W",
+     "1 055 lm"
+    ],
+    [
+     "100 W",
+     "1 521 lm"
+    ]
+   ],
+   "fiches": [
+    "ampoules-led"
+   ],
+   "note": "2 700 K : lumière chaude. 4 000 K : blanc neutre."
+  },
+  {
+   "id": "grains",
+   "titre": "Grains de ponçage",
+   "motsCles": [
+    "abrasif",
+    "papier de verre",
+    "poncer"
+   ],
+   "colonnes": [
+    "Travail",
+    "Grain"
+   ],
+   "lignes": [
+    [
+     "Décaper",
+     "40 à 80"
+    ],
+    [
+     "Lisser",
+     "120"
+    ],
+    [
+     "Finir",
+     "180 et plus"
+    ],
+    [
+     "Parquet à remettre à nu",
+     "24 à 36, puis 50 ou 60, puis 100 ou 120"
+    ]
+   ],
+   "fiches": [
+    "grains-abrasifs"
+   ],
+   "note": "Monter par étapes, sans en sauter une grosse."
+  }
+ ],
+ "comparatifs": [
+  {
+   "id": "per-multicouche",
+   "titre": "PER ou multicouche",
+   "motsCles": [],
+   "colonnes": [
+    "",
+    "PER",
+    "Multicouche"
+   ],
+   "lignes": [
+    [
+     "Tenue",
+     "Souple, se dilate beaucoup",
+     "Garde sa forme, se dilate peu"
+    ],
+    [
+     "Apparent",
+     "Déconseillé : craint la lumière",
+     "Oui"
+    ],
+    [
+     "Caché",
+     "Oui, sous gaine",
+     "Oui"
+    ],
+    [
+     "Chauffage",
+     "Avec barrière anti-oxygène",
+     "Oui"
+    ]
+   ],
+   "choix": "Tout sera caché : PER sous gaine. Une partie reste visible : multicouche.",
+   "fiches": [
+    "choisir-tube",
+    "raccords-compatibilites"
+   ]
+  },
+  {
+   "id": "perceuse-perforateur",
+   "titre": "Perceuse à percussion ou perforateur",
+   "motsCles": [],
+   "colonnes": [
+    "",
+    "Percussion",
+    "Perforateur"
+   ],
+   "lignes": [
+    [
+     "Brique pleine, béton tendre",
+     "Oui",
+     "Oui"
+    ],
+    [
+     "Béton dur, pierre dure",
+     "Peine ou bloque",
+     "Oui"
+    ],
+    [
+     "Effort",
+     "Il faut appuyer",
+     "Il faut moins appuyer"
+    ],
+    [
+     "Forets",
+     "Queue ronde",
+     "Queue SDS"
+    ],
+    [
+     "Visser des meubles",
+     "Oui",
+     "Trop lourd"
+    ]
+   ],
+   "choix": "Murs en béton dur : perforateur SDS-plus. Brique et petits travaux : perceuse à percussion.",
+   "fiches": [
+    "perceuse-visseuse-perforateur"
+   ]
+  },
+  {
+   "id": "silicone-acrylique",
+   "titre": "Silicone ou acrylique",
+   "motsCles": [
+    "mastic",
+    "joint"
+   ],
+   "colonnes": [
+    "",
+    "Silicone",
+    "Acrylique"
+   ],
+   "lignes": [
+    [
+     "Pièce d'eau",
+     "Oui, en version sanitaire",
+     "Non"
+    ],
+    [
+     "Se peint",
+     "Non",
+     "Oui"
+    ],
+    [
+     "Si ça bouge",
+     "Oui",
+     "Non"
+    ],
+    [
+     "Exemple",
+     "Douche, évier",
+     "Plinthe, cadre de porte"
+    ]
+   ],
+   "choix": "Près de l'eau : silicone. À peindre au sec : acrylique.",
+   "fiches": [
+    "choisir-mastic",
+    "refaire-joint-douche"
+   ]
+  },
+  {
+   "id": "acetique-neutre",
+   "titre": "Silicone acétique ou neutre",
+   "motsCles": [],
+   "colonnes": [
+    "",
+    "Acétique",
+    "Neutre"
+   ],
+   "lignes": [
+    [
+     "Odeur",
+     "Vinaigre",
+     "Peu marquée"
+    ],
+    [
+     "Carrelage, verre, émail",
+     "Oui",
+     "Oui"
+    ],
+    [
+     "Receveur en acrylique",
+     "Souvent non",
+     "Oui, si la cartouche le dit"
+    ],
+    [
+     "Marbre, pierre calcaire",
+     "Non",
+     "Seulement marqué « pierre naturelle »"
+    ],
+    [
+     "Miroir",
+     "À éviter",
+     "Seulement marqué « miroir »"
+    ]
+   ],
+   "choix": "Un doute sur la matière : neutre, en lisant la cartouche.",
+   "fiches": [
+    "choisir-mastic"
+   ]
+  },
+  {
+   "id": "blindee-steatite",
+   "titre": "Résistance blindée ou stéatite",
+   "motsCles": [
+    "chauffe-eau",
+    "résistance"
+   ],
+   "colonnes": [
+    "",
+    "Blindée",
+    "Stéatite"
+   ],
+   "lignes": [
+    [
+     "Contact avec l'eau",
+     "Trempe dedans",
+     "Dans un fourreau"
+    ],
+    [
+     "Calcaire",
+     "S'entartre",
+     "Mieux adaptée"
+    ],
+    [
+     "Changement",
+     "Vidange de la cuve",
+     "Sans vidange"
+    ]
+   ],
+   "choix": "Eau calcaire : stéatite. Eau peu calcaire et petit budget : blindée.",
+   "fiches": [
+    "choisir-chauffe-eau"
+   ]
+  },
+  {
+   "id": "inertie-rayonnant",
+   "titre": "Radiateur à inertie ou rayonnant",
+   "motsCles": [],
+   "colonnes": [
+    "",
+    "Inertie",
+    "Rayonnant"
+   ],
+   "lignes": [
+    [
+     "Pièce",
+     "Occupée longtemps",
+     "De passage"
+    ],
+    [
+     "Exemples",
+     "Séjour, chambre",
+     "Couloir, bureau"
+    ],
+    [
+     "Chaleur",
+     "Douce et régulière",
+     "Sensation rapide"
+    ],
+    [
+     "Rendement",
+     "Identique",
+     "Identique"
+    ]
+   ],
+   "choix": "Pièce à vivre : inertie. Pièce utilisée peu de temps : rayonnant.",
+   "fiches": [
+    "choisir-radiateur-electrique"
+   ]
+  },
+  {
+   "id": "molly-bascule",
+   "titre": "Molly ou cheville à bascule",
+   "motsCles": [
+    "cheville"
+   ],
+   "colonnes": [
+    "",
+    "Molly",
+    "Bascule"
+   ],
+   "lignes": [
+    [
+     "Mur",
+     "Plaque de plâtre",
+     "Plaque de plâtre"
+    ],
+    [
+     "Place derrière",
+     "Selon la notice",
+     "Il faut du vide"
+    ],
+    [
+     "Effort",
+     "Bon",
+     "Mieux réparti"
+    ],
+    [
+     "Démontage",
+     "Se dévisse",
+     "Selon le modèle"
+    ]
+   ],
+   "choix": "Peu de vide derrière : Molly. Charge moyenne avec du vide : bascule. Jamais plus de 30 kg par point.",
+   "fiches": [
+    "chevilles-plaque-platre"
+   ]
+  },
+  {
+   "id": "percussion-chocs",
+   "titre": "Perceuse-visseuse ou visseuse à chocs",
+   "motsCles": [
+    "visseuse",
+    "perceuse"
+   ],
+   "colonnes": [
+    "",
+    "Perceuse-visseuse",
+    "Visseuse à chocs"
+   ],
+   "lignes": [
+    [
+     "Percer bois et métal",
+     "Oui",
+     "Ce n'est pas son usage"
+    ],
+    [
+     "Percer un mur",
+     "Non, sauf modèle à percussion",
+     "Non"
+    ],
+    [
+     "Longues vis",
+     "Peine",
+     "Faite pour ça"
+    ],
+    [
+     "Poignet",
+     "Peut se tordre",
+     "Ne tord pas"
+    ]
+   ],
+   "choix": "Un seul outil : perceuse-visseuse. Beaucoup de longues vis : visseuse à chocs.",
+   "fiches": [
+    "perceuse-visseuse-perforateur"
+   ]
+  }
+ ],
+ "schemas": [
+  {
+   "id": "va-et-vient",
+   "titre": "Schéma du va-et-vient",
+   "motsCles": [
+    "interrupteur",
+    "navette",
+    "branchement"
+   ],
+   "fiches": [
+    "va-et-vient"
+   ],
+   "points": [
+    "La phase arrive sur L du premier interrupteur.",
+    "Deux navettes relient les bornes 1 et 2 des deux interrupteurs.",
+    "L du second part vers la lampe.",
+    "Le neutre (bleu) et la terre (vert-jaune) vont directement à la lampe."
+   ],
+   "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
+  },
+  {
+   "id": "volumes",
+   "titre": "Schéma des volumes de salle de bains",
+   "motsCles": [
+    "volume 1",
+    "volume 2",
+    "douche",
+    "baignoire"
+   ],
+   "fiches": [
+    "volumes-salle-bains"
+   ],
+   "points": [
+    "Volume 0, dans la baignoire ou le receveur : 12 V seulement, IPX7.",
+    "Volume 1, au-dessus, jusqu'à 2,25 m : 12 V, IPX4 au minimum.",
+    "Volume 2, 60 cm autour : classe II et IPX4.",
+    "Hors volumes : prises et lave-linge possibles, avec différentiel 30 mA."
+   ],
+   "alerte": "Douche sans receveur : les volumes changent. Voir la fiche."
+  },
+  {
+   "id": "cylindre",
+   "titre": "Mesurer un cylindre",
+   "motsCles": [
+    "barillet",
+    "serrure",
+    "canon",
+    "cotes"
+   ],
+   "fiches": [
+    "cylindre-serrure"
+   ],
+   "points": [
+    "Mesurer depuis le centre du trou de vis.",
+    "A : jusqu'au bout côté extérieur.",
+    "B : jusqu'au bout côté intérieur.",
+    "Côté rue, le cylindre ne doit pas dépasser de plus de 3 mm."
+   ]
+  }
+ ],
+ "dictionnaire": [
+  {
+   "dit": [
+    "la cheville qui s'ouvre derrière le placo"
+   ],
+   "nom": "Cheville métallique à expansion (Molly)",
+   "sert": "Tenir une charge moyenne dans une plaque de plâtre.",
+   "fiche": "chevilles-plaque-platre"
+  },
+  {
+   "dit": [
+    "la cheville parapluie",
+    "la cheville avec des ailes"
+   ],
+   "nom": "Cheville à bascule",
+   "sert": "S'ouvre dans le vide derrière la plaque.",
+   "fiche": "chevilles-plaque-platre"
+  },
+  {
+   "dit": [
+    "la colle pour tige dans le mur",
+    "la résine pour fixer"
+   ],
+   "nom": "Scellement chimique",
+   "sert": "Fixer lourd dans la brique ou la pierre.",
+   "fiche": "scellement-chimique"
+  },
+  {
+   "dit": [
+    "le truc blanc pour les filetages",
+    "le scotch de plombier",
+    "ruban blanc plombier"
+   ],
+   "nom": "Ruban PTFE (téflon)",
+   "sert": "Rendre étanche un filetage sans joint.",
+   "fiche": "etancheite-filetages"
+  },
+  {
+   "dit": [
+    "les cheveux de plombier",
+    "la ficelle de plombier"
+   ],
+   "nom": "Filasse",
+   "sert": "Étanchéité des filetages, avec une pâte.",
+   "fiche": "etancheite-filetages"
+  },
+  {
+   "dit": [
+    "le truc qui goutte sous le ballon",
+    "la soupape du cumulus"
+   ],
+   "nom": "Groupe de sécurité",
+   "sert": "Protège le chauffe-eau de la surpression.",
+   "fiche": "groupe-securite"
+  },
+  {
+   "dit": [
+    "le bâton dans le ballon",
+    "le truc contre la rouille du ballon"
+   ],
+   "nom": "Anode",
+   "sert": "Protège la cuve du chauffe-eau.",
+   "fiche": "choisir-chauffe-eau"
+  },
+  {
+   "dit": [
+    "le coude sous l'évier",
+    "le tuyau en U"
+   ],
+   "nom": "Siphon",
+   "sert": "Garde de l'eau pour bloquer les odeurs.",
+   "fiche": "siphons-odeurs"
+  },
+  {
+   "dit": [
+    "le flotteur des toilettes",
+    "le truc qui remplit les WC"
+   ],
+   "nom": "Robinet flotteur",
+   "sert": "Remplit le réservoir et s'arrête au bon niveau.",
+   "fiche": "chasse-eau"
+  },
+  {
+   "dit": [
+    "le bouton de radiateur à chiffres",
+    "la tête du radiateur"
+   ],
+   "nom": "Robinet thermostatique",
+   "sert": "Règle la chaleur pièce par pièce.",
+   "fiche": "robinet-thermostatique"
+  },
+  {
+   "dit": [
+    "la petite clé pour l'air du radiateur",
+    "la clé carrée radiateur"
+   ],
+   "nom": "Clé de purge",
+   "sert": "Sortir l'air d'un radiateur à eau.",
+   "fiche": "purger-radiateur"
+  },
+  {
+   "dit": [
+    "le canon de la serrure",
+    "le barillet",
+    "le truc où on met la clé"
+   ],
+   "nom": "Cylindre européen",
+   "sert": "La partie de la serrure qui reçoit la clé.",
+   "fiche": "cylindre-serrure"
+  },
+  {
+   "dit": [
+    "le gond de la porte",
+    "la charnière de porte"
+   ],
+   "nom": "Paumelle",
+   "sert": "Porte la porte et la laisse tourner.",
+   "fiche": "charnieres-paumelles"
+  },
+  {
+   "dit": [
+    "le petit fer qui dépasse de la porte",
+    "la languette de la porte"
+   ],
+   "nom": "Pêne",
+   "sert": "Ferme la porte dans son cadre.",
+   "fiche": "choisir-serrure"
+  },
+  {
+   "dit": [
+    "le boîtier qui coupe le courant",
+    "le plomb",
+    "le fusible à bouton"
+   ],
+   "nom": "Disjoncteur",
+   "sert": "Protège le fil contre la surcharge et le court-circuit.",
+   "fiche": "sections-disjoncteurs"
+  },
+  {
+   "dit": [
+    "le bouton test du tableau",
+    "le gros disjoncteur avec un bouton test"
+   ],
+   "nom": "Interrupteur différentiel 30 mA",
+   "sert": "Protège les personnes contre les chocs électriques.",
+   "fiche": "differentiels-types"
+  },
+  {
+   "dit": [
+    "la barre qui relie les disjoncteurs",
+    "le peigne électrique"
+   ],
+   "nom": "Peigne d'alimentation",
+   "sert": "Relie plusieurs disjoncteurs dans le tableau.",
+   "fiche": "composer-tableau"
+  },
+  {
+   "dit": [
+    "le tuyau annelé pour les fils",
+    "la gaine grise souple"
+   ],
+   "nom": "Gaine ICTA",
+   "sert": "Protège les fils dans le mur.",
+   "fiche": "cables-gaines-couleurs"
+  },
+  {
+   "dit": [
+    "l'interrupteur à deux endroits",
+    "allumer en haut et en bas"
+   ],
+   "nom": "Va-et-vient",
+   "sert": "Commander une lampe depuis deux endroits.",
+   "fiche": "va-et-vient"
+  },
+  {
+   "dit": [
+    "le bouton qui revient tout seul",
+    "le truc qui claque dans le tableau"
+   ],
+   "nom": "Télérupteur et boutons-poussoirs",
+   "sert": "Commander une lampe depuis plusieurs endroits.",
+   "fiche": "telerupteur-detecteur"
+  },
+  {
+   "dit": [
+    "le bouton pour baisser la lumière"
+   ],
+   "nom": "Variateur",
+   "sert": "Régler la lumière d'une ampoule prévue pour.",
+   "fiche": "variateur-led"
+  },
+  {
+   "dit": [
+    "la vis étoile",
+    "l'embout étoile"
+   ],
+   "nom": "Empreinte Torx",
+   "sert": "Vis qui glisse moins au serrage.",
+   "fiche": "choisir-vis"
+  },
+  {
+   "dit": [
+    "la grosse vis à bois à tête de boulon"
+   ],
+   "nom": "Tirefond",
+   "sert": "Fixer une grosse pièce de bois.",
+   "fiche": "choisir-vis"
+  },
+  {
+   "dit": [
+    "la vis qui perce toute seule"
+   ],
+   "nom": "Vis autoforeuse",
+   "sert": "Se fixe dans la tôle sans perçage avant.",
+   "fiche": "choisir-vis"
+  },
+  {
+   "dit": [
+    "la mèche pour faire un gros rond",
+    "la couronne pour percer"
+   ],
+   "nom": "Scie cloche",
+   "sert": "Grand trou rond, par exemple pour une boîte électrique.",
+   "fiche": "meches-scies-cloches"
+  },
+  {
+   "dit": [
+    "la queue de foret avec des encoches",
+    "le foret de perforateur"
+   ],
+   "nom": "Foret SDS",
+   "sert": "Se monte dans un perforateur.",
+   "fiche": "forets-materiau"
+  },
+  {
+   "dit": [
+    "le disque pour couper le carrelage"
+   ],
+   "nom": "Disque diamant à jante continue",
+   "sert": "Coupe le carrelage avec moins d'éclats.",
+   "fiche": "disques-meuleuse"
+  },
+  {
+   "dit": [
+    "la petite scie qui vibre",
+    "l'outil qui vibre"
+   ],
+   "nom": "Outil multifonction oscillant",
+   "sert": "Petites coupes précises et ponçage des angles.",
+   "fiche": "outil-multifonction"
+  },
+  {
+   "dit": [
+    "la plaque contre le mur du poêle",
+    "la plaque sous le poêle"
+   ],
+   "nom": "Plaque de protection",
+   "sert": "Protège le sol ou le mur du poêle.",
+   "fiche": "distances-securite-poele"
+  },
+  {
+   "dit": [
+    "le tuyau souple dans la cheminée",
+    "la gaine dans le conduit"
+   ],
+   "nom": "Tubage flexible inox",
+   "sert": "Tuyau à l'intérieur d'un ancien conduit.",
+   "fiche": "conduit-tubage"
+  },
+  {
+   "dit": [
+    "le tuyau noir du poêle"
+   ],
+   "nom": "Conduit émaillé",
+   "sert": "Relie le poêle au conduit de fumée.",
+   "fiche": "liaison-emaille-flexible"
+  },
+  {
+   "dit": [
+    "le papier de verre",
+    "la toile émeri"
+   ],
+   "nom": "Abrasif",
+   "sert": "Poncer. Petit chiffre : arrache. Grand chiffre : finition.",
+   "fiche": "grains-abrasifs"
+  },
+  {
+   "dit": [
+    "la grille sur la fenêtre",
+    "la fente en haut de la fenêtre"
+   ],
+   "nom": "Entrée d'air",
+   "sert": "Laisse entrer l'air neuf pour la VMC. Ne pas la boucher.",
+   "fiche": "vmc-humidite"
+  },
+  {
+   "dit": [
+    "le truc pour casser la pression",
+    "le truc qui baisse la pression"
+   ],
+   "nom": "Réducteur de pression",
+   "sert": "Baisse la pression de l'eau du logement.",
+   "fiche": "pression-coups-belier"
+  }
+ ]
+}

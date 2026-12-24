@@ -1,78 +1,628 @@
 {
-  "groupes": [
-    ["prise de terre", "prise terre", "mise à la terre", "terre", "piquet de terre"],
-    ["disjoncteur différentiel", "interrupteur différentiel", "différentiel", "30 mA", "ID"],
-    ["disjoncteur", "fusible", "plomb", "coupe-circuit"],
-    ["tableau électrique", "tableau", "coffret électrique", "compteur"],
-    ["prise de courant", "prise", "prise murale", "socle", "pc"],
-    ["fil", "câble", "conducteur", "gaine"],
-    ["poêle à granulés", "poêle à pellets", "poêle à pellet", "granulés", "pellets"],
-    ["poêle à bois", "poêle à bûches", "bûches"],
-    ["conduit de fumée", "conduit", "cheminée", "fumisterie", "tuyau de poêle"],
-    ["tubage", "tubage flexible", "conduit souple", "flexible inox", "gaine inox", "gainage"],
-    ["conduit émaillé", "conduit rigide", "émaillé", "tuyau noir"],
-    ["laine de verre", "laine de roche", "isolant", "isolation", "laine minérale"],
-    ["détecteur de monoxyde de carbone", "détecteur CO", "monoxyde", "CO"],
-    ["arrivée d'air", "prise d'air", "amenée d'air", "ventouse"],
-    ["PER", "tuyau PER", "polyéthylène réticulé"],
-    ["multicouche", "tuyau multicouche"],
-    ["plaque de cuisson", "table de cuisson", "plaque induction", "plaque à induction", "vitrocéramique", "plaque"],
-    ["robinet thermostatique", "vanne thermostatique", "tête thermostatique", "vanne de radiateur"],
-    ["désembouage", "désembouer", "boue", "boues", "embouage"],
-    ["purger", "purge", "enlever l'air"],
-    ["sèche-serviettes", "sèche serviette", "porte-serviettes"],
-    ["ramonage", "ramoner", "ramoneur"],
-    ["aides", "aide", "prime", "subvention", "MaPrimeRénov"],
-    ["va-et-vient", "va et vient", "interrupteur double commande"],
-    ["borne de recharge", "wallbox", "borne", "voiture électrique", "prise renforcée"],
-    ["volet roulant", "volets roulants", "volet électrique", "store"],
-    ["luminaire", "lampe", "éclairage", "lumière", "plafonnier", "spot"],
-    ["lave-linge", "machine à laver"],
-    ["télérupteur", "bouton-poussoir", "poussoir"],
-    ["variateur", "dimmer", "dimmable"],
-    ["groupe de sécurité", "soupape du chauffe-eau"],
-    ["téflon", "PTFE", "ruban d'étanchéité"],
-    ["filasse", "chanvre"],
-    ["1/2 pouce", "demi pouce", "15/21"],
-    ["3/4 pouce", "trois quarts", "20/27"],
-    ["3/8 pouce", "12/17"],
-    ["chasse d'eau", "mécanisme de chasse", "réservoir de WC"],
-    ["déboucher", "bouché", "débouchage", "bouchon"],
-    ["broyeur", "sanibroyeur"],
-    ["adoucisseur", "anti-calcaire", "calcaire", "tartre"],
-    ["souder", "soudure", "brasure", "brasage"],
-    ["robinet", "mitigeur", "mélangeur"],
-    ["béton cellulaire", "siporex", "ytong", "thermopierre"],
-    ["cheville métallique à expansion", "molly", "cheville molly"],
-    ["cheville à bascule", "cheville parapluie", "cheville papillon"],
-    ["autoforeuse", "autoperceuse"],
-    ["télé", "télévision", "TV", "support TV"],
-    ["scellement chimique", "cheville chimique", "résine de scellement"],
-    ["paumelle", "gond", "gonds"],
-    ["foret", "mèche"],
-    ["équipement de protection", "EPI", "lunettes", "masque", "gants"],
-    ["papier de verre", "abrasif", "grain", "papier abrasif"],
-    ["mastic", "silicone", "joint silicone"],
-    ["batterie", "accu"],
-    ["VMC", "ventilation", "aération", "extracteur"],
-    ["moisissure", "moisissures", "moisi", "humidité", "condensation", "buée"],
-    ["climatisation", "clim", "climatiseur", "split"],
-    ["urgence", "secours", "danger"],
-    ["locataire", "location", "propriétaire", "bailleur"],
-    ["panneau solaire", "solaire", "photovoltaïque", "panneau photovoltaïque"],
-    ["RJ45", "ethernet", "prise réseau", "prise internet"],
-    ["ampoule", "ampoules"],
-    ["receveur", "bac à douche", "douche à l'italienne"],
-    ["nettoyeur haute pression", "karcher"],
-    ["boîte aux lettres", "boite aux lettres"],
-    ["évier", "lavabo", "vasque"],
-    ["WC", "toilettes", "cuvette"],
-    ["chauffe-eau", "cumulus", "ballon d'eau chaude", "ballon"],
-    ["placo", "plaque de plâtre", "BA13", "cloison sèche"],
-    ["cheville", "tampon"],
-    ["cylindre", "barillet", "canon"],
-    ["meuleuse", "disqueuse"],
-    ["perforateur", "marteau perforateur", "burineur"],
-    ["visseuse", "dévisseuse", "tournevis électrique"]
+ "groupes": [
+  [
+   "prise de terre",
+   "prise terre",
+   "mise à la terre",
+   "terre",
+   "piquet de terre"
+  ],
+  [
+   "disjoncteur différentiel",
+   "interrupteur différentiel",
+   "différentiel",
+   "30 mA",
+   "ID"
+  ],
+  [
+   "disjoncteur",
+   "fusible",
+   "plomb",
+   "coupe-circuit"
+  ],
+  [
+   "tableau électrique",
+   "tableau",
+   "coffret électrique",
+   "compteur"
+  ],
+  [
+   "prise de courant",
+   "prise",
+   "prise murale",
+   "socle",
+   "pc"
+  ],
+  [
+   "fil",
+   "câble",
+   "conducteur",
+   "gaine"
+  ],
+  [
+   "poêle à granulés",
+   "poêle à pellets",
+   "poêle à pellet",
+   "granulés",
+   "pellets"
+  ],
+  [
+   "poêle à bois",
+   "poêle à bûches",
+   "bûches"
+  ],
+  [
+   "conduit de fumée",
+   "conduit",
+   "cheminée",
+   "fumisterie",
+   "tuyau de poêle"
+  ],
+  [
+   "tubage",
+   "tubage flexible",
+   "conduit souple",
+   "flexible inox",
+   "gaine inox",
+   "gainage"
+  ],
+  [
+   "conduit émaillé",
+   "conduit rigide",
+   "émaillé",
+   "tuyau noir"
+  ],
+  [
+   "laine de verre",
+   "laine de roche",
+   "isolant",
+   "isolation",
+   "laine minérale"
+  ],
+  [
+   "détecteur de monoxyde de carbone",
+   "détecteur CO",
+   "monoxyde",
+   "CO"
+  ],
+  [
+   "arrivée d'air",
+   "prise d'air",
+   "amenée d'air",
+   "ventouse"
+  ],
+  [
+   "PER",
+   "tuyau PER",
+   "polyéthylène réticulé"
+  ],
+  [
+   "multicouche",
+   "tuyau multicouche"
+  ],
+  [
+   "plaque de cuisson",
+   "table de cuisson",
+   "plaque induction",
+   "plaque à induction",
+   "vitrocéramique",
+   "plaque"
+  ],
+  [
+   "robinet thermostatique",
+   "vanne thermostatique",
+   "tête thermostatique",
+   "vanne de radiateur"
+  ],
+  [
+   "désembouage",
+   "désembouer",
+   "boue",
+   "boues",
+   "embouage"
+  ],
+  [
+   "purger",
+   "purge",
+   "enlever l'air"
+  ],
+  [
+   "sèche-serviettes",
+   "sèche serviette",
+   "porte-serviettes"
+  ],
+  [
+   "ramonage",
+   "ramoner",
+   "ramoneur"
+  ],
+  [
+   "aides",
+   "aide",
+   "prime",
+   "subvention",
+   "MaPrimeRénov"
+  ],
+  [
+   "va-et-vient",
+   "va et vient",
+   "interrupteur double commande"
+  ],
+  [
+   "borne de recharge",
+   "wallbox",
+   "borne",
+   "voiture électrique",
+   "prise renforcée"
+  ],
+  [
+   "volet roulant",
+   "volets roulants",
+   "volet électrique",
+   "store"
+  ],
+  [
+   "luminaire",
+   "lampe",
+   "éclairage",
+   "lumière",
+   "plafonnier",
+   "spot"
+  ],
+  [
+   "lave-linge",
+   "machine à laver"
+  ],
+  [
+   "télérupteur",
+   "bouton-poussoir",
+   "poussoir"
+  ],
+  [
+   "variateur",
+   "dimmer",
+   "dimmable"
+  ],
+  [
+   "groupe de sécurité",
+   "soupape du chauffe-eau"
+  ],
+  [
+   "téflon",
+   "PTFE",
+   "ruban d'étanchéité"
+  ],
+  [
+   "filasse",
+   "chanvre"
+  ],
+  [
+   "1/2 pouce",
+   "demi pouce",
+   "15/21"
+  ],
+  [
+   "3/4 pouce",
+   "trois quarts",
+   "20/27"
+  ],
+  [
+   "3/8 pouce",
+   "12/17"
+  ],
+  [
+   "chasse d'eau",
+   "mécanisme de chasse",
+   "réservoir de WC"
+  ],
+  [
+   "déboucher",
+   "bouché",
+   "débouchage",
+   "bouchon"
+  ],
+  [
+   "broyeur",
+   "sanibroyeur"
+  ],
+  [
+   "adoucisseur",
+   "anti-calcaire",
+   "calcaire",
+   "tartre"
+  ],
+  [
+   "souder",
+   "soudure",
+   "brasure",
+   "brasage"
+  ],
+  [
+   "robinet",
+   "mitigeur",
+   "mélangeur"
+  ],
+  [
+   "béton cellulaire",
+   "siporex",
+   "ytong",
+   "thermopierre"
+  ],
+  [
+   "cheville métallique à expansion",
+   "molly",
+   "cheville molly"
+  ],
+  [
+   "cheville à bascule",
+   "cheville parapluie",
+   "cheville papillon"
+  ],
+  [
+   "autoforeuse",
+   "autoperceuse"
+  ],
+  [
+   "télé",
+   "télévision",
+   "TV",
+   "support TV"
+  ],
+  [
+   "scellement chimique",
+   "cheville chimique",
+   "résine de scellement"
+  ],
+  [
+   "paumelle",
+   "gond",
+   "gonds"
+  ],
+  [
+   "foret",
+   "mèche"
+  ],
+  [
+   "équipement de protection",
+   "EPI",
+   "lunettes",
+   "masque",
+   "gants"
+  ],
+  [
+   "papier de verre",
+   "abrasif",
+   "grain",
+   "papier abrasif"
+  ],
+  [
+   "mastic",
+   "silicone",
+   "joint silicone"
+  ],
+  [
+   "batterie",
+   "accu"
+  ],
+  [
+   "VMC",
+   "ventilation",
+   "aération",
+   "extracteur"
+  ],
+  [
+   "moisissure",
+   "moisissures",
+   "moisi",
+   "humidité",
+   "condensation",
+   "buée"
+  ],
+  [
+   "climatisation",
+   "clim",
+   "climatiseur",
+   "split"
+  ],
+  [
+   "urgence",
+   "secours",
+   "danger"
+  ],
+  [
+   "locataire",
+   "location",
+   "propriétaire",
+   "bailleur"
+  ],
+  [
+   "panneau solaire",
+   "solaire",
+   "photovoltaïque",
+   "panneau photovoltaïque"
+  ],
+  [
+   "RJ45",
+   "ethernet",
+   "prise réseau",
+   "prise internet"
+  ],
+  [
+   "ampoule",
+   "ampoules"
+  ],
+  [
+   "receveur",
+   "bac à douche",
+   "douche à l'italienne"
+  ],
+  [
+   "nettoyeur haute pression",
+   "karcher"
+  ],
+  [
+   "boîte aux lettres",
+   "boite aux lettres"
+  ],
+  [
+   "évier",
+   "lavabo",
+   "vasque"
+  ],
+  [
+   "WC",
+   "toilettes",
+   "cuvette"
+  ],
+  [
+   "chauffe-eau",
+   "cumulus",
+   "ballon d'eau chaude",
+   "ballon"
+  ],
+  [
+   "placo",
+   "plaque de plâtre",
+   "BA13",
+   "cloison sèche"
+  ],
+  [
+   "cheville",
+   "tampon"
+  ],
+  [
+   "cylindre",
+   "barillet",
+   "canon"
+  ],
+  [
+   "meuleuse",
+   "disqueuse"
+  ],
+  [
+   "perforateur",
+   "marteau perforateur",
+   "burineur"
+  ],
+  [
+   "visseuse",
+   "dévisseuse",
+   "tournevis électrique"
   ]
+ ],
+ "expressions": {
+  "chauffe-eau-panne": [
+   "plus d'eau chaude",
+   "pas d'eau chaude",
+   "eau froide ballon",
+   "eau tiède",
+   "chauffe-eau fuit",
+   "chauffe-eau disjoncte",
+   "chauffe-eau marche"
+  ],
+  "chasse-eau": [
+   "chasse d'eau coule",
+   "chasse coule",
+   "WC coule",
+   "chasse d'eau remplit",
+   "chasse fuit",
+   "toilettes coulent",
+   "flotteur WC"
+  ],
+  "disjoncteur-saute": [
+   "plus de courant",
+   "plus d'électricité",
+   "pas de courant",
+   "ça saute",
+   "ça disjoncte",
+   "convecteur disjoncte",
+   "radiateur disjoncte",
+   "four disjoncte",
+   "prise marche plus",
+   "prise fonctionne plus",
+   "coupure courant",
+   "plombs sautent"
+  ],
+  "circuit-eclairage": [
+   "brancher lustre",
+   "brancher luminaire",
+   "brancher plafonnier",
+   "brancher lampe",
+   "lustre",
+   "suspension plafond",
+   "point lumineux"
+  ],
+  "va-et-vient": [
+   "changer interrupteur",
+   "brancher interrupteur",
+   "interrupteur marche"
+  ],
+  "ampoules-led": [
+   "ampoule grille",
+   "ampoule claque",
+   "quelle ampoule",
+   "culot ampoule",
+   "ruban LED"
+  ],
+  "variateur-led": [
+   "ampoule clignote",
+   "LED clignote",
+   "lumière clignote",
+   "LED reste allumée"
+  ],
+  "purger-radiateur": [
+   "radiateur froid en haut",
+   "radiateur gargouille",
+   "bruit eau radiateur"
+  ],
+  "radiateur-chauffe-mal": [
+   "radiateur froid en bas",
+   "radiateur chauffe pas",
+   "radiateur froid",
+   "radiateur chauffe mal"
+  ],
+  "poele-encrasse-eteint": [
+   "vitre noire",
+   "vitre poêle",
+   "poêle s'éteint",
+   "poêle fume",
+   "joint porte poêle",
+   "bistre"
+  ],
+  "poele-buches": [
+   "quel bois chauffage",
+   "bois de chauffage",
+   "insert"
+  ],
+  "deboucher": [
+   "évier bouché",
+   "douche bouchée",
+   "WC bouchés",
+   "eau s'évacue pas",
+   "eau s'écoule mal"
+  ],
+  "siphons-odeurs": [
+   "changer siphon",
+   "mauvaise odeur",
+   "ça sent mauvais",
+   "odeur égout"
+  ],
+  "robinet-goutte": [
+   "robinet fuit",
+   "robinet goutte",
+   "robinet coule"
+  ],
+  "remplacer-mitigeur": [
+   "changer robinet",
+   "changer mitigeur"
+  ],
+  "trouver-fuite": [
+   "fuite d'eau",
+   "tuyau fuit",
+   "tuyau percé",
+   "compteur tourne"
+  ],
+  "refaire-joint-douche": [
+   "enlever silicone",
+   "joint noir",
+   "joint moisi",
+   "joint douche"
+  ],
+  "poser-douche": [
+   "colonne de douche",
+   "remplacer baignoire"
+  ],
+  "charnieres-paumelles": [
+   "porte frotte",
+   "porte qui grince",
+   "porte tombe",
+   "charnière cassée"
+  ],
+  "choisir-serrure": [
+   "poignée de porte"
+  ],
+  "cle-tourne-vide": [
+   "clé bloquée",
+   "clé cassée",
+   "porte claquée",
+   "serrure bloquée"
+  ],
+  "cylindre-serrure": [
+   "changer serrure",
+   "changer cylindre",
+   "changer barillet"
+  ],
+  "fixer-charge-lourde": [
+   "accrocher télé",
+   "accrocher meuble",
+   "fixer télé",
+   "étagère murale",
+   "meuble haut"
+  ],
+  "vmc-humidite": [
+   "buée fenêtre",
+   "moisissure mur",
+   "air humide",
+   "extracteur salle de bain"
+  ],
+  "circuits-specialises": [
+   "brancher four",
+   "brancher lave-linge",
+   "brancher sèche-linge",
+   "ligne sèche-linge"
+  ],
+  "brancher-plaque-cuisson": [
+   "brancher plaque",
+   "plaque avec prise",
+   "brancher induction"
+  ],
+  "foret-bloque-perce-pas": [
+   "perceuse perce pas",
+   "foret chauffe",
+   "mèche cassée",
+   "mèche bloquée"
+  ],
+  "pression-coups-belier": [
+   "pas de pression",
+   "pression faible",
+   "tuyau cogne",
+   "bruit tuyau"
+  ],
+  "conduit-tubage": [
+   "chapeau de cheminée"
+  ],
+  "desembouer-chauffage": [
+   "eau noire radiateur"
+  ],
+  "robinet-thermostatique": [
+   "changer robinet radiateur"
+  ],
+  "gestes-urgence": [
+   "odeur de gaz",
+   "ça sent le gaz",
+   "feu cheminée",
+   "électrocuté"
+  ],
+  "securite-maison": [
+   "coffre-fort",
+   "cadenas"
+  ],
+  "sonnette-interphone": [
+   "sonnette marche"
+  ],
+  "robinet-exterieur-gel": [
+   "tuyau gelé",
+   "robinet jardin"
+  ],
+  "choisir-vis": [
+   "torx",
+   "allen",
+   "cruciforme",
+   "embout vissage"
+  ],
+  "distances-securite-poele": [
+   "plaque sol poêle",
+   "plaque protection poêle"
+  ]
+ }
 }
