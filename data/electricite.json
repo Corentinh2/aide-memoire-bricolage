@@ -260,6 +260,7 @@
         "Disjoncteur qui saute à l'allumage"
       ],
       "faq": [
+        {"q": "Ma lampe n'a pas de borne de terre, c'est normal ?", "r": "Oui, si elle porte un double carré (classe II). Le fil vert-jaune reste isolé dans une borne libre, sans être coupé ni vissé sur la lampe. Une lampe avec une borne de terre, souvent métallique, doit y être reliée.", "sources": ["s13"]},
         {"q": "Combien de spots LED sur un circuit ?", "r": "Un point par 300 VA dans une pièce. Dix spots de 5 W comptent donc pour un seul point.", "sources": ["s4"]},
         {"q": "Disjoncteur 10 A ou 16 A ?", "r": "Les deux vont avec du 1,5 mm² : 16 A est le maximum. Un 10 A porte environ 2 300 W.", "sources": ["s2"]},
         {"q": "Le DCL est-il obligatoire en rénovation ?", "r": "Oui si la rénovation est totale, comme en neuf. Non dans un logement existant qu'on ne refait pas entièrement. Exceptions : boîte impossible à encastrer, alimentation en apparent, luminaire avec sa propre boîte, spots.", "sources": ["s10"]},
@@ -277,7 +278,8 @@
         {"id": "s9", "titre": "Combien de prises sur un disjoncteur 20 A ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/combien-de-prises-peut-on-mettre-sur-un-disjoncteur-20-a", "consulteLe": "2026-12-23"},
         {"id": "s10", "titre": "Dans quel cas le DCL est-il obligatoire en neuf et en rénovation ?", "editeur": "Promotelec", "url": "https://www.promotelec.com/faq/professionnels/dans-quel-cas-le-dcl-est-il-obligatoire-aussi-bien-en-neuf-quen-renovation/", "consulteLe": "2026-12-23"},
         {"id": "s11", "titre": "Comment réussir une installation électrique en extérieur ?", "editeur": "Promotelec", "url": "https://www.promotelec.com/professionnels/fiche/comment-reussir-une-installation-electrique-en-exterieur/", "consulteLe": "2026-12-23"},
-        {"id": "s12", "titre": "Guide technique, chapitre K : normes et règles d'installation du logement", "editeur": "Hager", "url": "https://assets1.sc.hager.com/exports/files/Chapitre%20K_Guide_tech_services.pdf", "consulteLe": "2026-12-23"}
+        {"id": "s12", "titre": "Guide technique, chapitre K : normes et règles d'installation du logement", "editeur": "Hager", "url": "https://assets1.sc.hager.com/exports/files/Chapitre%20K_Guide_tech_services.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s13", "titre": "Classe 1 et classe 2 : appareils, symbole et terre", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/normes-electriques/bases-electricite/les-classes-de-materiel-en-electricite/", "consulteLe": "2026-12-24"}
       ],
       "verifieLe": "2026-12-23"
     },

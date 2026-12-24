@@ -721,13 +721,15 @@
     "branchement"
    ],
    "fiches": [
-    "va-et-vient"
+    "va-et-vient",
+    "circuit-eclairage"
    ],
    "points": [
     "La phase arrive sur L du premier interrupteur.",
     "Deux navettes relient les bornes 1 et 2 des deux interrupteurs.",
     "L du second part vers la lampe.",
-    "Le neutre (bleu) et la terre (vert-jaune) vont directement à la lampe."
+    "Le neutre (bleu) va directement à la lampe.",
+    "La terre (vert-jaune) arrive au point lumineux. La brancher seulement si la lampe a une borne de terre. Double carré : la laisser isolée dans une borne libre, sans la couper."
    ],
    "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
   },

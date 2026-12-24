@@ -12,7 +12,7 @@ export const SCHEMAS = {
     ${borne(66, 118, 'L')}${borne(114, 98, '1')}${borne(114, 146, '2')}${borne(226, 98, '1')}${borne(226, 146, '2')}${borne(274, 118, 'L')}
     ${t(170, 90, 'navette', 'petit')}${t(170, 138, 'navette', 'petit')}${t(8, 106, 'Phase', 'petit', 'start')}
     <circle cx="170" cy="232" r="26" class="lampe"/><path class="trait croix" d="M152 214L188 250M188 214L152 250"/>${t(170, 278, 'Lampe', 'gras')}
-    <path class="neutre" d="M12 224H146"/><path class="terre" d="M12 242H146"/>${t(12, 214, 'Neutre (bleu)', 'petit', 'start')}${t(12, 260, 'Terre (vert-jaune)', 'petit', 'start')}${t(318, 252, 'retour lampe', 'petit', 'end')}</svg>
+    <path class="neutre" d="M12 224H146"/><path class="terre" d="M12 242H112"/><circle cx="117" cy="242" r="5" class="borne"/>${t(12, 214, 'Neutre (bleu)', 'petit', 'start')}${t(12, 260, 'Terre (vert-jaune)', 'petit', 'start')}${t(12, 276, 'si borne de terre', 'petit', 'start')}${t(318, 252, 'retour lampe', 'petit', 'end')}</svg>
     <div class="commandes"><button type="button" class="bouton" data-inter="0">Interrupteur 1</button><button type="button" class="bouton" data-inter="1">Interrupteur 2</button></div><p class="etat-schema" aria-live="polite"></p>`,
   'evacuation-pente': `<svg viewBox="0 0 340 230" role="img" aria-label="Évier, siphon et tuyau en pente d'au moins 1 cm par mètre jusqu'à la chute">
     <path class="tube" d="M20 34H112V74H20z"/>${t(66, 58, 'Évier', 'gras')}
