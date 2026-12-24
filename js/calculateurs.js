@@ -30,16 +30,16 @@ export function afficherCalculs(zone, d, esc, ouvert = 'radiateur') {
   const res = id => `<div class="resultat" id="${id}" aria-live="polite"></div>`;
   const bloc = (id, titre, contenu) => `<details id="calc-${id}"${id === ouvert ? ' open' : ''}><summary>${titre}</summary><div>${contenu}</div></details>`;
   zone.innerHTML = `<h1>Calculs rapides</h1><p class="doux">Résultats indicatifs : ils ne remplacent ni la notice, ni l'avis d'un professionnel.</p>
-  <div class="fiche">
+  <div class="fiche deux"><div>
   ${bloc('radiateur', 'Puissance de radiateur', champ('Surface de la pièce (m²)', 'r-s', '12') + champ('Hauteur sous plafond (m)', 'r-h', '2,5') + choix('Isolation', 'r-i', d.radiateur.niveaux) + res('r-r') + bas(d.radiateur, 'r-src'))}
   ${bloc('cable', 'Câble et disjoncteur', '<p class="alerte">Couper le courant avant toute intervention. Tableau : renvoyer vers un électricien.</p>' + choix('Usage du circuit', 'c-u', d.cable.usages) + res('c-r') + bas(d.cable, 'c-src'))}
   ${bloc('cheville', 'Choix de cheville', choix('Mur', 'v-m', d.cheville.murs) + choix('Charge', 'v-c', d.cheville.charges) + res('v-r') + bas(d.cheville, 'v-src'))}
   ${bloc('filetage', 'Convertir un filetage', choix('Taille connue', 'f-t', d.filetage.tailles.map(t => ({ nom: `${t.nom} = ${t.pouces} pouce` }))) + champ('Ou diamètre extérieur du mâle (mm)', 'f-m', '') + res('f-r') + bas(d.filetage, 'f-src'))}
   ${bloc('chauffe-eau', 'Taille de chauffe-eau', choix('Foyer', 'e-f', d.chauffeEau.foyers) + choix('Pose', 'e-p', [{ nom: 'Verticale' }, { nom: 'Horizontale' }]) + res('e-r') + bas(d.chauffeEau, 'e-src'))}
-  ${bloc('pente', "Pente d'évacuation", champ('Longueur du tuyau (m)', 'p-l', '3') + res('p-r') + bas(d.pente))}
+  </div><div>${bloc('pente', "Pente d'évacuation", champ('Longueur du tuyau (m)', 'p-l', '3') + res('p-r') + bas(d.pente))}
   ${bloc('mastic', 'Cartouches de mastic', champ('Longueur du joint (m)', 'm-l', '6') + choix('Forme', 'm-f', [{ nom: 'Dans un angle (triangle)' }, { nom: 'Entre deux surfaces (carré)' }]) + champ('Largeur (mm)', 'm-a', '8') + champ('Profondeur (mm)', 'm-p', '8') + champ('Cartouche (ml)', 'm-c', '300') + res('m-r') + bas(d.mastic))}
   ${bloc('enduit', "Quantité d'enduit", champ('Surface (m²)', 'q-s', '10') + champ('Épaisseur (mm)', 'q-e', '1') + res('q-r') + bas(d.enduit, 'q-src'))}
-  ${bloc('vis', 'Chevilles et vis', champ('Nombre de points de fixation', 'x-n', '8') + choix('Cheville', 'x-c', d.vis.chevilles) + champ('Épaisseur à fixer (mm)', 'x-e', '20') + res('x-r') + bas(d.vis))}</div>`;
+  ${bloc('vis', 'Chevilles et vis', champ('Nombre de points de fixation', 'x-n', '8') + choix('Cheville', 'x-c', d.vis.chevilles) + champ('Épaisseur à fixer (mm)', 'x-e', '20') + res('x-r') + bas(d.vis))}</div></div>`;
   const $ = id => zone.querySelector('#' + id);
   const nombre = id => parseFloat($(id).value.replace(',', '.'));
   const entre = (x, a, b) => x >= a && x <= b;

@@ -32,6 +32,7 @@ Pas de logo ni de nom d'enseigne de bricolage, pas de prix, pas d'information in
 - `data/reperes.json` reprend des chiffres des fiches : si une fiche change, corriger aussi les tableaux et `data/calculateurs.json`.
 - Question mal comprise par la recherche : l'ajouter à `outils/recherches.json`, puis corriger `data/synonymes.json`.
 - Contenu dans `data/`, code ailleurs. Format des fiches : voir `README.md`.
+- Téléphone d'abord. Tablette à partir de 640 px, ordinateur à partir de 1000 px (menu à gauche) : à contrôler aussi.
 - Écran de 375 px sans débordement, thèmes clair et sombre, boutons d'au moins 48 px.
 - Animations : un quart de seconde au plus, sauf les schémas, qui s'arrêtent seuls. Toujours coupées avec « réduire les animations ».
 

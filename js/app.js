@@ -110,18 +110,18 @@ function pageFiche(id) {
     ${f.avertissement ? `<p class="alerte" role="note">${esc(avertissements[f.avertissement])}</p>` : ''}
     ${total ? `<p class="verif-total"><span class="verif">${total} point${total > 1 ? 's' : ''} à vérifier dans cette fiche</span></p>` : ''}
     <div class="rangee"><a class="bouton" href="#/client/${id}">Montrer au client</a><button type="button" class="bouton" id="partager">Partager</button></div><p class="doux" id="partage" aria-live="polite"></p>
-    ${bloc('Questions à poser au client', ul(f.questionsClient), true)}
+    <div class="colonnes"><div>${bloc('Questions à poser au client', ul(f.questionsClient), true)}
     ${bloc('Solution courante et alternatives', `<p>${el(f.solution.courante)}</p>${f.solution.alternatives?.length ? `<h3>Selon le cas</h3>${ul(f.solution.alternatives)}` : ''}`, true)}
     ${bloc('Normes et obligations', niveau('obligatoire', 'OBLIGATOIRE (loi, règlement)') + niveau('norme', "NORME / RÈGLE DE L'ART") + niveau('conseil', 'CONSEIL'))}
     ${bloc('À ne pas oublier', ul(f.complements))}
     ${bloc('Erreurs et dangers', ul(f.erreurs))}
     ${bloc('Quand renvoyer vers un professionnel', ul(f.professionnel))}
     ${bloc('Questions fréquentes', f.faq.map(x => `<h3>${esc(x.q)}</h3><p>${esc(x.r)} ${x.aVerifier ? verif : ''}${refs(x.sources)}</p>`).join(''))}
-    ${bloc('Sources', `<ol class="sources" id="sources">${f.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.editeur)} : ${esc(s.titre)}</a> <span class="doux">(lu le ${date(s.consulteLe)})</span></li>`).join('')}</ol>`)}
-    ${aider ? `<h2>Pour aller plus vite</h2><ul class="liste">${aider}</ul>` : ''}
+    ${bloc('Sources', `<ol class="sources" id="sources">${f.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.editeur)} : ${esc(s.titre)}</a> <span class="doux">(lu le ${date(s.consulteLe)})</span></li>`).join('')}</ol>`)}</div>
+    <div class="a-cote">${aider ? `<h2>Pour aller plus vite</h2><ul class="liste">${aider}</ul>` : ''}
     ${liens.voirAussi[id]?.length ? `<h2>Voir aussi</h2>${liste(parId(liens.voirAussi[id]))}` : ''}
-    <h2><label for="note">Ma note</label></h2><textarea id="note" placeholder="Enregistrée sur ce téléphone uniquement">${esc(S.note(id))}</textarea><p class="doux" id="etat" aria-live="polite"></p>
-    <p class="doux">Fiche vérifiée le ${date(f.verifieLe)}. Informations indicatives : la notice du fabricant et les textes en vigueur priment.</p></article>`;
+    <h2><label for="note">Ma note</label></h2><textarea id="note" placeholder="Enregistrée sur cet appareil uniquement">${esc(S.note(id))}</textarea><p class="doux" id="etat" aria-live="polite"></p>
+    <p class="doux">Fiche vérifiée le ${date(f.verifieLe)}. Informations indicatives : la notice du fabricant et les textes en vigueur priment.</p></div></div></article>`;
   vue.querySelector('#fav').onclick = e => { const b = e.currentTarget, oui = S.basculerFavori(id); b.setAttribute('aria-pressed', oui); b.classList.toggle('saute', oui); vibrer(); };
   vue.querySelector('#partager').onclick = () => partager(f.titre, texteFiche(f), `#/fiche/${id}`, vue.querySelector('#partage'));
   vue.querySelector('#note').oninput = e => { vue.querySelector('#etat').textContent = S.enregistrerNote(id, e.target.value) ? 'Note enregistrée' : 'Enregistrement impossible : stockage plein ou bloqué'; };
@@ -166,7 +166,7 @@ function pageQuestions() {
   vue.innerHTML = `<h1>Questions sans réponse</h1><form id="ajout"><label class="champ">Ce que le client a demandé<input id="nq" maxlength="500" autocomplete="off" enterkeyhint="done"></label><button class="bouton plein">Noter</button></form>
     <p class="doux" id="etat" aria-live="polite"></p>${ouvertes.length ? `<h2>À chercher (${ouvertes.length})</h2><ul class="questions">${ouvertes.map(item).join('')}</ul><p><button type="button" class="bouton" id="envoyer">Partager la liste</button></p>` : '<p class="vide">Aucune question en attente.</p>'}
     ${faites.length ? `<h2>Réglées</h2><ul class="questions">${faites.map(item).join('')}</ul>` : ''}
-    <h2><label for="carnet">Mon carnet</label></h2><textarea id="carnet" placeholder="Notes libres, sans nom ni coordonnées de client">${esc(S.carnet())}</textarea><p class="doux" id="etat-carnet" aria-live="polite">Reste sur ce téléphone.</p>`;
+    <h2><label for="carnet">Mon carnet</label></h2><textarea id="carnet" placeholder="Notes libres, sans nom ni coordonnées de client">${esc(S.carnet())}</textarea><p class="doux" id="etat-carnet" aria-live="polite">Reste sur cet appareil.</p>`;
   const etat = vue.querySelector('#etat'), n = vue.querySelector('#nq');
   vue.querySelector('#ajout').onsubmit = e => { e.preventDefault(); if (!n.value.trim()) return n.focus(); if (S.ajouterQuestion(n.value)) { pageQuestions(); vue.querySelector('#etat').textContent = 'Question notée.'; } else etat.textContent = 'Enregistrement impossible : stockage plein ou bloqué'; };
   vue.querySelectorAll('[data-id]').forEach(c => c.onchange = () => { S.basculerQuestion(c.dataset.id); pageQuestions(); });
@@ -229,7 +229,7 @@ function pagePlus() {
   const installe = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   vue.innerHTML = `<h1>Plus</h1><h2>Affichage</h2><div class="rangee">${[['', 'Automatique'], ['clair', 'Clair'], ['sombre', 'Sombre']].map(([v, t]) => `<button type="button" class="bouton" data-theme-choix="${v}" aria-pressed="${S.theme() === v}">${t}</button>`).join('')}</div>
     <div class="rangee"><a class="bouton" href="#/questions">Questions et carnet</a><a class="bouton" href="#/nouveautes">Quoi de neuf</a></div>
-    <h2>Mes notes et favoris</h2><p>Notes, questions, carnet et favoris restent sur ce téléphone. Les exporter de temps en temps sert de sauvegarde.</p>
+    <h2>Mes notes et favoris</h2><p>Notes, questions, carnet et favoris restent sur cet appareil. Les exporter de temps en temps sert de sauvegarde.</p>
     <div class="rangee"><button type="button" class="bouton plein" id="exp">Exporter</button><button type="button" class="bouton" id="imp">Importer</button><input type="file" id="fic" accept=".json,application/json" hidden></div><p id="etat" aria-live="polite"></p>
     <h2>Installer sur le téléphone</h2>${installe ? '<p>L\'application est installée.</p>' : `${invite ? '<p><button type="button" class="bouton plein" id="inst">Installer</button></p>' : ''}<p><b>Android (Chrome) :</b> menu ⋮, puis « Ajouter à l'écran d'accueil ».</p><p><b>iPhone (Safari) :</b> bouton Partager, puis « Sur l'écran d'accueil ».</p>`}
     <h2>À propos</h2><p>Aide-mémoire personnel et indépendant. ${fiches.length} fiche${fiches.length > 1 ? 's' : ''}. Les points marqués ${verif} ne sont pas confirmés par une source suffisante.</p>`;
@@ -270,6 +270,20 @@ function naviguer() {
 }
 const finOuverture = () => { const o = document.getElementById('ouverture'); if (o) { o.classList.add('fini'); setTimeout(() => o.remove(), 260); } };
 function erreurChargement() { finOuverture(); vue.innerHTML = '<h1>Chargement impossible</h1><p>Vérifier la connexion, puis réessayer.</p><button type="button" class="bouton plein" onclick="location.reload()">Réessayer</button>'; }
+
+/* ---------- clavier (ordinateur) ---------- */
+// « / » : chercher. Flèches : passer d'un résultat à l'autre. Échap : quitter le champ.
+addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+  const ou = document.activeElement, saisie = ou?.matches?.('input:not([type=checkbox]),textarea,select'), q = vue.querySelector('#q');
+  if (e.key === '/' && !saisie) { e.preventDefault(); if (q) { scrollTo(0, 0); q.focus(); q.select(); } else location.hash = '#/recherche'; return; }
+  if (e.key === 'Escape' && saisie) return ou.blur();
+  if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp' || (saisie && ou !== q)) return;
+  const liens = [...vue.querySelectorAll('.liste a')].filter(a => a.offsetParent), i = liens.indexOf(ou);
+  if (ou === q ? e.key === 'ArrowDown' && liens.length : i >= 0) {
+    e.preventDefault(); const suite = ou === q ? liens[0] : e.key === 'ArrowDown' ? liens[i + 1] : liens[i - 1] || q; suite?.focus();
+  }
+});
 
 /* ---------- hors ligne et mises à jour ---------- */
 function serviceWorker() {
