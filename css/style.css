@@ -13,6 +13,8 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
+/* La page glisse à l'ouverture : elle ne doit jamais élargir l'écran. */
+html,body{overflow-x:clip}
 body{margin:0;background-color:var(--fond);background-image:linear-gradient(var(--grille) 1px,transparent 1px),linear-gradient(90deg,var(--grille) 1px,transparent 1px);background-size:28px 28px;color:var(--encre);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:680px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(96px + env(safe-area-inset-bottom));outline:0}
 h1{font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;font-weight:800;margin:0 0 12px;text-wrap:balance}
@@ -200,6 +202,26 @@ summary::after{transition:transform .2s}
 .schema .allumee .croix{stroke:#06122b}
 .schema .tube{fill:var(--bleu-fond);stroke:var(--encre);stroke-width:2}
 .schema .tuyau-bord{stroke:var(--encre);stroke-width:19}.schema .tuyau{stroke:var(--bleu-fond);stroke-width:15}
+.schema .tuyau-bord.gros{stroke-width:40}.schema .tuyau.gros,.schema .eau-pleine.gros{stroke-width:34}
+.schema .tuyau-bord.large{stroke-width:30}.schema .tuyau.large{stroke-width:25}
+.schema .tuyau-bord.mince{stroke-width:14}.schema .tuyau.mince{stroke-width:10}
+.schema .eau-pleine{stroke:#4aa8f0;stroke-width:15}.schema .surface{stroke:#0b63b5;stroke-width:3}
+.schema .odeur{stroke:#6fa51f;stroke-width:3.500;stroke-linecap:round}.schema .stop{stroke:#e0412f;stroke-width:5;stroke-linecap:round}
+.schema .monte{stroke-width:5;stroke-dasharray:6 12}
+.schema .collier{stroke:var(--encre);stroke-width:5}
+.schema .chaud{fill:#e8604c}.schema .froid{fill:#4b93dd}.schema .boue{fill:#6b4a2b}.schema .bulles circle{fill:#fff;opacity:.85}
+.schema .colonnes-rad rect{fill:none;stroke:var(--encre);stroke-width:2.500}.schema .sur{fill:#fff;font-weight:700;font-size:15px}
+.schema .metal{fill:#a9b8cf;stroke:#40526f;stroke-width:1.500}.schema .laiton{fill:#e2b43c;stroke:#6d5310;stroke-width:1.500}.schema .rouge{fill:#d3302f;stroke:#6e1212;stroke-width:1.500}
+.schema .bois{fill:#cf9a5b;stroke:#6e4a1f;stroke-width:1.500}.schema .beton{fill:#b9c1cb;stroke:#5b6675;stroke-width:1.500}.schema .platre{fill:#eceff3;stroke:#5b6675;stroke-width:1.500}.schema .brique{fill:#cf7350;stroke:#6b2f1a;stroke-width:1.500}
+.schema .nylon{fill:#8d97a6;stroke:#39424f;stroke-width:1.500}.schema .resine{fill:#8fb9a4;stroke:#2f5d49;stroke-width:1.500}.schema .tamis{stroke:#2f5d49;stroke-width:1.200}
+.schema .filet,.schema .helice{stroke:#40526f;stroke-width:1.600}.schema .helice{stroke-width:3}.schema .carbure{fill:#ffd60a;stroke:#6d5310;stroke-width:1.500}
+.schema .vitre{fill:#2a1a12;stroke:var(--encre);stroke-width:1.500}.schema .flamme{fill:#ff9a2e;stroke:none}
+.schema .sol{fill:#8a6846}.schema .tranchee{fill:#b18a60}.schema .herbe{stroke:#4c9a3b;stroke-width:9}.schema .route{fill:#565f6c}.schema .voiture{fill:#3f8fe0;stroke:#0b2f5c;stroke-width:2}.schema .roue{fill:#1b2330;stroke:#c9d3e2;stroke-width:3}
+.schema .gaine{fill:#d3302f;stroke:#5c1111;stroke-width:2}.schema .cuivre{fill:#f0b072;stroke:#3b2410;stroke-width:1}.schema .grillage{stroke:#e0412f;stroke-width:6;stroke-dasharray:7 4}
+.schema .sol-texte{fill:#fff;font-weight:700}[data-v] .cote{stroke:var(--encre)}
+.schema .chaude{stroke:#e8604c;stroke-width:9}.schema .froide{stroke:#4b93dd;stroke-width:9}
+.schema .equerre{stroke:#7089ad;stroke-width:9;stroke-linejoin:round}.schema .equerre.mince{stroke-width:5}
+.commandes.n3{grid-template-columns:repeat(3,1fr)}.commandes .bouton{padding:8px 6px;line-height:1.2}
 .commandes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .etat-schema{margin:10px 0 0;font-weight:700;text-align:center}
 @media (max-width:420px){.t4{font-size:.8rem}.t4 th,.t4 td{padding:10px 5px}.t4 thead th{font-size:.78rem}}

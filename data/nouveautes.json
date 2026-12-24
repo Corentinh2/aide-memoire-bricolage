@@ -1,6 +1,26 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-24-schemas",
+   "date": "2026-12-24",
+   "titre": "Dix nouveaux schémas",
+   "points": [
+    "Siphon redessiné : plein, vide ou avec l'eau qui coule.",
+    "Radiateur, poêle, interrupteur, câble enterré, groupe de sécurité, filetage, chevilles, étagère et forets.",
+    "Va-et-vient corrigé : la terre se branche seulement si la lampe a une borne de terre."
+   ],
+   "liens": [
+    [
+     "#/repere/siphon",
+     "Voir le siphon"
+    ],
+    [
+     "#/repere/types-chevilles",
+     "Voir les chevilles"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-24-graphismes",
    "date": "2026-12-24",
    "titre": "Nouvel onglet Outils et nouveaux dessins",

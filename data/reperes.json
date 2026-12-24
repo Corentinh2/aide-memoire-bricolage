@@ -713,6 +713,82 @@
  ],
  "schemas": [
   {
+   "id": "siphon",
+   "titre": "Schéma du siphon",
+   "motsCles": [
+    "odeur",
+    "égout",
+    "bouchon",
+    "lavabo"
+   ],
+   "fiches": [
+    "siphons-odeurs",
+    "deboucher"
+   ],
+   "points": [
+    "Garde d'eau : 5 cm en général.",
+    "Appareil peu utilisé : l'eau s'évapore. Faire couler de l'eau de temps en temps.",
+    "Glouglou : un autre appareil aspire l'eau. Vérifier la ventilation du tuyau."
+   ]
+  },
+  {
+   "id": "evacuation-pente",
+   "titre": "Schéma d'une évacuation",
+   "motsCles": [
+    "pente",
+    "siphon",
+    "évacuation",
+    "écoulement"
+   ],
+   "fiches": [
+    "evacuation-diametres-pentes",
+    "siphons-odeurs"
+   ],
+   "points": [
+    "Le siphon garde de l'eau : elle bloque les odeurs.",
+    "Pente : au moins 1 cm par mètre, sans creux ni bosse.",
+    "Des colliers tiennent le tuyau et gardent la pente."
+   ]
+  },
+  {
+   "id": "groupe-securite",
+   "titre": "Schéma du groupe de sécurité",
+   "motsCles": [
+    "chauffe-eau",
+    "goutte",
+    "cumulus",
+    "soupape"
+   ],
+   "fiches": [
+    "groupe-securite",
+    "chauffe-eau-panne"
+   ],
+   "points": [
+    "Vissé directement sur l'arrivée d'eau froide.",
+    "Jamais de vanne ni de réducteur entre le groupe et le chauffe-eau.",
+    "Quelques gouttes pendant la chauffe : normal. S'il coule sans arrêt : problème."
+   ]
+  },
+  {
+   "id": "mesure-filetage",
+   "titre": "Mesurer un filetage",
+   "motsCles": [
+    "pouce",
+    "15/21",
+    "20/27",
+    "raccord",
+    "diamètre"
+   ],
+   "fiches": [
+    "filetages"
+   ],
+   "points": [
+    "Mesurer l'extérieur du filetage mâle, au pied à coulisse.",
+    "Le deuxième chiffre du nom est à peu près cette mesure.",
+    "Venir avec l'ancienne pièce reste le plus sûr."
+   ]
+  },
+  {
    "id": "va-et-vient",
    "titre": "Schéma du va-et-vient",
    "motsCles": [
@@ -734,23 +810,23 @@
    "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
   },
   {
-   "id": "evacuation-pente",
-   "titre": "Schéma d'une évacuation",
+   "id": "interrupteur-simple",
+   "titre": "Schéma d'un interrupteur simple",
    "motsCles": [
-    "pente",
-    "siphon",
-    "évacuation",
-    "écoulement"
+    "branchement",
+    "lampe",
+    "phase"
    ],
    "fiches": [
-    "evacuation-diametres-pentes",
-    "siphons-odeurs"
+    "va-et-vient",
+    "circuit-eclairage"
    ],
    "points": [
-    "Le siphon garde de l'eau : elle bloque les odeurs.",
-    "Pente : au moins 1 cm par mètre, sans creux ni bosse.",
-    "Des colliers tiennent le tuyau pour garder la pente."
-   ]
+    "La phase arrive sur L, et repart de 1 vers la lampe.",
+    "Le neutre va directement à la lampe, sans passer par l'interrupteur.",
+    "La terre se branche seulement si la lampe a une borne de terre."
+   ],
+   "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
   },
   {
    "id": "volumes",
@@ -773,6 +849,103 @@
    "alerte": "Douche sans receveur : les volumes changent. Voir la fiche."
   },
   {
+   "id": "cable-enterre",
+   "titre": "Schéma d'un câble enterré",
+   "motsCles": [
+    "tranchée",
+    "jardin",
+    "gaine rouge",
+    "grillage",
+    "profondeur"
+   ],
+   "fiches": [
+    "installation-exterieure"
+   ],
+   "points": [
+    "Câble sous gaine rouge.",
+    "Grillage avertisseur rouge, 20 cm au moins au-dessus.",
+    "20 cm au moins entre le câble et un tuyau d'eau ou de gaz."
+   ],
+   "alerte": "Raccordement au tableau : renvoyer vers un électricien."
+  },
+  {
+   "id": "radiateur",
+   "titre": "Radiateur froid : où, et pourquoi ?",
+   "motsCles": [
+    "purger",
+    "boues",
+    "air",
+    "chauffage"
+   ],
+   "fiches": [
+    "radiateur-chauffe-mal",
+    "purger-radiateur",
+    "desembouer-chauffage"
+   ],
+   "points": [
+    "Toucher le radiateur en haut, puis en bas.",
+    "Après une purge, vérifier la pression de la chaudière.",
+    "Tous les radiateurs froids : regarder d'abord la pression et le thermostat."
+   ]
+  },
+  {
+   "id": "poele-distance",
+   "titre": "Distance du conduit de poêle",
+   "motsCles": [
+    "sécurité",
+    "mur",
+    "émaillé",
+    "diamètre"
+   ],
+   "fiches": [
+    "distances-securite-poele"
+   ],
+   "points": [
+    "Conduit émaillé simple paroi : 3 fois son diamètre, 37,5 cm au minimum.",
+    "Mesurer depuis le bord du conduit, pas depuis le milieu.",
+    "Pour le poêle lui-même, c'est la notice qui donne les distances."
+   ],
+   "alerte": "Risque d'incendie : pose et contrôle par un professionnel qualifié."
+  },
+  {
+   "id": "types-chevilles",
+   "titre": "Comment tient une cheville",
+   "motsCles": [
+    "molly",
+    "bascule",
+    "placo",
+    "parpaing",
+    "résine"
+   ],
+   "fiches": [
+    "identifier-mur",
+    "chevilles-plaque-platre",
+    "scellement-chimique"
+   ],
+   "points": [
+    "Reconnaître le mur avant de choisir.",
+    "Plaque de plâtre : 30 kg au plus par point, avec une cheville métallique.",
+    "La charge admise est dans la notice de la cheville."
+   ]
+  },
+  {
+   "id": "etagere",
+   "titre": "Poser une étagère",
+   "motsCles": [
+    "équerre",
+    "planche",
+    "écart"
+   ],
+   "fiches": [
+    "etageres-equerres"
+   ],
+   "points": [
+    "Planche de 4 cm et plus : jusqu'à 1 m entre deux équerres.",
+    "Laisser dépasser la planche de moins de 15 cm de chaque côté.",
+    "Plaque de plâtre : viser les montants."
+   ]
+  },
+  {
    "id": "cylindre",
    "titre": "Mesurer un cylindre",
    "motsCles": [
@@ -789,6 +962,24 @@
     "A : jusqu'au bout côté extérieur.",
     "B : jusqu'au bout côté intérieur.",
     "Côté rue, le cylindre ne doit pas dépasser de plus de 3 mm."
+   ]
+  },
+  {
+   "id": "types-forets",
+   "titre": "Reconnaître ses forets",
+   "motsCles": [
+    "mèche",
+    "béton",
+    "bois",
+    "métal"
+   ],
+   "fiches": [
+    "forets-materiau"
+   ],
+   "points": [
+    "Béton : une plaquette en carbure, plus large que la tige.",
+    "Bois : une pointe fine au centre, qui guide.",
+    "Métal : un cône simple. Pour l'inox, prendre du HSS au cobalt."
    ]
   }
  ],
