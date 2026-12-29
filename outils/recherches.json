@@ -7,6 +7,8 @@
   "inertie seche ou fluide": "inertie-double-coeur",
   "radiateur pierre de lave": "inertie-double-coeur",
   "facade chauffante": "inertie-double-coeur",
+  "film chauffant": "inertie-double-coeur",
+  "radiateur steatite": "inertie-double-coeur",
   "quel radiateur electrique": "choisir-radiateur-electrique",
   "mon radiateur ne chauffe pas": "radiateur-chauffe-mal",
   "la chasse d'eau coule tout le temps": "chasse-eau",

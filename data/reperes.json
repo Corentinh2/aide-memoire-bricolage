@@ -603,54 +603,95 @@
   },
   {
    "id": "coeurs-de-chauffe",
-   "titre": "Fonte, alu, céramique ou pierre",
+   "titre": "Classement des cœurs : fonte, pierre, céramique, alu",
    "motsCles": [
     "stéatite",
     "pierre de lave",
     "granit",
     "marbre",
     "cœur de chauffe",
-    "inertie sèche"
+    "inertie sèche",
+    "classement",
+    "inertie"
    ],
    "colonnes": [
-    "Cœur",
-    "Chauffe",
-    "Garde la chaleur"
+    "Du plus au moins inertiel",
+    "Chaleur gardée, à taille égale",
+    "Chauffe"
    ],
    "lignes": [
     [
-     "Aluminium",
-     "Très vite",
-     "Peu"
+     "1. Fonte",
+     "La plus forte",
+     "Lentement"
     ],
     [
-     "Céramique",
-     "Vite",
-     "Moins que la fonte"
+     "2. Marbre, pierre de lave",
+     "Environ 30 % de moins",
+     "Lentement"
     ],
     [
-     "Fonte",
-     "Lentement",
-     "Bien"
+     "3. Stéatite, granit",
+     "Environ 35 % de moins",
+     "Lentement"
     ],
     [
-     "Pierre de lave",
-     "Plus vite que la stéatite",
-     "Bien"
+     "4. Céramique",
+     "Proche du granit",
+     "Vite"
     ],
     [
-     "Stéatite",
-     "Lentement",
-     "Bien"
-    ],
-    [
-     "Granit, marbre",
-     "Comme la fonte",
-     "Comme la fonte"
+     "5. Aluminium",
+     "Peu : il la rend tout de suite",
+     "Très vite"
     ]
    ],
-   "choix": "Horaires irréguliers : alu ou céramique. Pièce chauffée longtemps : fonte ou pierre.",
-   "note": "Tendances données par des fabricants et des vendeurs, pas des mesures. La matière ne change pas le rendement.",
+   "choix": "Pièce chauffée longtemps : fonte, puis pierre. Horaires irréguliers : céramique ou alu.",
+   "note": "Calcul fait à partir de valeurs physiques moyennes, à taille de cœur égale. Entre les pierres et la céramique, l'écart est petit : le poids du cœur compte plus que son nom. Un gros cœur en céramique peut garder plus de chaleur qu'un petit cœur en fonte.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique"
+   ]
+  },
+  {
+   "id": "film-facade-chauffante",
+   "titre": "Double cœur : film ou façade chauffante",
+   "motsCles": [
+    "film chauffant",
+    "façade chauffante",
+    "façade rayonnante",
+    "double cœur de chauffe",
+    "pierre de lave"
+   ],
+   "colonnes": [
+    "",
+    "Cœur + film",
+    "Cœur + façade"
+   ],
+   "lignes": [
+    [
+     "Devant",
+     "Un film très fin, sous la façade",
+     "Des éléments chauffants dans la façade"
+    ],
+    [
+     "Dedans",
+     "Fonte, céramique ou pierre",
+     "Fonte, céramique ou pierre"
+    ],
+    [
+     "Départ",
+     "Rapide",
+     "Rapide"
+    ],
+    [
+     "Ensuite",
+     "Le cœur prend le relais",
+     "Le cœur prend le relais"
+    ]
+   ],
+   "choix": "Même principe et même usage : comparer plutôt le cœur, le poids et le thermostat.",
+   "note": "Les noms se mélangent : un même fabricant dit « film » et « façade chauffante » pour le même radiateur. À part : certains modèles ont des blocs de pierre fixés à la façade, sans film.",
    "fiches": [
     "inertie-double-coeur",
     "choisir-radiateur-electrique"

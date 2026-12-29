@@ -884,7 +884,8 @@
           {"texte": "1 °C de moins : environ 7 % d'économie. Thermostat programmable : jusqu'à 15 % du chauffage.", "sources": ["s8"]},
           {"texte": "Plus la matière est dense, plus elle chauffe lentement et plus elle garde la chaleur.", "sources": ["s4"]},
           {"texte": "Céramique : chauffe plus vite que la fonte, mais garde la chaleur moins longtemps.", "sources": ["s12", "s10"]},
-          {"texte": "Stéatite, granit, marbre : lourds, avec une bonne réserve de chaleur.", "sources": ["s13"]},
+          {"texte": "Classement par inertie, à taille égale : fonte, puis marbre et pierre de lave, stéatite et granit, céramique, et enfin aluminium.", "sources": ["s14", "s15", "s16"]},
+          {"texte": "Comparer aussi le poids : un cœur lourd garde plus de chaleur qu'un cœur léger de la même matière.", "sources": ["s4", "s14"]},
           {"texte": "L'appareil chauffe aussi par l'arrière : il vaut mieux un mur isolé.", "sources": ["s1"]}
         ]
       },
@@ -908,10 +909,12 @@
       "faq": [
         {"q": "Je vais économiser combien en remplaçant mes grille-pain ?", "r": "Rien de promis avec le type seul. Le gain vient du thermostat plus précis et de la programmation : jusqu'à 15 % du chauffage, c'est un maximum.", "sources": ["s1", "s8"]},
         {"q": "C'est quoi, un grille-pain ?", "r": "Le surnom des vieux convecteurs : ils chauffent l'air. Le panneau rayonnant est différent, il a des alvéoles en façade et chauffe par rayonnement.", "sources": ["s1", "s2"]},
-        {"q": "Quelle est la meilleure pierre ?", "r": "Aucune mesure indépendante trouvée pour les classer. Les vendeurs s'accordent surtout sur ceci : dense veut dire lent, mais chaud plus longtemps.", "sources": ["s4", "s10"], "aVerifier": true},
+        {"q": "Quelle est la meilleure pierre ?", "r": "Marbre et pierre de lave passent juste devant la stéatite et le granit, mais l'écart est petit. Aucun test de radiateurs trouvé ne les départage : regarder surtout le poids.", "sources": ["s14", "s15"]},
+        {"q": "Un vendeur dit que la céramique garde mieux que la fonte ?", "r": "Vrai au kilo : environ deux fois plus. Mais la fonte est bien plus lourde : à taille égale, c'est elle qui gagne.", "sources": ["s14", "s15", "s16"]},
         {"q": "Il reste chaud combien de temps une fois éteint ?", "r": "Un fabricant annonce quelques minutes, même avec de la fonte. Ce n'est pas un chauffage pour toute la nuit.", "sources": ["s4", "s6"]},
         {"q": "Le fluide, ça peut fuir ?", "r": "Oui, mais c'est rare. Il n'y a pas ce risque en inertie sèche.", "sources": ["s5"]},
-        {"q": "Façade chauffante et film chauffant, c'est pareil ?", "r": "Le film est la pièce qui chauffe, collée derrière la façade. Avec un cœur à inertie en plus, c'est un double cœur.", "sources": ["s3", "s11"]},
+        {"q": "Cœur en pierre avec film, ou avec façade chauffante : quelle différence ?", "r": "Le film est une feuille très fine sous la façade. Dans une façade chauffante, les éléments sont dans la façade. L'effet est le même : chaleur rapide, puis le cœur prend le relais.", "sources": ["s11", "s17"]},
+        {"q": "Pourquoi le même modèle est dit « film » et « façade chauffante » ?", "r": "Les fabricants mélangent les deux noms. Lire la fiche technique du modèle.", "sources": ["s17"]},
         {"q": "Et un film chauffant sans cœur à inertie ?", "r": "Il devrait se comporter comme un panneau rayonnant : rapide, mais vite froid. Regarder la fiche du modèle.", "aVerifier": true}
       ],
       "sources": [
@@ -927,7 +930,10 @@
         {"id": "s10", "titre": "Quel corps de chauffe choisir pour mes radiateurs ?", "editeur": "IZI by EDF", "url": "https://www.izi-by-edf.fr/blog/radiateur-corps-chauffe-materiaux", "consulteLe": "2026-12-29"},
         {"id": "s11", "titre": "Radiateur à inertie sèche ou fluide : comment faire son choix ?", "editeur": "Choisir.com", "url": "https://www.choisir.com/energie/articles/137157/radiateur-a-inertie-seche-ou-fluide-comment-faire-son-choix", "consulteLe": "2026-12-29"},
         {"id": "s12", "titre": "Radiateur à inertie : fonte ou céramique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/radiateur-fonte-ou-ceramique", "consulteLe": "2026-12-29"},
-        {"id": "s13", "titre": "Les différentes matières de radiateurs", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/les-differentes-matieres-de-radiateurs-150127.html", "consulteLe": "2026-12-29"}
+        {"id": "s14", "titre": "Chaleur massique des solides (en anglais)", "editeur": "Engineering ToolBox", "url": "https://www.engineeringtoolbox.com/specific-heat-solids-d_154.html", "consulteLe": "2026-12-29"},
+        {"id": "s15", "titre": "Densité des solides (en anglais)", "editeur": "Engineering ToolBox", "url": "https://www.engineeringtoolbox.com/density-solids-d_1265.html", "consulteLe": "2026-12-29"},
+        {"id": "s16", "titre": "Chaleur massique des métaux (en anglais)", "editeur": "Engineering ToolBox", "url": "https://www.engineeringtoolbox.com/specific-heat-metals-d_152.html", "consulteLe": "2026-12-29"},
+        {"id": "s17", "titre": "Catalogue radiateurs 2026", "editeur": "Noirot", "url": "https://medias.noirot.fr/storage/media/shares/Noirot/Catalogue/2026/catalogue-2026.pdf", "consulteLe": "2026-12-29"}
       ],
       "verifieLe": "2026-12-29"
     },
