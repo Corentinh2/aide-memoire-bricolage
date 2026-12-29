@@ -1155,6 +1155,71 @@
    "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
   },
   {
+   "id": "permutateur",
+   "titre": "Trois interrupteurs : le permutateur",
+   "motsCles": [
+    "va-et-vient",
+    "trois points",
+    "permutateur",
+    "navette",
+    "branchement"
+   ],
+   "fiches": [
+    "va-et-vient",
+    "telerupteur-detecteur"
+   ],
+   "points": [
+    "Deux va-et-vient aux bouts, un permutateur au milieu.",
+    "Le permutateur reçoit quatre navettes : deux de chaque côté.",
+    "Il laisse les navettes droites, ou il les croise. Chaque appui change l'état de la lampe.",
+    "Plus de trois points : le télérupteur est plus simple."
+   ],
+   "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil. Suivre le repérage des bornes de la notice."
+  },
+  {
+   "id": "telerupteur",
+   "titre": "Schéma du télérupteur",
+   "motsCles": [
+    "poussoir",
+    "bouton-poussoir",
+    "trois points",
+    "impulsion",
+    "bobine",
+    "branchement"
+   ],
+   "fiches": [
+    "telerupteur-detecteur",
+    "va-et-vient"
+   ],
+   "points": [
+    "Les poussoirs sont en parallèle : on peut en ajouter sans changer le reste.",
+    "Une impulsion sur la bobine ferme le contact, la suivante l'ouvre.",
+    "Il faut des boutons-poussoirs, pas des interrupteurs ordinaires.",
+    "Schéma de principe : les bornes changent selon le modèle, et certains se câblent avec les poussoirs côté neutre. Suivre la notice."
+   ],
+   "alerte": "Télérupteur au tableau : travail d'électricien. Couper le disjoncteur général avant toute intervention."
+  },
+  {
+   "id": "coupe-radiateur",
+   "titre": "Radiateurs électriques vus en coupe",
+   "motsCles": [
+    "convecteur",
+    "rayonnant",
+    "inertie",
+    "double cœur",
+    "grille-pain",
+    "façade chauffante"
+   ],
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique"
+   ],
+   "points": [
+    "À puissance égale, les quatre produisent la même chaleur.",
+    "La différence : la vitesse, le confort et la régulation."
+   ]
+  },
+  {
    "id": "phase-distribuee",
    "titre": "Va-et-vient à phase distribuée",
    "motsCles": [

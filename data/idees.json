@@ -1,0 +1,239 @@
+{
+ "groupes": [
+  {
+   "nom": "Chauffage",
+   "idees": [
+    {
+     "id": "inertie-moitie",
+     "dit": "Un radiateur à inertie consomme deux fois moins",
+     "verdict": "faux",
+     "reponse": "L'écart entre les types est faible. Le gain vient du réglage et de la programmation.",
+     "fiche": "inertie-double-coeur"
+    },
+    {
+     "id": "cher-chauffe-plus",
+     "dit": "Un radiateur cher chauffe plus qu'un convecteur de même puissance",
+     "verdict": "faux",
+     "reponse": "À puissance égale, ils produisent la même chaleur. Ce qui change : le confort et la régulation.",
+     "fiche": "inertie-double-coeur"
+    },
+    {
+     "id": "un-degre",
+     "dit": "Baisser de 1 °C fait vraiment économiser",
+     "verdict": "vrai",
+     "reponse": "Environ 7 % de chauffage en moins.",
+     "fiche": "thermostat-programmation"
+    },
+    {
+     "id": "vmc-nuit",
+     "dit": "On peut couper la VMC la nuit",
+     "verdict": "faux",
+     "reponse": "Elle est prévue pour tourner en permanence, sinon l'humidité s'installe.",
+     "fiche": "vmc-humidite"
+    },
+    {
+     "id": "catalyse",
+     "dit": "Un chauffage à catalyse est sans danger",
+     "verdict": "faux",
+     "reponse": "C'est un appareil à gaz : aérer, limiter la durée et poser un détecteur de monoxyde.",
+     "fiche": "chauffage-appoint"
+    }
+   ]
+  },
+  {
+   "nom": "Électricité",
+   "idees": [
+    {
+     "id": "disjoncteur-gros",
+     "dit": "Ça saute : il suffit d'un disjoncteur plus gros",
+     "verdict": "faux",
+     "reponse": "Danger : le fil peut chauffer avant la coupure. Le disjoncteur se choisit selon la section du fil.",
+     "fiche": "sections-disjoncteurs"
+    },
+    {
+     "id": "domino",
+     "dit": "Le domino est interdit",
+     "verdict": "faux",
+     "reponse": "Il est permis, bien serré, dans une boîte fermée et accessible. Le ruban adhésif seul, lui, est interdit.",
+     "fiche": "relier-fils"
+    },
+    {
+     "id": "trente-ma",
+     "dit": "Un différentiel 30 mA remplace la terre",
+     "verdict": "faux",
+     "reponse": "Il réduit beaucoup le risque, mais ne la remplace pas.",
+     "fiche": "prises-sans-terre"
+    },
+    {
+     "id": "deux-phases",
+     "dit": "Sur un va-et-vient, la phase aux deux interrupteurs est une erreur",
+     "verdict": "depend",
+     "reponse": "C'est normal en « phase distribuée ». Mais phase et neutre sur le même interrupteur : ancien montage dangereux.",
+     "fiche": "va-et-vient"
+    },
+    {
+     "id": "led-watts",
+     "dit": "Une LED « équivalent 75 W » va dans une douille limitée à 60 W",
+     "verdict": "vrai",
+     "reponse": "On compte les watts réels : elle n'en consomme qu'une dizaine.",
+     "fiche": "ampoules-led"
+    },
+    {
+     "id": "led-f",
+     "dit": "Une LED classée F est mauvaise",
+     "verdict": "faux",
+     "reponse": "L'échelle est devenue plus sévère en 2021. Elle reste bien plus économe qu'une ancienne ampoule.",
+     "fiche": "ampoules-led"
+    },
+    {
+     "id": "cable-30",
+     "dit": "Un câble enterré à 30 cm, ça suffit",
+     "verdict": "faux",
+     "reponse": "50 cm au moins, 85 cm sous un passage de voiture.",
+     "fiche": "installation-exterieure"
+    }
+   ]
+  },
+  {
+   "nom": "Plomberie",
+   "idees": [
+    {
+     "id": "pente-3",
+     "dit": "L'évacuation doit avoir 3 cm de pente par mètre",
+     "verdict": "faux",
+     "reponse": "Le minimum est 1 cm par mètre. Les calculs vont de 1 à 3 cm.",
+     "fiche": "evacuation-diametres-pentes"
+    },
+    {
+     "id": "bouillante",
+     "dit": "L'eau bouillante débouche bien un évier",
+     "verdict": "faux",
+     "reponse": "Elle abîme les tuyaux en PVC, prévus pour 45 °C au plus chez un fabricant. Eau chaude et ventouse.",
+     "fiche": "deboucher"
+    },
+    {
+     "id": "javel-vinaigre",
+     "dit": "Javel et vinaigre ensemble nettoient mieux",
+     "verdict": "faux",
+     "reponse": "Danger : le mélange dégage du chlore, un gaz toxique.",
+     "fiche": "deboucher"
+    },
+    {
+     "id": "chasse-600",
+     "dit": "Une chasse d'eau qui fuit coûte cher",
+     "verdict": "vrai",
+     "reponse": "Elle peut perdre 600 litres par jour.",
+     "fiche": "chasse-eau"
+    },
+    {
+     "id": "ecau",
+     "dit": "Un E élevé sur un mitigeur veut dire économe",
+     "verdict": "faux",
+     "reponse": "E veut dire écoulement : plus il est grand, plus il coule d'eau.",
+     "fiche": "remplacer-mitigeur"
+    },
+    {
+     "id": "per-soleil",
+     "dit": "Le tube PER peut rester au soleil",
+     "verdict": "faux",
+     "reponse": "Les UV raccourcissent sa durée de vie. Le cacher ou le protéger.",
+     "fiche": "choisir-tube"
+    }
+   ]
+  },
+  {
+   "nom": "Quincaillerie",
+   "idees": [
+    {
+     "id": "cheville-50",
+     "dit": "Cheville marquée 50 kg : je mets 50 kg sur du placo",
+     "verdict": "faux",
+     "reponse": "La règle s'arrête à 30 kg par point dans la plaque, même si la cheville tient plus.",
+     "fiche": "chevilles-plaque-platre"
+    },
+    {
+     "id": "inox-solide",
+     "dit": "L'inox est plus solide que l'acier",
+     "verdict": "faux",
+     "reponse": "Il résiste mieux à la rouille. Un boulon A2-70 est moins fort qu'un 8.8.",
+     "fiche": "boulons-inox"
+    },
+    {
+     "id": "aimant",
+     "dit": "L'aimant dit si une vis est en inox",
+     "verdict": "faux",
+     "reponse": "Il ne prouve rien. Lire la tête : A2 ou A4.",
+     "fiche": "fixation-exterieure"
+    },
+    {
+     "id": "silicone-peint",
+     "dit": "On peut peindre du silicone",
+     "verdict": "faux",
+     "reponse": "La peinture ne tient pas. À peindre : acrylique, polyuréthane ou MS polymère.",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "id": "sonne-creux",
+     "dit": "Un mur qui sonne creux est en placo",
+     "verdict": "depend",
+     "reponse": "Parpaing et brique creuse sonnent creux aussi. Un petit trou d'essai tranche.",
+     "fiche": "identifier-mur"
+    },
+    {
+     "id": "sans-clou",
+     "dit": "Une colle « sans clou » tient vraiment",
+     "verdict": "depend",
+     "reponse": "Oui sur un mur sain avec une face poreuse, ou avec un modèle hybride. Lourd et en hauteur : des chevilles.",
+     "fiche": "choisir-colle"
+    }
+   ]
+  },
+  {
+   "nom": "Outillage",
+   "idees": [
+    {
+     "id": "dix-huit",
+     "dit": "Une batterie 18 V va sur tous les outils 18 V",
+     "verdict": "faux",
+     "reponse": "La forme et l'électronique changent selon la marque et la gamme.",
+     "fiche": "batteries-outils"
+    },
+    {
+     "id": "cinq-ah",
+     "dit": "Une 5 Ah abîme un outil vendu avec une 2 Ah",
+     "verdict": "faux",
+     "reponse": "Non en général, dans la même gamme : elle dure plus longtemps. Il y a quelques exceptions.",
+     "fiche": "batteries-outils"
+    },
+    {
+     "id": "percussion-beton",
+     "dit": "Une perceuse à percussion remplace un perforateur",
+     "verdict": "faux",
+     "reponse": "Pas dans le béton dur : il faut un perforateur SDS-plus.",
+     "fiche": "perceuse-visseuse-perforateur"
+    },
+    {
+     "id": "laser-vert",
+     "dit": "Un laser vert se voit en plein soleil",
+     "verdict": "faux",
+     "reponse": "Dehors, le trait disparaît : il faut une cellule de réception.",
+     "fiche": "niveau-laser"
+    },
+    {
+     "id": "disque-perime",
+     "dit": "Un disque de meuleuse périmé peut encore servir",
+     "verdict": "faux",
+     "reponse": "Danger : le liant vieillit et le disque peut éclater. Le jeter.",
+     "fiche": "disques-meuleuse"
+    },
+    {
+     "id": "cuve",
+     "dit": "Une grosse cuve fait un bon compresseur",
+     "verdict": "faux",
+     "reponse": "La cuve n'est qu'une réserve. Comparer le débit restitué au besoin de l'outil.",
+     "fiche": "choisir-compresseur"
+    }
+   ]
+  }
+ ]
+}

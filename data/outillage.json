@@ -875,7 +875,8 @@
         {"q": "Une batterie Bosch verte va sur un outil bleu ?", "r": "Non : le fabricant garde séparés les systèmes bricolage et professionnel.", "sources": ["s11"]},
         {"q": "Une 5 Ah abîme un outil vendu avec une 2 Ah ?", "r": "Non en général, dans la même gamme : elle dure plus longtemps, mais pèse plus lourd. Il y a des exceptions : chez Bosch, deux anciens outils n'acceptent pas plus de 3 Ah.", "sources": ["s11", "s2"]},
         {"q": "Et les batteries « compatibles » ou les adaptateurs ?", "r": "À éviter. Les notices demandent la batterie prévue pour l'outil : une autre peut provoquer une blessure ou un incendie. Power for All ne propose pas d'adaptateur, pour des raisons de sécurité.", "sources": ["s13", "s11", "s14"]},
-        {"q": "Où jeter l'ancienne ?", "r": "Au magasin qui en vend, ou en déchèterie. Mettre du ruban sur les bornes.", "sources": ["s4", "s6"]}
+        {"q": "Où jeter l'ancienne ?", "r": "Au magasin qui en vend, ou en déchèterie. Mettre du ruban sur les bornes.", "sources": ["s4", "s6"]},
+        {"q": "Mon outil sans fil ne démarre plus ?", "r": "Vérifier le sélecteur de sens : au milieu, il bloque souvent la gâchette. Puis nettoyer les contacts à sec et essayer une autre batterie de la même gamme.", "sources": ["s15", "s16"]}
       ],
       "sources": [
         {"id": "s1", "titre": "Les batteries au lithium, ED 6407 (2021)", "editeur": "INRS", "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6407.pdf", "consulteLe": "2026-12-23"},
@@ -891,9 +892,11 @@
         {"id": "s11", "titre": "Questions sur la batterie Power for All, en anglais", "editeur": "Power for All Alliance", "url": "https://www.powerforall-alliance.com/en/faq/power-for-all-battery/", "consulteLe": "2026-12-23"},
         {"id": "s12", "titre": "Système 12 V professionnel", "editeur": "Bosch Professional", "url": "https://www.bosch-professional.com/be/fr/12v-cordless-system/", "consulteLe": "2026-12-23"},
         {"id": "s13", "titre": "Notice de batterie 20 V (FBA20U2 / FBA20U4)", "editeur": "Builder SAS", "url": "https://media-prod-eu-1.mirakl.net/SOURCE/ee573af85b074bab9001410cef4ae47c", "consulteLe": "2026-12-23"},
-        {"id": "s14", "titre": "Manipulation en sécurité des batteries lithium-ion (2025)", "editeur": "Metabo", "url": "https://metabo.com/t3/fileadmin/metabo/zentrale_Inhalte/060_service/Safety/Safetyinfo_Use_Batteries_FR.pdf", "consulteLe": "2026-12-23"}
+        {"id": "s14", "titre": "Manipulation en sécurité des batteries lithium-ion (2025)", "editeur": "Metabo", "url": "https://metabo.com/t3/fileadmin/metabo/zentrale_Inhalte/060_service/Safety/Safetyinfo_Use_Batteries_FR.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Pourquoi ma perceuse sans fil ne démarre pas ?", "editeur": "Spareka", "url": "https://www.spareka.fr/comment-reparer/outillage/perceuse-sans-fil/pourquoi-ma-perceuse-sans-fil-se-decharge-trop-vite", "consulteLe": "2026-12-29"},
+        {"id": "s16", "titre": "Notice d'une visseuse sans fil", "editeur": "Tchibo", "url": "https://www.fr.tchibo.ch/service/documents/264eb3c642097ec5ad5270561294badeabf8b0d51a66e4c72b603ce1e6c232d5/notice.pdf", "consulteLe": "2026-12-29"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-29"
     },
     {
       "id": "equipements-protection",

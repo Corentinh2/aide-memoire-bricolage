@@ -493,5 +493,48 @@
    "Donne une longueur, pas une charge admise : voir la notice."
   ],
   "fiche": "chevilles-mur-plein"
+ },
+ "cout": {
+  "hypotheses": [
+   "Énergie (kWh) = watts × heures ÷ 1 000.",
+   "Le prix du kWh est celui de la facture du client : il change selon le contrat.",
+   "Un appareil à thermostat (radiateur, four, réfrigérateur) ne chauffe pas tout le temps : le vrai chiffre est plus bas."
+  ],
+  "fiche": "chauffage-appoint"
+ },
+ "charge": {
+  "supports": [
+   {
+    "nom": "Multiprise courante",
+    "watts": 3500,
+    "note": "Lire la limite écrite dessus : elle est parfois plus basse."
+   },
+   {
+    "nom": "Prise murale 16 A",
+    "watts": 3680,
+    "note": "C'est la limite pour toute la prise, même avec une multiprise."
+   },
+   {
+    "nom": "Circuit sous disjoncteur 16 A",
+    "watts": 3680,
+    "note": "Compter tout ce qui marche en même temps sur le circuit."
+   },
+   {
+    "nom": "Circuit sous disjoncteur 20 A",
+    "watts": 4600,
+    "note": "Compter tout ce qui marche en même temps sur le circuit."
+   },
+   {
+    "nom": "Circuit de chauffage 20 A",
+    "watts": 4500,
+    "note": "Radiateurs fixes seulement."
+   }
+  ],
+  "hypotheses": [
+   "Ampères = watts ÷ 230 volts.",
+   "Additionner les watts écrits sur les étiquettes des appareils.",
+   "Le résultat ne dit pas si l'installation est en bon état."
+  ],
+  "fiche": "rallonge-multiprise"
  }
 }

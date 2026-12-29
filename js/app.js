@@ -24,6 +24,7 @@ const DESSINS = {
 const DESSINS_OUTILS = {
   pannes: 'M12 3v4M12 7l-6 5v3M12 7l6 5v3M3.500 18h5M15.500 18h5M6 15.500v5M18 15.500v5', etiquette: 'M3 12V4h8l10 10-8 8zM7.500 8v.5', regle: 'M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4', langues: 'M3 4h11v8H8l-3 3v-3H3zM11 15v2h5l3 3v-3h2V9h-4M6 8h5',
   reconnaitre: 'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM14.500 14.500L21 21M7.500 10h5M10 7.500v5', pas: 'M3 20h6v-5h6v-5h6V5M3 20v-1M12 6l2-2 2 2M14 4v4',
+  decoder: 'M3 7V4h3M18 4h3v3M21 17v3h-3M6 20H3v-3M7 8v8M10 8v8M13 8v8M17 8v8', idees: 'M5 12l4 4 6-8M16 14l5 5M21 14l-5 5', compatible: 'M9 7H7a5 5 0 0 0 0 10h2M15 7h2a5 5 0 0 1 0 10h-2M8 12h8',
   calculs: 'M5 3h14v18H5zM8 7h8M8 12h2M14 12h2M8 16h2M14 16h2', reperes: 'M4 5h16v14H4zM4 10h16M10 5v14', paniers: 'M3 5h3l2 10h10l2-7H7M10 19v.5M17 19v.5',
   dictionnaire: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h4', questions: 'M8 9a4 4 0 1 1 6 3.500c-1.500 1-2 1.500-2 3M12 19v.5', situations: 'M4 5h16v11H11l-4 4v-4H4zM8 9h8M8 12h5'
 };
@@ -33,8 +34,8 @@ const dessin = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path pathLengt
 const calme = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const vibrer = () => { if (!calme()) navigator.vibrate?.(12); };
 let situations = [], paniers = [], rayons = [], avertissements = {}, fiches = [], chercher = () => [], calculs = null, requete = '', invite = null;
-let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, familles = [], guides = [], pannes = [], etiquettes = { entrees: [] }, langues = { langues: [], phrases: [] }, quitter = null, chercherOutils = () => [], chercherUrgence = () => [];
-const CALCULS = { radiateur: 'Puissance de radiateur', cable: 'Câble et disjoncteur', cheville: 'Choix de cheville', filetage: 'Convertir un filetage', 'chauffe-eau': 'Taille de chauffe-eau', pente: "Pente d'évacuation", mastic: 'Cartouches de mastic', enduit: "Quantité d'enduit", vis: 'Chevilles et vis' };
+let reperes = { tableaux: [], comparatifs: [], schemas: [], dictionnaire: [] }, liens = { voirAussi: {}, calculs: {} }, nouveautes = [], urgence = { numeros: [], cas: [] }, familles = [], guides = [], pannes = [], etiquettes = { entrees: [] }, langues = { langues: [], phrases: [] }, decoder = [], idees = [], compatibles = [], quitter = null, chercherOutils = () => [], chercherUrgence = () => [];
+const CALCULS = { radiateur: 'Puissance de radiateur', cable: 'Câble et disjoncteur', cheville: 'Choix de cheville', filetage: 'Convertir un filetage', 'chauffe-eau': 'Taille de chauffe-eau', pente: "Pente d'évacuation", mastic: 'Cartouches de mastic', enduit: "Quantité d'enduit", vis: 'Chevilles et vis', charge: 'Watts sur une prise', cout: "Coût d'un appareil" };
 const jour = d => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
 
 const rayonDe = f => rayons.find(r => r.id === f.rayon);
@@ -295,6 +296,33 @@ function pageEtiquette(id) {
   };
   c.oninput = maj; vue.querySelectorAll('[data-et]').forEach(b => b.onclick = () => { c.value = b.dataset.et; maj(); scrollTo(0, 0); }); maj();
 }
+// Décoder une fiche produit : le sens de chaque chiffre de l'emballage. Contenu dans data/decoder.json.
+function pageDecoder(id) {
+  const x = decoder.find(y => y.id === id); if (id && !x) return introuvable();
+  if (!x) { vue.innerHTML = `<h1>Décoder un emballage</h1><p class="doux">Choisir le produit : chaque chiffre est expliqué.</p><ul class="liste double">${decoder.map(y => entree('#/decoder/' + y.id, y.titre, y.lignes.slice(0, 3).map(l => l.mot).join(' · '))).join('')}</ul>`; return; }
+  vue.innerHTML = `<div class="entete"><a class="bouton" href="#/decoder">‹ Produits</a></div><h1>${esc(x.titre)}</h1><p class="reponse">${esc(x.regarder)}</p>
+    <dl class="decode">${x.lignes.map(l => `<div><dt>${esc(l.mot)}</dt><dd>${esc(l.sens)}<b>${esc(l.repere)}</b></dd></div>`).join('')}</dl><h2>Détails et sources</h2>${liste(parId(x.fiches))}`;
+}
+// Vrai ou faux et « Ça va ensemble ? » : le verdict, puis la raison. Contenus dans data/idees.json et data/compatibles.json.
+const VERDICTS = { vrai: ['Vrai', 'v-oui'], faux: ['Faux', 'v-non'], depend: ['Ça dépend', 'v-peut'], oui: ['Oui', 'v-oui'], non: ['Non', 'v-non'], condition: ['Sous condition', 'v-peut'] };
+const verdict = v => `<span class="verdict ${VERDICTS[v][1]}">${VERDICTS[v][0]}</span>`;
+const lienFiche = id => { const f = fiches.find(x => x.id === id); return `<a class="lien-fiche" href="#/fiche/${id}">${esc(f.titre)}</a>`; };
+function pageIdees(id) {
+  const toutes = idees.flatMap(g => g.idees); if (id && !toutes.some(x => x.id === id)) return introuvable();
+  vue.innerHTML = `<h1>Vrai ou faux ?</h1><p class="doux">Ce que disent les clients. Toucher une phrase pour voir la réponse.</p>${idees.map(g => `<h2>${esc(g.nom)}</h2><div class="fiche">${g.idees.map(x => `<details id="idee-${x.id}"${x.id === id ? ' open' : ''}><summary>«&nbsp;${esc(x.dit)}&nbsp;»</summary><div>${verdict(x.verdict)}<p class="grand-texte">${esc(x.reponse)}</p><p>${lienFiche(x.fiche)}</p></div></details>`).join('')}</div>`).join('')}`;
+  if (id) document.getElementById('idee-' + id).scrollIntoView();
+}
+let couple = '';
+function pageCompatible() {
+  vue.innerHTML = `<h1>Ça va ensemble&nbsp;?</h1><div class="recherche"><input id="co" type="search" autocomplete="off" aria-label="Matière ou pièce" placeholder="Cuivre, silicone, batterie…" value="${esc(couple)}"></div><div id="res" aria-live="polite"></div>`;
+  const c = vue.querySelector('#co'), res = vue.querySelector('#res'), plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const maj = () => {
+    couple = c.value; const mots = plat(couple).split(/[^a-z0-9]+/).filter(Boolean);
+    res.innerHTML = compatibles.map(g => { const l = g.paires.filter(x => { const t = plat(`${x.a} ${x.b} ${g.nom}`); return mots.every(m => t.includes(m)); }); return l.length ? `<h2>${esc(g.nom)}</h2><ul class="couples">${l.map(x => `<li><b>${esc(x.a)} <i>+</i> ${esc(x.b)}</b>${verdict(x.verdict)}<p>${esc(x.pourquoi)}</p>${lienFiche(x.fiche)}</li>`).join('')}</ul>` : ''; }).join('')
+      || '<p class="vide">Rien sur ce mélange. Essayer un seul mot, ou lire la notice des deux produits.</p>';
+  };
+  c.oninput = maj; maj();
+}
 // Phrases en plusieurs langues, à montrer en grand. Contenu dans data/langues.json.
 function pageLangues(id, ph) {
   const l = langues.langues.find(x => x.id === id), p = langues.phrases.find(x => x.id === ph); if ((id && !l) || (ph && !p)) return introuvable();
@@ -313,7 +341,7 @@ function pageLangues(id, ph) {
 function pageOutils() {
   const ouvertes = S.questions().filter(q => !q.faite).length;
   const t = (page, nom, detail) => `<a class="tuile" href="#/${page}">${dessin(DESSINS_OUTILS[page])}<div><b>${nom}</b><span>${detail}</span></div></a>`;
-  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('reconnaitre', 'Reconnaître', 'Une pièce, une vis, un culot')}${t('pas', 'Pas à pas', `${guides.length} guides dessinés`)}${t('pannes', 'Trouver la panne', `${pannes.length} pannes, en oui ou non`)}${t('etiquette', 'Lire une étiquette', 'IP44, A2, classe II…')}${t('regle', 'Règle', 'Mesurer sur l\'écran')}${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
+  vue.innerHTML = `<h1>Outils</h1><div class="tuiles">${t('reconnaitre', 'Reconnaître', 'Une pièce, une vis, un culot')}${t('pas', 'Pas à pas', `${guides.length} guides dessinés`)}${t('pannes', 'Trouver la panne', `${pannes.length} pannes, en oui ou non`)}${t('etiquette', 'Lire une étiquette', 'IP44, A2, classe II…')}${t('decoder', 'Décoder', 'Joules, Nm, bars, lumens…')}${t('compatible', 'Ça va ensemble&nbsp;?', 'Matières, vis, batteries…')}${t('idees', 'Vrai ou faux', 'Les idées reçues')}${t('regle', 'Règle', 'Mesurer sur l\'écran')}${t('calculs', 'Calculs', `${Object.keys(CALCULS).length} calculs rapides`)}${t('reperes', 'Repères', 'Tableaux, schémas, comparatifs')}${t('paniers', 'Panier complet', 'Ne rien oublier')}
     ${t('questions', 'Questions', ouvertes ? `${ouvertes} à chercher` : 'Sans réponse, et carnet')}${t('dictionnaire', 'Dictionnaire', 'Le vrai nom des produits')}${t('situations', 'Quoi demander', 'Les bonnes questions')}${t('langues', 'Autres langues', `${langues.langues.length} langues, phrases utiles`)}</div>
     <h2>Aller droit au calcul</h2><ul class="liste double">${Object.entries(CALCULS).map(([c, n]) => entree('#/calculs/' + c, n)).join('')}</ul>`;
 }
@@ -349,9 +377,9 @@ function pagePlus() {
 }
 
 /* ---------- navigation ---------- */
-const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', reconnaitre: 'outils', piece: 'outils', pas: 'outils', pannes: 'outils', panne: 'outils', etiquette: 'outils', regle: 'outils', langues: 'outils', nouveautes: 'plus', acces: 'plus' };
+const ONGLETS = { calculs: 'outils', reperes: 'outils', repere: 'outils', paniers: 'outils', panier: 'outils', questions: 'outils', dictionnaire: 'outils', reconnaitre: 'outils', piece: 'outils', pas: 'outils', pannes: 'outils', panne: 'outils', etiquette: 'outils', regle: 'outils', langues: 'outils', decoder: 'outils', idees: 'outils', compatible: 'outils', nouveautes: 'plus', acces: 'plus' };
 // Pages qu'un client peut voir : le nom de l'application n'y apparaît pas.
-const NEUTRES = ['client', 'pas', 'piece', 'reconnaitre', 'repere', 'langues', 'regle', 'pannes', 'panne', 'etiquette', 'acces'];
+const NEUTRES = ['client', 'pas', 'piece', 'reconnaitre', 'repere', 'langues', 'regle', 'pannes', 'panne', 'etiquette', 'acces', 'decoder', 'idees', 'compatible'];
 const chemins = [], positions = new Map(); let ici = null;
 function naviguer() {
   // Retour en arrière : la page glisse dans l'autre sens et reprend sa position.
@@ -363,10 +391,10 @@ function naviguer() {
   ({ '': accueil, recherche: pageRecherche, rayon: pageRayon, fiche: pageFiche, favoris: pageFavoris, calculs: pageCalculs, plus: pagePlus,
     situations: pageSituations, situation: pageSituation, paniers: pagePaniers, panier: pagePanier, outils: pageOutils, reconnaitre: pageReconnaitre, piece: pagePiece, pas: pagePas,
     client: pageClient, urgence: pageUrgence, reperes: pageReperes, repere: pageRepere, dictionnaire: pageDictionnaire, questions: pageQuestions, nouveautes: pageNouveautes,
-    pannes: pagePannes, panne: pagePanne, etiquette: pageEtiquette, langues: pageLangues, regle: m => pageRegle(vue, esc, reperes.tableaux.find(x => x.id === 'filetages').lignes, m), acces: () => { quitter = pageCoffre(vue, esc); } }[page] || introuvable)(id, suite);
+    pannes: pagePannes, panne: pagePanne, etiquette: pageEtiquette, langues: pageLangues, decoder: pageDecoder, idees: pageIdees, compatible: pageCompatible, regle: m => pageRegle(vue, esc, reperes.tableaux.find(x => x.id === 'filetages').lignes, m), acces: () => { quitter = pageCoffre(vue, esc); } }[page] || introuvable)(id, suite);
   document.body.classList.toggle('neutre', NEUTRES.includes(page));
   document.querySelectorAll('.barre a,.tete .urgence,.tete .acces-rapide').forEach(a => [page, ONGLETS[page] || page || 'accueil'].includes(a.dataset.nav) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (!id || !['calculs', 'urgence'].includes(page)) window.scrollTo(0, 0);
+  if (retour) window.scrollTo(0, positions.get(cible) || 0); else if (!id || !['calculs', 'urgence', 'idees'].includes(page)) window.scrollTo(0, 0);
   if (!premier && !calme()) vue.animate([{ opacity: 0, transform: `translateX(${retour ? -18 : 18}px)` }, { opacity: 1, transform: 'none' }], { duration: 190, easing: 'cubic-bezier(.2,.7,.3,1)' });
 }
 const finOuverture = () => { const o = document.getElementById('ouverture'); if (o) { o.classList.add('fini'); setTimeout(() => o.remove(), 260); } };
@@ -404,8 +432,8 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
 (async () => {
   serviceWorker();
   try {
-    const [r, s, q, p, rep, li, nv, ur, pi, et, pa, eq, la] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence', 'pieces', 'etapes', 'pannes', 'etiquettes', 'langues'].map(x => json(`data/${x}.json`)));
-    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur; familles = pi.familles; guides = et.guides; pannes = pa.pannes; etiquettes = eq; langues = la;
+    const [r, s, q, p, rep, li, nv, ur, pi, et, pa, eq, la, de, id, co] = await Promise.all(['rayons', 'synonymes', 'situations', 'paniers', 'reperes', 'liens', 'nouveautes', 'urgence', 'pieces', 'etapes', 'pannes', 'etiquettes', 'langues', 'decoder', 'idees', 'compatibles'].map(x => json(`data/${x}.json`)));
+    situations = q.situations; paniers = p.paniers; reperes = rep; liens = li; nouveautes = nv.nouveautes; urgence = ur; familles = pi.familles; guides = et.guides; pannes = pa.pannes; etiquettes = eq; langues = la; decoder = de.produits; idees = id.groupes; compatibles = co.groupes;
     rayons = r.rayons; avertissements = r.avertissements;
     fiches = (await Promise.all(rayons.map(async x => (await json(`data/${x.id}.json`)).fiches.map(f => ({ ...f, rayon: x.id }))))).flat();
     chercher = creerIndex(fiches, s.groupes, sousCat, s.expressions);
@@ -413,7 +441,7 @@ window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite
     chercherUrgence = creerIndex(urgence.cas.map(k => ({ id: k.id, titre: '', nom: k.titre })), [], () => '', Object.fromEntries(urgence.cas.map(k => [k.id, k.mots])));
     // Mêmes règles de recherche pour les tableaux, schémas, calculs, paniers et le dictionnaire.
     const outil = (lien, titre, detail, motsCles, synonymes = []) => ({ id: lien + titre, lien, titre, detail, motsCles, synonymes });
-    const outils = [...pannes.map(p => outil('#/panne/' + p.id, p.titre, 'Trouver la panne', p.motsCles)), ...etiquettes.entrees.map(x => outil('#/etiquette/' + x.id, x.sigle, 'Étiquette · ' + x.titre, [])), ...guides.map(g => outil('#/pas/' + g.id, g.titre, 'Pas à pas dessiné', [])), ...familles.flatMap(f => [outil('#/reconnaitre/' + f.id, f.titre, 'Reconnaître la pièce', []), ...f.pieces.map(x => ({ ...outil('#/piece/' + x.id, x.nom, 'Pièce · ' + x.signe, [f.titre]), reponse: x.pour }))]), ...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),
+    const outils = [...decoder.map(x => outil('#/decoder/' + x.id, 'Décoder : ' + x.titre, 'Chiffres de l\'emballage', x.lignes.map(l => l.mot))), ...idees.flatMap(g => g.idees.map(x => outil('#/idees/' + x.id, x.dit, 'Vrai ou faux ?', []))), outil('#/compatible', 'Ça va ensemble ?', 'Compatible ou pas', ['compatible', 'compatibilité', 'mélanger']), ...pannes.map(p => outil('#/panne/' + p.id, p.titre, 'Trouver la panne', p.motsCles)), ...etiquettes.entrees.map(x => outil('#/etiquette/' + x.id, x.sigle, 'Étiquette · ' + x.titre, [])), ...guides.map(g => outil('#/pas/' + g.id, g.titre, 'Pas à pas dessiné', [])), ...familles.flatMap(f => [outil('#/reconnaitre/' + f.id, f.titre, 'Reconnaître la pièce', []), ...f.pieces.map(x => ({ ...outil('#/piece/' + x.id, x.nom, 'Pièce · ' + x.signe, [f.titre]), reponse: x.pour }))]), ...reperes.dictionnaire.map(m => outil('#/fiche/' + m.fiche, m.nom, 'Vrai nom · ' + m.sert, [], m.dit)),
       ...reperes.tableaux.map(x => outil('#/repere/' + x.id, x.titre, 'Tableau', x.motsCles)), ...reperes.comparatifs.map(x => outil('#/repere/' + x.id, x.titre, 'Comparatif', x.motsCles)),
       ...reperes.schemas.map(x => outil('#/repere/' + x.id, x.titre, 'Schéma', x.motsCles)), ...Object.entries(CALCULS).map(([c, t]) => outil('#/calculs/' + c, t, 'Calcul', [])),
       ...paniers.map(x => outil('#/panier/' + x.id, x.titre, 'Panier complet', []))];

@@ -118,7 +118,7 @@
     {
       "id": "pratique",
       "nom": "Pratique",
-      "detail": "Urgences, location",
+      "detail": "Urgences, location, isoler",
       "sousCategories": [
         {
           "id": "urgences",
@@ -127,6 +127,10 @@
         {
           "id": "location",
           "nom": "Location"
+        },
+        {
+          "id": "adapter",
+          "nom": "Rallonger et isoler"
         }
       ]
     }

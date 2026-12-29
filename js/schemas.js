@@ -31,6 +31,13 @@ const boitier = (x, nom) => `<rect x="${x}" y="66" width="80" height="104" rx="9
 // Ampoule à vis : les deux fils arrivent sur le culot.
 const ampoule = (x, y) => `<g class="ampoule"><circle cx="${x}" cy="${y}" r="38" class="halo"/><path class="verre" d="M${x - 11} ${y + 27}C${x - 11} ${y + 17} ${x - 25} ${y + 12} ${x - 25} ${y - 3}a25 25 0 0 1 50 0C${x + 25} ${y + 12} ${x + 11} ${y + 17} ${x + 11} ${y + 27}z"/><path class="filament" d="M${x - 5} ${y + 24}L${x - 8} ${y}l4 6 4-6 4 6 4-6L${x + 5} ${y + 24}"/>${r(x - 12, y + 27, 24, 20, 3, 'url(#acier)')}${p(`M${x - 12} ${y + 34}L${x + 12} ${y + 31}M${x - 12} ${y + 41}L${x + 12} ${y + 38}`, 'none', '#4a586d')}${p(`M${x - 6} ${y + 47}H${x + 6}L${x + 3} ${y + 52}H${x - 3}z`, '#2b3950')}</g>`;
 
+// Petit boîtier (trois côte à côte), et pièces de la coupe de radiateur.
+const petit = (x, nom) => `<rect x="${x}" y="62" width="68" height="92" rx="8" class="boite"/>${t(x + 34, 50, nom, 'gras')}`;
+const caisson = alveoles => p('M60 70H116V84M60 70V218H116V204', 'none', '#7d8ca3', 5) + (alveoles ? p('M116 84V204', 'none', '#7d8ca3', 5, 'stroke-dasharray="9 6"') : p('M116 84V204', 'none', '#7d8ca3', 5));
+const chaud = d => `<path class="chaleur anime" d="${d}"/>`, air = d => `<path class="chaleur froid anime" d="${d}"/>`;
+const rayons = [96, 122, 148, 174, 200].map(y => chaud(`M126 ${y}H300`)).join('');
+const doux = [100, 144, 188].map(y => chaud(`M126 ${y}q14-10 28 0t28 0 28 0 28 0 28 0`)).join('');
+
 /* ---------- forets : hélice calculée, pointe en bas ---------- */
 const bande = (x, R, y, pas, h, fond) => { const a = [], b = []; for (let i = 0; i <= 12; i++) { const q = -Math.PI / 2 + Math.PI * i / 12, X = n(x + R * Math.sin(q)), Y = y - pas * q / (2 * Math.PI); a.push(`${X} ${n(Y)}`); b.unshift(`${X} ${n(Y + h)}`); } return p(`M${a.join('L')}L${b.join('L')}z`, fond, '#33415a', Math.max(.8, R / 26)); };
 const helice = (x, R, y1, y2, pas, h, ame, fond) => { let s = r(n(x - R * ame), y1, n(2 * R * ame), y2 - y1, 0, 'url(#creux)', 'none'); for (let y = y2 - h - pas / 4; y > y1 - pas / 4; y -= pas / 2) s += bande(x, R, y, pas, h, fond); return s; };
@@ -136,6 +143,32 @@ export const SCHEMAS = {
     ${t(170, 90, 'navette', 'petit')}${t(170, 138, 'navette', 'petit')}${t(6, 106, 'Phase', 'petit', 'start')}${t(6, 230, 'Neutre (bleu)', 'petit', 'start')}${t(6, 280, 'Terre (vert-jaune)', 'petit', 'start')}${t(6, 296, 'si borne de terre', 'petit', 'start')}${t(318, 268, 'retour lampe', 'petit', 'end')}${t(170, 280, 'Lampe', 'gras')}`)
     + '<div class="commandes"><button type="button" class="bouton" data-inter="0">Interrupteur 1</button><button type="button" class="bouton" data-inter="1">Interrupteur 2</button></div><p class="etat-schema" aria-live="polite"></p>',
 
+  permutateur: svg(300, 'Deux va-et-vient avec un permutateur au milieu, sur quatre navettes', `
+    ${petit(16, '1')}${petit(136, 'Permutateur')}${petit(256, '2')}
+    <path class="phase" d="M8 190V108H28"/><path class="navette" d="M72 88H148M72 128H148M192 88H268M192 128H268"/><path class="retour" d="M312 108H332V244H183"/><path class="neutre" d="M8 236H158"/><path class="terre" d="M8 258H112"/>${c(117, 258, 5, '#5fb546')}
+    <path class="contact c1" d="M28 108L72 88"/><path class="contact cp" d="M148 88H192M148 128H192"/><path class="contact c2" d="M312 108L268 88"/><path class="flux" data-genre="permutateur" d=""/>
+    ${borne(28, 108, 'L')}${borne(72, 88, '1')}${borne(72, 128, '2')}${borne(148, 88)}${borne(148, 128)}${borne(192, 88)}${borne(192, 128)}${borne(268, 88, '1')}${borne(268, 128, '2')}${borne(312, 108, 'L')}${ampoule(170, 202)}
+    ${t(110, 80, 'navette', 'petit')}${t(230, 80, 'navette', 'petit')}${t(110, 146, 'navette', 'petit')}${t(230, 146, 'navette', 'petit')}${t(16, 188, 'Phase', 'petit', 'start')}${t(6, 226, 'Neutre (bleu)', 'petit', 'start')}${t(6, 276, 'Terre (vert-jaune)', 'petit', 'start')}${t(6, 292, 'si borne de terre', 'petit', 'start')}${t(328, 264, 'retour lampe', 'petit', 'end')}${t(170, 276, 'Lampe', 'gras')}`)
+    + '<div class="commandes n3"><button type="button" class="bouton" data-inter="0">Inter 1</button><button type="button" class="bouton" data-inter="1">Milieu</button><button type="button" class="bouton" data-inter="2">Inter 2</button></div><p class="etat-schema" aria-live="polite"></p>',
+
+  telerupteur: svg(330, 'Trois poussoirs en parallèle commandent la bobine du télérupteur, dont le contact allume la lampe', `
+    <rect x="206" y="66" width="118" height="122" rx="9" class="boite"/>${t(248, 58, 'Télérupteur', 'gras')}
+    <path class="phase" d="M8 40H214M52 40V70M112 40V70M172 40V70M214 40H300V82"/><path class="navette" d="M52 106V136H214M112 106V136M172 106V136"/><path class="neutre" d="M236 172V262H183M8 262H158"/><path class="retour" d="M300 126V270H183"/>
+    ${p('M214 136H236V120', 'none', '#e07b00', 4)}${r(222, 100, 28, 54, 3, 'url(#laiton)', '#6d5310')}${p('M222 110H250M222 118H250M222 126H250M222 134H250M222 142H250', 'none', '#7c590f', 1.6)}${p('M236 154V188', 'none', '#2f86e0', 4)}${t(236, 92, 'bobine', 'petit')}
+    <path class="contact ct" d="M300 126L284 90"/>${borne(300, 82)}${borne(300, 126)}${t(292, 174, 'contact', 'petit', 'end')}
+    ${[52, 112, 172].map((x, i) => `<g class="poussoir" data-p="${i}"><path class="contact" d="M${x} 106L${x + 14} 74"/>${borne(x, 70)}${borne(x, 106)}</g>`).join('')}
+    ${t(6, 30, 'Phase', 'petit', 'start')}${t(112, 160, 'Poussoirs, en parallèle', 'petit')}${ampoule(170, 224)}${t(6, 252, 'Neutre (bleu)', 'petit', 'start')}${t(328, 290, 'retour lampe', 'petit', 'end')}${t(170, 298, 'Lampe', 'gras')}<path class="flux" data-genre="telerupteur" d=""/>`)
+    + '<div class="commandes n3"><button type="button" class="bouton" data-inter="0">Poussoir 1</button><button type="button" class="bouton" data-inter="1">Poussoir 2</button><button type="button" class="bouton" data-inter="2">Poussoir 3</button></div><p class="etat-schema" aria-live="polite"></p>',
+
+  'coupe-radiateur': svg(290, 'Coupe de côté de quatre radiateurs électriques', `
+    ${r(20, 14, 26, 240, 0, 'url(#platre)')}${p('M20 254H330', 'none', '#8a97a9', 4)}${t(33, 274, 'mur', 'petit')}${t(250, 274, 'pièce', 'petit')}
+    ${r(46, 90, 14, 10, 1, 'url(#acier)')}${r(46, 180, 14, 10, 1, 'url(#acier)')}
+    <g data-v="convecteur">${p('M60 70V218M116 70V218', 'none', '#7d8ca3', 5)}${p('M60 70H116M60 218H116', 'none', '#7d8ca3', 5, 'stroke-dasharray="8 7"')}${p('M76 206l8-6 8 6 8-6 8 6', 'none', '#e0362b', 5, 'stroke-linecap="round"')}${air('M92 250V226')}${chaud('M92 190V84Q92 50 130 44H210')}${chaud('M92 190V84Q92 30 150 26H290')}<path class="renvoi" d="M150 214L108 206"/>${t(154, 219, 'résistance', 'petit', 'start')}${t(210, 66, 'air chaud, vers le haut', 'petit')}</g>
+    <g data-v="rayonnant">${caisson(true)}${r(104, 78, 7, 132, 2, '#c9ced6')}${p('M107 88V200', 'none', '#e0362b', 3, 'stroke-dasharray="7 4"')}${rayons}<path class="renvoi" d="M150 236L110 206"/>${t(154, 241, 'plaque chauffante', 'petit', 'start')}${t(230, 60, 'rayons vers la pièce', 'petit')}</g>
+    <g data-v="inertie">${caisson(false)}${r(76, 82, 26, 122, 3, 'url(#fonte)')}${p('M89 92V194', 'none', '#ff8d80', 4)}${doux}<path class="renvoi" d="M150 236L98 200"/>${t(154, 241, 'cœur : fonte, pierre…', 'petit', 'start')}${t(230, 60, 'chaleur douce et stable', 'petit')}</g>
+    <g data-v="double">${caisson(false)}${r(72, 82, 24, 122, 3, 'url(#fonte)')}${p('M84 92V194', 'none', '#ff8d80', 4)}${p('M110 78V210', 'none', '#e0362b', 5)}${rayons}<path class="renvoi" d="M150 236L90 200"/>${t(154, 241, 'cœur', 'petit', 'start')}<path class="renvoi" d="M160 40L112 78"/>${t(164, 40, 'film ou façade chauffante', 'petit', 'start')}</g>`)
+    + vues([['convecteur', 'Convecteur', "Il chauffe l'air, qui monte au plafond. Rapide, mais vite froid."], ['rayonnant', 'Rayonnant', 'Une plaque envoie des rayons vers la pièce. Rapide, mais vite froid.'], ['inertie', 'Inertie', 'Un cœur se charge de chaleur, puis la rend doucement. Lent au départ.'], ['double', 'Double cœur', 'La façade chauffe tout de suite, puis le cœur prend le relais.']]),
+
   'phase-distribuee': svg(348, 'Phase sur la borne 1 des deux interrupteurs, une navette entre les bornes L, lampe sur la borne 2 des deux', `
     ${boitier(50, 'Interrupteur 1')}${boitier(210, 'Interrupteur 2')}
     <path class="phase" d="M8 34H322V98H274M20 34V98H66"/><path class="navette" d="M114 118H226"/><path class="retour" d="M66 146H34V190H322M274 146H322V292H183"/><path class="neutre" d="M8 284H158"/><path class="terre" d="M8 306H112"/>${c(117, 306, 5, '#5fb546')}${c(20, 34, 4, '#d3302f', '#d3302f')}${c(322, 190, 4, '#8a4fd0', '#8a4fd0')}
@@ -212,6 +245,28 @@ export function animerSchema(zone, vibrer) {
   const eau = $('.eau');
   if (eau) { rejouer(eau); $('[data-rejouer]').onclick = () => rejouer(eau); return; }
   const flux = $('.flux'); if (!flux) return;
+  if (flux.dataset.genre === 'permutateur') {
+    // Milieu à 1 : le permutateur croise les deux navettes.
+    const e = [0, 0, 0], h = [88, 128];
+    const maj = () => {
+      const [a, m, b] = e, d = a ^ m, allumee = d === b;
+      $('.c1').setAttribute('d', `M28 108L72 ${h[a]}`); $('.c2').setAttribute('d', `M312 108L268 ${h[b]}`); $('.cp').setAttribute('d', m ? 'M148 88L192 128M148 128L192 88' : 'M148 88H192M148 128H192');
+      $('svg').classList.toggle('allumee', allumee);
+      flux.setAttribute('d', allumee ? `M8 190V108H28L72 ${h[a]}H148L192 ${h[d]}H268L312 108H332V244H183` : ''); if (allumee) rejouer(flux);
+      $('.etat-schema').textContent = allumee ? 'Lampe allumée : le courant passe d\'un bout à l\'autre.' : 'Lampe éteinte : le chemin est coupé.';
+    };
+    zone.querySelectorAll('[data-inter]').forEach(b => b.onclick = () => { e[b.dataset.inter] ^= 1; vibrer(); maj(); }); return maj();
+  }
+  if (flux.dataset.genre === 'telerupteur') {
+    let allumee = false, retour = 0;
+    const maj = () => {
+      $('.ct').setAttribute('d', allumee ? 'M300 126V82' : 'M300 126L284 90'); $('svg').classList.toggle('allumee', allumee);
+      flux.setAttribute('d', allumee ? 'M8 40H300V270H183' : ''); if (allumee) rejouer(flux);
+      $('.etat-schema').textContent = allumee ? 'Une impulsion : le contact se ferme, la lampe s\'allume.' : 'Appuyer sur n\'importe quel poussoir pour allumer.';
+    };
+    const bras = [...zone.querySelectorAll('.poussoir .contact')], x = [52, 112, 172], relacher = () => bras.forEach((q, i) => q.setAttribute('d', `M${x[i]} 106L${x[i] + 14} 74`));
+    zone.querySelectorAll('[data-inter]').forEach(b => b.onclick = () => { const i = +b.dataset.inter; clearTimeout(retour); relacher(); bras[i].setAttribute('d', `M${x[i]} 106V70`); retour = setTimeout(relacher, 350); allumee = !allumee; vibrer(); maj(); if (!allumee) $('.etat-schema').textContent = 'Nouvelle impulsion : le contact s\'ouvre, la lampe s\'éteint.'; }); return maj();
+  }
   const pos = [0, 0], y = [98, 146], distribuee = flux.classList.contains('distribuee');
   const maj = () => {
     if (distribuee) {

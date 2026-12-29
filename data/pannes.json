@@ -786,6 +786,278 @@
      }
     }
    }
+  },
+  {
+   "id": "radiateur-electrique",
+   "titre": "Radiateur électrique qui ne chauffe pas",
+   "detail": "Froid, tiède, ou message affiché",
+   "motsCles": [
+    "radiateur électrique froid",
+    "radiateur chauffe plus",
+    "convecteur ne marche plus",
+    "délestage"
+   ],
+   "alerte": "Appareil qui sent le brûlé ou fait sauter le courant : le laisser coupé et appeler un électricien.",
+   "arbre": {
+    "q": "Tous les radiateurs électriques sont-ils froids ?",
+    "oui": {
+     "q": "Voit-on « DEL », « délestage » ou « arrêt chauffage » ?",
+     "oui": {
+      "cause": "Un délesteur ou un programmateur coupe le chauffage",
+      "faire": [
+       "Arrêter les gros appareils et attendre un peu.",
+       "Vérifier le programmateur central.",
+       "Si le message reste : faire contrôler le délesteur."
+      ],
+      "fiche": "fil-pilote-raccordement"
+     },
+     "non": {
+      "cause": "Plus de courant, ou un ordre envoyé à tous",
+      "faire": [
+       "Regarder les disjoncteurs du chauffage au tableau.",
+       "Vérifier la programmation : jour, heure, mode.",
+       "Disjoncteur qui retombe : ne pas insister, électricien."
+      ],
+      "fiche": "fil-pilote-raccordement",
+      "pro": true
+     }
+    },
+    "non": {
+     "q": "L'appareil s'allume-t-il ? Écran ou voyant.",
+     "oui": {
+      "q": "Est-il sur éco, hors gel ou absence ?",
+      "oui": {
+       "cause": "Mauvais réglage",
+       "faire": [
+        "Passer en mode confort et monter la température.",
+        "Vérifier l'heure et la programmation."
+       ],
+       "fiche": "fil-pilote-raccordement"
+      },
+      "non": {
+       "q": "Reste-t-il tiède sans jamais bien chauffer la pièce ?",
+       "oui": {
+        "cause": "Radiateur trop petit, ou pièce mal isolée",
+        "faire": [
+         "Refaire le calcul de puissance.",
+         "Dégager l'avant et le dessus de l'appareil."
+        ],
+        "fiche": "puissance-radiateur-electrique"
+       },
+       "non": {
+        "cause": "Ordre du fil pilote, sonde ou résistance en panne",
+        "faire": [
+         "Vérifier l'ordre envoyé par le programmateur.",
+         "Appareil sous garantie : contacter le vendeur.",
+         "Sinon, réparation ou remplacement."
+        ],
+        "fiche": "fil-pilote-raccordement",
+        "pro": true
+       }
+      }
+     },
+     "non": {
+      "cause": "Interrupteur sur arrêt, ou plus de courant",
+      "faire": [
+       "Chercher l'interrupteur au dos ou sur le côté.",
+       "Regarder le disjoncteur de ce circuit.",
+       "Toujours rien : électricien pour l'alimentation."
+      ],
+      "fiche": "fil-pilote-raccordement",
+      "pro": true
+     }
+    }
+   }
+  },
+  {
+   "id": "volet",
+   "titre": "Volet roulant bloqué",
+   "detail": "Ne monte plus, s'arrête, ou penche",
+   "motsCles": [
+    "volet bloqué",
+    "volet ne descend plus",
+    "volet ne monte plus",
+    "moteur de volet"
+   ],
+   "alerte": "Ne pas forcer ni passer les mains dans le coffre : couper d'abord le courant.",
+   "arbre": {
+    "q": "Le moteur fait-il du bruit quand on appuie ?",
+    "oui": {
+     "q": "Le volet penche-t-il, ou une lame est-elle sortie ?",
+     "oui": {
+      "cause": "Lames ou glissières coincées",
+      "faire": [
+       "Ne plus appuyer : le moteur force.",
+       "Nettoyer les glissières et chercher ce qui bloque.",
+       "Lame cassée : la remplacer par le même profil."
+      ],
+      "fiche": "motorisation-portail-volets"
+     },
+     "non": {
+      "cause": "Tablier décroché du tube, dans le coffre",
+      "faire": [
+       "Courant coupé, ouvrir le coffre et regarder les attaches.",
+       "Remplacer les attaches cassées, ou appeler un pro."
+      ],
+      "fiche": "motorisation-portail-volets",
+      "pro": true
+     }
+    },
+    "non": {
+     "q": "A-t-il servi plusieurs fois de suite juste avant ?",
+     "oui": {
+      "cause": "Moteur trop chaud : il s'est mis en sécurité",
+      "faire": [
+       "Attendre quelques minutes sans appuyer, puis réessayer.",
+       "Si ça revient souvent : le volet frotte ou les fins de course sont mal réglées."
+      ],
+      "fiche": "motorisation-portail-volets"
+     },
+     "non": {
+      "q": "Est-il commandé par une télécommande ?",
+      "oui": {
+       "cause": "Pile vide, ou réglage radio perdu",
+       "faire": [
+        "Changer la pile et essayer de près.",
+        "Vérifier le disjoncteur du volet.",
+        "Suivre la notice pour réassocier la télécommande."
+       ],
+       "fiche": "motorisation-portail-volets"
+      },
+      "non": {
+       "cause": "Pas de courant, inverseur ou moteur en panne",
+       "faire": [
+        "Vérifier le disjoncteur du volet.",
+        "Faire contrôler l'inverseur et le moteur par un électricien."
+       ],
+       "fiche": "motorisation-portail-volets",
+       "pro": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "vmc",
+   "titre": "VMC bruyante",
+   "detail": "Siffle, bourdonne, vibre ou grince",
+   "motsCles": [
+    "vmc bruit",
+    "vmc siffle",
+    "ventilation bruyante",
+    "vmc vibre"
+   ],
+   "alerte": "Couper la VMC au tableau avant de toucher au caisson, et la remettre ensuite.",
+   "arbre": {
+    "q": "Le bruit vient-il d'une bouche ?",
+    "oui": {
+     "q": "S'arrête-t-il quand on retire la bouche ?",
+     "oui": {
+      "cause": "Bouche sale ou mal posée",
+      "faire": [
+       "La laver à l'eau savonneuse, la sécher et bien la remettre.",
+       "Ne jamais la boucher pour faire taire le bruit."
+      ],
+      "fiche": "vmc-humidite"
+     },
+     "non": {
+      "cause": "Gaine percée, écrasée, ou air trop rapide",
+      "faire": [
+       "Regarder la gaine derrière la bouche et au grenier.",
+       "La remplacer, ou ajouter un piège à son."
+      ],
+      "fiche": "vmc-humidite"
+     }
+    },
+    "non": {
+     "q": "Est-ce une vibration ou un claquement ?",
+     "oui": {
+      "cause": "Gaine ou caisson mal fixé",
+      "faire": [
+       "Refixer les gaines, sans les tendre.",
+       "Suspendre le caisson pour qu'il ne touche pas la charpente."
+      ],
+      "fiche": "vmc-humidite"
+     },
+     "non": {
+      "q": "Est-ce un grincement ?",
+      "oui": {
+       "cause": "Roulements du moteur usés",
+       "faire": [
+        "Demander au fabricant si le moteur se vend seul.",
+        "Sinon, changer le caisson."
+       ],
+       "fiche": "vmc-humidite",
+       "pro": true
+      },
+      "non": {
+       "cause": "Moteur ou turbine encrassés",
+       "faire": [
+        "Courant coupé, dépoussiérer la turbine si la notice le permet.",
+        "Si le bourdonnement reste : professionnel."
+       ],
+       "fiche": "vmc-humidite",
+       "pro": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "sans-fil",
+   "titre": "Outil sans fil qui ne démarre plus",
+   "detail": "Batterie, sélecteur ou gâchette",
+   "motsCles": [
+    "visseuse marche plus",
+    "perceuse sans fil en panne",
+    "batterie ne charge plus",
+    "outil ne démarre plus"
+   ],
+   "alerte": "Batterie gonflée, percée ou très chaude : ne plus la charger ni l'utiliser. L'isoler dehors, puis point de collecte.",
+   "arbre": {
+    "q": "Le sélecteur de sens est-il au milieu ?",
+    "oui": {
+     "cause": "Gâchette verrouillée",
+     "faire": [
+      "Pousser le sélecteur d'un côté ou de l'autre, puis réessayer."
+     ],
+     "fiche": "batteries-outils"
+    },
+    "non": {
+     "q": "Une autre batterie de la même gamme fait-elle marcher l'outil ?",
+     "aide": "Demander si le client a une deuxième batterie, ou essayer avec celle d'un voisin.",
+     "oui": {
+      "q": "La première batterie est-elle froide, ou très chaude ?",
+      "oui": {
+       "cause": "Batterie hors de sa bonne température",
+       "faire": [
+        "La laisser revenir à température de la pièce.",
+        "La charger entre 10 et 40 °C."
+       ],
+       "fiche": "batteries-outils"
+      },
+      "non": {
+       "cause": "Batterie vide, sale ou usée",
+       "faire": [
+        "Essuyer les contacts avec un chiffon sec.",
+        "La recharger complètement et regarder les voyants du chargeur.",
+        "Si elle ne tient plus : la remplacer et déposer l'ancienne en magasin."
+       ],
+       "fiche": "batteries-outils"
+      }
+     },
+     "non": {
+      "cause": "Gâchette, charbons ou carte électronique",
+      "faire": [
+       "Retirer la batterie avant de regarder l'outil.",
+       "Sous garantie : retour au vendeur.",
+       "Sinon, demander un devis avant de racheter : la batterie peut resservir."
+      ],
+      "fiche": "batteries-outils",
+      "pro": true
+     }
+    }
+   }
   }
  ]
 }

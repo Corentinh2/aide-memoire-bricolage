@@ -172,6 +172,155 @@
         {"id": "s9", "titre": "Chauffe-eau en panne : le décret de 1987 ligne par ligne", "editeur": "JeChange", "url": "https://www.jechange.fr/assurance/habitation/news/chauffe-eau-panne-proprietaire-remplacer-forcer-refus", "consulteLe": "2026-12-23"}
       ],
       "verifieLe": "2026-12-23"
+    },
+    {
+      "id": "adapter-prolonger",
+      "titre": "Trop court : rallonger un tube, une évacuation ou un câble",
+      "sousCategorie": "adapter",
+      "motsCles": ["rallonger", "prolonger", "trop court", "manchon", "coulisse", "boîte de dérivation", "réparer un câble", "réparer un tuyau"],
+      "synonymes": ["tuyau trop court", "fil trop court", "câble trop court", "raccorder deux tuyaux", "manchon de réparation", "allonger un tuyau", "réparer un tuyau percé"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Eau : un raccord prévu pour chaque tube ; évacuation : une coulisse collée, sans butée. Câble : une vraie borne, dans une boîte fermée qui reste accessible.",
+      "reponseSources": ["s1", "s2", "s3"],
+      "questionsClient": [
+        "Eau, évacuation ou électricité ?",
+        "Quel tube : cuivre, PER, multicouche ou PVC ?",
+        "Quel diamètre, mesuré ou écrit dessus ?",
+        "Visible ou caché dans un mur ?",
+        "Combien de centimètres manquent ?",
+        "A-t-il un morceau ou une photo ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Prendre le même tube au même diamètre, et le raccord qui va avec. Le raccord reste visible et accessible.", "sources": ["s1", "s4"]},
+        "alternatives": [
+          {"cas": "Évacuation PVC coupée ou percée", "texte": "Couper droit, glisser une coulisse sur le tube, placer le morceau neuf, puis ramener la coulisse collée sur la jonction.", "sources": ["s2"]},
+          {"cas": "Deux tubes d'eau différents", "texte": "Deux raccords filetés qui se vissent l'un dans l'autre, chacun adapté à son tube.", "sources": ["s5"]},
+          {"cas": "Cuivre et acier", "texte": "Raccord isolant (diélectrique) entre les deux métaux.", "sources": ["s6"]},
+          {"cas": "Fil électrique trop court", "texte": "Borne à levier, dans une boîte fermée et accessible. Même section de fil.", "sources": ["s3", "s7"]},
+          {"cas": "Câble enterré abîmé", "texte": "Faire refaire la jonction par un électricien, ou remplacer le câble.", "sources": []}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Électricité : connexion dans une boîte fermée et accessible, avec un connecteur conforme à la NF EN 60998, selon un guide qui cite la NF C 15-100.", "sources": ["s3"]},
+          {"texte": "Raccord d'eau démontable, à visser ou instantané : jamais encastré.", "sources": ["s4"]}
+        ],
+        "conseil": [
+          {"texte": "Colle PVC : dégraisser, repérer la position au feutre, encoller les deux parties mâles, puis glisser la coulisse.", "sources": ["s2"]},
+          {"texte": "Le manchon ordinaire a une butée au milieu : il ne glisse pas. Pour réparer sur place, il faut une coulisse.", "sources": ["s2"]},
+          {"texte": "Couper droit et ébavurer : un bord abîmé coupe le joint."},
+          {"texte": "Évacuation : garder la pente et le même diamètre."},
+          {"texte": "Contrôler sous pression avant de refermer un mur."}
+        ]
+      },
+      "complements": [
+        "Coupe-tube",
+        "Ébavureur",
+        "Colle PVC et décapant",
+        "Bornes à levier",
+        "Boîte de dérivation avec couvercle",
+        "Vérificateur d'absence de tension"
+      ],
+      "erreurs": [
+        {"texte": "Torsader deux fils et mettre du ruban adhésif : c'est interdit.", "sources": ["s3"], "danger": true},
+        {"texte": "Enfermer une connexion électrique dans le plâtre.", "sources": ["s3"], "danger": true},
+        {"texte": "Cacher un raccord à visser dans un mur.", "sources": ["s4"]},
+        {"texte": "Se fier au seul diamètre extérieur : PER et multicouche n'ont pas la même épaisseur.", "sources": ["s1"]},
+        {"texte": "Utiliser une rallonge à demeure au lieu de tirer une ligne.", "sources": ["s8"], "danger": true}
+      ],
+      "professionnel": [
+        "Tuyau de gaz : jamais soi-même",
+        "Câble enterré ou câble du tableau",
+        "Tuyau encastré qui fuit",
+        "Descente d'immeuble"
+      ],
+      "faq": [
+        {"q": "Je peux mélanger PER et multicouche ?", "r": "Oui, avec un raccord prévu pour chaque tube.", "sources": ["s1"]},
+        {"q": "C'est quoi une coulisse ?", "r": "Un manchon sans butée intérieure : il glisse en entier sur le tube. C'est la pièce pour réparer sur place.", "sources": ["s2"]},
+        {"q": "Je peux cacher la boîte électrique derrière du placo ?", "r": "Non : il faut pouvoir l'ouvrir sans casser. Laisser un couvercle visible.", "sources": ["s3"]},
+        {"q": "Je peux rallonger une évacuation en 40 avec du 32 ?", "r": "Non : réduire après l'appareil risque de faire un bouchon."}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Guide technique du multicouche Fluxo", "editeur": "Nicoll", "url": "https://www.richardson.fr/files/richardson/technical_document/219/2883697_t57061.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s2", "titre": "Coulisses PVC à coller, fiche technique", "editeur": "Nicoll", "url": "https://medias.descours-cabaud.com/d180001/medias/docus/279/FTECH_P3003YL.pdf", "consulteLe": "2026-12-29"},
+        {"id": "s3", "titre": "Domino électrique : interdit ou pas ? (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/raccordement-electrique/interdiction-domino-electricite-derivation/", "consulteLe": "2026-12-24"},
+        {"id": "s4", "titre": "Raccords à compression Jevco pour cuivre", "editeur": "Comap", "url": "https://sanitaire-distribution.fr/bibl/fiches_techniques_ensemble/ds080328.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Raccorder un tube cuivre avec du PER ou du multicouche", "editeur": "Futura", "url": "https://www.futura-sciences.com/maison/questions-reponses/maison-raccorder-tube-cuivre-per-multicouche-10376/", "consulteLe": "2026-12-23"},
+        {"id": "s6", "titre": "Raccords isolants diélectriques", "editeur": "Watts", "url": "https://www.richardson.fr/files/richardson/technical_document/aa7/548997_t86147.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Bornes WAGO 221 : références, sections et dénudage", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/outils-electricite/materiel-electrique/wago-221-nouvelles-bornes-automatiques/", "consulteLe": "2026-12-24"},
+        {"id": "s8", "titre": "Cuisine d'été, studio au fond du jardin", "editeur": "Promotelec", "url": "https://www.promotelec.com/particuliers/fiche/cuisine-dete-studio-au-fond-du-jardin-pensez-a-securiser-linstallation-electrique/", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-29"
+    },
+    {
+      "id": "isoler-tuyaux-ballon",
+      "titre": "Isoler ses tuyaux et son ballon d'eau chaude",
+      "sousCategorie": "adapter",
+      "motsCles": ["calorifuger", "manchon isolant", "isolation tuyau", "jaquette", "gel", "mousse polyéthylène", "laine minérale"],
+      "synonymes": ["mousse pour tuyau", "gaine isolante tuyau", "couverture chauffe-eau", "housse ballon", "tuyau qui gèle", "isoler cumulus"],
+      "reponse": "Tuyaux d'eau chaude et de chauffage dans un local non chauffé : manchons isolants au bon diamètre. Ballon : jaquette, surtout s'il est dans un garage ou une cave.",
+      "reponseSources": ["s1", "s2"],
+      "questionsClient": [
+        "Eau chaude, chauffage ou eau froide ?",
+        "Local chauffé ou non : cave, garage, vide sanitaire ?",
+        "Quel diamètre extérieur de tuyau ?",
+        "Combien de mètres et de coudes ?",
+        "Le but : économies ou protection contre le gel ?",
+        "Ballon : quel âge, et dans quelle pièce ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Manchon en mousse fendu, au diamètre extérieur du tuyau, posé sans trou d'un bout à l'autre.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Gros tuyaux de chauffage", "texte": "Manchon en laine minérale : plus épais, il isole très bien.", "sources": ["s3"]},
+          {"cas": "Tuyau exposé au gel", "texte": "Manchon en mousse, pas de laine de verre : elle prend l'humidité. Et une vanne pour couper et vider.", "sources": ["s4", "s5"]},
+          {"cas": "Ballon dans une pièce non chauffée", "texte": "Jaquette isolante, en gardant l'accès au groupe de sécurité, au capot électrique et à la commande.", "sources": ["s2"]},
+          {"cas": "Ballon récent dans une pièce chauffée", "texte": "Peu utile : il perd moins de chaleur et il est déjà isolé.", "sources": ["s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [],
+        "conseil": [
+          {"texte": "Isoler les tuyaux de chauffage et d'eau chaude hors des pièces chauffées : jusqu'à 10 % d'économie, selon l'ADEME.", "sources": ["s1"]},
+          {"texte": "Jaquette sur le ballon : environ 124 kWh économisés par an, selon l'ADEME.", "sources": ["s1"]},
+          {"texte": "Plus le tuyau est gros, plus il perd : un 48 mm perd deux fois plus qu'un 28 mm.", "sources": ["s3"]},
+          {"texte": "Mesurer le diamètre extérieur du tuyau : c'est lui qui donne la taille du manchon."},
+          {"texte": "Isoler aussi les coudes, et fermer les fentes avec le ruban adapté."},
+          {"texte": "Isoler ralentit le gel, sans l'empêcher par grand froid : couper et vider reste le plus sûr.", "aVerifier": true}
+        ]
+      },
+      "complements": [
+        "Manchons isolants",
+        "Ruban adhésif pour isolant",
+        "Cutter",
+        "Colliers",
+        "Jaquette pour ballon"
+      ],
+      "erreurs": [
+        {"texte": "Couvrir le groupe de sécurité ou le capot électrique du ballon.", "sources": ["s2"], "danger": true},
+        {"texte": "Mettre de la laine de verre dans un endroit humide.", "sources": ["s5"]},
+        {"texte": "Laisser les coudes et les raccords à nu."},
+        {"texte": "Isoler un tuyau qui fuit sans le réparer."}
+      ],
+      "professionnel": [
+        "Tuyau en vieux calorifuge : risque d'amiante, ne pas y toucher",
+        "Conduit de fumée : ce n'est pas un tuyau d'eau, jamais de mousse"
+      ],
+      "faq": [
+        {"q": "Ça vaut le coup ?", "r": "Oui en cave, garage ou vide sanitaire. Dans une pièce chauffée, la chaleur perdue chauffe déjà la pièce.", "sources": ["s1"]},
+        {"q": "Et pour l'eau froide ?", "r": "Oui contre le gel. Le manchon limite aussi les gouttes qui se forment sur le tuyau l'été.", "aVerifier": true},
+        {"q": "Mousse ou laine ?", "r": "Mousse : facile à couper et à poser, la plus courante en magasin. Laine minérale : plus épaisse, elle isole mieux.", "sources": ["s3"]},
+        {"q": "Mon ballon est tiède au toucher ?", "r": "Il perd un peu de chaleur. Dans une pièce froide, une jaquette aide.", "sources": ["s2"]}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Un hiver tout confort", "editeur": "ADEME / ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/guide-hiver-tout-confort.pdf", "consulteLe": "2026-12-29"},
+        {"id": "s2", "titre": "Faut-il une isolation supplémentaire sur mon chauffe-eau ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/chauffe-eau/utiliser/faut-il-une-isolation-supplementaire-sur-mon-chauffe-eau", "consulteLe": "2026-12-29"},
+        {"id": "s3", "titre": "Isolez vos tuyaux et réduisez vos pertes de chaleur", "editeur": "Test Achats (Belgique)", "url": "https://www.test-achats.be/maison-energie/isolation/dossier/isolation-des-tuyaux", "consulteLe": "2026-12-29"},
+        {"id": "s4", "titre": "Froid : protégeons nos compteurs (2021)", "editeur": "SUEZ / ville de Morteau", "url": "https://www.morteau.org/wp-content/uploads/2021/01/GEL-Article-protection-compteur.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s5", "titre": "Protection des compteurs d'eau contre le gel, règlement de service (décembre 2025)", "editeur": "Agglomération Sophia Antipolis", "url": "https://www.agglo-sophiaantipolis.fr/fileadmin/medias/vivre_et_habiter/preserver_et_acheminer_leau/reglementation2026/Reglement_Service_A4_protection_compteurs_eau_contre_gel.pdf", "consulteLe": "2026-12-23"}
+      ],
+      "verifieLe": "2026-12-29"
     }
   ]
 }

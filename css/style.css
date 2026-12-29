@@ -333,3 +333,14 @@ summary::after{transition:transform .2s}
 .acces-rapide svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.900;stroke-linejoin:round;stroke-linecap:round}
 .acces-rapide[aria-current]{color:var(--jaune)}.acces-rapide:focus-visible{outline-color:var(--jaune)}
 @media(min-width:1000px){.acces-rapide{margin:6px 0 0;color:var(--encre);border:1px solid var(--trait);width:100%}.acces-rapide[aria-current]{color:var(--lien)}}
+/* décoder un emballage, vrai ou faux, compatibilité */
+.verdict{display:inline-block;padding:4px 14px;border-radius:3px 12px 3px 12px;font-weight:800;font-size:1.05rem}
+.v-oui{background:var(--vert-fond);color:var(--vert)}.v-non{background:var(--rouge-fond);color:var(--rouge)}.v-peut{background:var(--ambre-fond);color:var(--ambre)}
+.lien-fiche{display:inline-flex;align-items:center;min-height:48px;color:var(--lien);font-weight:600}
+.decode{margin:16px 0;max-width:820px}.decode>div{padding:12px 14px;background:var(--carte);border:1px solid var(--trait);border-left:4px solid var(--jaune);border-radius:3px 12px 3px 12px;margin-bottom:10px}
+.decode dt{font-weight:800;font-size:1.15rem}.decode dd{margin:2px 0 0;color:var(--doux)}.decode dd b{display:block;color:var(--encre);font-weight:600;font-size:1.05rem}
+.couples{list-style:none;padding:0;margin:0;display:grid;gap:10px}.couples li{padding:12px 14px;background:var(--carte);border:1px solid var(--trait);border-radius:3px 12px 3px 12px}
+.couples li>b{display:block;margin-bottom:6px}.couples i{font-style:normal;color:var(--doux)}.couples p{margin:8px 0 0}
+@media(min-width:640px){.couples{grid-template-columns:1fr 1fr}}
+.schema .chaleur{stroke:#f0653a;stroke-width:4;stroke-dasharray:8 9;stroke-linecap:round}.schema .chaleur.froid{stroke:#4aa8f0}
+.commandes.n4{grid-template-columns:1fr 1fr}

@@ -82,6 +82,12 @@ for (const e of eq.entrees) { if (e.fiche) lien(e.fiche, `étiquettes / ${e.sigl
 const la = JSON.parse(lire('data/langues.json'));
 for (const p of la.phrases) for (const x of [p, ...(p.choix || [])]) for (const l of la.langues) if (!x.t[l.id]) erreurs.push(`langues / ${x.fr} : pas de traduction en ${l.fr}`);
 
+// Décoder, vrai ou faux, compatibilité : textes complets et une fiche derrière chaque réponse.
+const vusD = new Set(), unique = (id, ou) => { if (!/^[a-z0-9-]+$/.test(id || '') || vusD.has(ou + id)) erreurs.push(`${ou} : id absent ou déjà utilisé « ${id} »`); vusD.add(ou + id); };
+for (const x of JSON.parse(lire('data/decoder.json')).produits) { unique(x.id, 'décoder'); if (!x.regarder || !x.fiches?.length) erreurs.push(`décoder / ${x.titre} : conseil ou fiche manquant`); x.fiches.forEach(f => lien(f, `décoder / ${x.titre}`)); for (const l of x.lignes) if (!l.mot || !l.sens || !l.repere) erreurs.push(`décoder / ${x.titre} : ligne incomplète`); }
+for (const g of JSON.parse(lire('data/idees.json')).groupes) for (const x of g.idees) { unique(x.id, 'vrai ou faux'); lien(x.fiche, `vrai ou faux / ${x.dit}`); if (!['vrai', 'faux', 'depend'].includes(x.verdict) || !x.reponse) erreurs.push(`vrai ou faux / ${x.dit} : verdict ou réponse manquant`); }
+for (const g of JSON.parse(lire('data/compatibles.json')).groupes) for (const x of g.paires) { lien(x.fiche, `compatible / ${x.a} + ${x.b}`); if (!['oui', 'non', 'condition'].includes(x.verdict) || !x.pourquoi) erreurs.push(`compatible / ${x.a} + ${x.b} : verdict ou raison manquant`); }
+
 const sw = lire('sw.js');
 for (const d of ['css', 'js', 'data', 'icones']) for (const n of readdirSync(new URL(d + '/', base))) if (!sw.includes(`'${d}/${n}'`)) erreurs.push(`sw.js : ${d}/${n} absent de la liste FICHIERS`);
 

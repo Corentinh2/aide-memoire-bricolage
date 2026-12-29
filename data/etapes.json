@@ -226,6 +226,139 @@
    ],
    "fiche": "percer-carrelage",
    "alerte": "Chercher les tuyaux et les câbles, surtout en salle de bains. Ne jamais mouiller la perceuse."
+  },
+  {
+   "id": "chasse",
+   "titre": "Changer un mécanisme de chasse d'eau",
+   "outils": [
+    "Mécanisme et robinet flotteur neufs",
+    "Joint de réservoir neuf",
+    "Clé à molette ou pince multiprise",
+    "Seau, éponge et vinaigre blanc"
+   ],
+   "etapes": [
+    {
+     "titre": "Vider le réservoir",
+     "texte": "Fermer le robinet d'arrêt du WC, puis tirer la chasse. Éponger ce qui reste."
+    },
+    {
+     "titre": "Déposer le réservoir",
+     "texte": "Dévisser l'arrivée d'eau, puis les deux écrous sous la cuvette. Soulever tout droit et poser à plat."
+    },
+    {
+     "titre": "Changer le mécanisme",
+     "texte": "Dévisser la grosse bague dessous, sortir l'ancien, nettoyer, mettre le neuf avec son joint."
+    },
+    {
+     "titre": "Reposer",
+     "texte": "Mettre le joint neuf entre le réservoir et la cuvette. Serrer les deux côtés peu à peu, sans forcer : la céramique se fend."
+    },
+    {
+     "titre": "Régler et tester",
+     "texte": "Poser le robinet flotteur, ouvrir l'eau. Le niveau s'arrête environ 2 cm sous le trop-plein. Tirer plusieurs fois et chercher les fuites."
+    }
+   ],
+   "fiche": "chasse-eau",
+   "note": "WC suspendu : on passe par la plaque de commande, avec les pièces de la marque.",
+   "sources": [
+    {
+     "titre": "Changer un mécanisme de chasse d'eau en 6 étapes",
+     "editeur": "MesDépanneurs.fr",
+     "url": "https://www.mesdepanneurs.fr/blog/changer-mecanisme-chasse-eau"
+    }
+   ]
+  },
+  {
+   "id": "mitigeur",
+   "titre": "Changer un mitigeur d'évier",
+   "outils": [
+    "Mitigeur neuf avec ses joints",
+    "Clés plates de 17 et 19 mm, ou clé à molette",
+    "Seau et chiffon",
+    "Lampe"
+   ],
+   "etapes": [
+    {
+     "titre": "Couper l'eau",
+     "texte": "Repérer l'eau chaude et l'eau froide, puis fermer les deux. Ouvrir l'ancien robinet pour vider."
+    },
+    {
+     "titre": "Déposer l'ancien",
+     "texte": "Dévisser les flexibles au-dessus d'un seau, puis l'écrou sous l'évier. Tirer le robinet vers le haut et nettoyer."
+    },
+    {
+     "titre": "Poser le neuf",
+     "texte": "Passer les flexibles dans le trou. Le joint doit rester dans sa rainure, bien à plat."
+    },
+    {
+     "titre": "Fixer",
+     "texte": "Par-dessous : joint, cale, puis écrou à la main. Vérifier que le robinet est droit, et finir à la clé."
+    },
+    {
+     "titre": "Raccorder et tester",
+     "texte": "Un joint dans chaque flexible, chaud à gauche, froid à droite, sans les tordre. Ouvrir l'eau, contrôler, puis rincer avant de remettre le mousseur."
+    }
+   ],
+   "fiche": "remplacer-mitigeur",
+   "note": "Étapes d'une notice Grohe. Les tailles de clé changent selon le modèle.",
+   "sources": [
+    {
+     "titre": "Installer un mitigeur d'évier avec douchette",
+     "editeur": "Grohe",
+     "url": "https://cdn.cloud.grohe.com/Literature/Brochures/fr_FR/installer_mitigeur_evier_douchette/original/installer_mitigeur_evier_douchette.pdf"
+    },
+    {
+     "titre": "Changer ou installer un mitigeur de lavabo",
+     "editeur": "Spareka",
+     "url": "https://www.spareka.fr/comment-reparer/salle-de-bain/robinetterie/comment-changer-ou-installer-un-mitigeur-de-lavabo"
+    }
+   ]
+  },
+  {
+   "id": "robinet",
+   "titre": "Changer le joint d'un robinet qui goutte",
+   "outils": [
+    "Joint de clapet identique à l'ancien",
+    "Clé à molette",
+    "Tournevis",
+    "Vinaigre blanc et graisse silicone"
+   ],
+   "etapes": [
+    {
+     "titre": "Couper l'eau",
+     "texte": "Fermer l'arrivée, puis ouvrir le robinet pour vérifier. Boucher la bonde : une vis tombe vite."
+    },
+    {
+     "titre": "Enlever la poignée",
+     "texte": "Soulever la pastille de couleur, dévisser la vis dessous, puis tirer la poignée."
+    },
+    {
+     "titre": "Sortir la tête",
+     "texte": "La dévisser à la clé, sans forcer : le corps est fragile. Bloquer le robinet avec l'autre main."
+    },
+    {
+     "titre": "Changer le joint",
+     "texte": "Retirer le joint usé au bout de la tête, nettoyer, mettre le même en neuf."
+    },
+    {
+     "titre": "Remonter et tester",
+     "texte": "Remonter dans l'ordre inverse et ouvrir l'eau doucement. Ça goutte encore : le siège est usé, il faut le roder."
+    }
+   ],
+   "fiche": "robinet-goutte",
+   "note": "Pour un robinet à deux poignées. Un seul levier : c'est la cartouche qu'il faut changer.",
+   "sources": [
+    {
+     "titre": "Changer un joint de robinet",
+     "editeur": "Futura",
+     "url": "https://www.futura-sciences.com/maison/questions-reponses/bricolage-changer-joint-robinet-4410/"
+    },
+    {
+     "titre": "Changer un joint de robinet : étapes",
+     "editeur": "MesDépanneurs.fr",
+     "url": "https://www.mesdepanneurs.fr/blog/changer-joint-robinet"
+    }
+   ]
   }
  ]
 }

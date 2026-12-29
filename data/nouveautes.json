@@ -1,6 +1,39 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-29-totale",
+   "date": "2026-12-29",
+   "titre": "Décoder, vrai ou faux, et bien plus",
+   "points": [
+    "Décoder un emballage : 14 produits, chaque chiffre expliqué.",
+    "Vrai ou faux : 30 idées reçues.",
+    "Ça va ensemble ? 49 mélanges, oui ou non.",
+    "Schémas à toucher : permutateur, télérupteur, radiateurs en coupe.",
+    "3 pas à pas : chasse d'eau, mitigeur, robinet qui goutte.",
+    "4 pannes : radiateur électrique, volet, VMC, outil sans fil.",
+    "2 calculs : watts sur une prise, coût d'un appareil.",
+    "2 fiches : rallonger un tube ou un câble, isoler ses tuyaux."
+   ],
+   "liens": [
+    [
+     "#/decoder",
+     "Décoder"
+    ],
+    [
+     "#/idees",
+     "Vrai ou faux"
+    ],
+    [
+     "#/compatible",
+     "Ça va ensemble ?"
+    ],
+    [
+     "#/repere/coupe-radiateur",
+     "Radiateurs en coupe"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-29-radiateurs",
    "date": "2026-12-29",
    "titre": "Radiateurs électriques : tout comparer",

@@ -882,6 +882,7 @@
         "conseil": [
           {"texte": "Le type de radiateur change peu la consommation : il change surtout le confort.", "sources": ["s1"]},
           {"texte": "1 °C de moins : environ 7 % d'économie. Thermostat programmable : jusqu'à 15 % du chauffage.", "sources": ["s8"]},
+          {"texte": "Thermostat électronique : précis à 0,5 °C près. Thermostat mécanique : environ 2 °C de marge, donc du gaspillage.", "sources": ["s1"]},
           {"texte": "Plus la matière est dense, plus elle chauffe lentement et plus elle garde la chaleur.", "sources": ["s4"]},
           {"texte": "Céramique : chauffe plus vite que la fonte, mais garde la chaleur moins longtemps.", "sources": ["s12", "s10"]},
           {"texte": "Classement par inertie, à taille égale : fonte, puis marbre et pierre de lave, stéatite et granit, céramique, et enfin aluminium.", "sources": ["s14", "s15", "s16"]},
@@ -1039,7 +1040,9 @@
         {"q": "Je n'ai que deux fils au mur, je fais quoi du noir ?", "r": "On l'isole dans une borne, seul. Le radiateur fonctionne normalement.", "sources": ["s1"]},
         {"q": "Et la terre ?", "r": "Un radiateur de classe II n'a pas de fil de terre, et la notice Atlantic lue interdit de le relier à la terre. Le fil vert-jaune du mur reste isolé dans la boîte. Ne jamais relier le fil pilote à la terre.", "sources": ["s5", "s6"]},
         {"q": "Mon radiateur ne chauffe plus après un orage", "r": "Vérifier le mode affiché et le programmateur : un ordre « arrêt » coupe la chauffe.", "sources": ["s1"]},
-        {"q": "Fil pilote ou connecté ?", "r": "Le fil pilote est simple si le fil existe déjà. Sinon, le sans-fil évite les travaux.", "sources": ["s2"]}
+        {"q": "Fil pilote ou connecté ?", "r": "Le fil pilote est simple si le fil existe déjà. Sinon, le sans-fil évite les travaux.", "sources": ["s2"]},
+        {"q": "Mon radiateur électrique ne chauffe plus, je regarde quoi ?", "r": "Dans l'ordre : interrupteur au dos, disjoncteur, mode éco ou hors gel, programmation, puis ordre du fil pilote. Ensuite seulement, la panne de l'appareil.", "sources": ["s7", "s8"]},
+        {"q": "Il affiche DEL ou délestage ?", "r": "C'est un ordre du fil pilote : le délesteur coupe le chauffage un moment pour ne pas dépasser la puissance. S'il ne repart jamais, faire vérifier le délesteur.", "sources": ["s9"]}
       ],
       "sources": [
         {"id": "s1", "titre": "Fil pilote : fonctionnement et branchement (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/chauffage-electrique/fil-pilote-fonctionnement-ordres-branchement/", "consulteLe": "2026-12-23"},
@@ -1047,9 +1050,12 @@
         {"id": "s3", "titre": "Arrêté du 3 août 2016, installations électriques des logements neufs (texte reproduit)", "editeur": "MonImmeuble", "url": "https://monimmeuble.com/actualite/arrete-du-3-aout-2016-portant-reglementation-des-installations-electriques-des-batiments-d-habitation", "consulteLe": "2026-12-23"},
         {"id": "s4", "titre": "NF C 15-100 pour la cuisine (tableau des circuits)", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-cuisine", "consulteLe": "2026-12-23"},
         {"id": "s5", "titre": "Notice du radiateur Irisium", "editeur": "Atlantic", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--mkIugAL5--/v1/documents/16/notice-irisium-complet.pdf", "consulteLe": "2026-12-23"},
-        {"id": "s6", "titre": "Comment brancher un radiateur électrique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/utiliser/comment-brancher-un-radiateur-electrique", "consulteLe": "2026-12-23"}
+        {"id": "s6", "titre": "Comment brancher un radiateur électrique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/utiliser/comment-brancher-un-radiateur-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s7", "titre": "Radiateur électrique qui ne chauffe pas : que faire ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/depanner/comment-resoudre-un-probleme-de-radiateur-electrique-qui-ne-chauffe-pas", "consulteLe": "2026-12-29"},
+        {"id": "s8", "titre": "Pourquoi mon radiateur électrique ne chauffe pas ? (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/radiateur-electrique-ne-chauffe-pas", "consulteLe": "2026-12-29"},
+        {"id": "s9", "titre": "Radiateur qui affiche DEL, délestage ou arrêt chauffage", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/depanner/comment-resoudre-un-probleme-de-radiateur-electrique-qui-affiche-del-ou-delestage-ou-arret-chauffage", "consulteLe": "2026-12-29"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-29"
     },
     {
       "id": "chauffage-salle-de-bains",
@@ -1584,7 +1590,8 @@
         {"q": "Je peux couper la VMC la nuit ?", "r": "Non, elle est prévue pour tourner en permanence.", "sources": ["s2"]},
         {"q": "Comment savoir si elle marche ?", "r": "Approcher une feuille de papier toilette de la bouche : elle doit être attirée.", "sources": ["s2"]},
         {"q": "Pourquoi de la buée depuis que j'ai changé les fenêtres ?", "r": "Souvent parce que l'air ne se renouvelle plus assez. Les fenêtres neuves des pièces principales doivent avoir des entrées d'air, sauf si la pièce est déjà ventilée autrement.", "sources": ["s2", "s3", "s14"]},
-        {"q": "Comment enlever les taches noires ?", "r": "Gants, masque, fenêtre ouverte, lingette avec un détergent au savon, rincer puis sécher. Ne pas gratter à sec.", "sources": ["s12", "s11"]}
+        {"q": "Comment enlever les taches noires ?", "r": "Gants, masque, fenêtre ouverte, lingette avec un détergent au savon, rincer puis sécher. Ne pas gratter à sec.", "sources": ["s12", "s11"]},
+        {"q": "Ma VMC fait du bruit, d'où ça vient ?", "r": "Sifflement : bouche sale ou gaine percée. Bourdonnement : moteur encrassé. Vibration : gaine ou caisson mal fixé. Grincement : roulements du moteur usés.", "sources": ["s15"]}
       ],
       "sources": [
         {"id": "s1", "titre": "VMC simple flux autoréglable et hygroréglable (janvier 2023)", "editeur": "AQC", "url": "https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Qualite-Reglementaire-D01-VMC-Simple-Flux-Autoreglable-Hygroreglable-Types-A-B-AQC.pdf", "consulteLe": "2026-12-23"},
@@ -1600,9 +1607,10 @@
         {"id": "s11", "titre": "Comment limiter l'humidité dans son logement ? (juillet 2025)", "editeur": "Santé.fr", "url": "https://sante.fr/comment-limiter-lhumidite-dans-son-logement", "consulteLe": "2026-12-23"},
         {"id": "s12", "titre": "Moisissures dans le logement : comment agir ?", "editeur": "ARS Nouvelle-Aquitaine", "url": "https://www.nouvelle-aquitaine.ars.sante.fr/moisissures-dans-le-logement-comment-agir-0", "consulteLe": "2026-12-23"},
         {"id": "s13", "titre": "Circulaire du 17 mars 1986, contrôle de la ventilation", "editeur": "AIDA / Ineris", "url": "https://aida.ineris.fr/sites/aida/files/2025-05/cir_27086_170386_4.pdf", "consulteLe": "2026-12-23"},
-        {"id": "s14", "titre": "Entrées d'air sur les menuiseries (2017)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/chauffage-ventilation-climatisation/dossier-bam/savoir-l-essentiel-pour-les-entrees-d-air-sur-les-menuiseries", "consulteLe": "2026-12-23"}
+        {"id": "s14", "titre": "Entrées d'air sur les menuiseries (2017)", "editeur": "FFB", "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/chauffage-ventilation-climatisation/dossier-bam/savoir-l-essentiel-pour-les-entrees-d-air-sur-les-menuiseries", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Bruit de VMC : causes et solutions", "editeur": "Hello Watt", "url": "https://www.hellowatt.fr/isolation/installation-ventilation-vmc/bruit", "consulteLe": "2026-12-29"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-29"
     },
     {
       "id": "clim-reversible-kit",

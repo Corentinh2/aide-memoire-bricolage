@@ -35,7 +35,7 @@ Outil à usage personnel : ne rien ajouter qui le fasse connaître à un client 
 - `sw.js` : tout est servi depuis le cache, puis comparé au site à l'ouverture. Pas de numéro de version à changer. Nouveau fichier : l'ajouter à `FICHIERS`. Ne jamais supprimer d'autres caches que le sien : l'adresse peut être partagée avec d'autres sites.
 - Tout texte venant de `data/` ou des notes passe par `esc()`.
 - `data/reperes.json` reprend des chiffres des fiches : si une fiche change, corriger aussi les tableaux et `data/calculateurs.json`.
-- `data/pannes.json` et `data/etiquettes.json` reprennent aussi des chiffres des fiches : les corriger ensemble.
+- `data/pannes.json`, `data/etiquettes.json`, `data/decoder.json`, `data/idees.json` et `data/compatibles.json` reprennent aussi des chiffres des fiches : les corriger ensemble.
 - `data/urgence.json` reprend la fiche `gestes-urgence` : changer les deux ensemble. Le bouton Urgence reste visible sur toutes les pages.
 - Question mal comprise par la recherche : l'ajouter à `outils/recherches.json`, puis corriger `data/synonymes.json`.
 - Contenu dans `data/`, code ailleurs. Format des fiches : voir `README.md`.

@@ -14,6 +14,9 @@ export function cartouches(longueur, largeur, profondeur, triangle, contenance) 
 }
 export const enduit = (surface, epaisseur, kg) => Math.ceil(surface * epaisseur * kg * 1.1 * 2 - 1e-9) / 2;
 export const longueurVis = (cheville, epaisseur) => Math.ceil((cheville.longueur + epaisseur + cheville.vis) / 5 - 1e-9) * 5;
+// Somme de watts tapés librement : « 2000 + 800 + 60 ». Les ampères supposent 230 V.
+export const sommeWatts = t => (t.replace(/\b(\d)\s(?=\d{3}(?!\d))/g, '$1').match(/\d+(?:[.,]\d+)?/g) || []).reduce((a, x) => a + parseFloat(x.replace(',', '.')), 0);
+export const energie = (watts, heures, jours) => watts * heures * jours / 1000;
 export const avecMarge = n => Math.ceil(n * 1.1 - 1e-9);
 export const plusProche = (mm, tailles) => { const t = tailles.reduce((a, b) => Math.abs(b.mm - mm) < Math.abs(a.mm - mm) ? b : a); return Math.abs(t.mm - mm) <= 1.2 ? t : null; };
 
@@ -39,7 +42,9 @@ export function afficherCalculs(zone, d, esc, ouvert = 'radiateur') {
   </div><div>${bloc('pente', "Pente d'évacuation", champ('Longueur du tuyau (m)', 'p-l', '3') + res('p-r') + bas(d.pente))}
   ${bloc('mastic', 'Cartouches de mastic', champ('Longueur du joint (m)', 'm-l', '6') + choix('Forme', 'm-f', [{ nom: 'Dans un angle (triangle)' }, { nom: 'Entre deux surfaces (carré)' }]) + champ('Largeur (mm)', 'm-a', '8') + champ('Profondeur (mm)', 'm-p', '8') + champ('Cartouche (ml)', 'm-c', '300') + res('m-r') + bas(d.mastic))}
   ${bloc('enduit', "Quantité d'enduit", champ('Surface (m²)', 'q-s', '10') + champ('Épaisseur (mm)', 'q-e', '1') + res('q-r') + bas(d.enduit, 'q-src'))}
-  ${bloc('vis', 'Chevilles et vis', champ('Nombre de points de fixation', 'x-n', '8') + choix('Cheville', 'x-c', d.vis.chevilles) + champ('Épaisseur à fixer (mm)', 'x-e', '20') + res('x-r') + bas(d.vis))}</div></div>`;
+  ${bloc('vis', 'Chevilles et vis', champ('Nombre de points de fixation', 'x-n', '8') + choix('Cheville', 'x-c', d.vis.chevilles) + champ('Épaisseur à fixer (mm)', 'x-e', '20') + res('x-r') + bas(d.vis))}
+  ${bloc('charge', 'Watts sur une prise', choix('Branché sur', 'w-s', d.charge.supports) + `<label class="champ">Watts des appareils<input id="w-w" inputmode="text" autocomplete="off" value="2000 + 800"></label>` + res('w-r') + bas(d.charge))}
+  ${bloc('cout', "Coût d'un appareil", champ('Puissance (W)', 'k-w', '1500') + champ('Heures par jour', 'k-h', '4') + champ('Nombre de jours', 'k-j', '30') + champ('Prix du kWh sur la facture (€)', 'k-p', '') + res('k-r') + bas(d.cout))}</div></div>`;
   const $ = id => zone.querySelector('#' + id);
   const nombre = id => parseFloat($(id).value.replace(',', '.'));
   const entre = (x, a, b) => x >= a && x <= b;
@@ -72,6 +77,13 @@ export function afficherCalculs(zone, d, esc, ouvert = 'radiateur') {
     $('q-r').innerHTML = entre(es, .1, 500) && entre(ee, .1, 50) ? `<b>${fr(enduit(es, ee, d.enduit.kg))} kg de poudre</b>Vérifier l'épaisseur maximale par couche sur le sac.` : 'Entrer une surface et une épaisseur.';
     const xn = nombre('x-n'), xe = nombre('x-e'), xc = d.vis.chevilles[$('x-c').value];
     $('x-r').innerHTML = entre(xn, 1, 1000) && entre(xe, 0, 200) ? `<b>${avecMarge(xn)} chevilles et vis, ${longueurVis(xc, xe)} mm mini</b>Cheville ${esc(xc.nom)}.` : 'Entrer un nombre de points et une épaisseur.';
+    const ws = d.charge.supports[$('w-s').value], wt = sommeWatts($('w-w').value), trop = wt > ws.watts;
+    $('w-r').innerHTML = wt > 0 && wt < 1e6 ? `<b class="${trop ? 'danger' : ''}">${trop ? 'Trop : ' : 'Ça passe : '}${fr(wt)} W</b>${fr(wt / 230)} A, pour ${fr(ws.watts)} W au plus. ${trop ? 'Brancher un appareil ailleurs, ou les faire marcher l\'un après l\'autre.' : esc(ws.note)}` : 'Écrire les watts, séparés par un +.';
+    const [kw, kh, kj, kp] = ['k-w', 'k-h', 'k-j', 'k-p'].map(nombre);
+    if (entre(kw, 1, 50000) && entre(kh, 0, 24) && entre(kj, 1, 366)) {
+      const e = energie(kw, kh, kj);
+      $('k-r').innerHTML = kp > 0 && kp < 10 ? `<b>${(e * kp).toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' })}</b>${fr(e)} kWh au plus, si l'appareil tourne sans s'arrêter.` : `<b>${fr(e)} kWh</b>Ajouter le prix du kWh pour avoir le coût.`;
+    } else $('k-r').textContent = 'Entrer une puissance, 24 heures au plus par jour et 366 jours au plus.';
   };
   zone.querySelectorAll('input,select').forEach(e => e.addEventListener('input', () => { if (e.id === 'f-t') $('f-m').value = ''; calculer(); }));
   calculer();

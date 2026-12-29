@@ -86,6 +86,9 @@ Un nouveau fichier dans `css`, `js`, `data` ou `icones` doit être ajouté à la
 
 ## Outils de terrain
 
+- `data/decoder.json` : `produits`, chacun avec `regarder`, `lignes` (`mot`, `sens`, `repere`) et `fiches`.
+- `data/idees.json` : idées reçues, `verdict` = `vrai`, `faux` ou `depend`, `reponse`, `fiche`.
+- `data/compatibles.json` : paires `a` + `b`, `verdict` = `oui`, `non` ou `condition`, `pourquoi`, `fiche`.
 - `data/pannes.json` : `arbre` est une question (`q`, `aide`, `oui`, `non`) ou une cause (`cause`, `faire`, `fiche`, `pro`).
 - `data/etiquettes.json` : `motif` reconnaît le texte tapé (majuscules, sans accent, virgule changée en point). `$1` reprend ce qui a été lu. Il faut une `fiche` ou des `sources`.
 - `data/langues.json` : chaque phrase et chaque choix sont traduits dans toutes les langues. Traductions non relues par des personnes dont c'est la langue.

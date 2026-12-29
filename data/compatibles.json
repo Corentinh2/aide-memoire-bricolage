@@ -1,0 +1,372 @@
+{
+ "groupes": [
+  {
+   "nom": "Plomberie",
+   "paires": [
+    {
+     "a": "Cuivre",
+     "b": "Acier galvanisé",
+     "verdict": "condition",
+     "pourquoi": "Raccord isolant entre les deux. Jamais de galvanisé après du cuivre, dans le sens de l'eau.",
+     "fiche": "raccords-compatibilites"
+    },
+    {
+     "a": "PER",
+     "b": "Multicouche",
+     "verdict": "condition",
+     "pourquoi": "Un raccord prévu pour chaque tube : l'épaisseur n'est pas la même.",
+     "fiche": "raccords-compatibilites"
+    },
+    {
+     "a": "Cuivre",
+     "b": "PER ou multicouche",
+     "verdict": "condition",
+     "pourquoi": "Deux raccords filetés vissés l'un dans l'autre, ou un instantané compatible avec insert.",
+     "fiche": "raccords-compatibilites"
+    },
+    {
+     "a": "PVC pression",
+     "b": "Eau chaude",
+     "verdict": "non",
+     "pourquoi": "Il est prévu pour l'eau froide. Pour l'eau chaude : PVC-C.",
+     "fiche": "choisir-tube"
+    },
+    {
+     "a": "PVC d'évacuation",
+     "b": "Eau bouillante",
+     "verdict": "non",
+     "pourquoi": "45 °C au plus en usage, selon un fabricant.",
+     "fiche": "deboucher"
+    },
+    {
+     "a": "PER",
+     "b": "Soleil",
+     "verdict": "non",
+     "pourquoi": "Les UV l'abîment.",
+     "fiche": "choisir-tube"
+    },
+    {
+     "a": "Chauffe-eau",
+     "b": "Cuivre",
+     "verdict": "condition",
+     "pourquoi": "Raccord diélectrique à la sortie d'eau chaude, jamais de cuivre en direct.",
+     "fiche": "choisir-chauffe-eau"
+    },
+    {
+     "a": "Mitigeur thermostatique",
+     "b": "Chauffe-eau sans pression",
+     "verdict": "non",
+     "pourquoi": "Il faut une robinetterie spéciale.",
+     "fiche": "remplacer-mitigeur"
+    },
+    {
+     "a": "Tube d'eau PER ou multicouche",
+     "b": "Gaz",
+     "verdict": "non",
+     "pourquoi": "Les fabricants l'excluent. Gaz : un professionnel.",
+     "fiche": "choisir-tube"
+    },
+    {
+     "a": "Déboucheur",
+     "b": "Javel",
+     "verdict": "non",
+     "pourquoi": "Avec un déboucheur acide : gaz très toxique.",
+     "fiche": "deboucher"
+    },
+    {
+     "a": "Vinaigre",
+     "b": "Javel",
+     "verdict": "non",
+     "pourquoi": "Le mélange dégage du chlore.",
+     "fiche": "deboucher"
+    },
+    {
+     "a": "Pastille chlorée",
+     "b": "Réservoir de WC",
+     "verdict": "non",
+     "pourquoi": "Elle abîme les joints.",
+     "fiche": "chasse-eau"
+    }
+   ]
+  },
+  {
+   "nom": "Électricité",
+   "paires": [
+    {
+     "a": "Fil 1,5 mm²",
+     "b": "Disjoncteur 20 A",
+     "verdict": "non",
+     "pourquoi": "16 A au plus : le fil chaufferait.",
+     "fiche": "sections-disjoncteurs"
+    },
+    {
+     "a": "Fil 2,5 mm²",
+     "b": "Disjoncteur 16 A",
+     "verdict": "oui",
+     "pourquoi": "Le fil est encore mieux protégé.",
+     "fiche": "sections-disjoncteurs"
+    },
+    {
+     "a": "Fil souple",
+     "b": "Borne à pousser pour fil rigide",
+     "verdict": "non",
+     "pourquoi": "Prendre une borne à levier.",
+     "fiche": "relier-fils"
+    },
+    {
+     "a": "Fil rigide et fil souple",
+     "b": "Borne à levier",
+     "verdict": "oui",
+     "pourquoi": "Elle accepte les deux.",
+     "fiche": "relier-fils"
+    },
+    {
+     "a": "Multiprise",
+     "b": "Multiprise",
+     "verdict": "non",
+     "pourquoi": "Tout le courant passe dans la première.",
+     "fiche": "rallonge-multiprise"
+    },
+    {
+     "a": "Chauffage d'appoint",
+     "b": "Multiprise",
+     "verdict": "non",
+     "pourquoi": "Le brancher seul, sur une prise murale.",
+     "fiche": "chauffage-appoint"
+    },
+    {
+     "a": "Ampoule GU10",
+     "b": "Douille GU5.3",
+     "verdict": "non",
+     "pourquoi": "230 V contre 12 V.",
+     "fiche": "ampoules-led"
+    },
+    {
+     "a": "LED non dimmable",
+     "b": "Variateur",
+     "verdict": "non",
+     "pourquoi": "Prendre une LED marquée « dimmable ».",
+     "fiche": "ampoules-led"
+    },
+    {
+     "a": "Tube T8",
+     "b": "Luminaire T5",
+     "verdict": "non",
+     "pourquoi": "Diamètre et culot différents.",
+     "fiche": "ampoules-led"
+    },
+    {
+     "a": "Interrupteur ordinaire",
+     "b": "Télérupteur pour poussoirs",
+     "verdict": "non",
+     "pourquoi": "Il faut des boutons-poussoirs.",
+     "fiche": "telerupteur-detecteur"
+    },
+    {
+     "a": "Appareil de classe I",
+     "b": "Prise sans terre",
+     "verdict": "non",
+     "pourquoi": "Seulement la classe II, au double carré.",
+     "fiche": "prises-sans-terre"
+    },
+    {
+     "a": "Deux moteurs de volet",
+     "b": "Un seul inverseur",
+     "verdict": "non",
+     "pourquoi": "Un module par volet.",
+     "fiche": "motorisation-portail-volets"
+    }
+   ]
+  },
+  {
+   "nom": "Colles, mastics et peinture",
+   "paires": [
+    {
+     "a": "Silicone",
+     "b": "Peinture",
+     "verdict": "non",
+     "pourquoi": "La peinture ne tient pas.",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "a": "Mastic acrylique",
+     "b": "Peinture",
+     "verdict": "oui",
+     "pourquoi": "Attendre une journée avant de peindre, sauf mention contraire.",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "a": "MS polymère ou polyuréthane",
+     "b": "Peinture",
+     "verdict": "oui",
+     "pourquoi": "Ils se peignent, même dehors.",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "a": "Silicone acétique",
+     "b": "Marbre ou pierre calcaire",
+     "verdict": "non",
+     "pourquoi": "L'acide attaque la pierre.",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "a": "Silicone neutre « pierre naturelle »",
+     "b": "Marbre, granit",
+     "verdict": "oui",
+     "pourquoi": "Un neutre ordinaire peut tacher.",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "a": "Silicone acétique",
+     "b": "Miroir",
+     "verdict": "non",
+     "pourquoi": "Prendre un neutre marqué « miroir ».",
+     "fiche": "choisir-mastic"
+    },
+    {
+     "a": "Colle néoprène",
+     "b": "Polystyrène",
+     "verdict": "non",
+     "pourquoi": "La fiche technique l'exclut.",
+     "fiche": "choisir-colle"
+    },
+    {
+     "a": "Colle polyuréthane",
+     "b": "Polystyrène, PE, PP",
+     "verdict": "non",
+     "pourquoi": "Elle ne colle pas ces plastiques.",
+     "fiche": "choisir-colle"
+    },
+    {
+     "a": "Mastic ou colle",
+     "b": "PE, PP, Téflon",
+     "verdict": "non",
+     "pourquoi": "Presque rien n'y tient. Il existe des colles avec activateur pour le PE et le PP.",
+     "fiche": "choisir-colle"
+    }
+   ]
+  },
+  {
+   "nom": "Vis et fixations",
+   "paires": [
+    {
+     "a": "Vis zinguée",
+     "b": "Extérieur",
+     "verdict": "non",
+     "pourquoi": "Prévue pour l'intérieur sec. Dehors : inox.",
+     "fiche": "fixation-exterieure"
+    },
+    {
+     "a": "Inox A2",
+     "b": "Bord de mer",
+     "verdict": "non",
+     "pourquoi": "À moins d'un kilomètre : inox A4.",
+     "fiche": "fixation-exterieure"
+    },
+    {
+     "a": "Vis en acier",
+     "b": "Chêne humide",
+     "verdict": "non",
+     "pourquoi": "Taches noires. Prendre de l'inox A4.",
+     "fiche": "fixation-exterieure"
+    },
+    {
+     "a": "Petite vis inox",
+     "b": "Grande tôle alu ou galvanisée",
+     "verdict": "oui",
+     "pourquoi": "La vis est plus noble que la pièce.",
+     "fiche": "fixation-exterieure"
+    },
+    {
+     "a": "Vis zinguée",
+     "b": "Grande pièce en inox",
+     "verdict": "non",
+     "pourquoi": "La vis rouille vite.",
+     "fiche": "fixation-exterieure"
+    },
+    {
+     "a": "Vis inox",
+     "b": "Écrou inox",
+     "verdict": "condition",
+     "pourquoi": "Lubrifier et visser lentement, sinon ils se bloquent.",
+     "fiche": "boulons-inox"
+    },
+    {
+     "a": "Pas fin",
+     "b": "Pas standard",
+     "verdict": "non",
+     "pourquoi": "Ils ne se vissent pas ensemble.",
+     "fiche": "boulons-inox"
+    },
+    {
+     "a": "Cheville autoforeuse",
+     "b": "Plaque de plâtre carrelée",
+     "verdict": "non",
+     "pourquoi": "Exclu par fischer pour sa GK.",
+     "fiche": "chevilles-plaque-platre"
+    }
+   ]
+  },
+  {
+   "nom": "Outils",
+   "paires": [
+    {
+     "a": "Batterie",
+     "b": "Outil d'une autre marque",
+     "verdict": "non",
+     "pourquoi": "Sauf alliance entre marques : vérifier le logo exact.",
+     "fiche": "batteries-outils"
+    },
+    {
+     "a": "Foret SDS-max",
+     "b": "Perforateur SDS-plus",
+     "verdict": "non",
+     "pourquoi": "Les queues sont différentes.",
+     "fiche": "perceuse-visseuse-perforateur"
+    },
+    {
+     "a": "Disque de 125 mm",
+     "b": "Meuleuse de 115 mm",
+     "verdict": "non",
+     "pourquoi": "Le carter ne protège plus.",
+     "fiche": "disques-meuleuse"
+    },
+    {
+     "a": "Disque pour acier",
+     "b": "Inox",
+     "verdict": "non",
+     "pourquoi": "Prendre un disque marqué inox : l'autre peut faire rouiller.",
+     "fiche": "disques-meuleuse"
+    },
+    {
+     "a": "Lame dentée",
+     "b": "Meuleuse",
+     "verdict": "non",
+     "pourquoi": "Rebond et perte de contrôle.",
+     "fiche": "disques-meuleuse"
+    },
+    {
+     "a": "Nettoyeur haute pression",
+     "b": "Tuiles",
+     "verdict": "non",
+     "pourquoi": "Il abîme la surface et l'étanchéité.",
+     "fiche": "nettoyeur-haute-pression"
+    },
+    {
+     "a": "Nettoyeur haute pression",
+     "b": "Terrasse en bois",
+     "verdict": "condition",
+     "pourquoi": "Basse pression, jet plat, buse à 30 cm, après un essai caché.",
+     "fiche": "nettoyeur-haute-pression"
+    },
+    {
+     "a": "Nettoyeur haute pression",
+     "b": "Lames composites",
+     "verdict": "condition",
+     "pourquoi": "Lire la notice : certaines marques l'interdisent.",
+     "fiche": "nettoyeur-haute-pression"
+    }
+   ]
+  }
+ ]
+}

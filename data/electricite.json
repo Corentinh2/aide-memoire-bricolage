@@ -1204,7 +1204,8 @@
         {"q": "Combien de boutons sur un télérupteur ?", "r": "Sans voyant : autant que l'on veut, selon Legrand. Avec voyant : le nombre est limité par le courant des voyants (3 mA pour un modèle Schneider). Lire la notice du télérupteur.", "sources": ["s1", "s13"]},
         {"q": "Je peux garder mes va-et-vient avec un détecteur ?", "r": "Cela dépend du détecteur : aucune notice lue ne montre ce montage. Suivre le schéma du fabricant ou demander à un électricien.", "sources": ["s12"], "aVerifier": true},
         {"q": "Mon détecteur 2 fils fait clignoter les LED", "r": "Ajouter un compensateur. Si cela ne suffit pas, passer à un détecteur 3 fils avec neutre.", "sources": ["s2"]},
-        {"q": "La lumière s'allume en plein jour", "r": "Baisser le seuil de luminosité, en lux : au-dessus, le détecteur n'allume pas.", "sources": ["s14"]}
+        {"q": "La lumière s'allume en plein jour", "r": "Baisser le seuil de luminosité, en lux : au-dessus, le détecteur n'allume pas.", "sources": ["s14"]},
+        {"q": "Comment marche un télérupteur ?", "r": "Chaque appui sur un poussoir envoie une impulsion à la bobine, qui ouvre ou ferme le contact de la lampe. Les poussoirs sont tous branchés en parallèle.", "sources": ["s15", "s16"]}
       ],
       "sources": [
         {"id": "s1", "titre": "Combien de boutons-poussoirs sur un télérupteur ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/combien-de-bouton-poussoir-sur-un-telerupteur", "consulteLe": "2026-12-23"},
@@ -1220,9 +1221,11 @@
         {"id": "s11", "titre": "Comment brancher un télérupteur ?", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/telerupteur-cablage", "consulteLe": "2026-12-23"},
         {"id": "s12", "titre": "Forum : détecteur de mouvement sur un va-et-vient (2016)", "editeur": "Futura", "url": "https://forums.futura-sciences.com/bricolage-decoration/749032-detecteur-de-mouvement-1-va-vients.html", "consulteLe": "2026-12-23"},
         {"id": "s13", "titre": "Télérupteur Acti9 iTL, fiche technique", "editeur": "Schneider Electric", "url": "https://res.cloudinary.com/afdb/raw/upload/s--0yyYXm3b--/v1/documents/240669_itl_telerupteur_acti9.pdf", "consulteLe": "2026-12-23"},
-        {"id": "s14", "titre": "Détecteur de présence, fiche technique 000000682 (2025)", "editeur": "Legrand", "url": "https://assets.legrand.com/pim/NP-FT-GT/000000682_FR-01.pdf", "consulteLe": "2026-12-23"}
+        {"id": "s14", "titre": "Détecteur de présence, fiche technique 000000682 (2025)", "editeur": "Legrand", "url": "https://assets.legrand.com/pim/NP-FT-GT/000000682_FR-01.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s15", "titre": "Le télérupteur : fonctionnement et branchement", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/tableau-electrique-telerupteur-qu-est-ce-que-c-est", "consulteLe": "2026-12-29"},
+        {"id": "s16", "titre": "Quel est le rôle du télérupteur ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quel-est-le-role-du-telerupteur", "consulteLe": "2026-12-29"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-29"
     },
     {
       "id": "variateur-led",
@@ -1384,7 +1387,8 @@
         {"q": "Les photocellules sont obligatoires ?", "r": "Oui selon les notices lues, en fermeture automatique ou si le portail donne sur la voie publique. Les conseiller dans tous les cas.", "sources": ["s1"]},
         {"q": "Deux volets sur un seul interrupteur ?", "r": "Pas en direct avec des moteurs filaires : risque de dérèglement. Un module par volet.", "sources": ["s4", "s6"]},
         {"q": "Mon volet s'est arrêté et ne repart plus", "r": "Le moteur a peut-être chauffé : attendre quelques minutes. Sinon, vérifier l'alimentation et l'inverseur.", "sources": ["s4"]},
-        {"q": "Comment régler les fins de course ?", "r": "Ce sont les arrêts haut et bas. Selon le moteur : vis à clé Allen ou boutons sur la tête. Suivre sa notice.", "sources": ["s14", "s4"]}
+        {"q": "Comment régler les fins de course ?", "r": "Ce sont les arrêts haut et bas. Selon le moteur : vis à clé Allen ou boutons sur la tête. Suivre sa notice.", "sources": ["s14", "s4"]},
+        {"q": "Volet bloqué, je vérifie quoi avant de changer le moteur ?", "r": "Lames ou glissières coincées, tablier décroché du tube, alimentation du moteur, puis fins de course. Si tout est bon, le moteur est sans doute en panne.", "sources": ["s19"]}
       ],
       "sources": [
         {"id": "s1", "titre": "Notice de motorisation de portail battant SGS 201/501/601", "editeur": "Somfy", "url": "https://service.somfy.com/downloads/fr_v5/noticesgs_501_601.pdf", "consulteLe": "2026-12-23"},
@@ -1404,9 +1408,10 @@
         {"id": "s15", "titre": "Sécurité : piscines et portes automatiques de garage", "editeur": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr/politiques-publiques/securite-face-aux-accidents-vie-courante-piscines-portes-automatiques-garage", "consulteLe": "2026-12-23"},
         {"id": "s16", "titre": "Les portes automatiques de garage en copropriété", "editeur": "INC", "url": "https://www.inc-conso.fr/sites/default/files/conseil_615_t5-portes_auto_garage.pdf", "consulteLe": "2026-12-23"},
         {"id": "s17", "titre": "Règlement de voirie départementale (novembre 2023)", "editeur": "Département de la Somme", "url": "https://www.somme.fr/wp-content/uploads/Services/Routes-et-deplacements/Le-reseau-routier/Reglement_de_voirie_novembre2023_organized.pdf", "consulteLe": "2026-12-23"},
-        {"id": "s18", "titre": "Règlement de voirie", "editeur": "Département des Hautes-Alpes", "url": "https://www.hautes-alpes.fr/app/uploads/2023/12/Reglement-de-voirie.pdf", "consulteLe": "2026-12-23"}
+        {"id": "s18", "titre": "Règlement de voirie", "editeur": "Département des Hautes-Alpes", "url": "https://www.hautes-alpes.fr/app/uploads/2023/12/Reglement-de-voirie.pdf", "consulteLe": "2026-12-23"},
+        {"id": "s19", "titre": "Dépanner un moteur de volet roulant à commande filaire", "editeur": "Somfy", "url": "https://forum.somfy.fr/questions/2016468-faq-depanner-moteur-volet-roulant-commande-filaire", "consulteLe": "2026-12-29"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-29"
     },
     {
       "id": "volumes-salle-bains",

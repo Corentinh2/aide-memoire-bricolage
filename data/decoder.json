@@ -1,0 +1,455 @@
+{
+ "produits": [
+  {
+   "id": "perforateur",
+   "titre": "Perforateur",
+   "regarder": "Les joules d'abord, puis le poids.",
+   "lignes": [
+    {
+     "mot": "Joules (J)",
+     "sens": "Force de chaque frappe",
+     "repere": "Environ 3 J pour un particulier, 8,8 J sur un gros SDS-max"
+    },
+    {
+     "mot": "SDS-plus, SDS-max",
+     "sens": "Forme de la queue du foret",
+     "repere": "Pas interchangeables"
+    },
+    {
+     "mot": "Ø maxi dans le béton",
+     "sens": "Plus gros trou possible",
+     "repere": "Exemple : 24 mm sur un SDS-plus"
+    },
+    {
+     "mot": "Watts (W)",
+     "sens": "Courant consommé",
+     "repere": "Ne suffit pas pour comparer deux modèles"
+    }
+   ],
+   "fiches": [
+    "perceuse-visseuse-perforateur"
+   ]
+  },
+  {
+   "id": "visseuse",
+   "titre": "Perceuse-visseuse",
+   "regarder": "Les Nm pour la force, les Ah pour l'autonomie.",
+   "lignes": [
+    {
+     "mot": "Newton-mètre (Nm)",
+     "sens": "Force de serrage",
+     "repere": "Jusqu'à 80 Nm. Visseuses à chocs 12 V comparées : 105 à 147 Nm"
+    },
+    {
+     "mot": "Volts (V)",
+     "sens": "Famille d'outils",
+     "repere": "12 V compact, 18 V polyvalent"
+    },
+    {
+     "mot": "Percussion",
+     "sens": "Frappe légère",
+     "repere": "Brique et béton tendre, pas le béton dur"
+    }
+   ],
+   "fiches": [
+    "perceuse-visseuse-perforateur",
+    "batteries-outils"
+   ]
+  },
+  {
+   "id": "batterie",
+   "titre": "Batterie d'outil",
+   "regarder": "La marque et la gamme avant tout.",
+   "lignes": [
+    {
+     "mot": "Volts (V)",
+     "sens": "Famille d'outils",
+     "repere": "12, 18 ou 36 V"
+    },
+    {
+     "mot": "Ampères-heures (Ah)",
+     "sens": "Réserve d'énergie",
+     "repere": "2 à 2,5 Ah : petits travaux. 4 Ah et plus : poncer, scier, meuler"
+    },
+    {
+     "mot": "Wattheures (Wh)",
+     "sens": "Volts × Ah",
+     "repere": "18 V et 4 Ah = 72 Wh. Avion : libre sous 100 Wh, en cabine"
+    }
+   ],
+   "fiches": [
+    "batteries-outils"
+   ]
+  },
+  {
+   "id": "haute-pression",
+   "titre": "Nettoyeur haute pression",
+   "regarder": "Pression de service et débit, ensemble.",
+   "lignes": [
+    {
+     "mot": "Bars",
+     "sens": "Force qui décolle la saleté",
+     "repere": "100 à 120 : occasionnel. 130 à 140 : régulier"
+    },
+    {
+     "mot": "Pression maximale",
+     "sens": "Pic, pas l'usage réel",
+     "repere": "Comparer plutôt la pression de service"
+    },
+    {
+     "mot": "Litres par heure",
+     "sens": "Débit qui rince",
+     "repere": "Plus il est élevé, plus on va vite"
+    },
+    {
+     "mot": "Température d'entrée",
+     "sens": "Eau acceptée",
+     "repere": "Beaucoup s'arrêtent à 40 °C"
+    }
+   ],
+   "fiches": [
+    "nettoyeur-haute-pression"
+   ]
+  },
+  {
+   "id": "compresseur",
+   "titre": "Compresseur",
+   "regarder": "Le débit restitué, pas les litres de cuve.",
+   "lignes": [
+    {
+     "mot": "Débit restitué (L/min)",
+     "sens": "Air qui sort vraiment",
+     "repere": "Besoin de l'outil + 30 %"
+    },
+    {
+     "mot": "Débit aspiré (L/min)",
+     "sens": "Gros chiffre du carton",
+     "repere": "Bien plus haut que l'air réel"
+    },
+    {
+     "mot": "Cuve (L)",
+     "sens": "Réserve d'air",
+     "repere": "6 à 24 L : gonfler. 50 L : agrafer, peindre. 100 L et plus : poncer, sabler"
+    },
+    {
+     "mot": "dB(A)",
+     "sens": "Bruit",
+     "repere": "Environ 69 : silencieux. 80 à 85 : à courroie"
+    }
+   ],
+   "fiches": [
+    "choisir-compresseur"
+   ]
+  },
+  {
+   "id": "laser",
+   "titre": "Niveau laser",
+   "regarder": "La précision par mètre et la portée.",
+   "lignes": [
+    {
+     "mot": "± 0,3 mm/m",
+     "sens": "Écart possible par mètre",
+     "repere": "3 mm au bout de 10 m"
+    },
+    {
+     "mot": "Portée (m)",
+     "sens": "Distance où le trait se voit",
+     "repere": "Exemple : 12 m sur un modèle simple"
+    },
+    {
+     "mot": "Vert, rouge",
+     "sens": "Couleur du trait",
+     "repere": "Vert : pièce lumineuse. Rouge : moins cher"
+    },
+    {
+     "mot": "Cellule",
+     "sens": "Trouve le trait en plein soleil",
+     "repere": "Indispensable dehors, de jour"
+    },
+    {
+     "mot": "Classe laser",
+     "sens": "Danger pour les yeux",
+     "repere": "Ne jamais regarder le faisceau"
+    }
+   ],
+   "fiches": [
+    "niveau-laser"
+   ]
+  },
+  {
+   "id": "disque",
+   "titre": "Disque de meuleuse",
+   "regarder": "La matière, le diamètre, puis la date.",
+   "lignes": [
+    {
+     "mot": "Diamètre (mm)",
+     "sens": "Taille du disque",
+     "repere": "Jamais plus grand que celui de la machine"
+    },
+    {
+     "mot": "tr/min",
+     "sens": "Vitesse maximale du disque",
+     "repere": "Au moins égale à celle de la meuleuse"
+    },
+    {
+     "mot": "V01, V04, V07, V10",
+     "sens": "Trimestre et année limite",
+     "repere": "Périmé : à jeter"
+    },
+    {
+     "mot": "Épaisseur",
+     "sens": "Couper ou ébarber",
+     "repere": "Jusqu'à 3 mm : couper. 4 mm et plus : ébarber"
+    },
+    {
+     "mot": "Inox",
+     "sens": "Sans fer",
+     "repere": "Ne laisse pas de rouille sur l'inox"
+    }
+   ],
+   "fiches": [
+    "disques-meuleuse"
+   ]
+  },
+  {
+   "id": "ampoule",
+   "titre": "Ampoule LED",
+   "regarder": "Le culot, puis les lumens, puis les kelvins.",
+   "lignes": [
+    {
+     "mot": "Lumens (lm)",
+     "sens": "Quantité de lumière",
+     "repere": "806 lm = ancienne 60 W. 1 521 lm = ancienne 100 W"
+    },
+    {
+     "mot": "Kelvins (K)",
+     "sens": "Couleur de la lumière",
+     "repere": "2 700 K : chaude. 4 000 K : blanc neutre"
+    },
+    {
+     "mot": "IRC",
+     "sens": "Couleurs fidèles",
+     "repere": "80 au moins à la maison"
+    },
+    {
+     "mot": "Dimmable",
+     "sens": "Accepte un variateur",
+     "repere": "Sinon, elle clignote ou s'abîme"
+    },
+    {
+     "mot": "Classe A à G",
+     "sens": "Étiquette énergie",
+     "repere": "E ou F n'est pas mauvais : l'échelle est sévère"
+    }
+   ],
+   "fiches": [
+    "ampoules-led",
+    "variateur-led"
+   ]
+  },
+  {
+   "id": "radiateur",
+   "titre": "Radiateur électrique",
+   "regarder": "La puissance, puis la régulation.",
+   "lignes": [
+    {
+     "mot": "Watts (W)",
+     "sens": "Puissance de chauffe",
+     "repere": "À calculer selon la pièce et l'isolation"
+    },
+    {
+     "mot": "Étoiles NF",
+     "sens": "Qualité de la régulation",
+     "repere": "De 1 à 3 étoiles"
+    },
+    {
+     "mot": "Œil",
+     "sens": "Détecteur de présence et de fenêtre ouverte",
+     "repere": "3 étoiles œil : le plus haut niveau"
+    },
+    {
+     "mot": "Thermostat",
+     "sens": "Précision du réglage",
+     "repere": "Électronique : 0,5 °C. Mécanique : environ 2 °C de marge"
+    },
+    {
+     "mot": "Fil pilote",
+     "sens": "Commande depuis un programmateur",
+     "repere": "À isoler s'il ne sert pas"
+    }
+   ],
+   "fiches": [
+    "inertie-double-coeur",
+    "puissance-radiateur-electrique",
+    "fil-pilote-raccordement"
+   ]
+  },
+  {
+   "id": "mitigeur",
+   "titre": "Mitigeur",
+   "regarder": "Le trou ou l'écart entre les arrivées.",
+   "lignes": [
+    {
+     "mot": "Ø 35 mm",
+     "sens": "Trou dans l'évier ou le lavabo",
+     "repere": "Taille la plus courante"
+    },
+    {
+     "mot": "Entraxe 150 mm",
+     "sens": "Écart entre les deux arrivées au mur",
+     "repere": "Certaines douches : 120 mm"
+    },
+    {
+     "mot": "E (écoulement)",
+     "sens": "Débit",
+     "repere": "Plus grand = plus d'eau, donc pas plus économe"
+    },
+    {
+     "mot": "A (acoustique)",
+     "sens": "Bruit",
+     "repere": "Plus grand = plus silencieux"
+    },
+    {
+     "mot": "C et U",
+     "sens": "Confort et usure",
+     "repere": "Lettres du classement ECAU"
+    }
+   ],
+   "fiches": [
+    "remplacer-mitigeur"
+   ]
+  },
+  {
+   "id": "chauffe-eau",
+   "titre": "Chauffe-eau électrique",
+   "regarder": "Les litres, puis la résistance.",
+   "lignes": [
+    {
+     "mot": "Litres (L)",
+     "sens": "Réserve d'eau chaude",
+     "repere": "100 à 150 L : 2 à 3 personnes. 150 à 200 L : 3 à 4. 200 à 250 L : 4 à 5"
+    },
+    {
+     "mot": "Stéatite",
+     "sens": "Résistance dans un fourreau",
+     "repere": "Eau calcaire. Se change sans vidange"
+    },
+    {
+     "mot": "Blindée",
+     "sens": "Résistance dans l'eau",
+     "repere": "Moins chère, mais s'entartre"
+    },
+    {
+     "mot": "ACI",
+     "sens": "Protection contre la rouille",
+     "repere": "ACI hybride : tous les types d'eau"
+    },
+    {
+     "mot": "Horizontal",
+     "sens": "Couché",
+     "repere": "Prendre 50 L de plus"
+    }
+   ],
+   "fiches": [
+    "choisir-chauffe-eau"
+   ]
+  },
+  {
+   "id": "boulon",
+   "titre": "Vis et boulons",
+   "regarder": "La matière dehors, la classe pour la force.",
+   "lignes": [
+    {
+     "mot": "A2",
+     "sens": "Inox courant",
+     "repere": "Dehors, loin de la mer"
+    },
+    {
+     "mot": "A4",
+     "sens": "Inox plus résistant",
+     "repere": "À moins d'un kilomètre de la mer"
+    },
+    {
+     "mot": "8.8, 10.9",
+     "sens": "Acier à haute résistance",
+     "repere": "10.9 est plus fort que 8.8"
+    },
+    {
+     "mot": "A2-70, A4-80",
+     "sens": "Inox et sa résistance",
+     "repere": "A2-70 est moins fort que 8.8"
+    },
+    {
+     "mot": "M8 × 1,25",
+     "sens": "Diamètre et pas",
+     "repere": "1,25 mm : pas standard du M8"
+    }
+   ],
+   "fiches": [
+    "boulons-inox",
+    "fixation-exterieure"
+   ]
+  },
+  {
+   "id": "colle",
+   "titre": "Colle et mastic",
+   "regarder": "Où ça va : sec, humide ou dehors.",
+   "lignes": [
+    {
+     "mot": "D3",
+     "sens": "Colle à bois pour pièce humide",
+     "repere": "Dedans, ou dehors à l'abri"
+    },
+    {
+     "mot": "D4",
+     "sens": "Colle à bois pour dehors",
+     "repere": "Avec une finition par-dessus"
+    },
+    {
+     "mot": "Acétique",
+     "sens": "Silicone à odeur de vinaigre",
+     "repere": "Verre et carrelage, jamais le marbre"
+    },
+    {
+     "mot": "Neutre",
+     "sens": "Silicone sans odeur de vinaigre",
+     "repere": "Accepte plus de matériaux"
+    },
+    {
+     "mot": "SNJF : F, G, S",
+     "sens": "Façade, vitrage, sanitaire",
+     "repere": "E : élastique. P : plastique"
+    }
+   ],
+   "fiches": [
+    "choisir-colle",
+    "choisir-mastic"
+   ]
+  },
+  {
+   "id": "rallonge",
+   "titre": "Rallonge et multiprise",
+   "regarder": "Les watts écrits dessus.",
+   "lignes": [
+    {
+     "mot": "3 500 W",
+     "sens": "Total à ne pas dépasser",
+     "repere": "Parfois moins : lire l'étiquette"
+    },
+    {
+     "mot": "Deux puissances",
+     "sens": "Déroulé, puis enroulé",
+     "repere": "Exemple : 3 500 W déroulé, 1 000 W enroulé"
+    },
+    {
+     "mot": "IP44",
+     "sens": "Résiste à la pluie",
+     "repere": "Pour l'extérieur"
+    }
+   ],
+   "fiches": [
+    "rallonge-multiprise"
+   ]
+  }
+ ]
+}
