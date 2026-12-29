@@ -1,6 +1,29 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-29-radiateurs",
+   "date": "2026-12-29",
+   "titre": "Radiateurs électriques : tout comparer",
+   "points": [
+    "Nouvelle fiche : inertie sèche, fluide ou double cœur.",
+    "6 tableaux : types, matières, pièces idéales et vraies économies."
+   ],
+   "liens": [
+    [
+     "#/repere/types-radiateurs",
+     "Comparer les types"
+    ],
+    [
+     "#/repere/radiateur-par-piece",
+     "Choisir selon la pièce"
+    ],
+    [
+     "#/repere/economies-radiateur",
+     "Voir les économies"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-29-va-et-vient",
    "date": "2026-12-29",
    "titre": "Va-et-vient : le second montage",

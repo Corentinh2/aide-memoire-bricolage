@@ -67,6 +67,7 @@
           { "t": "Le sol chauffant", "fiche": "plancher-chauffant" } ] },
         { "t": "Radiateurs électriques", "q": "Que veut le client ?", "choix": [
           { "t": "En acheter un", "fiche": "choisir-radiateur-electrique" },
+          { "t": "Comparer inertie et double cœur", "fiche": "inertie-double-coeur" },
           { "t": "Connaître la puissance", "fiche": "puissance-radiateur-electrique" },
           { "t": "Le brancher, fil noir", "fiche": "fil-pilote-raccordement" },
           { "t": "Pour la salle de bains", "fiche": "chauffage-salle-de-bains" } ] },

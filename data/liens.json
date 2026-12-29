@@ -56,7 +56,13 @@
    "arrivee-air-poele",
    "poele-buches"
   ],
+  "inertie-double-coeur": [
+   "choisir-radiateur-electrique",
+   "puissance-radiateur-electrique",
+   "thermostat-programmation"
+  ],
   "choisir-radiateur-electrique": [
+   "inertie-double-coeur",
    "puissance-radiateur-electrique",
    "fil-pilote-raccordement",
    "thermostat-programmation"

@@ -831,7 +831,7 @@
       "professionnel": ["Création d'un circuit ou travaux au tableau", "Fils anciens ou absence de terre", "Disjoncteur qui saute avec les radiateurs"],
       "faq": [
         {"q": "Inertie sèche ou fluide ?", "r": "Sèche : sans entretien et durable. Fluide : diffusion progressive, suivi possible à long terme.", "sources": ["s1"]},
-        {"q": "Lequel consomme le moins ?", "r": "À température égale, l'écart vient surtout du réglage et de la programmation.", "sources": ["s1"]},
+        {"q": "Lequel consomme le moins ?", "r": "L'écart entre les types est faible. Il vient surtout du réglage, du thermostat et de la programmation.", "sources": ["s1", "s9"]},
         {"q": "Je peux remplacer mon vieux convecteur moi-même ?", "r": "Oui, sur une ligne dédiée en bon état. Couper au tableau, puis vérifier l'absence de tension entre tous les fils, fil pilote compris. Installation ancienne ou couleurs de fils différentes : électricien.", "sources": ["s8"]},
         {"q": "Le rayonnant est mauvais pour la santé ?", "r": "Nous n'avons trouvé aucun avis officiel sur les panneaux rayonnants de maison. Ne pas affirmer qu'ils sont dangereux, ni qu'ils sont sans aucun effet.", "aVerifier": true}
       ],
@@ -843,9 +843,93 @@
         {"id": "s5", "titre": "Fil pilote : fonctionnement et branchement (octobre 2026)", "editeur": "Installation-rénovation électrique", "url": "https://www.installation-renovation-electrique.com/installation-electrique/chauffage-electrique/fil-pilote-fonctionnement-ordres-branchement/", "consulteLe": "2026-12-23"},
         {"id": "s6", "titre": "Les bons gestes de chauffage", "editeur": "France Rénov'", "url": "https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage", "consulteLe": "2026-12-23"},
         {"id": "s7", "titre": "Calcul de puissance d'un radiateur électrique (novembre 2026)", "editeur": "IZI by EDF", "url": "https://izi-by-edf.fr/blog/calcul-puissance-radiateur-electrique", "consulteLe": "2026-12-23"},
-        {"id": "s8", "titre": "Comment brancher un radiateur électrique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/utiliser/comment-brancher-un-radiateur-electrique", "consulteLe": "2026-12-23"}
+        {"id": "s8", "titre": "Comment brancher un radiateur électrique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/faq/radiateur/utiliser/comment-brancher-un-radiateur-electrique", "consulteLe": "2026-12-23"},
+        {"id": "s9", "titre": "Comment choisir un radiateur électrique, guide d'achat", "editeur": "Que Choisir Ensemble", "url": "https://www.quechoisir.org/guide-d-achat-radiateurs-electriques-n84447/", "consulteLe": "2026-12-29"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-29"
+    },
+    {
+      "id": "inertie-double-coeur",
+      "titre": "Inertie sèche, fluide ou double cœur",
+      "sousCategorie": "radiateurs-electriques",
+      "motsCles": ["inertie sèche", "inertie fluide", "fluide caloporteur", "double cœur de chauffe", "façade chauffante", "film chauffant", "fonte", "céramique", "stéatite", "pierre de lave", "aluminium"],
+      "synonymes": ["radiateur en pierre", "double corps de chauffe", "radiateur en fonte électrique", "quelle pierre pour un radiateur", "remplacer un grille-pain", "chaleur douce", "économies radiateur"],
+      "avertissement": "tableau-electrique",
+      "reponse": "Pièce à vivre : double cœur, ou inertie sèche en fonte. Chambre : inertie simple, sèche ou fluide, allumée en avance.",
+      "reponseSources": ["s1", "s4"],
+      "questionsClient": [
+        "Quelle pièce, et combien d'heures par jour ?",
+        "Horaires réguliers, ou jamais les mêmes ?",
+        "Quel appareil aujourd'hui, avec quel thermostat ?",
+        "Mur en béton, brique ou plaque de plâtre ?",
+        "Que cherche-t-il : confort, rapidité ou facture plus basse ?",
+        "Logement bien isolé ou non ?"
+      ],
+      "solution": {
+        "courante": {"texte": "Salon ou séjour : double cœur. La façade chauffe vite, puis le cœur en fonte ou en aluminium garde une chaleur stable.", "sources": ["s1", "s3"]},
+        "alternatives": [
+          {"cas": "Chambre", "texte": "Inertie simple, à allumer un peu avant.", "sources": ["s1"]},
+          {"cas": "Pièce à vivre, horaires réguliers", "texte": "Inertie sèche en fonte, ou inertie fluide.", "sources": ["s4", "s5"]},
+          {"cas": "Horaires irréguliers", "texte": "Cœur en aluminium ou double cœur : plus réactifs.", "sources": ["s4", "s6"]},
+          {"cas": "Entrée, couloir, bureau", "texte": "Panneau rayonnant : l'inertie n'a pas le temps de servir.", "sources": ["s1", "s2"]}
+        ]
+      },
+      "regles": {
+        "obligatoire": [],
+        "norme": [
+          {"texte": "Marque NF Électricité Performance : de 1 à 3 étoiles, puis 3 étoiles œil. L'œil demande un détecteur de présence et de fenêtre ouverte.", "sources": ["s7"]}
+        ],
+        "conseil": [
+          {"texte": "Le type de radiateur change peu la consommation : il change surtout le confort.", "sources": ["s1"]},
+          {"texte": "1 °C de moins : environ 7 % d'économie. Thermostat programmable : jusqu'à 15 % du chauffage.", "sources": ["s8"]},
+          {"texte": "Plus la matière est dense, plus elle chauffe lentement et plus elle garde la chaleur.", "sources": ["s4"]},
+          {"texte": "Céramique : chauffe plus vite que la fonte, mais garde la chaleur moins longtemps.", "sources": ["s12", "s10"]},
+          {"texte": "Stéatite, granit, marbre : lourds, avec une bonne réserve de chaleur.", "sources": ["s13"]},
+          {"texte": "L'appareil chauffe aussi par l'arrière : il vaut mieux un mur isolé.", "sources": ["s1"]}
+        ]
+      },
+      "complements": [
+        "Chevilles adaptées au mur et au poids",
+        "Programmateur ou module fil pilote",
+        "Sortie de câble",
+        "Détecteur de métaux et de câbles"
+      ],
+      "erreurs": [
+        {"texte": "Promettre 30 à 50 % d'économie grâce à l'inertie : aucune étude publique trouvée ne le montre.", "sources": ["s1", "s9"]},
+        {"texte": "Croire que l'inertie chauffe gratuitement une fois éteinte : elle rend la chaleur déjà payée au démarrage.", "sources": ["s1"]},
+        {"texte": "Choisir la pierre avant de regarder la puissance et le thermostat."},
+        {"texte": "Fixer un modèle lourd sur du placo avec les anciennes chevilles.", "danger": true}
+      ],
+      "professionnel": [
+        "Création d'un circuit ou travaux au tableau",
+        "Fils anciens ou absence de terre",
+        "Fuite sur un radiateur à fluide : le couper et le remplacer ou le faire réparer"
+      ],
+      "faq": [
+        {"q": "Je vais économiser combien en remplaçant mes grille-pain ?", "r": "Rien de promis avec le type seul. Le gain vient du thermostat plus précis et de la programmation : jusqu'à 15 % du chauffage, c'est un maximum.", "sources": ["s1", "s8"]},
+        {"q": "C'est quoi, un grille-pain ?", "r": "Le surnom des vieux convecteurs : ils chauffent l'air. Le panneau rayonnant est différent, il a des alvéoles en façade et chauffe par rayonnement.", "sources": ["s1", "s2"]},
+        {"q": "Quelle est la meilleure pierre ?", "r": "Aucune mesure indépendante trouvée pour les classer. Les vendeurs s'accordent surtout sur ceci : dense veut dire lent, mais chaud plus longtemps.", "sources": ["s4", "s10"], "aVerifier": true},
+        {"q": "Il reste chaud combien de temps une fois éteint ?", "r": "Un fabricant annonce quelques minutes, même avec de la fonte. Ce n'est pas un chauffage pour toute la nuit.", "sources": ["s4", "s6"]},
+        {"q": "Le fluide, ça peut fuir ?", "r": "Oui, mais c'est rare. Il n'y a pas ce risque en inertie sèche.", "sources": ["s5"]},
+        {"q": "Façade chauffante et film chauffant, c'est pareil ?", "r": "Le film est la pièce qui chauffe, collée derrière la façade. Avec un cœur à inertie en plus, c'est un double cœur.", "sources": ["s3", "s11"]},
+        {"q": "Et un film chauffant sans cœur à inertie ?", "r": "Il devrait se comporter comme un panneau rayonnant : rapide, mais vite froid. Regarder la fiche du modèle.", "aVerifier": true}
+      ],
+      "sources": [
+        {"id": "s1", "titre": "Comment choisir un radiateur électrique, guide d'achat", "editeur": "Que Choisir Ensemble", "url": "https://www.quechoisir.org/guide-d-achat-radiateurs-electriques-n84447/", "consulteLe": "2026-12-29"},
+        {"id": "s2", "titre": "Tout ce qu'il faut savoir sur les radiateurs électriques", "editeur": "Que Choisir Ensemble", "url": "https://www.quechoisir.org/conseils-comment-se-chauffer-tout-ce-qu-il-faut-savoir-sur-les-radiateurs-electriques-n174014/", "consulteLe": "2026-12-29"},
+        {"id": "s3", "titre": "Radiateur double corps de chauffe", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/radiateur-double-corps-de-chauffe-un-mix-des-technologies-pour-de-meilleures-performances-de-chauffage", "consulteLe": "2026-12-29"},
+        {"id": "s4", "titre": "Radiateur à inertie sèche ou fluide caloporteur ?", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/quel-radiateur-choisir-radiateur-inertie-seche-ou-fluide-caloporteur", "consulteLe": "2026-12-29"},
+        {"id": "s5", "titre": "Inertie sèche ou inertie fluide : comment choisir ?", "editeur": "IZI by EDF", "url": "https://www.izi-by-edf-renov.fr/blog/radiateur-inertie-seche-fluide", "consulteLe": "2026-12-29"},
+        {"id": "s6", "titre": "Radiateur chaleur douce : aluminium, fonte et fluide", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/quelles-differences-entre-la-technologie-de-radiateur-chaleur-douce-aluminium-fonte-et-fluide-caloporteur", "consulteLe": "2026-12-29"},
+        {"id": "s7", "titre": "Cahier des charges 103-13 des appareils de chauffage (mai 2018)", "editeur": "LCIE Bureau Veritas", "url": "https://www.lcie.fr/medias/cdc_103-13f_appareils_de_chauffage_des_locaux_%C3%A0_action_directe_2018_05_version_francaise.pdf", "consulteLe": "2026-12-29"},
+        {"id": "s8", "titre": "Pourquoi passer au thermostat programmable ? (septembre 2022)", "editeur": "ADEME", "url": "https://librairie.ademe.fr/ged/7341/transcription-infographie-thermostat-programmable.pdf", "consulteLe": "2026-12-29"},
+        {"id": "s9", "titre": "Radiateur grille-pain : faut-il le changer ?", "editeur": "Selectra", "url": "https://selectra.info/energie/actualites/marche/radiateur-grille-pain-faut-il-le-changer", "consulteLe": "2026-12-29"},
+        {"id": "s10", "titre": "Quel corps de chauffe choisir pour mes radiateurs ?", "editeur": "IZI by EDF", "url": "https://www.izi-by-edf.fr/blog/radiateur-corps-chauffe-materiaux", "consulteLe": "2026-12-29"},
+        {"id": "s11", "titre": "Radiateur à inertie sèche ou fluide : comment faire son choix ?", "editeur": "Choisir.com", "url": "https://www.choisir.com/energie/articles/137157/radiateur-a-inertie-seche-ou-fluide-comment-faire-son-choix", "consulteLe": "2026-12-29"},
+        {"id": "s12", "titre": "Radiateur à inertie : fonte ou céramique ?", "editeur": "Thermor", "url": "https://www.thermor.fr/nos-conseils/radiateur-fonte-ou-ceramique", "consulteLe": "2026-12-29"},
+        {"id": "s13", "titre": "Les différentes matières de radiateurs", "editeur": "Espace Aubade", "url": "https://www.espace-aubade.fr/blog/chauffage/les-differentes-matieres-de-radiateurs-150127.html", "consulteLe": "2026-12-29"}
+      ],
+      "verifieLe": "2026-12-29"
     },
     {
       "id": "puissance-radiateur-electrique",

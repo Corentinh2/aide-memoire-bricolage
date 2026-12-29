@@ -1,6 +1,102 @@
 {
  "tableaux": [
   {
+   "id": "radiateur-par-piece",
+   "titre": "Quel radiateur électrique pour quelle pièce",
+   "motsCles": [
+    "inertie",
+    "rayonnant",
+    "chambre",
+    "salon",
+    "double cœur"
+   ],
+   "colonnes": [
+    "Pièce",
+    "Radiateur conseillé"
+   ],
+   "lignes": [
+    [
+     "Salon, séjour",
+     "Double cœur, ou inertie sèche en fonte"
+    ],
+    [
+     "Cuisine ouverte",
+     "Double cœur"
+    ],
+    [
+     "Chambre",
+     "Inertie simple, allumée en avance"
+    ],
+    [
+     "Chambre d'amis, bureau",
+     "Panneau rayonnant"
+    ],
+    [
+     "Entrée, couloir",
+     "Panneau rayonnant"
+    ],
+    [
+     "Horaires irréguliers",
+     "Double cœur, ou cœur en aluminium"
+    ],
+    [
+     "Salle de bains",
+     "Sèche-serviettes, selon les volumes"
+    ]
+   ],
+   "note": "Vérifier la puissance avant le type.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique",
+    "puissance-radiateur-electrique",
+    "chauffage-salle-de-bains"
+   ]
+  },
+  {
+   "id": "economies-radiateur",
+   "titre": "Radiateur électrique : les vraies économies",
+   "motsCles": [
+    "consommation",
+    "facture",
+    "grille-pain",
+    "inertie",
+    "rayonnant",
+    "convecteur"
+   ],
+   "colonnes": [
+    "Ce qu'on change",
+    "Économie"
+   ],
+   "lignes": [
+    [
+     "Rayonnant ou convecteur remplacé par de l'inertie, même réglage",
+     "Faible"
+    ],
+    [
+     "1 °C de moins",
+     "Environ 7 %"
+    ],
+    [
+     "Thermostat programmable",
+     "Jusqu'à 15 % du chauffage"
+    ],
+    [
+     "Détecteur de présence ou de fenêtre",
+     "Légère"
+    ],
+    [
+     "Isolation du logement",
+     "Souvent plus utile que changer de radiateur"
+    ]
+   ],
+   "note": "Ces chiffres ne s'additionnent pas. 15 % est un maximum. L'inertie seule ne garantit aucun pourcentage.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique",
+    "thermostat-programmation"
+   ]
+  },
+  {
    "id": "fils",
    "titre": "Fils et disjoncteurs",
    "motsCles": [
@@ -404,6 +500,214 @@
   }
  ],
  "comparatifs": [
+  {
+   "id": "types-radiateurs",
+   "titre": "Les 5 types de radiateur électrique",
+   "motsCles": [
+    "convecteur",
+    "grille-pain",
+    "rayonnant",
+    "inertie",
+    "fluide",
+    "double cœur"
+   ],
+   "colonnes": [
+    "Type",
+    "Points forts",
+    "Limites"
+   ],
+   "lignes": [
+    [
+     "Convecteur, dit grille-pain",
+     "Rapide, petit, léger",
+     "Chaleur en hauteur, vite froid"
+    ],
+    [
+     "Panneau rayonnant",
+     "Rapide, plus agréable",
+     "Vite froid une fois coupé"
+    ],
+    [
+     "Inertie fluide",
+     "Chaleur douce, bien répartie",
+     "Fuite possible, mais rare"
+    ],
+    [
+     "Inertie sèche",
+     "Chaleur douce et stable",
+     "Lente à chauffer, lourde"
+    ],
+    [
+     "Double cœur",
+     "Rapide, puis stable",
+     "Lourd, plus cher à l'achat"
+    ]
+   ],
+   "choix": "Pièce à vivre : double cœur ou inertie. Pièce de passage : rayonnant.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique"
+   ]
+  },
+  {
+   "id": "inertie-seche-fluide",
+   "titre": "Inertie sèche ou fluide",
+   "motsCles": [
+    "fluide caloporteur",
+    "fonte",
+    "huile",
+    "glycol"
+   ],
+   "colonnes": [
+    "",
+    "Sèche",
+    "Fluide"
+   ],
+   "lignes": [
+    [
+     "Cœur",
+     "Fonte, alu, céramique, pierre",
+     "Eau avec glycol, ou huile"
+    ],
+    [
+     "Montée en chaleur",
+     "Lente (alu : rapide)",
+     "Un peu plus rapide"
+    ],
+    [
+     "Garde la chaleur",
+     "Plus longtemps (sauf alu)",
+     "Moins longtemps"
+    ],
+    [
+     "Répartition",
+     "Selon le modèle",
+     "Bien répartie sur la façade"
+    ],
+    [
+     "Fuite",
+     "Aucun risque",
+     "Rare, mais possible"
+    ],
+    [
+     "Pièces",
+     "Salon, séjour",
+     "Chambre, pièce à vivre"
+    ]
+   ],
+   "choix": "Salon occupé longtemps : sèche. Chambre : fluide ou sèche, les deux vont bien.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique"
+   ]
+  },
+  {
+   "id": "coeurs-de-chauffe",
+   "titre": "Fonte, alu, céramique ou pierre",
+   "motsCles": [
+    "stéatite",
+    "pierre de lave",
+    "granit",
+    "marbre",
+    "cœur de chauffe",
+    "inertie sèche"
+   ],
+   "colonnes": [
+    "Cœur",
+    "Chauffe",
+    "Garde la chaleur"
+   ],
+   "lignes": [
+    [
+     "Aluminium",
+     "Très vite",
+     "Peu"
+    ],
+    [
+     "Céramique",
+     "Vite",
+     "Moins que la fonte"
+    ],
+    [
+     "Fonte",
+     "Lentement",
+     "Bien"
+    ],
+    [
+     "Pierre de lave",
+     "Plus vite que la stéatite",
+     "Bien"
+    ],
+    [
+     "Stéatite",
+     "Lentement",
+     "Bien"
+    ],
+    [
+     "Granit, marbre",
+     "Comme la fonte",
+     "Comme la fonte"
+    ]
+   ],
+   "choix": "Horaires irréguliers : alu ou céramique. Pièce chauffée longtemps : fonte ou pierre.",
+   "note": "Tendances données par des fabricants et des vendeurs, pas des mesures. La matière ne change pas le rendement.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique"
+   ]
+  },
+  {
+   "id": "inertie-double-coeur-comparatif",
+   "titre": "Inertie simple ou double cœur",
+   "motsCles": [
+    "façade chauffante",
+    "film chauffant",
+    "double corps de chauffe"
+   ],
+   "colonnes": [
+    "",
+    "Inertie simple",
+    "Double cœur"
+   ],
+   "lignes": [
+    [
+     "Ce qui chauffe",
+     "Un cœur",
+     "Un cœur et une façade à film chauffant"
+    ],
+    [
+     "Au démarrage",
+     "Lent",
+     "Rapide, grâce à la façade"
+    ],
+    [
+     "Ensuite",
+     "Chaleur stable",
+     "Chaleur stable"
+    ],
+    [
+     "Facture",
+     "Presque la même",
+     "Presque la même"
+    ],
+    [
+     "Poids",
+     "Lourd",
+     "Lourd"
+    ],
+    [
+     "Pièce",
+     "Chambre, horaires réguliers",
+     "Salon, horaires variables"
+    ]
+   ],
+   "choix": "Besoin de chaleur vite, puis longtemps : double cœur. Sinon, l'inertie simple suffit.",
+   "note": "Double cœur et double corps de chauffe : c'est la même chose.",
+   "fiches": [
+    "inertie-double-coeur",
+    "choisir-radiateur-electrique"
+   ]
+  },
   {
    "id": "per-multicouche",
    "titre": "PER ou multicouche",
