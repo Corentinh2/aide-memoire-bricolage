@@ -1,6 +1,25 @@
 {
  "nouveautes": [
   {
+   "id": "2026-12-29-va-et-vient",
+   "date": "2026-12-29",
+   "titre": "Va-et-vient : le second montage",
+   "points": [
+    "Nouveau schéma à manipuler : la phase distribuée, avec une seule navette.",
+    "La fiche explique comment reconnaître les deux montages."
+   ],
+   "liens": [
+    [
+     "#/repere/phase-distribuee",
+     "Essayer la phase distribuée"
+    ],
+    [
+     "#/fiche/va-et-vient",
+     "Voir la fiche"
+    ]
+   ]
+  },
+  {
    "id": "2026-12-24-terrain",
    "date": "2026-12-24",
    "titre": "Règle, pannes, étiquettes et langues",

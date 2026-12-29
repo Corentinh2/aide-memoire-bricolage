@@ -1053,10 +1053,10 @@
       "id": "va-et-vient",
       "titre": "Interrupteur simple et va-et-vient",
       "sousCategorie": "commandes",
-      "motsCles": ["interrupteur", "va-et-vient", "navette", "phase", "retour lampe", "borne L", "permutateur", "sans fil"],
+      "motsCles": ["interrupteur", "va-et-vient", "navette", "phase", "retour lampe", "borne L", "permutateur", "sans fil", "phase distribuée", "voyant témoin"],
       "synonymes": ["interrupteur escalier", "allumer à deux endroits", "interrupteur 3 fils", "L 1 2", "ajouter un interrupteur", "interrupteur sans fil"],
       "avertissement": "tableau-electrique",
-      "reponse": "Interrupteur simple : 2 fils, sur L et 1. Va-et-vient : 3 fils par interrupteur, un sur L et les deux navettes sur 1 et 2.",
+      "reponse": "Interrupteur simple : 2 fils, sur L et 1. Va-et-vient classique : 3 fils par interrupteur, un sur L et les deux navettes sur 1 et 2.",
       "reponseSources": ["s1", "s2"],
       "questionsClient": [
         "Combien d'endroits doivent commander la lampe : 1, 2, 3 ou plus ?",
@@ -1071,6 +1071,7 @@
         "alternatives": [
           {"cas": "Un seul point de commande", "texte": "Le même mécanisme va-et-vient suffit : phase sur L, fil de la lampe sur 1.", "sources": ["s3", "s2"]},
           {"cas": "Deuxième commande sans tirer de fil", "texte": "Kit sans fil : un interrupteur câblé et une commande à pile. Le modèle lu marche sans neutre, à partir de 5 W.", "sources": ["s4"]},
+          {"cas": "Voyant témoin sur les deux interrupteurs", "texte": "Montage « phase distribuée » : phase sur 1 des deux, une navette de L à L, fil de la lampe sur 2 des deux. Neutre dans chaque boîte pour les voyants.", "sources": ["s14"]},
           {"cas": "Trois points de commande", "texte": "Un permutateur (4 navettes) entre deux va-et-vient, ou un télérupteur.", "sources": ["s5"]},
           {"cas": "Plus de trois points", "texte": "Télérupteur et boutons-poussoirs.", "sources": ["s5"]}
         ]
@@ -1099,7 +1100,8 @@
       "erreurs": [
         {"texte": "Couper seulement la lumière avec l'interrupteur : la phase reste présente. Couper au tableau.", "danger": true},
         {"texte": "Se fier à la couleur des fils : elle varie selon les installations.", "danger": true, "sources": ["s1"]},
-        {"texte": "Mettre une navette sur la borne L : la lampe ne répond plus bien des deux côtés."},
+        {"texte": "En montage classique, mettre une navette sur la borne L : la lampe ne répond plus bien des deux côtés."},
+        {"texte": "Croire que tous les va-et-vient sont câblés pareil : remettre chaque fil sur la borne où il était.", "sources": ["s1", "s14"]},
         {"texte": "Débrancher tous les fils sans photo ni repère.", "sources": ["s9"]},
         {"texte": "Acheter un va-et-vient pour remplacer un bouton-poussoir.", "sources": ["s11"]}
       ],
@@ -1110,8 +1112,10 @@
         "Les interrupteurs commandent plusieurs lampes et rien n'est repéré"
       ],
       "faq": [
-        {"q": "J'ai trois fils identiques, où va chacun ?", "r": "Courant coupé, repérer d'abord sur quelle borne est chaque fil de l'ancien interrupteur. Le fil de la borne L (phase ou retour de lampe) va sur L. Les deux autres, les navettes, vont sur 1 et 2.", "sources": ["s2", "s1"]},
-        {"q": "L'ordre des deux navettes compte ?", "r": "Non : les deux navettes peuvent s'échanger entre 1 et 2. Seule la borne L ne doit pas être confondue.", "sources": ["s13"]},
+        {"q": "J'ai trois fils identiques, où va chacun ?", "r": "Courant coupé, repérer d'abord sur quelle borne est chaque fil de l'ancien interrupteur, et le remettre sur la même. En montage classique, le fil de la borne L (phase ou retour de lampe) va sur L. Les deux autres, les navettes, vont sur 1 et 2.", "sources": ["s2", "s1"]},
+        {"q": "L'ordre des deux navettes compte ?", "r": "Non, en montage classique : les deux navettes peuvent s'échanger entre 1 et 2. Seule la borne L ne doit pas être confondue.", "sources": ["s13"]},
+        {"q": "La phase arrive sur les deux interrupteurs, c'est normal ?", "r": "Oui, si c'est une phase distribuée : une seule navette relie les deux L. La phase des deux côtés vient du même circuit.", "sources": ["s14"]},
+        {"q": "J'ai la phase et le neutre sur 1 et 2 du même interrupteur ?", "r": "Ancien montage dangereux : la lampe peut rester sous tension même éteinte. Ne pas le refaire, appeler un électricien.", "sources": ["s15"], "aVerifier": true},
         {"q": "Un va-et-vient peut servir d'interrupteur simple ?", "r": "Oui, c'est le même produit : on utilise L et 1, et la borne 2 reste vide.", "sources": ["s3", "s2"]},
         {"q": "Le sans fil, il faut changer la pile souvent ?", "r": "Le fabricant du kit lu annonce 8 ans pour sa pile. Vérifier la fiche du modèle vendu.", "sources": ["s4"]}
       ],
@@ -1128,9 +1132,11 @@
         {"id": "s10", "titre": "Forum : changer un interrupteur à 3 fils de même couleur (2016)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-301590-changer-inter-mais-3-fils-vert-.php", "consulteLe": "2026-12-23"},
         {"id": "s11", "titre": "Différence entre un va-et-vient et un bouton-poussoir", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/quelle-est-la-difference-entre-un-interrupteur-va-et-vient-et-un-bouton-poussoir", "consulteLe": "2026-12-23"},
         {"id": "s12", "titre": "J'installe un va-et-vient", "editeur": "Legrand", "url": "https://www.legrand.fr/mon-projet/tutoriels/j-installe-un-va-et-vient", "consulteLe": "2026-12-23"},
-        {"id": "s13", "titre": "Comment brancher un interrupteur va-et-vient dans une pièce ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/comment-brancher-un-interrupteur-va-et-vient-dans-une-piece", "consulteLe": "2026-12-23"}
+        {"id": "s13", "titre": "Comment brancher un interrupteur va-et-vient dans une pièce ?", "editeur": "Legrand", "url": "https://www.legrand.fr/questions-frequentes/comment-brancher-un-interrupteur-va-et-vient-dans-une-piece", "consulteLe": "2026-12-23"},
+        {"id": "s14", "titre": "Fiche technique F00537FR, va-et-vient Céliane : schémas en phase distribuée (page 2)", "editeur": "Legrand", "url": "https://res.cloudinary.com/sonepar-fr/raw/upload/s--_KoAcEsv--/v1/documents/1/F00537FR-09.pdf", "consulteLe": "2026-12-28"},
+        {"id": "s15", "titre": "Forum : schéma va-et-vient, 2 solutions (2023)", "editeur": "ForumConstruire", "url": "https://www.forumconstruire.com/construire/topic-455723-schema-vient-2-solutions.php", "consulteLe": "2026-12-28"}
       ],
-      "verifieLe": "2026-12-23"
+      "verifieLe": "2026-12-28"
     },
     {
       "id": "telerupteur-detecteur",

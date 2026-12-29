@@ -136,6 +136,14 @@ export const SCHEMAS = {
     ${t(170, 90, 'navette', 'petit')}${t(170, 138, 'navette', 'petit')}${t(6, 106, 'Phase', 'petit', 'start')}${t(6, 230, 'Neutre (bleu)', 'petit', 'start')}${t(6, 280, 'Terre (vert-jaune)', 'petit', 'start')}${t(6, 296, 'si borne de terre', 'petit', 'start')}${t(318, 268, 'retour lampe', 'petit', 'end')}${t(170, 280, 'Lampe', 'gras')}`)
     + '<div class="commandes"><button type="button" class="bouton" data-inter="0">Interrupteur 1</button><button type="button" class="bouton" data-inter="1">Interrupteur 2</button></div><p class="etat-schema" aria-live="polite"></p>',
 
+  'phase-distribuee': svg(348, 'Phase sur la borne 1 des deux interrupteurs, une navette entre les bornes L, lampe sur la borne 2 des deux', `
+    ${boitier(50, 'Interrupteur 1')}${boitier(210, 'Interrupteur 2')}
+    <path class="phase" d="M8 34H322V98H274M20 34V98H66"/><path class="navette" d="M114 118H226"/><path class="retour" d="M66 146H34V190H322M274 146H322V292H183"/><path class="neutre" d="M8 284H158"/><path class="terre" d="M8 306H112"/>${c(117, 306, 5, '#5fb546')}${c(20, 34, 4, '#d3302f', '#d3302f')}${c(322, 190, 4, '#8a4fd0', '#8a4fd0')}
+    <path class="contact c1" d="M114 118L66 98"/><path class="contact c2" d="M226 118L274 98"/><path class="flux distribuee" d=""/>
+    ${borne(66, 98, '1')}${borne(66, 146, '2')}${borne(114, 118, 'L')}${borne(226, 118, 'L')}${borne(274, 98, '1')}${borne(274, 146, '2')}${ampoule(170, 250)}
+    ${t(170, 110, 'navette', 'petit')}${t(6, 22, 'Phase', 'petit', 'start')}${t(6, 274, 'Neutre (bleu)', 'petit', 'start')}${t(6, 324, 'Terre (vert-jaune)', 'petit', 'start')}${t(6, 340, 'si borne de terre', 'petit', 'start')}${t(318, 312, 'retour lampe', 'petit', 'end')}${t(170, 324, 'Lampe', 'gras')}`)
+    + '<div class="commandes"><button type="button" class="bouton" data-inter="0">Interrupteur 1</button><button type="button" class="bouton" data-inter="1">Interrupteur 2</button></div><p class="etat-schema" aria-live="polite"></p>',
+
   'interrupteur-simple': svg(260, 'Interrupteur simple : phase sur L, retour de lampe sur 1', `
     <rect x="96" y="40" width="92" height="88" rx="9" class="boite"/><rect x="101" y="45" width="82" height="78" rx="6" class="boite fine"/>${t(142, 30, 'Interrupteur', 'gras')}
     <path class="phase" d="M8 86H112"/><path class="retour" d="M172 86H312V212H225"/><path class="neutre" d="M8 212H199"/>
@@ -189,7 +197,7 @@ export const SCHEMAS = {
     ${t(8, 56, 'dehors', 'gras', 'start')}${t(334, 90, 'dedans', 'gras', 'end')}<path class="trait fin" d="M172 134V206"/><path class="trait fin" d="M62 100V206M282 100V206"/>${cote(62, 196, 172, 196)}${cote(172, 196, 282, 196)}${t(117, 189, 'A', 'gras')}${t(227, 189, 'B', 'gras')}${t(172, 226, 'centre du trou de vis', 'petit')}`)
 };
 
-// Va-et-vient : la lampe s'allume quand les deux interrupteurs sont sur la même navette.
+// Va-et-vient classique : allumé quand les deux interrupteurs sont sur la même navette. Phase distribuée : allumé quand l'un est sur la phase (1) et l'autre sur la lampe (2).
 export function animerSchema(zone, vibrer) {
   const $ = s => zone.querySelector(s);
   const rejouer = q => { q.classList.remove('anime'); q.getBoundingClientRect(); q.classList.add('anime'); };
@@ -204,8 +212,16 @@ export function animerSchema(zone, vibrer) {
   const eau = $('.eau');
   if (eau) { rejouer(eau); $('[data-rejouer]').onclick = () => rejouer(eau); return; }
   const flux = $('.flux'); if (!flux) return;
-  const pos = [0, 0], y = [98, 146];
+  const pos = [0, 0], y = [98, 146], distribuee = flux.classList.contains('distribuee');
   const maj = () => {
+    if (distribuee) {
+      const allumee = pos[0] !== pos[1];
+      $('.c1').setAttribute('d', `M114 118L66 ${y[pos[0]]}`); $('.c2').setAttribute('d', `M226 118L274 ${y[pos[1]]}`);
+      $('svg').classList.toggle('allumee', allumee);
+      flux.setAttribute('d', !allumee ? '' : pos[1] ? 'M8 34H20V98H66L114 118H226L274 146H322V292H183' : 'M8 34H322V98H274L226 118H114L66 146H34V190H322V292H183'); if (allumee) rejouer(flux);
+      $('.etat-schema').textContent = allumee ? "Lampe allumée : l'un est sur 1 (phase), l'autre sur 2 (lampe)." : 'Lampe éteinte : les deux sont sur la même borne.';
+      return;
+    }
     const allumee = pos[0] === pos[1];
     $('.c1').setAttribute('d', `M66 118L114 ${y[pos[0]]}`); $('.c2').setAttribute('d', `M274 118L226 ${y[pos[1]]}`);
     $('svg').classList.toggle('allumee', allumee);

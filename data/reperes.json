@@ -790,7 +790,7 @@
   },
   {
    "id": "va-et-vient",
-   "titre": "Schéma du va-et-vient",
+   "titre": "Schéma du va-et-vient classique",
    "motsCles": [
     "interrupteur",
     "navette",
@@ -808,6 +808,31 @@
     "La terre (vert-jaune) arrive au point lumineux. La brancher seulement si la lampe a une borne de terre. Double carré : la laisser isolée dans une borne libre, sans la couper."
    ],
    "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil."
+  },
+  {
+   "id": "phase-distribuee",
+   "titre": "Va-et-vient à phase distribuée",
+   "motsCles": [
+    "interrupteur",
+    "navette",
+    "branchement",
+    "voyant témoin",
+    "schéma va-et-vient",
+    "une seule navette"
+   ],
+   "fiches": [
+    "va-et-vient",
+    "circuit-eclairage"
+   ],
+   "points": [
+    "La phase arrive sur la borne 1 des deux interrupteurs, depuis le même circuit.",
+    "Une seule navette relie la borne L du premier à la borne L du second.",
+    "La borne 2 des deux interrupteurs part vers la lampe.",
+    "Le neutre (bleu) va directement à la lampe. Avec des voyants témoins, il arrive aussi dans chaque boîte.",
+    "Sert surtout à avoir un voyant témoin sur les deux interrupteurs. Sans voyant, le montage classique suffit.",
+    "En remplacement : remettre chaque fil sur la même borne que l'ancien."
+   ],
+   "alerte": "Couper au disjoncteur général et vérifier l'absence de tension avant de toucher un fil. Phase et neutre sur les bornes 1 et 2 du même interrupteur : ancien montage dangereux, appeler un électricien."
   },
   {
    "id": "interrupteur-simple",
